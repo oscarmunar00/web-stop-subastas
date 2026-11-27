@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tour Virtual 360° | Stop Subastas</title>
+  <meta name="description" content="Recorre la vivienda en 360° desde cualquier dispositivo.">
+  <meta name="theme-color" content="#0F2554">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/pannellum.css">
+  <link rel="stylesheet" href="tour.css">
+</head>
+<body class="tour-body">
+
+  <!-- Pantalla de carga -->
+  <div class="tour-loader" id="loader">
+    <div class="loader-brand">Stop<span>Subastas</span></div>
+    <div class="loader-ring"></div>
+    <p class="loader-text" id="loaderText">Preparando el recorrido…</p>
+  </div>
+
+  <!-- Visor 360 -->
+  <div id="pano" class="tour-pano" aria-label="Visor 360 de la vivienda"></div>
+
+  <!-- Cabecera con datos del inmueble -->
+  <header class="tour-header" id="header">
+    <a class="tour-logo" href="../index.html" title="Volver a la web">Stop<span>Subastas</span></a>
+    <div class="tour-info">
+      <h1 id="propTitle">&nbsp;</h1>
+      <p id="propAddress"></p>
+    </div>
+    <div class="tour-price" id="propPrice"></div>
+  </header>
+
+  <!-- Nombre de la estancia actual -->
+  <div class="room-badge" id="roomBadge"><span class="dot"></span><span id="roomName"></span></div>
+
+  <!-- Barra de herramientas -->
+  <nav class="tour-tools" aria-label="Controles del tour">
+    <button class="tool" id="btnInfo" title="Ficha del inmueble" aria-label="Ficha del inmueble">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+    </button>
+    <button class="tool" id="btnPlan" title="Plano" aria-label="Mostrar plano">
+      <svg viewBox="0 0 24 24"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2z"/><path d="M9 3v16M15 5v16"/></svg>
+    </button>
+    <button class="tool active" id="btnRotate" title="Giro automático" aria-label="Giro automático">
+      <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>
+    </button>
+    <button class="tool" id="btnGyro" title="Mover con el móvil" aria-label="Giroscopio" hidden>
+      <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+    </button>
+    <button class="tool" id="btn3d" title="Modelo 3D" aria-label="Ver modelo 3D" hidden>
+      <svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg>
+    </button>
+    <button class="tool" id="btnShare" title="Compartir" aria-label="Compartir">
+      <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+    </button>
+    <button class="tool" id="btnFull" title="Pantalla completa" aria-label="Pantalla completa">
+      <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    </button>
+  </nav>
+
+  <!-- Plano interactivo -->
+  <aside class="tour-plan" id="plan" hidden>
+    <div class="plan-head"><span>Plano</span><button class="plan-close" id="planClose" aria-label="Cerrar plano">×</button></div>
+    <div class="plan-canvas" id="planCanvas"><img id="planImg" alt="Plano de la vivienda"></div>
+  </aside>
+
+  <!-- Ficha del inmueble -->
+  <aside class="tour-sheet" id="sheet" hidden>
+    <button class="sheet-close" id="sheetClose" aria-label="Cerrar ficha">×</button>
+    <p class="sheet-label">Ficha del inmueble</p>
+    <h2 id="sheetTitle"></h2>
+    <p class="sheet-address" id="sheetAddress"></p>
+    <p class="sheet-price" id="sheetPrice"></p>
+    <ul class="sheet-features" id="sheetFeatures"></ul>
+    <p class="sheet-desc" id="sheetDesc"></p>
+    <div class="sheet-cta" id="sheetCta"></div>
+  </aside>
+
+  <!-- Tarjeta de punto de información -->
+  <div class="info-card" id="infoCard" hidden>
+    <button class="info-close" id="infoClose" aria-label="Cerrar">×</button>
+    <h3 id="infoTitle"></h3>
+    <p id="infoText"></p>
+  </div>
+
+  <!-- Miniaturas de estancias -->
+  <div class="tour-rooms" id="rooms" role="tablist" aria-label="Estancias"></div>
+
+  <!-- Botón de contacto -->
+  <a class="tour-cta" id="ctaMain" href="../index.html#contacto">Solicitar visita</a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="vendor/pannellum.js"></script>
+  <script src="tour.js"></script>
+</body>
+</html>

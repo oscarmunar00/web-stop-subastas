@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Modelo 3D | Stop Subastas</title>
+  <meta name="description" content="Recorre la vivienda en 3D real, generada a partir de un vídeo.">
+  <meta name="theme-color" content="#0F2554">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tour.css">
+  <style>
+    .stage { position: fixed; inset: 0; background: radial-gradient(circle at 50% 35%, #1A3A7A 0%, #081840 75%); }
+    .stage canvas { display: block; outline: none; }
+    .loader-bar { width: 220px; height: 4px; border-radius: 4px; background: rgba(255,255,255,.15); overflow: hidden; }
+    .loader-bar i { display: block; height: 100%; width: 0; background: var(--gold); transition: width .2s; }
+    .drop {
+      position: fixed; inset: 0; z-index: 40; display: flex; align-items: center; justify-content: center; padding: 16px;
+      background: radial-gradient(circle at 50% 35%, #1A3A7A 0%, #081840 75%);
+    }
+    .drop-box {
+      width: min(560px, 100%); padding: 36px 28px; border-radius: 20px; text-align: center;
+      border: 2px dashed rgba(255,255,255,.28); background: rgba(255,255,255,.04); transition: border-color .2s, background .2s;
+    }
+    .drop.over .drop-box { border-color: var(--gold); background: rgba(232,160,32,.08); }
+    .drop-box h1 { margin: 14px 0 8px; font-family: var(--font-h); font-size: 28px; }
+    .drop-box p { margin: 0 auto 22px; max-width: 420px; color: var(--muted); line-height: 1.55; font-size: 14.5px; }
+    .drop-box .btn, .plan3d .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 46px; padding: 0 22px; border: 0; border-radius: 999px; cursor: pointer;
+      background: var(--gold); color: var(--navy-d); font-weight: 700; font-size: 15px; text-decoration: none;
+    }
+    .drop-box .formats { margin-top: 16px; font-size: 12.5px; color: rgba(255,255,255,.5); }
+    .drop-box .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 24px; text-align: left; }
+    .drop-box .steps div { padding: 12px; border-radius: 12px; background: rgba(255,255,255,.06); font-size: 12.5px; line-height: 1.4; color: var(--muted); }
+    .drop-box .steps b { display: block; color: var(--gold); font-size: 18px; font-family: var(--font-h); margin-bottom: 4px; }
+    .view-switch {
+      position: fixed; left: 50%; bottom: calc(16px + var(--safe-b)); transform: translateX(-50%); z-index: 10;
+      display: flex; gap: 4px; padding: 6px; border-radius: 999px;
+      background: var(--glass); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border: 1px solid var(--line);
+    }
+    .view-switch button { height: 40px; padding: 0 16px; border: 0; border-radius: 999px; background: transparent; cursor: pointer; font-weight: 600; font-size: 13.5px; white-space: nowrap; }
+    .view-switch button:hover { background: rgba(255,255,255,.12); }
+    .view-switch button.active { background: var(--gold); color: var(--navy-d); }
+    .plan3d { position: fixed; right: 76px; top: 96px; z-index: 10; width: 340px; padding: 12px; border-radius: var(--radius);
+      background: var(--glass-strong); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border: 1px solid var(--line); }
+    .plan3d .plan-canvas { background: #f8f6f1; min-height: 120px; display: grid; place-items: center; color: #6B7280; font-size: 13px; }
+    .plan3d .plan-canvas canvas, .plan3d .plan-canvas img { display: block; width: 100%; height: auto; }
+    .plan3d .stats { display: flex; gap: 8px; margin: 10px 0; }
+    .plan3d .stats div { flex: 1; padding: 8px; border-radius: 10px; background: rgba(255,255,255,.08); font-size: 11px; color: var(--muted); }
+    .plan3d .stats b { display: block; font-size: 16px; color: #fff; }
+    .plan3d .row { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 13px; color: var(--muted); }
+    .plan3d input[type=number] { width: 70px; height: 34px; border-radius: 8px; border: 1px solid var(--line); background: rgba(255,255,255,.08); color: #fff; padding: 0 8px; font: inherit; }
+    .plan3d .ghost { height: 34px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line); background: transparent; cursor: pointer; font-size: 12.5px; font-weight: 600; }
+    .plan3d .btn { width: 100%; height: 42px; font-size: 14px; }
+    .plan3d .ghost.wide { width: 100%; height: 38px; margin-top: 8px; }
+    .hint { position: fixed; left: 16px; bottom: calc(16px + var(--safe-b)); z-index: 9; max-width: 260px; font-size: 12px; color: var(--muted); line-height: 1.5; }
+    @media (max-width: 760px) {
+      .plan3d { left: 12px; right: 12px; top: auto; bottom: calc(76px + var(--safe-b)); width: auto; max-height: 55vh; overflow-y: auto; }
+      .view-switch { left: 12px; right: 12px; transform: none; justify-content: center; }
+      .view-switch button { padding: 0 10px; font-size: 12.5px; }
+      .hint { display: none; }
+      .drop-box .steps { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body class="tour-body">
+
+  <div class="stage" id="stage"></div>
+
+  <div class="tour-loader done" id="loader">
+    <div class="loader-brand">Stop<span>Subastas</span></div>
+    <div class="loader-bar"><i id="loaderBar"></i></div>
+    <p class="loader-text" id="loaderText">Cargando modelo 3D…</p>
+  </div>
+
+  <!-- Pantalla para subir el modelo -->
+  <div class="drop" id="drop" hidden>
+    <div class="drop-box">
+      <div class="loader-brand">Stop<span>Subastas</span></div>
+      <h1>De vídeo a modelo 3D</h1>
+      <p>Graba un vídeo recorriendo la vivienda, conviértelo en un modelo 3D con una app de escaneo y suéltalo aquí. El plano se genera solo.</p>
+      <div class="steps">
+        <div><b>1</b>Graba un vídeo lento de cada estancia (2–4 min)</div>
+        <div><b>2</b>Súbelo a Polycam, Luma o KIRI y exporta en .ply</div>
+        <div><b>3</b>Arrastra el archivo aquí: modelo 3D y plano al instante</div>
+      </div>
+      <label class="btn" for="file">Elegir modelo 3D</label>
+      <input type="file" id="file" accept=".ply,.splat,.ksplat,.spz" hidden>
+      <p class="formats">Formatos: .ply · .splat · .ksplat · .spz &nbsp;·&nbsp; El archivo no sale de tu ordenador</p>
+    </div>
+  </div>
+
+  <header class="tour-header">
+    <a class="tour-logo" href="../index.html" title="Volver a la web">Stop<span>Subastas</span></a>
+    <div class="tour-info">
+      <h1 id="propTitle">Modelo 3D</h1>
+      <p id="propAddress">Generado a partir de un vídeo</p>
+    </div>
+    <div class="tour-price" id="propPrice"></div>
+  </header>
+
+  <nav class="tour-tools" aria-label="Controles">
+    <button class="tool active" id="btnPlan" title="Plano automático" aria-label="Plano automático">
+      <svg viewBox="0 0 24 24"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2z"/><path d="M9 3v16M15 5v16"/></svg>
+    </button>
+    <button class="tool" id="btn360" title="Tour 360°" aria-label="Ver tour 360" hidden>
+      <svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="9" ry="4"/><path d="M12 3a9 9 0 0 1 0 18"/><path d="M12 3a9 9 0 0 0 0 18"/></svg>
+    </button>
+    <button class="tool" id="btnOpen" title="Cargar otro modelo" aria-label="Cargar otro modelo">
+      <svg viewBox="0 0 24 24"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+    </button>
+    <button class="tool" id="btnShare" title="Compartir" aria-label="Compartir">
+      <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+    </button>
+    <button class="tool" id="btnFull" title="Pantalla completa" aria-label="Pantalla completa">
+      <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    </button>
+  </nav>
+
+  <aside class="plan3d" id="plan" hidden>
+    <div class="plan-head"><span>Plano automático</span><button class="plan-close" id="planClose" aria-label="Cerrar plano">×</button></div>
+    <div class="plan-canvas" id="planCanvas">Analizando el modelo…</div>
+    <div class="stats" id="stats" hidden>
+      <div><b id="stArea">–</b>m² útiles aprox.</div>
+      <div><b id="stDim">–</b>dimensiones (m)</div>
+    </div>
+    <div class="row" id="planCtl" hidden>
+      <label for="ceil">Altura de techo</label>
+      <input type="number" id="ceil" value="2.6" min="2" max="6" step="0.05"> m
+      <button class="ghost" id="flip" title="Úsalo si el plano sale vacío o como el techo">Invertir</button>
+    </div>
+    <button class="btn" id="dlPlan" hidden>Descargar plano (PNG)</button>
+    <button class="ghost wide" id="optimize" hidden title="Convierte el .ply en un .splat unas 8 veces más ligero para publicarlo en la web">Optimizar modelo para la web (.splat)</button>
+  </aside>
+
+  <div class="view-switch" id="views" hidden>
+    <button data-view="maqueta" class="active">Maqueta 3D</button>
+    <button data-view="planta">Planta</button>
+    <button data-view="interior">Interior</button>
+  </div>
+
+  <p class="hint" id="hint" hidden>Arrastra para girar · Rueda o pellizco para acercarte · Clic derecho para desplazarte</p>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="viewer3d.js"></script>
+</body>
+</html>

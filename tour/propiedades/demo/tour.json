@@ -1,0 +1,55 @@
+{
+  "titulo": "Piso luminoso con 2 estancias y cocina abierta",
+  "direccion": "Calle Ejemplo 12, 28001 Madrid",
+  "precio": "189.000 €",
+  "caracteristicas": ["78 m²", "1 dormitorio", "1 baño", "Exterior", "Ascensor"],
+  "descripcion": "Vivienda de demostración generada por ordenador. Sustituye estas fotos por las 360° reales de tu inmueble.",
+  "contacto": {
+    "telefono": "+34600000000",
+    "whatsapp": "34600000000",
+    "web": "../index.html#contacto"
+  },
+  "plano": "plano.svg",
+  "modelo3d": "modelo.splat",
+  "alturaTecho": 2.7,
+  "primeraEscena": "salon",
+  "autorotacion": -1.5,
+  "escenas": {
+    "salon": {
+      "nombre": "Salón",
+      "imagen": "salon.jpg",
+      "vista": { "yaw": 10, "pitch": -5, "hfov": 105 },
+      "posicionPlano": [28.1, 28.0],
+      "nortePlano": 0,
+      "puntos": [
+        { "tipo": "escena", "destino": "cocina", "yaw": 111, "pitch": -18, "texto": "Ir a la cocina" },
+        { "tipo": "escena", "destino": "dormitorio", "yaw": -150, "pitch": -21, "texto": "Ir al dormitorio" },
+        { "tipo": "info", "yaw": 0, "pitch": 8, "titulo": "Ventanal de suelo a techo", "texto": "Orientación sur. Luz natural durante todo el día y vistas despejadas a zona verde." },
+        { "tipo": "info", "yaw": -135, "pitch": -12, "titulo": "Suelo de madera natural", "texto": "Tarima de roble en espiga, restaurada en 2024." }
+      ]
+    },
+    "cocina": {
+      "nombre": "Cocina",
+      "imagen": "cocina.jpg",
+      "vista": { "yaw": 0, "pitch": -8, "hfov": 105 },
+      "posicionPlano": [80.7, 49.0],
+      "nortePlano": 0,
+      "puntos": [
+        { "tipo": "escena", "destino": "salon", "yaw": -74, "pitch": -26, "texto": "Volver al salón" },
+        { "tipo": "info", "yaw": 8, "pitch": -15, "titulo": "Cocina equipada", "texto": "Encimera de cuarzo, frigorífico integrado y placa de inducción." },
+        { "tipo": "info", "yaw": 150, "pitch": -25, "titulo": "Isla con barra", "texto": "Zona de desayuno para 3 personas." }
+      ]
+    },
+    "dormitorio": {
+      "nombre": "Dormitorio",
+      "imagen": "dormitorio.jpg",
+      "vista": { "yaw": 15, "pitch": -8, "hfov": 105 },
+      "posicionPlano": [21.9, 84.0],
+      "nortePlano": 0,
+      "puntos": [
+        { "tipo": "escena", "destino": "salon", "yaw": -133, "pitch": -30, "texto": "Volver al salón" },
+        { "tipo": "info", "yaw": 85, "pitch": 0, "titulo": "Armario empotrado", "texto": "Armario de 1,8 m con puertas lacadas." }
+      ]
+    }
+  }
+}
