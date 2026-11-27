@@ -1,155 +1,193 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Preparar vídeo | Stop Subastas</title>
-  <meta name="description" content="Reduce el vídeo de la vivienda para enviarlo y crear su maqueta 3D.">
-  <meta name="theme-color" content="#0F2554">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <style>
-    :root { --navy: #0F2554; --navy-d: #081840; --gold: #E8A020; --gold-d: #C88010; --bg: #F8F9FC; --text: #111827; --muted: #6B7280; --line: #E5E7EB; --ok: #16A34A; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
-    header { background: var(--navy); color: #fff; padding: 18px 16px; }
-    header .in, main { max-width: 760px; margin: 0 auto; }
-    .brand { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 22px; color: #fff; text-decoration: none; }
-    .brand span { color: var(--gold); }
-    main { padding: 24px 16px 60px; }
-    h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 28px; line-height: 1.2; margin: 0 0 8px; color: var(--navy); }
-    .lead { color: var(--muted); line-height: 1.6; margin: 0 0 22px; }
-    .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.05); }
-    .pick { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; padding: 28px 16px; border: 2px dashed #cbd2e0; border-radius: 14px; cursor: pointer; }
-    .pick:hover { border-color: var(--gold); }
-    .pick b { font-size: 16px; }
-    .pick small { color: var(--muted); }
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; cursor: pointer; font: 700 15px 'Inter', sans-serif; text-decoration: none; }
-    .btn.primary { background: var(--gold); color: var(--navy-d); }
-    .btn.primary:hover { background: var(--gold-d); }
-    .btn.ghost { background: #fff; color: var(--navy); border: 1.5px solid var(--navy); }
-    .btn:disabled { opacity: .5; cursor: not-allowed; }
-    .row { display: flex; flex-wrap: wrap; gap: 10px; }
-    .info { display: flex; gap: 16px; flex-wrap: wrap; font-size: 14px; color: var(--muted); margin: 14px 0; }
-    .info b { color: var(--text); }
-    video { width: 100%; max-height: 300px; background: #000; border-radius: 12px; display: block; }
-    .bar { height: 8px; border-radius: 8px; background: #e8ebf2; overflow: hidden; margin: 14px 0 6px; }
-    .bar i { display: block; height: 100%; width: 0; background: var(--gold); transition: width .2s; }
-    .status { font-size: 14px; color: var(--muted); min-height: 20px; }
-    .result { margin-top: 14px; padding: 14px; border-radius: 12px; background: #ecfdf3; color: #065f46; font-size: 14.5px; line-height: 1.5; }
-    .result.warn { background: #fff7e6; color: #8a5300; }
-    .sheets { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 14px; }
-    .sheets a { display: block; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); }
-    .sheets img { display: block; width: 100%; }
-    ol { padding-left: 20px; line-height: 1.7; color: #374151; margin: 0; }
-    h2 { font-size: 17px; margin: 0 0 12px; color: var(--navy); }
-    .tabs { display: flex; gap: 6px; margin: 16px 0 0; }
-    .tabs button { flex: 1; min-height: 44px; border: 1.5px solid var(--line); background: #fff; border-radius: 12px; font: 600 14px 'Inter', sans-serif; cursor: pointer; color: var(--text); }
-    .tabs button.active { border-color: var(--navy); background: var(--navy); color: #fff; }
-    [hidden] { display: none !important; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0F2554">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}[hidden]{display:none!important}</style>
 </head>
 <body>
-  <header><div class="in"><a class="brand" href="../index.html">Stop<span>Subastas</span></a></div></header>
-  <main>
+<title>Reductor de vídeo Stop Subastas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
+<style>
+  /* Layout: una columna estrecha tipo herramienta móvil; cabecera de marca y dos tarjetas (herramienta + consejos de grabación) */
+  :root {
+    --bg: #F6F7FB; --surface: #FFFFFF; --fg: #111827; --muted: #5B6475; --line: #E3E6EE;
+    --brand: #0F2554; --brand-fg: #FFFFFF; --accent: #E8A020; --accent-fg: #081840;
+    --ok-bg: #E9F8EF; --ok-fg: #0D5B32; --warn-bg: #FFF5E0; --warn-fg: #7A4B00; --track: #E6E9F1;
+    --font-display: 'Playfair Display', Georgia, serif; --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --bg: #0B1328; --surface: #121C36; --fg: #EEF1F8; --muted: #A3ACC2; --line: #24304F;
+    --brand: #081840; --brand-fg: #FFFFFF; --accent: #F0B040; --accent-fg: #081840;
+    --ok-bg: #0F3324; --ok-fg: #9BE3BC; --warn-bg: #3A2A08; --warn-fg: #F5C97A; --track: #24304F; color-scheme: dark } }
+  :root[data-theme="dark"] {
+    --bg: #0B1328; --surface: #121C36; --fg: #EEF1F8; --muted: #A3ACC2; --line: #24304F;
+    --brand: #081840; --brand-fg: #FFFFFF; --accent: #F0B040; --accent-fg: #081840;
+    --ok-bg: #0F3324; --ok-fg: #9BE3BC; --warn-bg: #3A2A08; --warn-fg: #F5C97A; --track: #24304F; color-scheme: dark }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  .band { background: var(--brand); color: var(--brand-fg); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: env(safe-area-inset-top, 0px); }
+  .wrap { max-width: 720px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .band .wrap { padding-block: 16px; }
+  .brand { font-family: var(--font-display); font-weight: 700; font-size: 21px; }
+  .brand span { color: var(--accent); }
+  main.wrap { padding-block: 24px 56px; display: flex; flex-direction: column; gap: 16px; }
+  h1 { font-family: var(--font-display); font-size: clamp(25px, 6vw, 32px); line-height: 1.15; margin: 0; color: var(--fg); text-wrap: balance; }
+  .lead { margin: 6px 0 0; color: var(--muted); max-width: 60ch; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .pick { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; padding: 26px 16px; border: 2px dashed var(--line); border-radius: 14px; cursor: pointer; color: var(--fg); }
+  .pick:hover, .pick:focus-within { border-color: var(--accent); }
+  .pick svg { stroke: var(--accent); }
+  .pick b { font-size: 16px; }
+  .pick small { color: var(--muted); }
+  .facts { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .facts b { color: var(--fg); }
+  video { width: 100%; max-height: 260px; background: #000; border-radius: 12px; display: block; }
+  .tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .tabs button { min-height: 46px; border: 1.5px solid var(--line); background: transparent; color: var(--fg); border-radius: 12px; font: 600 14px var(--font-body); cursor: pointer; padding: 6px 8px; }
+  .tabs button[aria-selected="true"] { background: var(--brand); border-color: var(--brand); color: var(--brand-fg); }
+  .pane { display: flex; flex-direction: column; gap: 12px; }
+  .pane p { margin: 0; color: var(--muted); font-size: 14px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; cursor: pointer; font: 700 15px var(--font-body); background: var(--accent); color: var(--accent-fg); align-self: flex-start; }
+  .btn:disabled { opacity: .5; cursor: not-allowed; }
+  .btn:focus-visible, .tabs button:focus-visible, .pick:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .bar { height: 8px; border-radius: 8px; background: var(--track); overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .2s; }
+  .status { font-size: 14px; color: var(--muted); min-height: 21px; font-variant-numeric: tabular-nums; }
+  .result { padding: 14px; border-radius: 12px; background: var(--ok-bg); color: var(--ok-fg); font-size: 14.5px; display: flex; flex-direction: column; gap: 10px; }
+  .result.warn { background: var(--warn-bg); color: var(--warn-fg); }
+  .preview { max-height: 320px; overflow: auto; border-radius: 10px; border: 1px solid var(--line); }
+  .preview img { display: block; width: 100%; }
+  h2 { font-size: 16px; margin: 0; color: var(--fg); }
+  ol { margin: 0; padding-left: 20px; color: var(--muted); display: grid; gap: 4px; }
+  ol b { color: var(--fg); }
+  .tip { font-size: 13.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; margin: 0; }
+  @media (prefers-reduced-motion: reduce) { .bar i { transition: none; } }
+</style>
+
+<div class="band"><div class="wrap"><div class="brand">Stop<span>Subastas</span></div></div></div>
+
+<main class="wrap">
+  <div>
     <h1>Prepara el vídeo de la vivienda</h1>
-    <p class="lead">Reduce el vídeo a menos de 30 MB para enviarlo y crear la maqueta 3D. Todo se hace en tu móvil: el vídeo no se sube a ningún sitio.</p>
+    <p class="lead">Reduce el vídeo del recorrido a menos de 30 MB para enviarlo a Claude y crear la maqueta 3D. Todo se procesa en tu móvil: el vídeo no se sube a ningún sitio.</p>
+  </div>
 
-    <div class="card">
-      <label class="pick" for="file">
-        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0F2554" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3"/></svg>
-        <b>Elegir el vídeo de la vivienda</b>
-        <small>Desde la galería o grabando ahora</small>
-      </label>
-      <input type="file" id="file" accept="video/*" hidden>
+  <section class="card" aria-label="Reducir vídeo">
+    <label class="pick" for="file">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3"/></svg>
+      <b>Elegir el vídeo de la vivienda</b>
+      <small>De la galería o grabándolo ahora</small>
+      <input type="file" id="file" accept="video/*" style="position:absolute;opacity:0;width:1px;height:1px">
+    </label>
 
-      <div id="work" hidden>
-        <div class="info"><span>Archivo: <b id="iName"></b></span><span>Tamaño: <b id="iSize"></b></span><span>Duración: <b id="iDur"></b></span></div>
-        <video id="video" muted playsinline preload="auto"></video>
+    <div id="work" class="pane" hidden>
+      <div class="facts"><span>Archivo: <b id="iName"></b></span><span>Tamaño: <b id="iSize"></b></span><span>Duración: <b id="iDur"></b></span></div>
+      <video id="video" muted playsinline preload="auto"></video>
+      <div class="tabs" role="tablist">
+        <button role="tab" id="tabComp" aria-selected="true" data-tab="comp">Comprimir vídeo</button>
+        <button role="tab" id="tabSheet" aria-selected="false" data-tab="sheet">Hoja de fotogramas</button>
+      </div>
 
-        <div class="tabs">
-          <button class="active" data-tab="comp">1 · Comprimir vídeo</button>
-          <button data-tab="sheets">2 · Hojas de fotogramas</button>
-        </div>
+      <div class="pane" id="pane-comp">
+        <p>Crea una copia más pequeña del vídeo, a doble velocidad, de unos 10–22 MB. Tarda la mitad de lo que dura el vídeo. No cierres ni bloquees la pantalla mientras tanto.</p>
+        <button class="btn" id="btnComp">Comprimir vídeo</button>
+        <div class="bar"><i id="barComp"></i></div>
+        <div class="status" id="stComp" role="status"></div>
+        <div id="resComp"></div>
+      </div>
 
-        <div id="tab-comp">
-          <p class="status" style="margin-top:14px">Crea un vídeo más pequeño, de baja resolución y a doble velocidad. Tarda la mitad de lo que dura el vídeo. <b>No cierres ni bloquees la pantalla mientras tanto.</b></p>
-          <div class="row"><button class="btn primary" id="btnComp">Comprimir vídeo</button></div>
-          <div class="bar"><i id="barComp"></i></div>
-          <div class="status" id="stComp"></div>
-          <div id="resComp"></div>
-        </div>
-
-        <div id="tab-sheets" hidden>
-          <p class="status" style="margin-top:14px">Crea imágenes JPG con 9 fotogramas cada una, uno cada 2 segundos. Úsalo si la compresión no funciona en tu móvil.</p>
-          <div class="row"><button class="btn primary" id="btnSheets">Crear hojas de fotogramas</button></div>
-          <div class="bar"><i id="barSheets"></i></div>
-          <div class="status" id="stSheets"></div>
-          <div id="resSheets"></div>
-          <div class="sheets" id="sheets"></div>
-        </div>
+      <div class="pane" id="pane-sheet" hidden>
+        <p>Crea una sola imagen JPG con un fotograma cada 2 segundos, cada uno con su minuto. Úsala si tu móvil no deja comprimir el vídeo.</p>
+        <button class="btn" id="btnSheet">Crear hoja de fotogramas</button>
+        <div class="bar"><i id="barSheet"></i></div>
+        <div class="status" id="stSheet" role="status"></div>
+        <div id="resSheet"></div>
       </div>
     </div>
+  </section>
 
-    <div class="card">
-      <h2>Cómo grabar para que la maqueta salga bien</h2>
-      <ol>
-        <li>Luces encendidas, persianas subidas y todas las puertas abiertas.</li>
-        <li>Empieza en la entrada y recorre <b>todas</b> las estancias sin cortar, caminando despacio.</li>
-        <li>En cada estancia, gira despacio 360° para que se vean las cuatro paredes, las ventanas y los muebles.</li>
-        <li>Al enviarlo, añade la dirección, el precio, los m² y, si puedes, una medida real (por ejemplo, el largo del salón).</li>
-      </ol>
-    </div>
-  </main>
+  <section class="card" aria-label="Consejos de grabación">
+    <h2>Cómo grabar para que la maqueta salga bien</h2>
+    <ol>
+      <li>Luces encendidas, persianas subidas y <b>todas las puertas abiertas</b>.</li>
+      <li>Empieza en la entrada y recorre <b>todas las estancias sin cortar</b>, caminando despacio.</li>
+      <li>En cada estancia, <b>gira despacio 360°</b> para que se vean las cuatro paredes, las ventanas y los muebles.</li>
+      <li>Al enviarlo, añade la dirección, el precio, los m² y, si puedes, una medida real (por ejemplo, el largo del salón).</li>
+    </ol>
+    <p class="tip">Otra forma rápida: mándate el vídeo a ti mismo por WhatsApp (en calidad estándar) y guarda la copia comprimida que te devuelve.</p>
+  </section>
+</main>
 
 <script>
 (() => {
   'use strict';
   const $ = (id) => document.getElementById(id);
   const video = $('video');
-  let file = null, url = null, busy = false;
+  let file = null, url = null, busy = false, downloads = null;
+  if (window.claude && typeof window.claude.use === 'function') window.claude.use('downloads').then((d) => { downloads = d; }).catch(() => {});
+
   const mb = (b) => (b / 1048576).toFixed(1).replace('.', ',') + ' MB';
   const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
   const baseName = () => (file.name.replace(/\.[^.]+$/, '') || 'vivienda').replace(/[^\w-]+/g, '_').slice(0, 40);
+  const waitEvt = (el, ev) => new Promise((res) => el.addEventListener(ev, res, { once: true }));
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+
+  // Guarda el archivo: con la función de descargas de la página publicada o, en una web normal, con un enlace
+  async function saveFile(blob, name, statusEl) {
+    if (downloads) {
+      try { await downloads.save({ filename: name, data: blob }); statusEl.textContent = 'Guardado. Ya puedes subirlo al chat de Claude.'; }
+      catch (e) {
+        const msg = { declined: 'Has cancelado la descarga. Pulsa de nuevo para guardarlo.', rate_limited: 'Espera unos segundos y vuelve a pulsar.', too_large: 'El archivo es demasiado grande para guardarlo aquí.', host_unavailable: 'Esta app no puede guardar archivos. Abre esta página en el navegador del móvil.' }[e && e.code];
+        statusEl.textContent = msg || 'No se pudo guardar el archivo en esta vista. Abre la página en el navegador del móvil.';
+      }
+      return;
+    }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000); statusEl.textContent = 'Descargado. Ya puedes subirlo al chat de Claude.';
+  }
 
   $('file').addEventListener('change', (e) => {
-    const f = e.target.files[0]; if (!f) return;
+    const f = e.target.files[0]; if (!f || busy) return;
     file = f; if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(f);
     video.src = url; $('work').hidden = false;
     $('iName').textContent = f.name; $('iSize').textContent = mb(f.size); $('iDur').textContent = '…';
-    ['resComp', 'resSheets', 'sheets', 'stComp', 'stSheets'].forEach((id) => ($(id).innerHTML = ''));
-    $('barComp').style.width = $('barSheets').style.width = '0';
+    ['resComp', 'resSheet', 'stComp', 'stSheet'].forEach((id) => $(id).replaceChildren());
+    $('barComp').style.width = $('barSheet').style.width = '0';
   });
   video.addEventListener('loadedmetadata', () => { $('iDur').textContent = mmss(video.duration); });
-  video.addEventListener('error', () => { $('iDur').textContent = 'no se puede leer'; });
+  video.addEventListener('error', () => { $('iDur').textContent = 'no se puede leer este formato'; });
 
   document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => {
     if (busy) return;
-    document.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('active', x === b));
-    $('tab-comp').hidden = b.dataset.tab !== 'comp'; $('tab-sheets').hidden = b.dataset.tab !== 'sheets';
+    document.querySelectorAll('.tabs button').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+    $('pane-comp').hidden = b.dataset.tab !== 'comp'; $('pane-sheet').hidden = b.dataset.tab !== 'sheet';
   }));
 
-  function dims(maxW) {
-    const w = video.videoWidth, h = video.videoHeight, s = Math.min(1, maxW / Math.max(w, h));
+  function dims(maxSide) {
+    const w = video.videoWidth, h = video.videoHeight, s = Math.min(1, maxSide / Math.max(w, h));
     return [Math.round((w * s) / 2) * 2, Math.round((h * s) / 2) * 2];
   }
-  function downloadLink(blob, name, label) {
-    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.className = 'btn primary'; a.textContent = label; return a;
+  function result(ok, text, blob, name, label) {
+    const box = el('div', 'result' + (ok ? '' : ' warn')); box.append(el('div', null, text));
+    if (blob) { const st = el('div', 'status'); const b = el('button', 'btn', label); b.addEventListener('click', () => saveFile(blob, name, st)); box.append(b, st); }
+    return box;
   }
-  const waitEvt = (el, ev) => new Promise((res) => el.addEventListener(ev, res, { once: true }));
 
-  /* ---------- 1. Compresión con MediaRecorder ---------- */
+  /* 1. Comprimir: se dibuja el vídeo en un lienzo pequeño y se graba a doble velocidad */
   $('btnComp').addEventListener('click', async () => {
     if (busy || !video.duration) return;
     const types = ['video/mp4;codecs=avc1', 'video/mp4', 'video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm'];
     const type = window.MediaRecorder && types.find((t) => MediaRecorder.isTypeSupported(t));
     const canvas = document.createElement('canvas');
-    if (!type || !canvas.captureStream) { $('stComp').textContent = 'Tu navegador no permite comprimir vídeo. Usa la opción 2, «Hojas de fotogramas».'; return; }
-    busy = true; $('btnComp').disabled = true; $('resComp').innerHTML = '';
-    const speed = 2, [w, h] = dims(960);
-    // ~22 MB máximo: ajustamos la calidad a la duración del vídeo
-    const outSeconds = video.duration / speed, bps = Math.max(700000, Math.min(2200000, (22 * 8 * 1048576) / outSeconds));
+    if (!type || !canvas.captureStream) { $('stComp').textContent = 'Este navegador no puede comprimir vídeo. Usa «Hoja de fotogramas».'; return; }
+    busy = true; $('btnComp').disabled = true; $('resComp').replaceChildren();
+    const speed = 2, [w, h] = dims(960), outSeconds = video.duration / speed;
+    const bps = Math.max(700000, Math.min(2200000, (22 * 8 * 1048576) / outSeconds));
     canvas.width = w; canvas.height = h; const g = canvas.getContext('2d');
     const rec = new MediaRecorder(canvas.captureStream(15), { mimeType: type, videoBitsPerSecond: Math.round(bps) });
     const chunks = []; rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
@@ -157,60 +195,47 @@
     video.currentTime = 0; await waitEvt(video, 'seeked');
     video.playbackRate = speed; video.muted = true;
     let raf = 0;
-    const draw = () => { g.drawImage(video, 0, 0, w, h); $('barComp').style.width = (video.currentTime / video.duration) * 100 + '%'; $('stComp').textContent = `Comprimiendo… ${Math.round((video.currentTime / video.duration) * 100)} %`; raf = requestAnimationFrame(draw); };
+    const draw = () => { g.drawImage(video, 0, 0, w, h); const p = video.currentTime / video.duration; $('barComp').style.width = p * 100 + '%'; $('stComp').textContent = `Comprimiendo… ${Math.round(p * 100)} %`; raf = requestAnimationFrame(draw); };
     rec.start(1000);
-    try { await video.play(); } catch (e) { rec.stop(); busy = false; $('btnComp').disabled = false; $('stComp').textContent = 'No se pudo reproducir el vídeo: ' + e.message; return; }
+    try { await video.play(); } catch (e) { rec.stop(); busy = false; $('btnComp').disabled = false; $('stComp').textContent = 'No se pudo reproducir el vídeo. Prueba con «Hoja de fotogramas».'; return; }
     draw();
     await waitEvt(video, 'ended');
     cancelAnimationFrame(raf); rec.stop(); await stopped; video.playbackRate = 1;
     const blob = new Blob(chunks, { type: type.split(';')[0] }), ext = type.includes('mp4') ? 'mp4' : 'webm';
     $('barComp').style.width = '100%'; $('stComp').textContent = `Listo: ${mb(file.size)} → ${mb(blob.size)}`;
-    const box = document.createElement('div'); box.className = 'result' + (blob.size > 29 * 1048576 ? ' warn' : '');
-    box.innerHTML = blob.size > 29 * 1048576
-      ? 'Sigue pasando de 30 MB. Usa la opción 2, «Hojas de fotogramas», o graba vídeos más cortos, uno por zona de la casa.'
-      : '<b>Listo para enviar.</b> Descárgalo y súbelo al chat de Claude junto con los datos de la vivienda.';
-    const row = document.createElement('div'); row.className = 'row'; row.style.marginTop = '10px';
-    row.append(downloadLink(blob, `${baseName()}_maqueta.${ext}`, `Descargar vídeo (${mb(blob.size)})`));
-    box.append(row); $('resComp').append(box);
+    const big = blob.size > 29 * 1048576;
+    $('resComp').append(big
+      ? result(false, 'Sigue pasando de 30 MB. Usa «Hoja de fotogramas» o graba la casa en dos vídeos.', null)
+      : result(true, 'Listo para enviar. Guárdalo y súbelo al chat de Claude junto con los datos de la vivienda.', blob, `${baseName()}_maqueta.${ext}`, `Guardar vídeo (${mb(blob.size)})`));
     busy = false; $('btnComp').disabled = false;
   });
 
-  /* ---------- 2. Hojas de fotogramas ---------- */
-  $('btnSheets').addEventListener('click', async () => {
+  /* 2. Hoja de fotogramas: una sola imagen con un fotograma cada 2 segundos */
+  $('btnSheet').addEventListener('click', async () => {
     if (busy || !video.duration) return;
-    busy = true; $('btnSheets').disabled = true; $('sheets').innerHTML = ''; $('resSheets').innerHTML = '';
-    video.pause();
-    const step = 2, cols = 3, rows = 3, [fw, fh] = dims(640), sheet = document.createElement('canvas');
-    sheet.width = fw * cols; sheet.height = fh * rows; const g = sheet.getContext('2d');
+    busy = true; $('btnSheet').disabled = true; $('resSheet').replaceChildren(); video.pause();
+    const step = 2, cols = 3, [fw, fh] = dims(640);
     const times = []; for (let t = 0.2; t < video.duration; t += step) times.push(t);
-    const blobs = []; let cell = 0;
-    const flush = async () => {
-      const b = await new Promise((r) => sheet.toBlob(r, 'image/jpeg', 0.82)); blobs.push(b);
-      const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `${baseName()}_hoja${String(blobs.length).padStart(2, '0')}.jpg`;
-      const img = new Image(); img.src = a.href; a.append(img); $('sheets').append(a);
-      g.fillStyle = '#000'; g.fillRect(0, 0, sheet.width, sheet.height); cell = 0;
-    };
-    g.fillStyle = '#000'; g.fillRect(0, 0, sheet.width, sheet.height);
-    for (let i = 0; i < times.length; i++) {
-      video.currentTime = times[i]; await waitEvt(video, 'seeked');
-      const x = (cell % cols) * fw, y = Math.floor(cell / cols) * fh;
+    const maxRows = Math.max(1, Math.floor(15000 / fh)), rows = Math.min(maxRows, Math.ceil(times.length / cols));
+    const used = times.slice(0, rows * cols);
+    const sheet = document.createElement('canvas'); sheet.width = fw * cols; sheet.height = fh * rows;
+    const g = sheet.getContext('2d'); g.fillStyle = '#000'; g.fillRect(0, 0, sheet.width, sheet.height);
+    for (let i = 0; i < used.length; i++) {
+      video.currentTime = used[i]; await waitEvt(video, 'seeked');
+      const x = (i % cols) * fw, y = Math.floor(i / cols) * fh;
       g.drawImage(video, x, y, fw, fh);
-      g.fillStyle = 'rgba(0,0,0,.6)'; g.fillRect(x + 6, y + 6, 64, 24); g.fillStyle = '#fff'; g.font = '600 15px Inter, Arial'; g.fillText(mmss(times[i]), x + 14, y + 24);
-      cell++; if (cell === cols * rows) await flush();
-      $('barSheets').style.width = ((i + 1) / times.length) * 100 + '%'; $('stSheets').textContent = `Extrayendo fotogramas… ${i + 1} de ${times.length}`;
+      g.fillStyle = 'rgba(0,0,0,.6)'; g.fillRect(x + 6, y + 6, 66, 24); g.fillStyle = '#fff'; g.font = '600 15px Inter, Arial, sans-serif'; g.fillText(mmss(used[i]), x + 14, y + 24);
+      $('barSheet').style.width = ((i + 1) / used.length) * 100 + '%'; $('stSheet').textContent = `Extrayendo fotogramas… ${i + 1} de ${used.length}`;
     }
-    if (cell) await flush();
-    const total = blobs.reduce((s, b) => s + b.size, 0);
-    $('stSheets').textContent = `Listo: ${blobs.length} imágenes (${mb(total)} en total).`;
-    const box = document.createElement('div'); box.className = 'result';
-    box.innerHTML = '<b>Listo para enviar.</b> Descarga las imágenes y súbelas todas juntas al chat de Claude.';
-    const row = document.createElement('div'); row.className = 'row'; row.style.marginTop = '10px';
-    const all = document.createElement('button'); all.className = 'btn primary'; all.textContent = `Descargar las ${blobs.length} imágenes`;
-    all.addEventListener('click', async () => { for (const a of $('sheets').querySelectorAll('a')) { a.click(); await new Promise((r) => setTimeout(r, 400)); } });
-    row.append(all); box.append(row); $('resSheets').append(box);
-    busy = false; $('btnSheets').disabled = false;
+    const blob = await new Promise((r) => sheet.toBlob(r, 'image/jpeg', 0.8));
+    $('stSheet').textContent = `Listo: ${used.length} fotogramas en una imagen de ${mb(blob.size)}.` + (used.length < times.length ? ' El vídeo era muy largo: solo entran los primeros minutos.' : '');
+    const box = result(blob.size < 29 * 1048576, 'Listo para enviar. Guarda la imagen y súbela al chat de Claude.', blob, `${baseName()}_fotogramas.jpg`, `Guardar imagen (${mb(blob.size)})`);
+    const pv = el('div', 'preview'); const img = new Image(); img.alt = 'Vista previa de la hoja de fotogramas'; img.src = URL.createObjectURL(blob); pv.append(img); box.append(pv);
+    $('resSheet').append(box);
+    busy = false; $('btnSheet').disabled = false;
   });
 })();
 </script>
+
 </body>
 </html>
