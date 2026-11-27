@@ -86,3 +86,48 @@ export const GUIAS = [
   { slug: '/ayuda/ayudas-publicas/', titulo: 'Ayudas públicas y Código de Buenas Prácticas', desc: 'Ayudas que mucha gente no pide porque no las conoce.', icono: 'hand' },
   { slug: '/comprueba-que-somos-nosotros/', titulo: 'Comprueba que somos nosotros', desc: 'Nuestros datos de empresa y lo que nunca te pediremos.', icono: 'badge' },
 ];
+
+// Los tres perfiles de entrada: «¿Cuál es tu situación?».
+// `claves` son datos del dossier que la persona se lleva aunque no llame.
+export const PERFILES = {
+  propietario: {
+    icono: 'key', slug: '/tu-situacion/propietario/', corto: 'Propietario o expropietario',
+    titulo: 'Soy propietario o expropietario',
+    desc: 'La hipoteca es tuya, o lo era, y el banco o un fondo te reclama.',
+    lead: 'Tu casa está en un proceso de ejecución o ya la has perdido. Te explicamos en qué punto estás, qué te queda por hacer y cómo negociar para que no ganen solo el banco o el inversor.',
+    claves: [
+      ['10 días hábiles', 'Para oponerte a la ejecución desde que el juzgado te notifica la demanda. Es el plazo más importante de todo el procedimiento.'],
+      ['Hasta el día de la subasta', 'Si es tu vivienda habitual, puedes liberarla pagando solo lo atrasado y lo que venza durante el procedimiento, con sus intereses y las costas.'],
+      ['65 % u 80 %', 'Si perdiste tu vivienda habitual y aún debes dinero, puedes cerrar esa deuda pagando el 65 % en cinco años o el 80 % en diez, más intereses.'],
+    ],
+    situaciones: ['no-puedo-pagar', 'fondo', 'juzgado', 'subasta', 'adjudicada', 'desalojo', 'deuda', 'sin-contrato'],
+    servicios: ['negociacion', 'defensa', 'revision', 'salida', 'segunda'],
+  },
+  inquilino: {
+    icono: 'home', slug: '/tu-situacion/inquilino-de-la-vivienda/', corto: 'Inquilino',
+    titulo: 'Soy inquilino',
+    desc: 'Vives de alquiler en una casa que el banco o un fondo está ejecutando.',
+    lead: 'La deuda no es tuya, pero tu casa sí está en juego. Tu contrato te da derechos frente al nuevo propietario, y te ayudamos a hacerlos valer o a pactar una salida con compensación.',
+    claves: [
+      ['5 o 7 años', 'En los contratos firmados desde marzo de 2019 puedes seguir en la casa hasta cumplir cinco años de contrato, o siete si el casero es una empresa, aunque se ejecute la hipoteca.'],
+      ['Orden judicial', 'Nadie puede echarte de tu casa sin una orden judicial, ni amenazarte, ni cortarte los suministros para que te vayas.'],
+      ['Compensación', 'Un desalojo judicial le cuesta tiempo y dinero al nuevo propietario. Por eso muchas veces se puede pactar la salida con una compensación económica.'],
+    ],
+    situaciones: ['inquilino', 'adjudicada', 'desalojo', 'sin-contrato'],
+    servicios: ['defensa', 'negociacion', 'salida', 'acoso'],
+  },
+  tercero: {
+    icono: 'users', slug: '/tu-situacion/tercero-afectado/', corto: 'Tercero relacionado con la vivienda',
+    titulo: 'Soy un tercero relacionado con la vivienda',
+    desc: 'Familiar, avalista, heredero u otra persona afectada por la ejecución.',
+    lead: 'No firmaste la hipoteca, o solo la avalaste, pero el problema también es tuyo. Te explicamos qué te pueden reclamar, qué derechos tienes y cómo protegerte.',
+    claves: [
+      ['Avalistas', 'Si el titular deja de pagar, el banco puede reclamarte a ti. Negociar salir del aval o pagar menos es posible, y la Segunda Oportunidad también alcanza a los avalistas.'],
+      ['Familias vulnerables', 'Hasta el 15 de mayo de 2028, las familias en situación de especial vulnerabilidad pueden pedir que se suspenda el desalojo de su vivienda habitual.'],
+      ['Familiares', 'Si vives en la casa aunque la deuda no sea tuya, puedes acordar con el nuevo propietario quedarte o una salida pactada.'],
+    ],
+    situaciones: ['avalista', 'deuda', 'desalojo', 'sin-contrato'],
+    servicios: ['negociacion', 'segunda', 'defensa'],
+  },
+};
+export const ORDEN_PERFILES = ['propietario', 'inquilino', 'tercero'];

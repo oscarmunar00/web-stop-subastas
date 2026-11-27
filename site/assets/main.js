@@ -6,7 +6,7 @@ document.documentElement.classList.remove('no-js');
 
   // Cabecera con sombra al hacer scroll
   const header = $('#header');
-  const onScroll = () => {};
+  const onScroll = () => header && header.classList.toggle('is-scrolled', window.scrollY > 4);
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
@@ -17,7 +17,24 @@ document.documentElement.classList.remove('no-js');
     const set = (open) => { btn.setAttribute('aria-expanded', String(open)); btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú'); menu.hidden = !open; };
     btn.addEventListener('click', () => set(menu.hidden));
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { set(false); btn.focus(); } });
-    window.matchMedia('(min-width: 1021px)').addEventListener('change', (m) => m.matches && set(false));
+    window.matchMedia('(min-width: 1001px)').addEventListener('change', (m) => m.matches && set(false));
+  }
+
+  // Aparición suave al hacer scroll. Solo se ocultan los bloques que aún no
+  // están a la vista, así la página nunca se queda en blanco.
+  const motionOk = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (motionOk && 'IntersectionObserver' in window) {
+    const targets = $$('.sec__head, .grid > li, .cards > li, .profiles > li, .qs > li, .verbs__list > li, .roles > li, .commit > li, .keys > li, .plazos > li, .index > li, .phases, .stance__grid > div, .verify__in > *, .timeline > li, .block, .panel, .idcard');
+    const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('rv-in'); io.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -8% 0px' });
+    targets.forEach((el) => {
+      if (el.getBoundingClientRect().top < window.innerHeight) return;
+      const i = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0;
+      el.style.setProperty('--d', Math.min(i, 5) * 70 + 'ms');
+      el.classList.add('rv');
+      io.observe(el);
+    });
   }
 
   // Fases del procedimiento (pestañas accesibles)

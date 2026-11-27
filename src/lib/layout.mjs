@@ -29,12 +29,12 @@ const NAV = [
 ];
 
 // Octógono de STOP: el signo gráfico de la marca (provisional hasta tener el logo definitivo).
-export const octagon = (cls = '', txt = 'STOP') => `<svg class="oct ${cls}" viewBox="0 0 100 100" aria-hidden="true"><path d="M29.3 0h41.4L100 29.3v41.4L70.7 100H29.3L0 70.7V29.3z" fill="currentColor"/>${txt ? `<text x="50" y="59.5" text-anchor="middle" font-family="Archivo, Arial Black, sans-serif" font-weight="900" font-stretch="112%" font-size="27" fill="#fff">${txt}</text>` : ''}</svg>`;
+export const octagon = (cls = '', txt = 'STOP') => `<svg class="oct ${cls}" viewBox="0 0 100 100" aria-hidden="true"><path d="M29.3 0h41.4L100 29.3v41.4L70.7 100H29.3L0 70.7V29.3z" fill="currentColor"/>${txt ? `<text x="50" y="59.5" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="25" letter-spacing="-.5" fill="#fff">${txt}</text>` : ''}</svg>`;
 
 export function logo(c, { claro = false } = {}) {
   return `<a class="logo${claro ? ' logo--claro' : ''}" href="${c.u('/')}" aria-label="STOP Subastas, ir al inicio">
     ${octagon('logo__mark')}
-    <span class="logo__txt">Subastas<small>Asesoría jurídica y financiera</small></span>
+    <span class="logo__txt"><b>STOP</b> Subastas<small>Asesoría jurídica y financiera</small></span>
   </a>`;
 }
 
@@ -48,7 +48,7 @@ function header(c) {
     ${logo(c)}
     <nav class="nav" aria-label="Principal"><ul>${links}</ul></nav>
     <div class="header__cta">
-      <a class="header__verify" href="${c.u('/comprueba-que-somos-nosotros/')}">${icon('badge', 16)} ¿Te hemos visitado?</a>
+      <a class="header__verify" href="${c.u('/comprueba-que-somos-nosotros/')}">¿Te hemos visitado?</a>
       <a class="btn btn--red btn--sm" href="${EMPRESA.telefonoHref}">${icon('phone', 16)} ${EMPRESA.telefono}</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú"><span></span><span></span></button>
     </div>
@@ -75,7 +75,7 @@ function footer(c) {
     <div class="callband__row">
       <p>Primera valoración gratuita. Te llamamos en menos de 24 horas y, si hay fecha de subasta o de desalojo, tu caso va primero.</p>
       <div class="callband__btns">
-        <a class="btn btn--white" href="${EMPRESA.whatsapp}" rel="noopener">${icon('whatsapp', 18)} WhatsApp</a>
+        <a class="btn btn--red" href="${EMPRESA.whatsapp}" rel="noopener">${icon('whatsapp', 18)} WhatsApp</a>
         <a class="btn btn--ghost" href="${c.u('/contacto/')}">Escríbenos ${icon('arrow', 18)}</a>
       </div>
     </div>
@@ -122,7 +122,7 @@ function footer(c) {
       </address>
     </div>
   </div>
-  <div class="wrap footer__mark" aria-hidden="true">${octagon('footer__oct')}<span>Subastas</span></div>
+  <div class="wrap footer__mark" aria-hidden="true">${octagon('footer__oct', '')}<span>STOP Subastas</span></div>
   <div class="wrap footer__legal">
     <p>STOP Subastas es una asesoría jurídica y financiera, no un despacho de abogados. Los asuntos judiciales los llevan abogados y procuradores colegiados con los que colaboramos.</p>
     <ul>
@@ -160,10 +160,9 @@ export function page(c, { title, description, body, breadcrumbs = [], schema = n
 <meta property="og:site_name" content="STOP Subastas">
 <meta property="og:title" content="${esc(fullTitle)}">
 <meta property="og:description" content="${esc(description)}">
-<meta name="theme-color" content="#1f2fd8">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="${c.asset('favicon.svg')}" type="image/svg+xml">
-<link rel="preload" href="${c.asset('fonts/archivo.woff2')}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="${c.asset('fonts/instrument-sans.woff2')}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${c.asset('fonts/manrope.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${c.asset('styles.css')}">
 ${schema ? `<script type="application/ld+json">${JSON.stringify(schema)}</script>` : ''}
 </head>

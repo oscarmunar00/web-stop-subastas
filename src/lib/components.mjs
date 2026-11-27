@@ -10,7 +10,7 @@ export const mark = (t) => `<mark class="hl">${t}</mark>`;
 export function hero({ eyebrow, title, lead, extra = '', meta = '', variant = '' }) {
   return `<section class="phero${variant ? ' phero--' + variant : ''}">
   <div class="wrap phero__in">
-    ${eyebrow ? `<p class="kicker kicker--light">${eyebrow}</p>` : ''}
+    ${eyebrow ? `<p class="kicker">${eyebrow}</p>` : ''}
     <h1>${title}</h1>
     ${lead ? `<p class="lead">${lead}</p>` : ''}
     ${meta ? `<p class="phero__meta">${meta}</p>` : ''}
