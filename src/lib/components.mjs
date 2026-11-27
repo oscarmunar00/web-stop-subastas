@@ -1,13 +1,16 @@
 import { EMPRESA, SITUACIONES, QUIEN_HACE, COMPROMISOS } from '../content/datos.mjs';
 import { SERVICIOS } from '../content/servicios.mjs';
-import { icon, } from './icons.mjs';
+import { icon } from './icons.mjs';
 
 export const pendiente = (txt) => `<p class="pendiente" role="note"><strong>Pendiente</strong> ${txt}</p>`;
+
+// Subrayado de rotulador amarillo para la palabra clave de un titular.
+export const mark = (t) => `<mark class="hl">${t}</mark>`;
 
 export function hero({ eyebrow, title, lead, extra = '', meta = '', variant = '' }) {
   return `<section class="phero${variant ? ' phero--' + variant : ''}">
   <div class="wrap phero__in">
-    ${eyebrow ? `<p class="eyebrow">${eyebrow}</p>` : ''}
+    ${eyebrow ? `<p class="kicker kicker--light">${eyebrow}</p>` : ''}
     <h1>${title}</h1>
     ${lead ? `<p class="lead">${lead}</p>` : ''}
     ${meta ? `<p class="phero__meta">${meta}</p>` : ''}
@@ -20,29 +23,30 @@ export function section(inner, { id = '', cls = '', title = '', intro = '', eyeb
   const hid = id ? `${id}-t` : '';
   return `<section class="sec${cls ? ' ' + cls : ''}"${id ? ` id="${id}"` : ''}${hid && title ? ` aria-labelledby="${hid}"` : ''}>
   <div class="wrap">
-    ${title ? `<div class="sec__head${aside ? ' sec__head--split' : ''}"><div>${eyebrow ? `<p class="eyebrow">${eyebrow}</p>` : ''}<h2${hid ? ` id="${hid}"` : ''}>${title}</h2>${intro ? `<p class="sec__intro">${intro}</p>` : ''}</div>${aside}</div>` : ''}
+    ${title ? `<div class="sec__head${aside ? ' sec__head--split' : ''}"><div>${eyebrow ? `<p class="kicker">${eyebrow}</p>` : ''}<h2${hid ? ` id="${hid}"` : ''}>${title}</h2>${intro ? `<p class="sec__intro">${intro}</p>` : ''}</div>${aside}</div>` : ''}
     ${inner}
   </div>
 </section>`;
 }
 
 export function situCards(c, keys, { cols = 3 } = {}) {
-  return `<ul class="cards cards--${cols} sit-cards">${keys.map((k) => {
+  return `<ul class="grid grid--${cols} slips">${keys.map((k) => {
     const s = SITUACIONES[k];
-    return `<li><a class="sit-card" href="${c.u(s.slug)}"><span class="sit-card__ico">${icon(s.icono, 22)}</span><span class="sit-card__txt"><strong>${s.titulo}</strong><span>${s.desc}</span></span>${icon('arrow', 18, 'sit-card__go')}</a></li>`;
+    return `<li><a class="slip" href="${c.u(s.slug)}"><span class="slip__ico">${icon(s.icono, 22)}</span><strong>${s.titulo}</strong><span class="slip__d">${s.desc}</span><span class="slip__go">${icon('arrow', 20)}</span></a></li>`;
   }).join('')}</ul>`;
 }
 
 export function serviceCards(c, keys, { cols = 3 } = {}) {
-  return `<ul class="cards cards--${cols}">${keys.map((k) => {
+  return `<ul class="grid grid--${cols}">${keys.map((k) => {
     const s = SERVICIOS[k];
-    return `<li><a class="svc-card" href="${c.u(s.slug)}"><span class="svc-card__ico">${icon(s.icono, 24)}</span><h3>${s.titulo}</h3><p>${s.resumen}</p><span class="link-more">Ver cómo lo hacemos ${icon('arrow', 16)}</span></a></li>`;
+    return `<li><a class="tile" href="${c.u(s.slug)}"><span class="tile__ico">${icon(s.icono, 24)}</span><h3>${s.titulo}</h3><p>${s.resumen}</p><span class="link-more">Ver cómo lo hacemos ${icon('arrow', 16)}</span></a></li>`;
   }).join('')}</ul>`;
 }
 
 export function quienHace() {
   return `<ol class="roles">${QUIEN_HACE.map((r, i) => `<li class="role role--${i + 1}">
-    <h3>${r.titulo}</h3><p class="role__sub">${r.sub}</p>
+    <p class="role__sub">${r.sub}</p>
+    <h3>${r.titulo}</h3>
     <ul class="ticks">${r.items.map((t) => `<li>${icon('tick', 18)}${t}</li>`).join('')}</ul>
   </li>`).join('')}</ol>`;
 }
@@ -72,9 +76,9 @@ export function contactAside(c, { title = '¿Te encaja?', text = 'La primera val
   return `<aside class="aside-cta">
     <p class="aside-cta__t">${title}</p>
     <p>${text}</p>
-    <a class="btn btn--call btn--block" href="${EMPRESA.telefonoHref}">${icon('phone', 18)} ${EMPRESA.telefono}</a>
-    <a class="btn btn--wa btn--block" href="${EMPRESA.whatsapp}" rel="noopener">${icon('whatsapp', 18)} WhatsApp</a>
-    <a class="btn btn--line btn--block" href="${c.u('/contacto/')}">Escribirnos</a>
+    <a class="btn btn--red btn--block" href="${EMPRESA.telefonoHref}">${icon('phone', 18)} ${EMPRESA.telefono}</a>
+    <a class="btn btn--line btn--block" href="${EMPRESA.whatsapp}" rel="noopener">${icon('whatsapp', 18)} WhatsApp</a>
+    <a class="btn btn--line btn--block" href="${c.u('/contacto/')}">Escríbenos</a>
     <p class="aside-cta__small">${icon('clock', 15)} Te llamamos en menos de 24 horas.</p>
   </aside>`;
 }

@@ -27,6 +27,7 @@ export const PAGINAS_SITUACION = {
         'Si aun así no puedes pagarla, la Ley de Segunda Oportunidad permite cancelarla si cumples los requisitos.',
       ],
     } },
-  'sin-contrato': { fases: [], glosario: ['Fondo', 'Servicer', 'Lanzamiento'], servicios: ['acoso', 'negociacion', 'salida'], guias: ['/ayuda/glosario/'],
-    nota: 'Nadie puede echarte de tu casa sin una orden judicial, ni amenazarte, ni cortarte los suministros para que te vayas.' },
+  'sin-contrato': { fases: [], glosario: ['Fondo', 'Servicer', 'Adjudicación'], servicios: ['negociacion', 'salida'], guias: ['/ayuda/glosario/'],
+    intro: 'Quizá eras el propietario, o el familiar o el inquilino de quien lo era, y la vivienda ha pasado a un banco o a un fondo. Si quieres ponerlo todo en regla, negociamos con la nueva propiedad un contrato, un acuerdo o una salida pactada.',
+    nota: 'Defendemos la propiedad privada y a quien quiere regularizar su situación. No defendemos la ocupación ilegal.' },
 };

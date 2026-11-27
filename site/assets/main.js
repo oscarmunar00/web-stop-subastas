@@ -6,7 +6,7 @@ document.documentElement.classList.remove('no-js');
 
   // Cabecera con sombra al hacer scroll
   const header = $('#header');
-  const onScroll = () => header && header.classList.toggle('is-scrolled', window.scrollY > 8);
+  const onScroll = () => {};
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 

@@ -8,9 +8,9 @@ import { EMPRESA, SITUACIONES, ORDEN_SITUACIONES, PASOS, FASES, PLAZOS, GUIAS } 
 import { SERVICIOS, GRUPOS } from './content/servicios.mjs';
 import { GLOSARIO } from './content/glosario.mjs';
 import { PAGINAS_SITUACION } from './content/situaciones.mjs';
-import { ctx, page, esc } from './lib/layout.mjs';
+import { ctx, page, esc, octagon } from './lib/layout.mjs';
 import { icon } from './lib/icons.mjs';
-import { hero, section, situCards, serviceCards, quienHace, compromisos, faq, ticks, steps, callout, contactAside, linkMore, pendiente } from './lib/components.mjs';
+import { hero, section, situCards, serviceCards, quienHace, compromisos, faq, ticks, steps, callout, contactAside, linkMore, pendiente, mark } from './lib/components.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, process.env.PREVIEW === '1' ? 'site-preview' : 'site');
@@ -22,48 +22,84 @@ const ORG_SCHEMA = {
   name: 'STOP Subastas', legalName: EMPRESA.titular, taxID: EMPRESA.cif,
   url: EMPRESA.dominio, telephone: '+34603678093', email: EMPRESA.correo,
   address: { '@type': 'PostalAddress', streetAddress: 'Carrer de Sant Bartomeu, 35, local 57', postalCode: '03560', addressLocality: 'El Campello', addressRegion: 'Alicante', addressCountry: 'ES' },
-  areaServed: 'ES', description: 'Asesoría jurídica y financiera en ejecuciones hipotecarias y subastas.',
+  areaServed: 'ES', description: 'Asesoría jurídica y financiera que defiende a propietarios, inquilinos y familias frente a bancos y fondos en ejecuciones hipotecarias y subastas.',
 };
 
 /* ───────────────────────── Portada ───────────────────────── */
+const PREGUNTAS = [
+  ['¿Quién es hoy el dueño de tu deuda, y con qué papeles lo demuestra?', '/servicios/revision-de-hipoteca/'],
+  ['¿Cuánto le cuesta al nuevo propietario un desalojo judicial?', '/servicios/salida-pactada/'],
+  ['¿Qué plazos tienes y qué día vence cada uno?', '/ayuda/plazos/'],
+  ['¿Tiene tu hipoteca cláusulas abusivas que rebajen lo que te reclaman?', '/servicios/revision-de-hipoteca/'],
+  ['¿Qué ayudas podrías pedir y nadie te ha contado?', '/ayuda/ayudas-publicas/'],
+];
+const VERBOS = [
+  ['Conocer', 'tu situación', 'Leemos tus papeles y te decimos en qué punto exacto está el procedimiento, quién te reclama y qué viene después.'],
+  ['Ver', 'tus opciones', 'Quedarte, salir con un acuerdo o cerrar la deuda. Te decimos con franqueza qué es realista en tu caso.'],
+  ['Negociar', 'por ti', 'Hablamos nosotros con el banco, el fondo o el nuevo propietario. Nada se acepta sin tu permiso.'],
+  ['Defender', 'tus intereses', 'Cuando hace falta ir al juzgado, abogados y procuradores colegiados con más de 25 años de ejercicio llevan tu caso.'],
+];
 add('/', (c) => page(c, {
-  title: 'STOP Subastas · Ayuda si tu casa está en riesgo de subasta o desalojo',
-  description: 'Negociamos con el banco o el fondo y, cuando hace falta, abogados colegiados te defienden en el juzgado. Primera valoración gratuita. Te llamamos en menos de 24 horas.',
+  title: 'STOP Subastas · Defendemos a quien vive en la casa frente a bancos y fondos',
+  description: '¿Te ha llegado una carta del juzgado o tu vivienda va a subasta? Te explicamos tu situación y tus opciones, negociamos y defendemos tus intereses frente a bancos y fondos. Primera valoración gratuita.',
   schema: ORG_SCHEMA,
   body: `
-<section class="home-hero">
-  <div class="wrap home-hero__in">
-    <div class="home-hero__copy">
-      <p class="eyebrow">Ejecuciones hipotecarias, subastas y desalojos</p>
-      <h1>Si tu casa está en riesgo, <em>todavía hay cosas que se pueden hacer.</em></h1>
-      <p class="lead">Negociamos con quien te reclama y, cuando hace falta, abogados colegiados te defienden en el juzgado. Siempre de parte de quien vive en la casa.</p>
-      <div class="home-hero__btns">
-        <a class="btn btn--call btn--lg" href="${EMPRESA.telefonoHref}">${icon('phone', 20)} Llamar al ${EMPRESA.telefono}</a>
-        <a class="btn btn--wa btn--lg" href="${EMPRESA.whatsapp}" rel="noopener">${icon('whatsapp', 20)} WhatsApp</a>
+<section class="hero">
+  <div class="wrap hero__in">
+    <p class="kicker kicker--light">Ejecuciones hipotecarias · Subastas · Desalojos</p>
+    <h1 class="hero__t"><span>Que gane</span> <span class="hero__x"><s>el banco</s></span> <span>quien vive</span> <span>en la casa.</span></h1>
+    <div class="hero__row">
+      <p class="hero__lead">¿Te ha llegado una carta del juzgado o tu vivienda va a salir a subasta? Te explicamos tu situación y tus opciones, negociamos por ti y defendemos tus intereses al máximo frente a bancos y fondos.</p>
+      <div class="hero__btns">
+        <a class="btn btn--white btn--lg" href="${EMPRESA.telefonoHref}">${icon('phone', 20)} ${EMPRESA.telefono}</a>
+        <a class="btn btn--ghost btn--lg" href="${EMPRESA.whatsapp}" rel="noopener">${icon('whatsapp', 20)} WhatsApp</a>
       </div>
-      <ul class="home-hero__trust">
-        <li>${icon('tick', 18)} Primera valoración gratuita</li>
-        <li>${icon('tick', 18)} Te llamamos en menos de 24 horas</li>
-        <li>${icon('tick', 18)} Ninguna decisión se toma sin ti</li>
-      </ul>
     </div>
-    <div class="picker" aria-labelledby="picker-t">
-      <p class="picker__t" id="picker-t">¿Qué te ha llegado?</p>
-      <p class="picker__s">Elige lo que se parezca más a tu caso y te explicamos qué significa y qué puedes hacer.</p>
-      <ul>${['no-puedo-pagar', 'fondo', 'juzgado', 'subasta', 'adjudicada', 'desalojo'].map((k) => `<li><a href="${c.u(SITUACIONES[k].slug)}">${icon(SITUACIONES[k].icono, 20)}<span>${SITUACIONES[k].titulo}</span>${icon('arrow', 16, 'picker__go')}</a></li>`).join('')}</ul>
-      <a class="picker__all" href="${c.u('/tu-situacion/')}">Soy inquilino, avalista u otra situación ${icon('arrow', 16)}</a>
+    <svg class="seal" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="seal-c" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><g class="seal__ring"><text><textPath href="#seal-c">PRIMERA VALORACIÓN GRATUITA · RESPUESTA EN MENOS DE 24 H · </textPath></text></g><path d="M77 52h46l29 29v38l-29 29H77l-29-29V81z" fill="#ef3426"/><text x="100" y="109" text-anchor="middle" class="seal__stop">STOP</text></svg>
+  </div>
+</section>
+
+<div class="ticker" aria-label="A quién defendemos">
+  <div class="ticker__track">${[0, 1].map((n) => `<p${n ? ' aria-hidden="true"' : ''}>${['Propietarios', 'Inquilinos', 'Familiares', 'Avalistas', 'Terceros afectados', 'Herederos'].map((t) => `<span>${t}</span>${octagon('ticker__oct', '')}`).join('')}</p>`).join('')}</div>
+</div>
+
+<section class="sec manifesto" aria-labelledby="mani-t">
+  <div class="wrap">
+    <p class="kicker">Por qué existimos</p>
+    <h2 class="manifesto__t" id="mani-t">Los bancos y los fondos juegan con ${mark('tu desinformación')}. Nosotros te ponemos a su altura.</h2>
+    <div class="manifesto__grid">
+      <p class="manifesto__p">Ellos tienen departamentos enteros, abogados y años de práctica. Tú tienes una carta que no entiendes y un plazo que corre. Estas son las preguntas que nadie te va a responder si no las haces:</p>
+      <ol class="qs">${PREGUNTAS.map(([q, h]) => `<li><a href="${c.u(h)}"><span class="qs__q">?</span><span>${q}</span>${icon('arrow', 20)}</a></li>`).join('')}</ol>
     </div>
   </div>
 </section>
 
-<section class="facts" aria-label="Datos clave">
-  <ul class="wrap facts__in">
-    <li><strong>&lt; 24 h</strong><span>para llamarte. Si hay fecha, tu caso va primero.</span></li>
-    <li><strong>0 €</strong><span>la primera valoración, sin compromiso.</span></li>
-    <li><strong>+15</strong><span>despachos de abogados colaboradores en toda España.</span></li>
-    <li><strong>+25 años</strong><span>de ejercicio de los abogados que llevan tu caso.</span></li>
-  </ul>
+<section class="sec verbs" aria-labelledby="verbs-t">
+  <div class="wrap">
+    <div class="sec__head sec__head--split"><div><p class="kicker">Qué hacemos</p><h2 id="verbs-t">Cuatro pasos, en este orden.</h2></div>${linkMore(c, '/servicios/', 'Todos los servicios')}</div>
+    <ol class="verbs__list">${VERBOS.map(([v, s, t], i) => `<li><span class="verbs__n">${i + 1}</span><h3>${v} <em>${s}</em></h3><p>${t}</p></li>`).join('')}</ol>
+  </div>
 </section>
+
+<section class="sec margin" aria-labelledby="margin-t">
+  <div class="wrap margin__in">
+    <div>
+      <p class="kicker kicker--light">Que el margen sea tuyo</p>
+      <h2 id="margin-t">En vez de ganar el banco o el inversor, que ganes tú.</h2>
+      <p>Cuando un banco vende tu deuda a un fondo, a menudo la vende por menos de lo que te reclaman. Y un desalojo judicial le cuesta al nuevo propietario tiempo y dinero.</p>
+      <p>Ese margen se negocia: una rebaja de la deuda, una compensación económica por salir, un alquiler para quedarte o la deuda cerrada del todo.</p>
+      ${linkMore(c, '/servicios/negociacion/', 'Cómo negociamos')}
+    </div>
+    <figure class="bars">
+      <div class="bars__row"><span class="bars__l">Lo que te reclaman</span><span class="bars__b bars__b--full"></span></div>
+      <div class="bars__row"><span class="bars__l">Lo que pudo pagar el fondo por tu deuda</span><span class="bars__b bars__b--paid"><span class="bars__gap">Margen que se negocia</span></span></div>
+      <div class="bars__row"><span class="bars__l">Lo que le cuesta un desalojo judicial</span><span class="bars__b bars__b--cost"></span></div>
+      <figcaption>Esquema orientativo, sin cifras reales. Cada caso es distinto.</figcaption>
+    </figure>
+  </div>
+</section>
+
+${section(situCards(c, ORDEN_SITUACIONES, { cols: 5 }), { id: 'situaciones', eyebrow: 'Empieza por aquí', title: '¿Qué te ha llegado?', intro: 'Elige lo que más se parezca a tu caso y te explicamos qué significa, qué plazos corren y qué puedes hacer.' })}
 
 ${section(`
   <div class="phases" data-phases>
@@ -71,47 +107,55 @@ ${section(`
       ${FASES.map((f, i) => `<button role="tab" type="button" id="fase-tab-${i}" aria-controls="fase-${i}" aria-selected="${i === 2}" tabindex="${i === 2 ? 0 : -1}"><span class="phases__n">${i + 1}</span><span class="phases__l">${f.titulo}</span></button>`).join('')}
     </div>
     ${FASES.map((f, i) => `<div class="phases__panel" role="tabpanel" id="fase-${i}" aria-labelledby="fase-tab-${i}"${i === 2 ? '' : ' data-hidden'}>
-      <p class="phases__k">Fase ${i + 1} de 7 · En el juzgado lo llaman: <strong>${f.juzgado}</strong></p>
+      <p class="phases__k">Fase ${i + 1} de 7 · En el juzgado lo llaman <strong>${f.juzgado}</strong></p>
       <h3>${f.titulo}</h3>
       <div class="phases__cols">
         <div><h4>Qué pasa</h4><p>${f.pasa}</p></div>
         <div><h4>Qué se puede hacer</h4><p>${f.hacer}</p></div>
       </div>
-      ${f.plazo ? `<p class="phases__plazo">${icon('clock', 18)} <span><strong>Plazo clave:</strong> ${f.plazo}</span></p>` : ''}
+      ${f.plazo ? `<p class="plazo-strip">${icon('clock', 18)} <span><strong>Plazo clave</strong> ${f.plazo}</span></p>` : ''}
       ${linkMore(c, SITUACIONES[f.sit].slug, 'Más sobre esta situación')}
     </div>`).join('')}
   </div>`, {
-    id: 'fases', cls: 'sec--tint', eyebrow: 'El procedimiento',
-    title: '¿En qué punto estás? Una ejecución pasa por siete fases.',
-    intro: 'En cada una hay algo que se puede hacer, y cuanto antes se actúa, más opciones quedan.',
-    aside: linkMore(c, '/ayuda/proceso/', 'Ver la guía completa'),
+    id: 'fases', cls: 'sec--paper', eyebrow: 'El procedimiento',
+    title: '¿En qué punto estás?',
+    intro: 'Una ejecución hipotecaria pasa por siete fases. En cada una hay algo que se puede hacer, y cuanto antes se actúa, más opciones quedan.',
+    aside: linkMore(c, '/ayuda/proceso/', 'Guía completa'),
   })}
 
-${section(`<div class="groups">${GRUPOS.map((g) => `<div class="group"><h3>${g.titulo}</h3><p>${g.desc}</p><ul>${g.servicios.map((k) => `<li><a href="${c.u(SERVICIOS[k].slug)}">${icon(SERVICIOS[k].icono, 20)}<span>${SERVICIOS[k].titulo}</span>${icon('arrow', 16)}</a></li>`).join('')}</ul></div>`).join('')}</div>`, {
-    id: 'ayuda', eyebrow: 'Cómo te ayudamos',
-    title: 'Negociar, defenderte o cerrar la deuda.',
-    intro: 'Negociamos con quien te reclama y, cuando hace falta, abogados colegiados te defienden en el juzgado.',
-    aside: linkMore(c, '/servicios/', 'Todos los servicios'),
-  })}
+<section class="sec stance" aria-labelledby="stance-t">
+  <div class="wrap">
+    <p class="kicker">Nuestra postura</p>
+    <h2 id="stance-t" class="visually-hidden">A quién defendemos</h2>
+    <div class="stance__grid">
+      <div class="stance__yes">
+        <p class="stance__h">Defendemos</p>
+        <ul>
+          <li>La propiedad privada.</li>
+          <li>A propietarios, inquilinos, familiares, avalistas y cualquier tercero que se vea envuelto en una ejecución.</li>
+          <li>A quien quiere regularizar su situación y ponerlo todo en regla.</li>
+        </ul>
+      </div>
+      <div class="stance__no">
+        <p class="stance__h">No defendemos</p>
+        <p class="stance__big"><s>La ocupación ilegal.</s></p>
+        <p>Buscamos soluciones legales: un acuerdo con quien te reclama, un contrato, una salida pactada o la deuda cerrada.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-${section(`
-  <div class="split">
-    <div>${steps(PASOS.slice(0, 4), { cls: 'steps--compact' })}${linkMore(c, '/servicios/como-trabajamos/', 'Cómo trabajamos, paso a paso')}</div>
-    <div class="split__aside">${callout('Cuánto cuesta', 'La primera valoración es gratuita y no te compromete a nada. Antes de hacer cualquier otra cosa, te explicamos por escrito qué haríamos y cuánto costaría, y decides tú.', { tone: 'ok', ico: 'check' })}
-    ${callout('Si no podemos ayudarte, te lo decimos', 'Una revisión puede concluir que todo está en orden. Si es así, te lo decimos y buscamos otra salida.', { ico: 'info' })}</div>
-  </div>`, { id: 'pasos', cls: 'sec--tint', eyebrow: 'Desde la primera llamada', title: 'Sabrás qué hacemos, quién lo hace y por qué.' })}
+${section(quienHace(), { id: 'quien', cls: 'sec--paper', eyebrow: 'Quién hace cada cosa', title: 'Una asesoría, con abogados colegiados detrás.', intro: 'STOP Subastas es una asesoría jurídica y financiera, no un despacho de abogados. Lo que se presenta en el juzgado lo llevan abogados y procuradores colegiados con los que colaboramos.' })}
 
-${section(quienHace(), { id: 'quien', eyebrow: 'Quién hace cada cosa', title: 'Somos una asesoría, no un despacho de abogados.', intro: 'Lo que se presenta en el juzgado lo llevan abogados y procuradores colegiados. Así nos repartimos el trabajo.' })}
-
-${section(compromisos(), { id: 'compromisos', cls: 'sec--tint', eyebrow: 'Lo que puedes exigirnos', title: 'Cinco compromisos desde la primera llamada.' })}
+${section(compromisos(), { id: 'compromisos', eyebrow: 'Lo que puedes exigirnos', title: 'Cinco compromisos desde la primera llamada.' })}
 
 <section class="verify" aria-labelledby="verify-t">
   <div class="wrap verify__in">
     <div>
-      <p class="eyebrow eyebrow--light">${icon('badge', 16)} Antes de contarnos nada</p>
+      <p class="kicker kicker--light">${icon('badge', 16)} Antes de contarnos nada</p>
       <h2 id="verify-t">¿Alguien de STOP Subastas ha llamado a tu puerta?</h2>
       <p>Es normal que desconfíes. Vamos en persona porque solo conocemos la dirección de la vivienda, no quién vive en ella. Comprueba quiénes somos y lo que nunca te pediremos.</p>
-      <a class="btn btn--light" href="${c.u('/comprueba-que-somos-nosotros/')}">Comprueba que somos nosotros ${icon('arrow', 18)}</a>
+      <a class="btn btn--white" href="${c.u('/comprueba-que-somos-nosotros/')}">Comprueba que somos nosotros ${icon('arrow', 18)}</a>
     </div>
     <dl class="verify__data">
       <div><dt>Empresa titular</dt><dd>${EMPRESA.titular}</dd></div>
@@ -122,9 +166,8 @@ ${section(compromisos(), { id: 'compromisos', cls: 'sec--tint', eyebrow: 'Lo que
   </div>
 </section>
 
-${section(`<ul class="cards cards--3">${GUIAS.map((g) => `<li><a class="guide-card" href="${c.u(g.slug)}">${icon(g.icono, 22)}<h3>${g.titulo}</h3><p>${g.desc}</p></a></li>`).join('')}</ul>`, {
+${section(`<ul class="index">${GUIAS.map((g) => `<li><a href="${c.u(g.slug)}"><span class="index__t">${g.titulo}</span><span class="index__d">${g.desc}</span>${icon('arrow', 22)}</a></li>`).join('')}</ul>`, {
     id: 'guias', eyebrow: 'Guías sin tecnicismos', title: 'Entiende a qué te enfrentas.',
-    aside: linkMore(c, '/ayuda/', 'Todas las guías'),
   })}
 `,
 }));
@@ -154,7 +197,7 @@ ${hero({ eyebrow: 'Tu situación', title: s.titulo, lead: s.desc })}
     ${d.intro ? `<p class="big">${d.intro}</p>` : ''}
     ${fases.map((f) => `<section class="block"><p class="block__k">En el juzgado lo llaman: <strong>${f.juzgado}</strong></p><h2>${f.titulo}</h2>
       <div class="two"><div><h3>Qué pasa</h3><p>${f.pasa}</p></div><div><h3>Qué se puede hacer</h3><p>${f.hacer}</p></div></div>
-      ${f.plazo ? `<p class="phases__plazo">${icon('clock', 18)} <span><strong>Plazo clave:</strong> ${f.plazo}</span></p>` : ''}</section>`).join('')}
+      ${f.plazo ? `<p class="plazo-strip">${icon('clock', 18)} <span><strong>Plazo clave</strong> ${f.plazo}</span></p>` : ''}</section>`).join('')}
     ${d.bloque ? `<section class="block"><h2>${d.bloque.titulo}</h2>${d.bloque.parrafos.map((p) => `<p>${p}</p>`).join('')}</section>` : ''}
     ${plazos.length ? `<section class="block"><h2>Plazos que te afectan</h2><ul class="plazos plazos--mini">${plazos.map((p) => `<li class="plazo${p.clave ? ' plazo--clave' : ''}"><p class="plazo__cifra">${p.cifra}</p><h3>${p.titulo}</h3><p>${p.texto}</p><p class="plazo__desde"><strong>Desde cuándo:</strong> ${p.desde}</p></li>`).join('')}</ul></section>` : ''}
     ${d.nota ? callout('Lo que debes saber', d.nota, { tone: 'warn', ico: 'alert' }) : ''}
@@ -171,9 +214,9 @@ ${section(situCards(c, ORDEN_SITUACIONES.filter((x) => x !== k).slice(0, 6)), { 
 
 /* ───────────────────────── Cómo te ayudamos ───────────────────────── */
 add('/servicios/', (c) => page(c, {
-  title: 'Cómo te ayudamos', breadcrumbs: [['Cómo te ayudamos', '/servicios/']],
+  title: 'Qué hacemos', breadcrumbs: [['Qué hacemos', '/servicios/']],
   description: 'Negociamos con quien te reclama y, cuando hace falta, abogados colegiados te defienden en el juzgado. Siempre de parte de quien vive en la casa.',
-  body: hero({ eyebrow: 'Servicios', title: 'Cómo te ayudamos', lead: 'Negociamos con quien te reclama y, cuando hace falta, abogados colegiados te defienden en el juzgado. Siempre de parte de quien vive en la casa.' })
+  body: hero({ eyebrow: 'Qué hacemos', title: 'Conocer, negociar y defender tus intereses.', lead: 'Te explicamos tu situación, negociamos con quien te reclama y, cuando hace falta, abogados colegiados te defienden en el juzgado. Siempre de parte de la propiedad y de quien vive en la casa, nunca de la ocupación ilegal.' })
     + GRUPOS.map((g, i) => section(serviceCards(c, g.servicios), { id: g.id, title: g.titulo, intro: g.desc, cls: i % 2 ? 'sec--tint' : '' })).join('')
     + section(quienHace(), { id: 'quien', cls: 'sec--tint', title: 'Quién hace cada cosa', intro: 'Somos una asesoría, no un despacho de abogados. Así nos repartimos el trabajo.', aside: linkMore(c, '/servicios/como-trabajamos/', 'Cómo trabajamos') })
     + section(situCards(c, ORDEN_SITUACIONES), { id: 'situaciones', title: 'O empieza por lo que te ha llegado', intro: 'Elige tu situación y te explicamos qué significa y qué servicio te conviene.' }),
@@ -183,9 +226,9 @@ add('/servicios/', (c) => page(c, {
 for (const [k, s] of Object.entries(SERVICIOS)) {
   add(s.slug, (c) => page(c, {
     title: s.titulo, description: s.lead,
-    breadcrumbs: [['Cómo te ayudamos', '/servicios/'], [s.titulo, s.slug]],
+    breadcrumbs: [['Qué hacemos', '/servicios/'], [s.titulo, s.slug]],
     body: `
-${hero({ eyebrow: 'Cómo te ayudamos', title: s.titulo, lead: s.lead })}
+${hero({ eyebrow: 'Qué hacemos', title: s.titulo, lead: s.lead })}
 <div class="wrap layout">
   <article class="prose-col">
     <section class="block"><h2>Para quién es</h2>${ticks(s.paraQuien)}</section>
@@ -203,7 +246,7 @@ ${section(situCards(c, s.situaciones), { id: 'situaciones', cls: 'sec--tint', ti
 
 /* ───────────────────────── Cómo trabajamos ───────────────────────── */
 add('/servicios/como-trabajamos/', (c) => page(c, {
-  title: 'Cómo trabajamos', breadcrumbs: [['Cómo te ayudamos', '/servicios/'], ['Cómo trabajamos', '/servicios/como-trabajamos/']],
+  title: 'Cómo trabajamos', breadcrumbs: [['Qué hacemos', '/servicios/'], ['Cómo trabajamos', '/servicios/como-trabajamos/']],
   description: 'Desde la primera llamada hasta que el problema queda cerrado, sabrás qué hacemos, quién lo hace y por qué. Ninguna decisión se toma sin ti.',
   body: hero({ eyebrow: 'Nuestro método', title: 'Cómo trabajamos', lead: 'Desde la primera llamada hasta que el problema queda cerrado, sabrás qué hacemos, quién lo hace y por qué. Ninguna decisión se toma sin ti.' })
     + section(steps(PASOS, { cls: 'steps--grid' }), { id: 'pasos', title: 'Paso a paso', cls: 'sec--top0' })
@@ -288,7 +331,7 @@ add('/contacto/', (c) => page(c, {
     </div>
     <div class="field"><label for="correo">Correo electrónico <span class="opt">(opcional)</span></label><input id="correo" name="correo" type="email" autocomplete="email"></div>
     <div class="form__row">
-      ${sel('quien', '¿Quién eres en la casa?', ['Propietario o titular de la hipoteca', 'Inquilino', 'Familiar que vive en la casa', 'Avalista', 'Vivo en la casa sin contrato', 'Otra situación'])}
+      ${sel('quien', '¿Quién eres en la casa?', ['Propietario o titular de la hipoteca', 'Inquilino', 'Familiar que vive en la casa', 'Avalista', 'Vivo en la casa y quiero regularizar mi situación', 'Otro tercero afectado'])}
       ${sel('llegado', '¿Qué te ha llegado?', ['Cartas o llamadas del banco', 'Cartas de un fondo o de una empresa de cobro', 'Una notificación del juzgado', 'Una fecha de subasta', 'Una fecha de desalojo', 'Nada todavía, pero no puedo pagar', 'Otra cosa'])}
     </div>
     <fieldset class="field"><legend>¿Hay alguna fecha señalada?</legend><div class="chips">${['Sí', 'No', 'No lo sé'].map((o, i) => `<label class="chip"><input type="radio" name="fecha" value="${o}"${i === 0 ? ' required' : ''}><span>${o}</span></label>`).join('')}</div></fieldset>
@@ -351,7 +394,7 @@ add('/ayuda/proceso/', (c) => page(c, {
       <ol class="timeline">${FASES.map((f, i) => `<li id="fase-${i + 1}"><span class="timeline__n">${i + 1}</span><div class="timeline__body">
         <h2>${f.titulo}</h2><p class="block__k">En el juzgado lo llaman: <strong>${f.juzgado}</strong></p>
         <div class="two"><div><h3>Qué pasa</h3><p>${f.pasa}</p></div><div><h3>Qué se puede hacer</h3><p>${f.hacer}</p></div></div>
-        ${f.plazo ? `<p class="phases__plazo">${icon('clock', 18)} <span><strong>Plazo clave:</strong> ${f.plazo}</span></p>` : ''}
+        ${f.plazo ? `<p class="plazo-strip">${icon('clock', 18)} <span><strong>Plazo clave</strong> ${f.plazo}</span></p>` : ''}
         ${linkMore(c, SITUACIONES[f.sit].slug, 'Más sobre esta situación')}</div></li>`).join('')}</ol>
       <section class="block"><h2>Si después queda deuda</h2>${PAGINAS_SITUACION.deuda.bloque.parrafos.map((p) => `<p>${p}</p>`).join('')}${linkMore(c, SITUACIONES.deuda.slug, 'Perdí la casa y aún me reclaman la deuda')}</section>
       <section class="block"><h2>Cuánto dura todo</h2><p>Depende mucho del juzgado y de lo que haga cada parte: desde unos meses hasta varios años. Lo que no depende del juzgado son tus plazos para actuar, y esos son cortos.</p>${linkMore(c, '/ayuda/plazos/', 'Plazos que no puedes dejar pasar')}</section>

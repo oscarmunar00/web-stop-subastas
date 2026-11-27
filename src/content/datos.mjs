@@ -27,7 +27,7 @@ export const SITUACIONES = {
   'inquilino': { slug: '/tu-situacion/inquilino/', titulo: 'Vivo de alquiler y la casa va a subasta', desc: 'La deuda no es tuya, pero tu casa sí está en juego.', icono: 'home' },
   'avalista': { slug: '/tu-situacion/avalista/', titulo: 'Avalé una hipoteca y ahora me reclaman', desc: 'Te piden que pagues la deuda de otra persona.', icono: 'users' },
   'deuda': { slug: '/tu-situacion/deuda-tras-perder-la-casa/', titulo: 'Perdí la casa y aún me reclaman la deuda', desc: 'Lo que se sacó en la subasta no cubrió lo que se debía.', icono: 'receipt' },
-  'sin-contrato': { slug: '/tu-situacion/sin-contrato/', titulo: 'Vivo sin contrato en una casa de un fondo', desc: 'Y quieres regularizar tu situación.', icono: 'door' },
+  'sin-contrato': { slug: '/tu-situacion/regularizar-mi-situacion/', titulo: 'Quiero regularizar mi situación en la vivienda', desc: 'Vives en una casa que ahora es de un banco o un fondo y quieres ponerlo todo en regla.', icono: 'door' },
 };
 export const ORDEN_SITUACIONES = ['no-puedo-pagar', 'fondo', 'juzgado', 'subasta', 'adjudicada', 'desalojo', 'inquilino', 'avalista', 'deuda', 'sin-contrato'];
 
@@ -42,7 +42,7 @@ export const COMPROMISOS = [
   { titulo: 'Hablamos nosotros por ti', texto: 'Con el banco, el fondo o el comprador. Tú no tienes que entender los papeles.', icono: 'chat' },
   { titulo: 'Respuesta en menos de 24 horas', texto: 'Y si ya hay fecha de subasta o de desalojo, tu caso va primero.', icono: 'clock' },
   { titulo: 'Abogados colegiados con experiencia', texto: 'Más de 15 despachos colaboradores y más de 25 años de ejercicio, en toda España.', icono: 'scale' },
-  { titulo: 'De parte de quien vive en la casa', texto: 'Propietarios, inquilinos, familias y avalistas, no solo el titular de la hipoteca.', icono: 'home' },
+  { titulo: 'De parte de la propiedad y de quien vive en la casa', texto: 'Propietarios, inquilinos, familiares, avalistas y cualquier tercero afectado. No defendemos la ocupación ilegal.', icono: 'home' },
   { titulo: 'La verdad, aunque no sea la que esperabas', texto: 'La primera valoración es gratis. Si no podemos ayudarte, te lo decimos.', icono: 'check' },
 ];
 
