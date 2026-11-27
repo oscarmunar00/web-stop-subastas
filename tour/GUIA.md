@@ -1,17 +1,61 @@
-# Tour virtual 3D: de un vídeo a un modelo 3D con plano
+# Tour virtual 3D: de un vídeo a una maqueta navegable
 
-Hay dos visores, y los dos funcionan en móvil, tablet y ordenador sin instalar nada:
+Hay **tres visores**. Todos funcionan en móvil, tablet y ordenador sin instalar nada:
 
-| Página | Qué muestra | Cómo se crea |
+| Página | Qué es | De dónde sale |
 |---|---|---|
-| `tour/3d.html?p=<propiedad>` | **Modelo 3D real** (Gaussian Splatting): vista de maqueta, vista de planta y vista interior, más un **plano generado automáticamente** con los m² aproximados | Un **vídeo** recorriendo la vivienda |
-| `tour/index.html?p=<propiedad>` | Tour **360°** por estancias, con puntos de información, plano y botón de contacto | Fotos 360° (opcional) |
+| **`tour/maqueta.html?p=<propiedad>`** ⭐ | **Maqueta 3D construida por código**, como en el ejemplo 12 del vídeo: muros, puertas, ventanas y muebles. Tiene vista de maqueta, planta, paseo en primera persona, recorrido guiado y **plano exacto con m² por estancia** | **Un vídeo con el móvil** que Claude analiza y convierte en `maqueta.json` |
+| `tour/3d.html?p=<propiedad>` | Escaneo fotorrealista (Gaussian Splatting) con plano automático aproximado | Un vídeo procesado en Polycam, Luma o KIRI |
+| `tour/index.html?p=<propiedad>` | Tour 360° por estancias | Fotos 360° |
 
-Demo: `tour/3d.html?p=demo` y `tour/index.html?p=demo` (vivienda generada por ordenador).
+Demos: `tour/maqueta.html?p=demo`, `tour/3d.html?p=demo` y `tour/index.html?p=demo`.
 
 ---
 
-## 1. Grabar el vídeo (5 minutos por vivienda)
+## A. Maqueta 3D desde un vídeo (recomendado, el método del ejemplo 12)
+
+### 1. Graba el vídeo (unos 3 minutos)
+- Luces encendidas, persianas subidas y puertas interiores abiertas.
+- Graba en **horizontal**. Empieza en la puerta de entrada y camina despacio por **todas** las estancias **sin cortar**.
+- En cada estancia haz un **giro lento de 360°** desde la puerta y otro desde el centro, para que se vean las cuatro paredes, las ventanas y los muebles.
+- Enfoca un momento el suelo (para ver el tipo de pavimento) y el techo si tiene algo especial.
+
+### 2. Datos que ayudan a que las medidas sean exactas
+- **Superficie útil** (de la nota simple, el catastro o el anuncio) y, si puedes, **dos medidas reales** (por ejemplo, el largo del salón y el ancho del pasillo).
+- Altura del techo (si no la sabes, se usa 2,60 m).
+- Si tienes un **plano** aunque sea a mano, una foto suya vale oro.
+
+### 3. Pásaselo a Claude
+Sube el vídeo (y los datos) en el chat de Claude Code de este repositorio con un mensaje como:
+> «Crea la maqueta de esta vivienda: Calle X, 85 m², precio 190.000 €, carpeta `calle-x`».
+
+Claude extrae los fotogramas del vídeo, reconstruye la distribución, las puertas, las ventanas y los muebles, escribe `tour/propiedades/calle-x/maqueta.json`, lo revisa con capturas y lo publica. El enlace final es:
+`https://<tu-web>/tour/maqueta.html?p=calle-x`
+
+### 4. Revisar y retocar
+Todo está en `maqueta.json` (medidas en metros):
+
+```json
+{
+  "titulo": "…", "direccion": "…", "precio": "…",
+  "alturaTecho": 2.6,
+  "contacto": { "whatsapp": "346…", "web": "../index.html#contacto" },
+  "estancias": [ { "id": "salon", "nombre": "Salón", "poligono": [[0,0],[6.4,0],[6.4,5.2],[0,5.2]], "suelo": "madera" } ],
+  "huecos":    [ { "tipo": "ventana", "pos": [3.1, 0], "ancho": 1.4 } ],
+  "muebles":   [ { "tipo": "sofa", "pos": [3.4, 1.6], "rot": -90 } ]
+}
+```
+
+- **estancias**: el contorno de cada estancia, con `x` hacia la derecha y `z` hacia abajo del plano. Los muros se generan solos a partir de los contornos. `"exterior": true` sirve para terrazas: en lugar de muros pone barandilla de vidrio. El suelo puede ser `madera`, `baldosa`, `porcelanico`, `moqueta`, `hormigon` o `exterior`, con `colorSuelo` opcional.
+- **huecos**: `puerta`, `entrada`, `paso`, `ventana` o `balconera`, con `pos` sobre el muro. Opcionales: `ancho`, `alto`, `alfeizar`, `abre` (`dentro`/`fuera`) y `bisagra` (`izquierda`/`derecha`).
+- **muebles**: `sofa`, `sillon`, `cama`, `mesita`, `mesa`, `mesacentro`, `silla`, `sillaoficina`, `escritorio`, `armario`, `estanteria`, `muebletv`, `tv`, `cocina`, `isla`, `nevera`, `lavadora`, `inodoro`, `lavabo`, `ducha`, `banera`, `planta`, `lampara`, `alfombra`, `cuadro`, `pizarra`, `radiador` y `caja`. Admiten `pos`, `rot` (grados, en el sentido de las agujas del reloj), `tam` `[ancho, fondo, alto]`, `color` e `y` (altura, para cuadros o la tele colgada).
+
+El plano que se descarga desde la maqueta sale de estos mismos datos, así que sus m² son exactos respecto a la maqueta. Aun así, si las medidas se han estimado a partir del vídeo, indícalo como **superficie aproximada** en el anuncio.
+
+---
+
+## B. Escaneo fotorrealista (Gaussian Splatting)
+### B1. Grabar el vídeo
 
 - Enciende **todas las luces**, abre persianas y cortinas, y abre todas las puertas interiores.
 - Graba en **horizontal, 4K o 1080p a 30 fps**. Fija el enfoque y la exposición (en el iPhone, mantén pulsado sobre la pantalla).
@@ -21,7 +65,7 @@ Demo: `tour/3d.html?p=demo` y `tour/index.html?p=demo` (vivienda generada por or
 - Evita los espejos y las ventanas a contraluz, y que salgan personas moviéndose.
 - Con un móvil Gimbal o una cámara 360° (Insta360 X4/X5) el resultado mejora mucho.
 
-## 2. Convertir el vídeo en un modelo 3D
+### B2. Convertir el vídeo en un modelo 3D
 
 Sube el vídeo a cualquiera de estas apps y exporta el resultado como **Gaussian Splat** en formato **`.ply`**:
 
@@ -33,7 +77,7 @@ El procesado tarda entre 15 y 60 minutos en la nube.
 
 > Revisa en cada app su versión gratuita, sus límites y si permite uso comercial antes de publicar.
 
-## 3. Comprobar el modelo y sacar el plano
+### B3. Comprobar el modelo y sacar el plano
 
 1. Abre `tour/3d.html` (sin `?p=`) y **arrastra el `.ply`**. El archivo no sale del ordenador.
 2. Escribe la **altura real del techo** (mídela con un metro: suele ser de 2,5 a 2,7 m). Con ese dato el plano se pone a escala y calcula los m².
@@ -41,7 +85,7 @@ El procesado tarda entre 15 y 60 minutos en la nube.
 4. **Descargar plano (PNG)**: es el plano de la vivienda, listo para el anuncio.
 5. **Optimizar modelo para la web (.splat)**: el archivo pesa unas 8 veces menos (por ejemplo, 250 MB pasan a 30 MB). Publica este y no el `.ply`.
 
-## 4. Publicar la propiedad
+### B4. Publicar la propiedad
 
 Crea una carpeta `tour/propiedades/<nombre-sin-espacios>/` con:
 
@@ -66,7 +110,7 @@ El enlace para compartir será `https://<tu-web>/tour/3d.html?p=<nombre-sin-espa
 
 **Límite de GitHub:** no acepta archivos de más de 100 MB. Si el `.splat` sigue siendo más grande, recorta el modelo en la app de escaneo (quita el exterior y el cielo) o súbelo a un almacenamiento externo y pon su URL completa en `"modelo3d"`. Ese almacenamiento tiene que permitir CORS.
 
-## 5. (Opcional) Tour 360° con fotos
+## C. (Opcional) Tour 360° con fotos
 
 Si además tienes fotos 360° (cámara Insta360 o Ricoh Theta, o Google Street View en el móvil), añádelas a la misma carpeta y descríbelas en `"escenas"`. Usa como plantilla `propiedades/demo/tour.json`:
 
@@ -79,7 +123,7 @@ Cuando una propiedad tiene a la vez `"modelo3d"` y `"escenas"`, cada visor muest
 
 ---
 
-### Cómo funciona el plano automático
+### Cómo funciona el plano automático del escaneo
 
 `floorplan.js` lee los puntos del modelo y sigue estos pasos:
 
