@@ -25,14 +25,21 @@ Demos: `tour/maqueta.html?p=demo`, `tour/3d.html?p=demo` y `tour/index.html?p=de
 - Altura del techo (si no la sabes, se usa 2,60 m).
 - Si tienes un **plano** aunque sea a mano, una foto suya vale oro.
 
-### 3. Pásaselo a Claude
-Sube el vídeo (y los datos) en el chat de Claude Code de este repositorio con un mensaje como:
+### 3. Reduce el vídeo a menos de 30 MB
+En el chat solo se pueden subir archivos de hasta 30 MB, y un vídeo de 3 minutos ocupa entre 300 y 600 MB. Abre **`tour/fotogramas.html`** en el móvil y elige el vídeo. Tienes dos opciones:
+- **Comprimir vídeo**: crea una copia de baja resolución y a doble velocidad de unos 10–22 MB. Tarda la mitad de lo que dura el vídeo; no bloquees la pantalla mientras tanto.
+- **Hojas de fotogramas**: crea imágenes JPG con 9 fotogramas cada una, uno cada 2 segundos. Úsala si tu móvil no permite comprimir.
+
+Todo se hace en el propio móvil: el vídeo no se sube a ningún sitio.
+
+### 4. Pásaselo a Claude
+Sube el vídeo comprimido o las hojas de fotogramas, junto con los datos, en el chat de Claude Code de este repositorio con un mensaje como:
 > «Crea la maqueta de esta vivienda: Calle X, 85 m², precio 190.000 €, carpeta `calle-x`».
 
 Claude extrae los fotogramas del vídeo, reconstruye la distribución, las puertas, las ventanas y los muebles, escribe `tour/propiedades/calle-x/maqueta.json`, lo revisa con capturas y lo publica. El enlace final es:
 `https://<tu-web>/tour/maqueta.html?p=calle-x`
 
-### 4. Revisar y retocar
+### 5. Revisar y retocar
 Todo está en `maqueta.json` (medidas en metros):
 
 ```json
