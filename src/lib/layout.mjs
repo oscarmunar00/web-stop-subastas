@@ -5,14 +5,17 @@ export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
 
 // Contexto de página: genera enlaces relativos para que la web funcione
 // en cualquier servidor estático (o subcarpeta) sin configuración.
+// Con PREVIEW=1 los enlaces apuntan a index.html (para ver la web sin servidor).
+const PREVIEW = process.env.PREVIEW === '1';
 export function ctx(path) {
   const depth = path.split('/').filter(Boolean).length;
   const prefix = depth === 0 ? './' : '../'.repeat(depth);
   const u = (href) => {
     if (!href.startsWith('/')) return href; // tel:, mailto:, https:
     const [p, hash] = href.split('#');
-    const rel = prefix + p.replace(/^\//, '');
-    return (rel === './' ? './' : rel) + (hash ? '#' + hash : '');
+    let rel = prefix + p.replace(/^\//, '');
+    if (PREVIEW && rel.endsWith('/')) rel += 'index.html';
+    return (rel === './' && !PREVIEW ? './' : rel) + (hash ? '#' + hash : '');
   };
   return { path, u, asset: (f) => prefix + 'assets/' + f };
 }

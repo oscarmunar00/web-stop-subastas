@@ -13,7 +13,7 @@ import { icon } from './lib/icons.mjs';
 import { hero, section, situCards, serviceCards, quienHace, compromisos, faq, ticks, steps, callout, contactAside, linkMore, pendiente } from './lib/components.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const OUT = join(ROOT, 'site');
+const OUT = join(ROOT, process.env.PREVIEW === '1' ? 'site-preview' : 'site');
 const pages = [];
 const add = (path, render) => pages.push({ path, render });
 
