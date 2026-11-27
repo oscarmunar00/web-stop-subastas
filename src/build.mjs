@@ -53,7 +53,7 @@ add('/', (c) => page(c, {
   <div class="wrap hero__in">
     <div class="hero__copy">
       <p class="kicker">Ejecuciones hipotecarias · Subastas · Desalojos</p>
-      <h1 class="hero__t"><span class="ln">Que gane <s class="strike">el banco</s></span> <span class="ln">quien vive</span> <span class="ln">en la casa<span class="red">.</span></span></h1>
+      <h1 class="hero__t"><span class="ln">Que gane</span> <span class="ln rot" aria-hidden="true"><s class="strike is-drawn" data-rotator data-words="el banco|un inversor|un fondo buitre">el banco</s></span><span class="visually-hidden">(no el banco, ni un inversor, ni un fondo buitre)</span> <span class="ln">quien vive</span> <span class="ln">en la casa<span class="red">.</span></span></h1>
       <p class="hero__lead">¿Te ha llegado una carta del juzgado o tu vivienda va a salir a subasta? Te explicamos tu situación y tus opciones, negociamos por ti y defendemos tus intereses al máximo frente a bancos y fondos.</p>
       <div class="hero__btns">
         <a class="btn btn--red btn--lg" href="${EMPRESA.telefonoHref}">${icon('phone', 19)} Llamar al ${EMPRESA.telefono}</a>
@@ -82,6 +82,45 @@ add('/', (c) => page(c, {
       <p class="manifesto__p">Ellos conocen cada plazo, cada papel y cada margen. Tú tienes una carta que no entiendes y un plazo que corre. Estas son las preguntas que nadie te va a responder si no las haces:</p>
     </div>
     <ol class="qs">${PREGUNTAS.map(([q, h], i) => `<li><a href="${c.u(h)}"><span class="qs__n">0${i + 1}</span><span>${q}</span>${icon('arrow', 20)}</a></li>`).join('')}</ol>
+  </div>
+</section>
+
+<section class="sec sec--ink deal" id="como-negociamos" aria-labelledby="deal-t">
+  <div class="wrap deal__in">
+    <div class="deal__copy">
+      <p class="kicker kicker--light">Cómo negociamos</p>
+      <h2 id="deal-t">Los números que ven los profesionales, también para ti.</h2>
+      <p>Quien compra tu deuda casi nunca paga lo que te reclama: la compra con descuento. A partir de ahí suele haber margen, y ese margen acaba casi siempre en manos de inversores.</p>
+      <p>Nosotros estudiamos tu caso con los números reales, organizamos los acuerdos y las compraventas, y peleamos para que gran parte de ese margen sea para quien vive en la casa.</p>
+      <p class="deal__with"><span>Nos sentamos frente a</span> Fondos buitre · Empresas de recobro · Inversores particulares · y ante los juzgados.</p>
+    </div>
+    <figure class="split-viz" data-viz>
+      <div class="split-viz__toggle" role="group" aria-label="Elige un escenario">
+        <button type="button" aria-pressed="false" data-viz-mode="solo">Sin nadie a tu lado</button>
+        <button type="button" aria-pressed="true" data-viz-mode="stop">Con STOP Subastas</button>
+      </div>
+      <div class="split-viz__rows">
+        <div class="split-viz__row"><span class="split-viz__l">Lo que te reclaman</span><span class="split-viz__bar"><i class="seg seg--debt"></i></span></div>
+        <div class="split-viz__row"><span class="split-viz__l">Lo que pagaron por tu deuda</span><span class="split-viz__bar"><i class="seg seg--paid"></i></span></div>
+        <div class="split-viz__row"><span class="split-viz__l">El margen, ¿para quién?</span><span class="split-viz__bar split-viz__bar--margin"><i class="seg seg--paid-ghost"></i><i class="seg seg--inv"><b>Inversores</b></i><i class="seg seg--you"><b>Tú</b></i></span></div>
+      </div>
+      <p class="split-viz__say" data-viz-say aria-live="polite">Con nosotros, gran parte del margen vuelve a quien vive en la casa.</p>
+      <figcaption>Esquema ilustrativo, sin cifras reales. Cada caso es distinto.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec wins" aria-labelledby="wins-t">
+  <div class="wrap">
+    <div class="sec__head sec__head--split"><div><p class="kicker">Lo que conseguimos</p><h2 id="wins-t">Acuerdos que cambian el final de la historia.</h2></div>${linkMore(c, '/servicios/negociacion/', 'Negociación con el banco o el fondo')}</div>
+    <ol class="wins__list">${[
+      ['Recomprar tu vivienda', 'Organizamos la operación para que la casa vuelva a ser tuya.'],
+      ['Quitas y rebajas de deuda', 'Pagar menos de lo que te reclaman.'],
+      ['Quedarte a vivir en tu casa', 'Con un acuerdo con el nuevo propietario.'],
+      ['Evitar el desahucio', 'Demostrando y defendiendo tus derechos.'],
+      ['Eliminar deudas', 'Para que la deuda no te persiga durante años.'],
+    ].map(([t, d], i) => `<li><span class="wins__n">0${i + 1}</span><h3>${t}</h3><p>${d}</p></li>`).join('')}</ol>
+    <p class="wins__note">Cada caso es distinto. Hay viviendas ya adjudicadas en subasta en las que el residente sale ganando mucho, y casos en los que todavía no ha empezado la ejecución y no podemos ayudar. Por eso lo primero es estudiar el tuyo, y la primera valoración es gratuita.</p>
   </div>
 </section>
 
@@ -136,7 +175,21 @@ ${section(`
 
 ${section(quienHace(), { id: 'quien', eyebrow: 'Quién hace cada cosa', title: 'Una asesoría, con abogados colegiados detrás.', intro: 'STOP Subastas es una asesoría jurídica y financiera, no un despacho de abogados. Lo que se presenta en el juzgado lo llevan abogados y procuradores colegiados con los que colaboramos.' })}
 
-${section(compromisos(), { id: 'compromisos', cls: 'sec--soft', eyebrow: 'Lo que puedes exigirnos', title: 'Cinco compromisos desde la primera llamada.' })}
+<section class="sec sec--soft why" aria-labelledby="why-t">
+  <div class="wrap">
+    <div class="sec__head"><p class="kicker">Por qué nosotros</p><h2 id="why-t">Honestidad frente a quien juega con ventaja.</h2><p class="sec__intro">Quien trate contigo en este proceso sabrá mucho más que tú. Nuestro trabajo es que eso deje de ser una desventaja.</p></div>
+    <ul class="why__list">
+      <li><span class="why__k">Honestidad</span><p>Te decimos la verdad sobre tu caso, aunque no sea la que esperabas. Si no podemos ayudarte, te lo decimos.</p></li>
+      <li><span class="why__k">Transparencia</span><p>Hacemos un estudio de tu caso y te enseñamos los números reales, los mismos que ven todos los profesionales.</p></li>
+      <li><span class="why__k">De tu lado</span><p>Forzamos acuerdos frente a gente mucho más informada que tú, para que el beneficio no se lo lleven otros.</p></li>
+    </ul>
+    <figure class="quote">
+      <blockquote>${pendiente('Reseña real de Google de un cliente, con nombre de pila e inicial.')}</blockquote>
+      <figcaption>${linkMore(c, '/casos/', 'Casos reales y opiniones')}</figcaption>
+    </figure>
+  </div>
+</section>
+
 
 <section class="verify" aria-labelledby="verify-t">
   <div class="wrap verify__in">
@@ -258,7 +311,6 @@ add('/servicios/como-trabajamos/', (c) => page(c, {
       </div>`, { id: 'llamada', cls: 'sec--tint', title: 'Antes de llamarnos' })
     + section(`<div class="price">
         <p class="big">La primera valoración es gratuita y no te compromete a nada. Antes de hacer cualquier otra cosa, te explicamos por escrito qué haríamos y cuánto costaría, y decides tú.</p>
-        ${pendiente('Una frase sobre cómo cobráis, sin cifras. Por ejemplo: «Solo cobramos si conseguimos un acuerdo».')}
         ${callout('Justicia gratuita', 'Si no puedes pagar abogado y cumples los requisitos, tienes derecho a justicia gratuita para la parte judicial. Te ayudamos a pedirla.', { tone: 'ok', ico: 'scale' })}
       </div>`, { id: 'precio', title: 'Cuánto cuesta' })
     + section(quienHace(), { id: 'quien', cls: 'sec--tint', title: 'Quién hace cada cosa', intro: 'Somos una asesoría jurídica y financiera. Lo que se presenta en el juzgado lo llevan abogados y procuradores colegiados.' })

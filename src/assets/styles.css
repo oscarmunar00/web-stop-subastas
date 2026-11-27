@@ -645,3 +645,75 @@ h3 > .pendiente { margin: 0; }
 @media print {
   .header, .barra-movil, .callband, .aside-cta, .footer { display: none !important; }
 }
+
+/* ── Palabra que rota en el titular, siempre tachada ── */
+.rot { display: block; height: 1.22em; font-size: .56em; line-height: 1.22; letter-spacing: -.04em; overflow: hidden; margin: .12em 0 .1em; }
+.rot .strike { display: inline-block; color: #a2a4aa; transition: transform .7s var(--ease), opacity .7s var(--ease); }
+.rot .strike::after { height: .11em; top: 50%; transform: scaleX(0); transition: transform .55s var(--ease); animation: none !important; }
+.rot .strike.is-drawn::after { transform: scaleX(1); }
+.rot .strike.is-out { transform: translateY(-105%); opacity: 0; }
+.rot .strike.is-pre { transform: translateY(105%); opacity: 0; transition: none; }
+.no-js .rot .strike::after { transform: scaleX(1); }
+
+/* ── Cómo negociamos (bloque negro con esquema interactivo) ── */
+.sec--ink { background: var(--ink); color: rgba(255, 255, 255, .78); }
+.sec--ink h2 { color: #fff; }
+.deal__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.deal h2 { font-size: clamp(2rem, 3.8vw, 3.1rem); margin-bottom: 1.6rem; }
+.deal p { font-size: 1.08rem; max-width: 34em; }
+.deal__with { margin-top: 2rem; padding-top: 1.4rem; border-top: 1px solid rgba(255, 255, 255, .14); color: #fff; font-weight: 600; font-size: 1rem !important; }
+.deal__with span { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: rgba(255, 255, 255, .5); margin-bottom: .5rem; }
+.split-viz { margin: 0; background: #17181a; border: 1px solid rgba(255, 255, 255, .1); border-radius: 22px; padding: clamp(1.4rem, 3vw, 2.2rem); box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .8); }
+.split-viz__toggle { display: inline-flex; padding: 4px; border-radius: 999px; background: rgba(255, 255, 255, .07); margin-bottom: 2rem; }
+.split-viz__toggle button { border: 0; background: transparent; color: rgba(255, 255, 255, .65); font: 700 .88rem/1 var(--sans); padding: .75rem 1.1rem; border-radius: 999px; cursor: pointer; transition: background .35s var(--ease), color .35s; }
+.split-viz__toggle button[aria-pressed="true"] { background: #fff; color: var(--ink); }
+.split-viz__rows { display: grid; gap: 1.4rem; }
+.split-viz__row { display: grid; gap: .55rem; }
+.split-viz__l { font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .5); }
+.split-viz__bar { position: relative; display: flex; height: 44px; border-radius: 10px; overflow: hidden; background: rgba(255, 255, 255, .05); }
+.seg { font-style: normal; display: flex; align-items: center; height: 100%; transition: flex-basis 1s var(--ease), width 1s var(--ease); overflow: hidden; white-space: nowrap; }
+.seg b { padding-inline: .8rem; font-size: .82rem; font-weight: 700; }
+.seg--debt { width: 100%; background: #fff; }
+.seg--paid { width: 56%; background: #5a5c61; }
+.seg--paid-ghost { flex: 0 0 56%; background: repeating-linear-gradient(-45deg, rgba(255, 255, 255, .06) 0 6px, transparent 6px 12px); }
+.seg--inv { flex: 0 0 18%; background: #8e9096; color: var(--ink); }
+.seg--you { flex: 0 0 26%; background: var(--red); color: #fff; }
+.split-viz[data-mode="solo"] .seg--inv { flex-basis: 40%; }
+.split-viz:not([data-mode="solo"]) .seg--inv b { opacity: .85; }
+.split-viz[data-mode="solo"] .seg--you { flex-basis: 4%; }
+.split-viz[data-mode="solo"] .seg--you b { opacity: 0; }
+.seg b { transition: opacity .4s; }
+.split-viz__say { margin: 1.6rem 0 .6rem; color: #fff; font-weight: 700; font-size: 1.05rem; min-height: 1.6em; }
+.split-viz figcaption { font-size: .8rem; color: rgba(255, 255, 255, .45); }
+
+/* ── Lo que conseguimos ── */
+.wins__list { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--ink); }
+.wins__list li { padding: 1.6rem 1.4rem 1.8rem 0; }
+.wins__list li + li { padding-left: 1.4rem; border-left: 1px solid var(--line); }
+.wins__n { display: block; font-size: .78rem; font-weight: 700; letter-spacing: .1em; color: var(--red); margin-bottom: 2.2rem; }
+.wins__list h3 { font-size: 1.3rem; font-weight: 800; letter-spacing: -.035em; line-height: 1.1; margin-bottom: .6rem; }
+.wins__list p { color: var(--ink-2); font-size: .95rem; margin: 0; }
+.wins__note { margin: 2.4rem 0 0; padding: 1.3rem 1.5rem; background: var(--soft); border-radius: 14px; color: var(--ink-2); max-width: 52rem; }
+
+/* ── Por qué nosotros ── */
+.why__list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.why__list li { background: var(--bg); border: 1px solid var(--line); border-radius: var(--r); padding: 2rem 1.8rem; }
+.why__k { display: block; font-size: 1.7rem; font-weight: 800; letter-spacing: -.04em; line-height: 1; margin-bottom: 1.2rem; }
+.why__k::after { content: ''; display: block; width: 28px; height: 2px; background: var(--red); margin-top: 1rem; }
+.why__list p { margin: 0; color: var(--ink-2); }
+.quote { margin: 1.4rem 0 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
+.quote blockquote { margin: 0; flex: 1 1 26rem; }
+.quote blockquote .pendiente { margin: 0; }
+
+@media (max-width: 1180px) { .wins__list { grid-template-columns: repeat(3, 1fr); } .wins__list li:nth-child(4) { padding-left: 0; border-left: 0; } .wins__list li:nth-child(n+4) { border-top: 1px solid var(--line); } }
+@media (max-width: 960px) { .deal__in { grid-template-columns: 1fr; } .why__list { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .wins__list { grid-template-columns: 1fr; }
+  .wins__list li, .wins__list li + li { padding: 1.3rem 0; border-left: 0; border-top: 1px solid var(--line); }
+  .wins__list li:first-child { border-top: 0; }
+  .wins__n { margin-bottom: .8rem; }
+  .split-viz__toggle { display: flex; }
+  .split-viz__toggle button { flex: 1; padding-inline: .6rem; font-size: .8rem; }
+  .seg b { font-size: .74rem; padding-inline: .5rem; }
+  .split-viz:not([data-mode="solo"]) .seg--inv b { opacity: 0; }
+}

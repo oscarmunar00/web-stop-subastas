@@ -24,7 +24,7 @@ document.documentElement.classList.remove('no-js');
   // están a la vista, así la página nunca se queda en blanco.
   const motionOk = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (motionOk && 'IntersectionObserver' in window) {
-    const targets = $$('.sec__head, .grid > li, .cards > li, .profiles > li, .qs > li, .verbs__list > li, .roles > li, .commit > li, .keys > li, .plazos > li, .index > li, .phases, .stance__grid > div, .verify__in > *, .timeline > li, .block, .panel, .idcard');
+    const targets = $$('.sec__head, .grid > li, .cards > li, .profiles > li, .qs > li, .verbs__list > li, .roles > li, .commit > li, .keys > li, .plazos > li, .index > li, .phases, .wins__list > li, .why__list > li, .deal__copy, .split-viz, .stance__grid > div, .verify__in > *, .timeline > li, .block, .panel, .idcard');
     const io = new IntersectionObserver((entries) => entries.forEach((e) => {
       if (e.isIntersecting) { e.target.classList.add('rv-in'); io.unobserve(e.target); }
     }), { rootMargin: '0px 0px -8% 0px' });
@@ -36,6 +36,51 @@ document.documentElement.classList.remove('no-js');
       io.observe(el);
     });
   }
+
+  // Titular: la palabra tachada va rotando (el banco, un inversor, un fondo buitre).
+  const rot = $('[data-rotator]');
+  if (rot && motionOk) {
+    const words = rot.dataset.words.split('|');
+    let n = 0;
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    const cycle = async () => {
+      await wait(2600);
+      rot.classList.add('is-out');
+      await wait(650);
+      n = (n + 1) % words.length;
+      rot.textContent = words[n];
+      rot.classList.add('is-pre');
+      rot.classList.remove('is-drawn', 'is-out');
+      void rot.offsetWidth;
+      rot.classList.remove('is-pre');
+      await wait(700);
+      rot.classList.add('is-drawn');
+      cycle();
+    };
+    setTimeout(cycle, 900);
+  }
+
+  // Esquema del margen: alterna entre «sin nadie a tu lado» y «con STOP Subastas».
+  $$('[data-viz]').forEach((viz) => {
+    const say = $('[data-viz-say]', viz);
+    const msg = {
+      solo: 'Sin nadie a tu lado, casi todo el margen se lo quedan otros.',
+      stop: 'Con nosotros, gran parte del margen vuelve a quien vive en la casa.',
+    };
+    const set = (mode) => {
+      viz.dataset.mode = mode;
+      $$('[data-viz-mode]', viz).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.vizMode === mode)));
+      say.textContent = msg[mode];
+    };
+    $$('[data-viz-mode]', viz).forEach((b) => b.addEventListener('click', () => set(b.dataset.vizMode)));
+    if (motionOk && 'IntersectionObserver' in window && viz.getBoundingClientRect().top > window.innerHeight) {
+      set('solo');
+      const io = new IntersectionObserver((entries) => {
+        if (entries[0].isIntersecting) { io.disconnect(); setTimeout(() => set('stop'), 1400); }
+      }, { threshold: 0.6 });
+      io.observe(viz);
+    }
+  });
 
   // Fases del procedimiento (pestañas accesibles)
   $$('[data-phases]').forEach((root) => {
