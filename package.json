@@ -1,0 +1,9 @@
+{
+  "name": "web-stop-subastas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "start": "node src/build.mjs && npx --yes serve site"
+  }
+}
