@@ -84,6 +84,5 @@ export const GUIAS = [
   { slug: '/ayuda/plazos/', titulo: 'Plazos que no puedes dejar pasar', desc: 'Los plazos que corren contra ti desde el día en que recibes un papel.', icono: 'clock' },
   { slug: '/ayuda/glosario/', titulo: 'Glosario sin tecnicismos', desc: 'Las palabras del juzgado y del banco, explicadas en una o dos frases.', icono: 'book' },
   { slug: '/ayuda/ayudas-publicas/', titulo: 'Ayudas públicas y Código de Buenas Prácticas', desc: 'Ayudas que mucha gente no pide porque no las conoce.', icono: 'hand' },
-  { slug: '/ayuda/estafas/', titulo: 'Cómo detectar una estafa', desc: 'Señales para distinguir a quien se aprovecha del miedo.', icono: 'shield' },
   { slug: '/comprueba-que-somos-nosotros/', titulo: 'Comprueba que somos nosotros', desc: 'Nuestros datos de empresa y lo que nunca te pediremos.', icono: 'badge' },
 ];

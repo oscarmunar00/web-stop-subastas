@@ -110,7 +110,6 @@ function footer(c) {
         <li><a href="${c.u('/ayuda/plazos/')}">Plazos</a></li>
         <li><a href="${c.u('/ayuda/glosario/')}">Glosario</a></li>
         <li><a href="${c.u('/ayuda/ayudas-publicas/')}">Ayudas públicas</a></li>
-        <li><a href="${c.u('/ayuda/estafas/')}">Cómo detectar una estafa</a></li>
       </ul>
     </div>
     <div>

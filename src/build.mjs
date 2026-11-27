@@ -81,23 +81,6 @@ add('/', (c) => page(c, {
   </div>
 </section>
 
-<section class="sec margin" aria-labelledby="margin-t">
-  <div class="wrap margin__in">
-    <div>
-      <p class="kicker kicker--light">Que el margen sea tuyo</p>
-      <h2 id="margin-t">En vez de ganar el banco o el inversor, que ganes tú.</h2>
-      <p>Cuando un banco vende tu deuda a un fondo, a menudo la vende por menos de lo que te reclaman. Y un desalojo judicial le cuesta al nuevo propietario tiempo y dinero.</p>
-      <p>Ese margen se negocia: una rebaja de la deuda, una compensación económica por salir, un alquiler para quedarte o la deuda cerrada del todo.</p>
-      ${linkMore(c, '/servicios/negociacion/', 'Cómo negociamos')}
-    </div>
-    <figure class="bars">
-      <div class="bars__row"><span class="bars__l">Lo que te reclaman</span><span class="bars__b bars__b--full"></span></div>
-      <div class="bars__row"><span class="bars__l">Lo que pudo pagar el fondo por tu deuda</span><span class="bars__b bars__b--paid"><span class="bars__gap">Margen que se negocia</span></span></div>
-      <div class="bars__row"><span class="bars__l">Lo que le cuesta un desalojo judicial</span><span class="bars__b bars__b--cost"></span></div>
-      <figcaption>Esquema orientativo, sin cifras reales. Cada caso es distinto.</figcaption>
-    </figure>
-  </div>
-</section>
 
 ${section(situCards(c, ORDEN_SITUACIONES, { cols: 5 }), { id: 'situaciones', eyebrow: 'Empieza por aquí', title: '¿Qué te ha llegado?', intro: 'Elige lo que más se parezca a tu caso y te explicamos qué significa, qué plazos corren y qué puedes hacer.' })}
 
@@ -310,8 +293,7 @@ add('/comprueba-que-somos-nosotros/', (c) => page(c, {
         <div class="panel panel--no"><h2>Lo que nunca te pediremos</h2><ul class="nos">${['Pedirte dinero en la puerta de tu casa.', 'Pedirte las claves de tu banco o los datos de tus tarjetas.', 'Aconsejarte que dejes de pagar sin estudiar tu caso.', 'Prometerte un resultado que no depende de nosotros.', 'Meterte prisa para que firmes nada en el momento.'].map((t) => `<li>${icon('x', 18)}${t}</li>`).join('')}</ul></div>
         <div class="panel"><h2>Tus derechos</h2>${ticks(['Si firmas un encargo con nosotros en tu casa sin haberlo pedido, tienes 30 días naturales para echarte atrás sin dar explicaciones.', 'Puedes pedirnos en cualquier momento que borremos tu dirección y que no volvamos.', 'Si crees que no hemos tratado bien tus datos, puedes reclamar ante la Agencia Española de Protección de Datos.'])}</div>
       </div>
-      ${callout('Si sospechas de alguien', 'Si alguien dice ser de STOP Subastas y te pide dinero, claves o una firma con prisa, no firmes nada. Llámanos al teléfono de esta página, no al que te den. Si crees que es una estafa, avisa a la policía.', { tone: 'warn', ico: 'alert' })}
-      ${linkMore(c, '/ayuda/estafas/', 'Cómo detectar una estafa')}`, { cls: 'sec--tint' }),
+      `, { cls: 'sec--tint' }),
 }));
 
 /* ───────────────────────── Contacto ───────────────────────── */
@@ -454,19 +436,6 @@ add('/ayuda/ayudas-publicas/', (c) => page(c, {
       <section class="block"><h2>Ingreso Mínimo Vital y bono social</h2><p>El Ingreso Mínimo Vital es una prestación de la Seguridad Social para hogares con ingresos muy bajos. El bono social rebaja la factura de la luz a consumidores vulnerables y se pide a las comercializadoras de referencia.</p></section>
       <section class="block"><h2>Cómo te ayudamos con esto</h2>${ticks(['Comprobamos si cumples los requisitos de cada ayuda.', 'Te decimos qué papeles necesitas y te ayudamos a reunirlos.', 'Presentamos la petición al banco o al fondo y la seguimos.'])}${linkMore(c, '/servicios/', 'Todo lo que hacemos')}</section>
     </article>${contactAside(c, { title: '¿Cumples los requisitos?', text: 'Lo comprobamos contigo en la primera valoración, que es gratuita.' })}</div>`,
-}));
-
-/* ───────────────────────── Estafas ───────────────────────── */
-add('/ayuda/estafas/', (c) => page(c, {
-  title: 'Cómo detectar una estafa', breadcrumbs: [['Guías', '/ayuda/'], ['Cómo detectar una estafa', '/ayuda/estafas/']],
-  description: 'Cuando alguien está a punto de perder su casa, aparecen personas que se aprovechan del miedo. Estas señales te ayudan a distinguirlas.',
-  body: hero({ eyebrow: 'Guía', title: 'Cómo detectar una estafa', lead: 'Cuando alguien está a punto de perder su casa, aparecen personas que se aprovechan del miedo. Estas señales te ayudan a distinguirlas antes de pagar o firmar nada.' })
-    + section(`<div class="panel panel--no"><h2>Señales de alarma</h2><ul class="nos nos--grid">${['Te piden dinero por adelantado y te garantizan que pararán la subasta. Nadie puede garantizarlo.', 'Dicen tener contactos en el juzgado o en el banco.', 'Te piden firmar un poder ante notario muy amplio, o vender la casa con prisa.', 'Te proponen vender la casa a un inversor y quedarte de alquiler, con un contrato que no te dejan revisar.', 'Te piden pagos en efectivo, sin recibo, o a cuentas de particulares.', 'No te dan nombre de empresa, CIF ni dirección.', 'Quien dice ser abogado no aparece en el censo de la Abogacía.', 'Alguien dice llamar del juzgado y te pide dinero. Los juzgados no cobran por teléfono ni en la puerta.'].map((t) => `<li>${icon('alert', 18)}${t}</li>`).join('')}</ul></div>`, { cls: 'sec--top0' })
-    + section(`<div class="two two--gap">
-      <div class="panel"><h2>Cómo comprobar con quién hablas</h2>${ticks(['Pide el nombre de la empresa y su CIF, y búscala en el Registro Mercantil.', 'Si te dicen que son abogados, búscalos en el censo de abogados del Consejo General de la Abogacía Española, en su web.', 'Pide por escrito qué te van a hacer y cuánto cuesta, antes de pagar nada.', 'No firmes el mismo día. Un asesor serio te deja tiempo para pensarlo y consultarlo.', 'Comprueba en el Portal de Subastas del BOE si tu casa tiene de verdad una subasta convocada.'])}</div>
-      <div class="panel"><h2>Si ya has pagado o firmado</h2>${ticks(['Guarda todo: contratos, recibos, mensajes y el número desde el que te llamaron.', 'Si firmaste un contrato de servicios en tu casa, en una visita que no pediste, tienes 30 días naturales para desistir.', 'Denuncia en la Policía Nacional, la Guardia Civil o la policía autonómica.', 'Puedes reclamar también en la oficina de consumo de tu ayuntamiento o de tu comunidad.'])}</div>
-    </div>`, { cls: 'sec--tint' })
-    + section(`${callout('Y con nosotros, igual', 'Aplica estas mismas comprobaciones con STOP Subastas. Tienes nuestros datos de empresa y lo que nunca te pediremos en una página aparte.', { tone: 'ok', ico: 'badge' })}${linkMore(c, '/comprueba-que-somos-nosotros/', 'Comprueba que somos nosotros')}`),
 }));
 
 /* ───────────────────────── Legales ───────────────────────── */
