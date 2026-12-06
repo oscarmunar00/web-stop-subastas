@@ -1,0 +1,77 @@
+# Mapa de páginas — stopsubastas.com (cerrado 6 dic 2026)
+
+Lee antes `CLAUDE.md`. Este archivo dice QUÉ páginas hay y QUÉ hace cada bloque.
+Los textos definitivos llegarán en archivos aparte (`Textos - <pagina>.md`). Hasta entonces:
+**no inventes copy**. Usa marcadores visibles `PENDIENTE: <qué va aquí>` y como mucho una frase de relleno neutra.
+
+## Encargo para esta fase
+Prioridad: que el cliente vea YA el diseño completo y bonito con la estructura real; los textos se afinan después.
+1. Montar la estructura multipágina completa (todas las rutas de abajo), menú, pie y sistema visual.
+2. Textos en archivos de contenido separados del diseño, para poder cambiarlos sin tocar código.
+3. Web estática, sin WordPress, lista para subir a Hostinger. Rápida y perfecta en móvil (la mayoría entrará desde el móvil).
+4. Base técnica: puedes reutilizar el sistema de build de la rama `claude/professional-web-design-r3q5ef`
+   (contenido separado + generador), pero el diseño y los textos se rehacen. Trabaja en una rama nueva.
+5. Al terminar cada página, deja una captura en `Documentos\Claude\Web STOP Subastas\capturas\` para revisión.
+
+## Menú
+Inicio · Tu situación · Cómo trabajamos · Preguntas frecuentes · Quiénes somos · Contacto
+Botón destacado en el menú: **Pide tu cita gratuita** (lleva a Contacto).
+
+## 1. Inicio (`/`)
+Objetivo: impactar en 5 segundos y llevar al visitante a "Tu situación" o a pedir cita.
+Cada bloque es un resumen corto con botón a su página. La portada NO repite el contenido de las demás.
+- **Hero**: titular "Que gane ~~el banco~~ quien vive en la vivienda" (la palabra tachada, efecto visual).
+  Debajo, subtítulo. Monta las TRES variantes para que el cliente las compare (selector temporal solo en vista previa,
+  o tres versiones de la portada: `/`, `/?v=2`, `/?v=3`):
+    1. "¿Los fondos buitre te están acosando para quedarse tu casa? Aquí empieza tu defensa."
+    2. "Fondos buitre, inversores oportunistas, empresas de desocupación. Ellos ya tienen a sus expertos. Ahora tú también."
+    3. "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti."
+  Botones: "Analiza tu situación" y "Pide tu cita gratuita".
+- **Quiénes somos en breve**: qué hacemos y de qué lado estamos (3-4 líneas). Enlace a Quiénes somos.
+- **Tu situación**: los 4 perfiles como tarjetas grandes clicables (ver página 2).
+- **Datos de confianza**: +15 despachos colaboradores · abogados con +25 años de ejercicio · toda España · respuesta en menos de 24 h.
+- **Cómo trabajamos**: 3-4 pasos en una línea. Enlace a la página.
+- **Preguntas frecuentes**: las 5 principales, desplegables. Enlace a la página.
+- **Cierre**: llamada a la cita gratuita.
+- **Aviso discreto** (pie o cerca del cierre): no defendemos la ocupación ilegal ni a quien no quiere regularizar su situación.
+
+## 2. Tu situación (`/tu-situacion/`)
+Objetivo: portal de ayuda. El visitante entiende su situación y sus salidas ANTES de llamar.
+Se vive como una sola herramienta:
+1. Elige tu caso (4 perfiles).
+2. Responde 4-5 preguntas sencillas (una por pantalla, barra de progreso, sin pedir datos personales).
+3. Resultado: qué te está pasando, qué plazos corren, qué te va a llegar y qué salidas existen (siempre orientativo).
+4. Cierre: "Cada caso tiene números distintos. Pide tu cita gratuita y lo vemos con los tuyos." + formulario corto.
+
+Las preguntas, respuestas y resultados van en un archivo de datos (no en el código). Contenido: PENDIENTE.
+
+Además, cada perfil tiene su página completa (para Google y para quien prefiere leer):
+- `/tu-situacion/hipoteca-impagada/` — impago de la hipoteca, incluido el proceso hasta la subasta.
+- `/tu-situacion/vivienda-subastada/` — la vivienda ya se ha subastado y el ejecutado sigue viviendo en ella.
+- `/tu-situacion/inquilino-u-ocupante/` — inquilino u ocupante que quiere regularizar su situación.
+- `/tu-situacion/avalista-o-familiar/` — avalista o familiar del deudor.
+Estructura de cada una: qué te está pasando · plazos · qué esperar · posibles salidas · cómo te ayudamos · botón al diagnóstico · cita gratuita.
+
+## 3. Cómo trabajamos (`/como-trabajamos/`)
+Objetivo: quitar miedo e incertidumbre. Proceso paso a paso desde la cita gratuita hasta el acuerdo.
+Sin honorarios ni forma de cobro. Textos: PENDIENTE.
+
+## 4. Preguntas frecuentes (`/preguntas-frecuentes/`)
+Objetivo: resolver dudas y dar confianza. Agrupadas por tema, desplegables, con buscador simple si es fácil.
+Cada pregunta con un hueco preparado para un vídeo corto vertical de Óscar (oculto si no hay vídeo).
+Para el lanzamiento: solo texto. Textos: PENDIENTE.
+
+## 5. Quiénes somos (`/quienes-somos/`)
+Objetivo: confianza y posicionamiento (100% del lado de los afectados).
+- Por qué existe STOP Subastas.
+- Fichas de equipo: Óscar y su socio (foto, nombre, cargo, 2 líneas). Preparado para añadir 2-3 colaboradores más adelante.
+- Red de abogados colaboradores, sin nombres ni fotos (datos permitidos en CLAUDE.md).
+- Aviso discreto sobre la ocupación ilegal.
+Textos y fotos: PENDIENTE.
+
+## 6. Contacto (`/contacto/`)
+Formulario corto (nombre, teléfono, perfil, mensaje opcional, consentimiento de privacidad), teléfono, WhatsApp,
+correo contacto＠stopsubastas.com, "te contactamos en menos de 24 h". Teléfono y WhatsApp: PENDIENTE.
+
+## Pie (todas las páginas)
+Titular AyM Amana Abogados S.L., enlaces a aviso legal, privacidad y cookies (ya hechos, no reescribir), contacto.
