@@ -19,7 +19,8 @@ Botón destacado en el menú: **Pide tu cita gratuita** (lleva a Contacto).
 
 ## 1. Inicio (`/`)
 Objetivo: impactar en 5 segundos, dar confianza y llevar al visitante a contar su caso o a pedir cita.
-Revisión de Óscar (6 dic 2026): la portada es más completa y el cuestionario se rellena en la misma página. Orden:
+Revisión de Óscar (6 dic 2026): la portada es más completa y el cuestionario se rellena en la misma página.
+Orden por sentido: primero para qué existe STOP Subastas, después se valora el caso y se explica el proceso.
 - **Hero**: «Que gane ~~el banco~~ tu familia» (la palabra tachada rota: el banco → el fondo buitre → el inversor; fija
   con «reducir movimiento»; lector de pantalla: «Que gane tu familia, no el banco») y el subtítulo «Mientras los fondos
   buitre negocian con tu casa, nosotros negociamos por ti.». Botones: «Analiza tu situación» (baja al cuestionario) y
@@ -29,12 +30,12 @@ Revisión de Óscar (6 dic 2026): la portada es más completa y el cuestionario 
 - **Aviso de ocupación** (cambio del cliente, 6 dic 2026): franja oscura justo bajo el hero con una sola frase, bien
   grande: «No representamos a quien ocupa ilegalmente la vivienda de un particular.». La franja «Nuestro compromiso»
   completa queda en Quiénes somos y en el perfil 6.
+- **Quiénes somos**: titular y texto, quién está detrás (Óscar y Outman, socios directores) y la carta del fundador
+  entera («Por qué existe STOP Subastas», con firma), dibujada como una hoja de libreta. Enlace a Quiénes somos.
+- **Red de colaboradores** (igual que en Quiénes somos): «Cuando hay que ir al juzgado, no vas solo.» y 4 datos.
 - **Cuéntanos tu caso** + distintivo «Rellena tu formulario»: 6 casillas pequeñas en una fila (2 por fila en móvil),
   cada una con una frase corta (propuesta, por revisar), vista previa de lo que se pregunta y el cuestionario completo
   dentro de la propia portada (preguntas, resultado y datos de contacto).
-- **Quiénes somos**: titular y texto, quién está detrás (Óscar y Outman, socios directores) y la carta del fundador
-  entera («Por qué existe STOP Subastas», con firma). Enlace a Quiénes somos.
-- **Red de colaboradores** (igual que en Quiénes somos): «Cuando hay que ir al juzgado, no vas solo.» y 4 datos.
 - **Cómo trabajamos**: los 4 pasos. Enlace a la página.
 - **Preguntas frecuentes**: las 5 principales, desplegables. Enlace a la página.
 - **Cierre granate**: «Cada día que pasa, el banco gana terreno.» en grande y el resto de la frase debajo; al lado,

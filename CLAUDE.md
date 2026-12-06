@@ -102,8 +102,10 @@ Si algo de la web contradice este archivo, manda este archivo.
   Los textos que entrega el cliente se ponen tal cual, sin cambiar palabras.
 - Los 4 pasos de "Cómo trabajamos": Cita gratuita · Análisis y propuesta · Valoras las opciones · Negociamos hasta resolverlo
   (6 dic 2026: el cliente pidió que los títulos se entiendan solos; los títulos 3 y 4 son propuesta de Claude, por revisar).
-- Orden de la portada (6 dic 2026): hero → aviso «No representamos a quien ocupa ilegalmente…» → Cuéntanos tu caso (cuestionario) → Quiénes somos y carta
-  del fundador → red de colaboradores → Cómo trabajamos → Preguntas → cierre.
+- Orden de la portada (6 dic 2026): hero → aviso «No representamos a quien ocupa ilegalmente…» → Quiénes somos y carta del
+  fundador (como hoja de libreta) → red de colaboradores → Cuéntanos tu caso (cuestionario) → Cómo trabajamos → Preguntas
+  → cierre. Criterio del cliente: primero se conoce para qué existe STOP Subastas; después se valora el caso y se explica
+  el proceso.
 - Tipografía: serif (Source Serif) para títulos y frases destacadas; Arial para el texto, etiquetas y botones; letra de
   máquina solo dentro del papel de la cédula.
 - Formularios: script PHP propio (`enviar.php`); nada de Web3Forms ni servicios externos.

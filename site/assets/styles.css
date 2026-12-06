@@ -604,12 +604,15 @@ html.js-sello .is-puesto .notif__ahora em { animation: latido 2.4s ease 3s 2; }
 .mini-equipo__ini { display: grid; place-items: center; background: var(--granate-50); color: var(--granate); font: 600 1.15rem var(--serif); }
 .mini-equipo strong { display: block; font: 600 1.15rem/1.2 var(--serif); }
 .mini-equipo li > span > span { display: block; font-size: .88rem; color: var(--gris-6); }
-.carta { position: relative; margin: 0; padding: 30px 24px 28px; background: #fff; border: 1px solid var(--gris-2); border-top: 4px solid var(--granate); border-radius: 4px var(--radio) var(--radio) var(--radio); box-shadow: var(--sombra-h); }
-.carta__t { margin: 0 0 16px; font: 700 .8rem/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--granate); }
-.carta__txt { margin: 0; font-size: 1.04rem; color: var(--gris-7); }
-.carta__txt p:first-child { font: 600 clamp(1.2rem, 1.05rem + .6vw, 1.45rem)/1.4 var(--serif); color: var(--tinta); }
-.carta .firma { margin: 18px 0 0; }
-@media (min-width: 900px) { .qs-inicio { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; } .carta { padding: 40px 44px 36px; } }
+/* La carta del fundador: una hoja de libreta (renglones, margen granate y una tira de cinta arriba) */
+.carta { --renglon: 1.8rem; position: relative; margin: 12px 0 0; padding: calc(var(--renglon) * 1.5) 22px calc(var(--renglon) * 1.2) 52px; background-color: #fffef9; background-image: linear-gradient(90deg, transparent 37px, rgba(131,22,25,.55) 37px, rgba(131,22,25,.55) 39px, transparent 39px), repeating-linear-gradient(180deg, transparent 0, transparent calc(var(--renglon) - 1px), #dfe3e8 calc(var(--renglon) - 1px), #dfe3e8 var(--renglon)); background-position: 0 0, 0 calc(var(--renglon) * 1.5 - .45rem); border-radius: 3px; box-shadow: 0 1px 1px rgba(51,51,51,.08), 0 14px 30px -12px rgba(51,51,51,.3); transform: rotate(.8deg); }
+.carta__cinta { position: absolute; top: -14px; left: 50%; width: 120px; height: 30px; transform: translateX(-50%) rotate(-3deg); background: rgba(207,207,210,.55); box-shadow: 0 1px 2px rgba(51,51,51,.1); }
+.carta__t { margin: 0 0 var(--renglon); font: 700 .8rem/var(--renglon) var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--granate); }
+.carta__txt { margin: 0; font: 400 1.04rem/var(--renglon) var(--serif); color: var(--tinta); }
+.carta__txt p { margin: 0 0 var(--renglon); }
+.carta__txt p:first-child { font-weight: 600; font-size: 1.12rem; }
+.carta .firma { margin: 0; font: italic 600 1.15rem/var(--renglon) var(--serif); color: var(--granate); }
+@media (min-width: 900px) { .qs-inicio { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; } .carta { --renglon: 1.9rem; padding-left: 76px; padding-right: 48px; background-image: linear-gradient(90deg, transparent 52px, rgba(131,22,25,.55) 52px, rgba(131,22,25,.55) 54px, transparent 54px), repeating-linear-gradient(180deg, transparent 0, transparent calc(var(--renglon) - 1px), #dfe3e8 calc(var(--renglon) - 1px), #dfe3e8 var(--renglon)); } .carta__txt { font-size: 1.1rem; } .carta__txt p:first-child { font-size: 1.2rem; } }
 
 /* Firma de «Por qué existe STOP Subastas» */
 .firma { font: italic 600 1.05rem/1.4 var(--serif); color: var(--granate); margin-top: 22px; }

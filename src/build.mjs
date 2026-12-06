@@ -193,17 +193,6 @@ add('/', (c) => {
 ${hero}
 ${franjaCompromiso('comp-t', { soloNo: true })}
 
-<section class="sec sec--suave sec--caso" id="tu-caso" aria-labelledby="sit-t">
-  <div class="wrap">
-    <div class="sec__head sec__head--split">
-      <div><p class="kicker">${t(TSI.etiqueta)}</p><h2 id="sit-t">${t(TSI.titulo)}${TSI.formulario ? ` <span class="sello-form">${icon('letter', 18)} ${t(TSI.formulario)}</span>` : ''}</h2></div>
-      ${enlaceMas(c, '/tu-situacion/', TSI.enlace)}
-    </div>
-    ${TSI.texto ? p(TSI.texto, 'sec__intro') : ''}
-    ${cuestionario(c, { portada: true })}
-  </div>
-</section>
-
 <section class="sec" aria-labelledby="qs-t">
   <div class="wrap qs-inicio">
     <div class="qs-inicio__txt">
@@ -214,7 +203,7 @@ ${franjaCompromiso('comp-t', { soloNo: true })}
       <ul class="mini-equipo">${QS.equipo.fichas.map((f) => `<li>${f.foto ? `<img src="${esc(f.foto)}" alt="" width="56" height="56" loading="lazy">` : `<span class="mini-equipo__ini" aria-hidden="true">${esc(iniciales(f.nombre))}</span>`}<span><strong>${t(f.nombre)}</strong><span>${t(f.cargo)}</span></span></li>`).join('')}</ul>
       ${enlaceMas(c, '/quienes-somos/', QI.enlace)}
     </div>
-    <figure class="carta">
+    <figure class="carta"><span class="carta__cinta" aria-hidden="true"></span>
       <p class="carta__t">${t(P.titulo)}</p>
       <blockquote class="carta__txt">${p(P.texto)}</blockquote>
       ${P.firma ? `<figcaption class="firma">${t(P.firma)}</figcaption>` : ''}
@@ -226,6 +215,17 @@ ${franjaCompromiso('comp-t', { soloNo: true })}
   <div class="wrap red">
     <div><h2 id="red-t">${t(QS.red.titulo)}</h2>${p(QS.red.texto)}</div>
     ${datosConfianza(QS.red.datos, 'datos--red')}
+  </div>
+</section>
+
+<section class="sec sec--suave sec--caso" id="tu-caso" aria-labelledby="sit-t">
+  <div class="wrap">
+    <div class="sec__head sec__head--split">
+      <div><p class="kicker">${t(TSI.etiqueta)}</p><h2 id="sit-t">${t(TSI.titulo)}${TSI.formulario ? ` <span class="sello-form">${icon('letter', 18)} ${t(TSI.formulario)}</span>` : ''}</h2></div>
+      ${enlaceMas(c, '/tu-situacion/', TSI.enlace)}
+    </div>
+    ${TSI.texto ? p(TSI.texto, 'sec__intro') : ''}
+    ${cuestionario(c, { portada: true })}
   </div>
 </section>
 
