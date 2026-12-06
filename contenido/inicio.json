@@ -1,11 +1,11 @@
 {
   "_ayuda": "Textos de la portada (/). En el titular, ~~ ~~ tacha una palabra y * * la destaca en granate. 'notificacion' es el papel que acompaña al titular (a la derecha en ordenador, debajo de los botones en móvil).",
   "seo": {
-    "titulo": "STOP Subastas · Que gane quien vive en la vivienda",
+    "titulo": "STOP Subastas · Que gane tu familia",
     "descripcion": "Expertos en defender a familias frente a bancos y fondos buitre. Hipoteca impagada, subasta o vivienda ya adjudicada: estudio gratuito y respuesta en menos de 24 h."
   },
   "hero": {
-    "titular": "Que gane ~~el banco~~ *quien vive en la vivienda*",
+    "titular": "Que gane ~~el banco~~ *tu familia*",
     "subtitulo": "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.",
     "notificacion": {
       "_ayuda": "Visual de la portada: una cédula ilustrativa (sin juzgado ni número reales) con el sello de STOP Subastas encima.",

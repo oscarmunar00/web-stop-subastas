@@ -20,7 +20,7 @@ Botón destacado en el menú: **Pide tu cita gratuita** (lleva a Contacto).
 ## 1. Inicio (`/`)
 Objetivo: impactar en 5 segundos y llevar al visitante a "Tu situación" o a pedir cita.
 Cada bloque es un resumen corto con botón a su página. La portada NO repite el contenido de las demás.
-- **Hero** (elegido el 6 dic 2026, boceto 1): «Que gane ~~el banco~~ quien vive en la vivienda» (la palabra tachada,
+- **Hero** (elegido el 6 dic 2026, boceto 1): «Que gane ~~el banco~~ tu familia» (cambiado el 6 dic 2026; la palabra tachada,
   efecto visual), con el subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti."
   Al lado del titular (debajo de los botones en móvil), en pequeño y sin competir con él, una cédula de notificación
   ilustrativa (estilo juzgado, sin órgano ni número reales: procedimiento de ejecución hipotecaria, ejecutante un fondo,
