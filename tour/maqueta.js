@@ -80,7 +80,8 @@ const OPENING_DEFAULTS = {
   paso: { ancho: 0.9, alto: 2.1, alfeizar: 0 },
   ventana: { ancho: 1.2, alto: 1.2, alfeizar: 0.95 },
   balconera: { ancho: 1.6, alto: 2.2, alfeizar: 0 },
-  entrada: { ancho: 0.9, alto: 2.1, alfeizar: 0 }
+  entrada: { ancho: 0.9, alto: 2.1, alfeizar: 0 },
+  mampara: { ancho: 2.0, alto: 50, alfeizar: 0 }
 };
 const hueco = (h) => ({ ...OPENING_DEFAULTS[h.tipo] || OPENING_DEFAULTS.paso, ...h });
 
@@ -159,7 +160,12 @@ const FINISH_TEX = {
       g.fillStyle = 'rgba(0,0,0,.35)'; g.fillRect(x, 0, 3, h); }
   })
 };
-const FINISH_SIZE = { piedra: 0.9, laja: 1.4, ladrillo: 0.9, panel: 1.2 };
+FINISH_TEX.listones = () => canvasTex('fin-listones', 512, 512, (g, w, h) => {
+  g.fillStyle = '#2a2420'; g.fillRect(0, 0, w, h); const sw = 512 / 12;
+  for (let x = 0; x < w; x += sw) { g.fillStyle = shade('#b48a5f', 0.9 + rnd() * 0.18); g.fillRect(x + 7, 0, sw - 14, h);
+    for (let k = 0; k < 4; k++) { g.strokeStyle = `rgba(60,35,15,${0.08 + rnd() * 0.08})`; g.lineWidth = 1; const xx = x + 8 + rnd() * (sw - 16); g.beginPath(); g.moveTo(xx, 0); g.lineTo(xx + rnd() * 4 - 2, h); g.stroke(); } }
+});
+const FINISH_SIZE = { piedra: 0.9, laja: 1.4, ladrillo: 0.9, panel: 1.2, listones: 0.6 };
 function finishMat(acabado, color, len = 1, h = 1) {
   if (!FINISH_TEX[acabado]) return mat(color || '#f3f1ec', { roughness: 0.9 });
   const t = FINISH_TEX[acabado]().clone(); t.needsUpdate = true; const sz = FINISH_SIZE[acabado];
@@ -236,7 +242,7 @@ const FURNITURE = {
   estanteria: { tam: [0.8, 0.32, 1.8], color: '#d8c3a5', build(g, [w, d, h], c, f) {
     const m = mat(c, { roughness: 0.6 }); g.add(box(0.025, h, d, m, -w / 2 + 0.0125)); g.add(box(0.025, h, d, m, w / 2 - 0.0125));
     const n = Math.round(h / 0.38); for (let i = 0; i <= n; i++) g.add(box(w, 0.025, d, m, 0, (i * (h - 0.025)) / n));
-    const cols = ['#a33', '#2f5d8a', '#d9b44a', '#3a7d5c', '#ddd', '#5a4a6a'];
+    const cols = typeof f.libros === 'string' ? [f.libros, shade(f.libros, 0.94)] : ['#a33', '#2f5d8a', '#d9b44a', '#3a7d5c', '#ddd', '#5a4a6a'];
     if (f.libros !== false) for (let i = 0; i < n; i++) { let x = -w / 2 + 0.04; while (x < w / 2 - 0.1) { const bw = 0.025 + rnd() * 0.03, bh = 0.2 + rnd() * 0.1; if (rnd() > 0.2) g.add(box(bw, bh, d * 0.75, mat(cols[Math.floor(rnd() * cols.length)]), x + bw / 2, (i * (h - 0.025)) / n + 0.025)); x += bw + 0.004; } }
   } },
   muebletv: { tam: [1.8, 0.42, 0.48], color: '#b08358', build(g, [w, d, h], c) {
@@ -325,6 +331,41 @@ Object.assign(FURNITURE, {
     const cu = new THREE.Mesh(new THREE.CylinderGeometry(w * 0.45, w * 0.42, 0.14, 24), mat(c, { roughness: 1 })); cu.position.y = h - 0.16; cu.rotation.x = -0.35; cu.castShadow = true; g.add(cu);
   } }
 });
+Object.assign(FURNITURE, {
+  rotulo: { tam: [2.0, 0.05, 1.2], color: '#b48a5f', build(g, [w, d, h], c, f) {
+    // Rótulo retroiluminado: panel (de listones o liso), tira LED perimetral y texto en una o varias líneas
+    if (f.panel !== false) g.add(box(w, h, d, f.listones === false ? mat(c, { roughness: 0.6 }) : finishMat('listones', null, w, h)));
+    if (f.led !== false) { const led = new THREE.MeshBasicMaterial({ color: '#fff3d6' }); for (const [sx, sy, px, py] of [[w + 0.04, 0.02, 0, h], [w + 0.04, 0.02, 0, -0.02], [0.02, h + 0.04, -w / 2 - 0.02, -0.02], [0.02, h + 0.04, w / 2 + 0.02, -0.02]]) { const m = new THREE.Mesh(new THREE.BoxGeometry(sx, sy, 0.01), led); m.position.set(px, py + sy / 2, -d / 2 + 0.005); g.add(m); } }
+    const lines = f.lineas || [[[f.texto || '', f.colorTexto || '#ffffff']]], W2 = 1024, H2 = Math.round((1024 * h) / w);
+    const tx = canvasTex('rot' + JSON.stringify(lines) + w + h, W2, H2, (x, cw, ch) => {
+      x.clearRect(0, 0, cw, ch); const lh = ch / (lines.length + 1);
+      lines.forEach((parts, i) => {
+        const size = Math.round(lh * (i === 0 ? 0.95 : 0.45) * (f.escalaTexto || 1)); x.font = `800 ${size}px Inter, Arial, sans-serif`; x.textBaseline = 'middle';
+        const total = parts.reduce((t, [txt]) => t + x.measureText(txt).width, 0); let px = (cw - total) / 2;
+        for (const [txt, col] of parts) { x.fillStyle = col; x.shadowColor = col; x.shadowBlur = size * 0.25; x.fillText(txt, px, lh * (i + 1) + (i ? lh * 0.15 : 0)); px += x.measureText(txt).width; }
+      });
+    });
+    tx.repeat.set(1, 1); tx.wrapS = tx.wrapT = THREE.ClampToEdgeWrapping;
+    const p = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tx, transparent: true, toneMapped: false })); p.position.set(0, h / 2, d / 2 + 0.004); g.add(p);
+  } },
+  tiraled: { tam: [3.0, 0.02, 0.02], color: '#fff1d0', build(g, [w, d, h], c) { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshBasicMaterial({ color: c })); m.position.y = h / 2; g.add(m); } },
+  plafon: { tam: [0.6, 0.6, 0.03], color: '#ffffff', build(g, [w, d, h]) {
+    const tx = canvasTex('plafon', 128, 128, (x, cw, ch) => { x.fillStyle = '#d9dde2'; x.fillRect(0, 0, cw, ch); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { x.fillStyle = '#ffffff'; x.fillRect(8 + i * 30, 8 + j * 30, 22, 22); } });
+    tx.repeat.set(1, 1); const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshBasicMaterial({ map: tx })); m.position.y = h / 2; g.add(m);
+  } },
+  extintor: { tam: [0.18, 0.18, 0.55], color: '#c8102e', build(g, [w, d, h], c) { g.add(cyl(w / 2.4, w / 2.4, h, mat(c, { roughness: 0.3 }), 0, 0, 0)); g.add(cyl(0.025, 0.03, 0.08, mat('#222'), 0, h, 0, 10)); g.add(box(0.03, h * 0.7, 0.03, mat('#111'), w / 2.2, 0.05, 0)); } },
+  papelera: { tam: [0.28, 0.28, 0.32], color: '#2f5fb0', build(g, [w, d, h], c) { g.add(cyl(w / 2, w / 2.4, h, mat(c, { roughness: 0.5 }), 0, 0, 0)); } },
+  mesadireccion: { tam: [1.8, 0.85, 0.75], color: '#c28a4c', build(g, [w, d, h], c) {
+    const top = mat(c, { roughness: 0.45 }), leg = mat('#8c9096', { metalness: 0.6, roughness: 0.35 });
+    g.add(rbox(w - 0.45, 0.04, d, top, -0.22, h - 0.04, 0, 0.02));
+    const ext = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.62, 0.04, 48, 1, false, 0, Math.PI), top); ext.position.set(w / 2 - 0.45, h - 0.02, 0.0); ext.rotation.y = 0; ext.scale.z = (d / 1.24) * 1.15; ext.castShadow = ext.receiveShadow = true; g.add(ext);
+    g.add(box(0.04, h - 0.04, d - 0.1, leg, -w / 2 + 0.12, 0, 0)); g.add(box(0.04, h - 0.04, 0.5, leg, w / 2, 0, 0)); g.add(box(w - 0.6, 0.42, 0.02, top, -0.1, 0.25, -d / 2 + 0.06));
+  } },
+  sillondireccion: { tam: [0.65, 0.65, 1.15], color: '#141414', build(g, [w, d, h], c) {
+    const m = mat(c, { roughness: 0.35 }); g.add(cyl(0.32, 0.32, 0.04, mat('#2a2a2a'), 0, 0.04, 0, 5)); g.add(cyl(0.03, 0.03, 0.38, mat('#888', { metalness: 0.8, roughness: 0.3 }), 0, 0.06, 0, 8));
+    g.add(rbox(0.56, 0.12, 0.55, m, 0, 0.44, 0.02, 0.06)); g.add(rbox(0.54, 0.62, 0.14, m, 0, 0.55, -0.24, 0.07)); for (const sx of [-1, 1]) g.add(rbox(0.07, 0.06, 0.38, m, sx * 0.3, 0.68, 0.02, 0.03));
+  } }
+});
 FURNITURE['sofá'] = FURNITURE.sofa; FURNITURE['sillón'] = FURNITURE.sillon; FURNITURE['bañera'] = FURNITURE.banera; FURNITURE['lámpara'] = FURNITURE.lampara;
 
 let CEILING_H = 2.6;
@@ -356,7 +397,9 @@ function buildHome(cfg) {
     home.add(floor); floors.push(floor);
     const slab = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: 0.25, bevelEnabled: false }), mat('#eeece7', { roughness: 0.9 }));
     slab.geometry.rotateX(-Math.PI / 2); slab.position.y = -0.25; slab.receiveShadow = true; home.add(slab);
-    if (!r.exterior) { const cg = new THREE.ShapeGeometry(sh); cg.rotateX(-Math.PI / 2); const ceil = new THREE.Mesh(cg, mat('#fbfaf7', { roughness: 1, side: THREE.DoubleSide })); ceil.position.y = H; ceilings.add(ceil); }
+    if (!r.exterior) { const cg = new THREE.ShapeGeometry(sh); cg.rotateX(-Math.PI / 2);
+      const ceilMat = cfg.techo === 'reticula' ? new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, roughness: 0.95, map: canvasTex('techo60', 256, 256, (g2, w2, h2) => { g2.fillStyle = '#f4f4f2'; g2.fillRect(0, 0, w2, h2); g2.fillStyle = '#c9ccd0'; g2.fillRect(0, 0, w2, 5); g2.fillRect(0, 0, 5, h2); for (let i = 0; i < 900; i++) { g2.fillStyle = `rgba(0,0,0,${rnd() * 0.05})`; g2.fillRect(rnd() * w2, rnd() * h2, 2, 2); } }, 1 / 0.6) }) : mat('#fbfaf7', { roughness: 1, side: THREE.DoubleSide });
+      const ceil = new THREE.Mesh(cg, ceilMat); ceil.position.y = H; ceilings.add(ceil); }
   }
 
   // Muros, huecos, carpintería y barandillas
@@ -370,17 +413,24 @@ function buildHome(cfg) {
     o.rotation.y = -Math.atan2(L.d[1], L.d[0]); o.castShadow = o.receiveShadow = true; home.add(o); return o;
   };
   for (const L of lines) {
-    const hs = L.huecos.map(hueco);
+    const hs = L.huecos.map((x) => ({ ...hueco(x), H }));
     for (const [a0, b0] of L.interior) {
       const a = a0 - T / 2, b = b0 + T / 2;
       const cuts = hs.filter((h) => h.t > a && h.t < b).map((h) => [h.t - h.ancho / 2, h.t + h.ancho / 2, h]).sort((x, y) => x[0] - y[0]);
+      // Puertas dentro de una mampara: la mampara deja el hueco y no se levanta muro encima
+      const mamp = cuts.filter((c) => c[2].tipo === 'mampara');
+      const inM = (c) => c[2].tipo !== 'mampara' && mamp.some((m) => c[0] >= m[0] - 0.01 && c[1] <= m[1] + 0.01);
+      for (const m of mamp) m[2]._doors = cuts.filter((d) => inM(d) && d[0] >= m[0] - 0.01 && d[1] <= m[1] + 0.01).map((d) => [d[0], d[1]]);
       let cur = a;
       for (const [s, e, h] of cuts) {
-        placeAlong(L, cur, s, 0, H, T, wallMat);
-        placeAlong(L, s, e, 0, h.alfeizar, T, wallMat);
-        placeAlong(L, s, e, h.alfeizar + h.alto, H, T, wallMat);
+        const inside = inM([s, e, h]);
+        if (!inside) {
+          placeAlong(L, cur, s, 0, H, T, wallMat);
+          placeAlong(L, s, e, 0, h.alfeizar, T, wallMat);
+          placeAlong(L, s, e, h.alfeizar + h.alto, H, T, wallMat);
+        }
         buildJoinery(L, s, e, h, T, placeAlong, frameMat, doorMat, home);
-        cur = e;
+        if (!inside) cur = Math.max(cur, e);
       }
       placeAlong(L, cur, b, 0, H, T, wallMat);
     }
@@ -404,12 +454,12 @@ function buildHome(cfg) {
     const m = (a, b, ya, yb) => { if (b - a > 0.01 && yb - ya > 0.01) placeAlong(L, a, b, ya, yb, 0.012, finishMat(rv.acabado, rv.color, b - a, yb - ya), off); };
     const cuts = L.huecos.map(hueco).map((h) => [h.t - h.ancho / 2, h.t + h.ancho / 2, h]).filter(([a, b]) => b > t0 && a < t1).sort((a, b) => a[0] - b[0]);
     let cur = t0;
-    for (const [a, b, h] of cuts) { m(cur, Math.max(cur, a), y0, y1); m(Math.max(a, t0), Math.min(b, t1), y0, Math.min(y1, h.alfeizar)); m(Math.max(a, t0), Math.min(b, t1), Math.max(y0, h.alfeizar + h.alto), y1); cur = Math.min(b, t1); }
+    for (const [a, b, h] of cuts) { m(cur, Math.max(cur, a), y0, y1); m(Math.max(a, t0), Math.min(b, t1), y0, Math.min(y1, h.alfeizar)); m(Math.max(a, t0), Math.min(b, t1), Math.max(y0, h.alfeizar + h.alto), y1); cur = Math.max(cur, Math.min(b, t1)); }
     m(cur, t1, y0, y1);
   }
 
   // Muebles
-  for (const f of cfg.muebles || []) home.add(buildFurniture(f));
+  for (const f of cfg.muebles || []) (f.tipo === 'plafon' ? ceilings : home).add(buildFurniture(f.tipo === 'plafon' && f.y == null ? { ...f, y: H - 0.035 } : f));
 
   ceilings.visible = false; home.add(ceilings);
   return { home, ceilings, floors, lines, H };
@@ -417,7 +467,23 @@ function buildHome(cfg) {
 
 function buildJoinery(L, s, e, h, T, placeAlong, frameMat, doorMat, home) {
   const y0 = h.alfeizar, y1 = h.alfeizar + h.alto, f = 0.05;
-  if (h.tipo === 'ventana' || h.tipo === 'balconera') {
+  if (h.tipo === 'mampara') {
+    // Mampara de aluminio y vidrio: zócalo opcional, travesaño a la altura de puerta, banda esmerilada y montantes cada ~1 m
+    const Hh = h.H || 2.6, fm = mat(h.colorPerfil || '#eef0ef', { roughness: 0.35, metalness: 0.35 }), th = 0.06, z = h.zocalo || 0, tr = h.dintel ?? 2.1;
+    const frost = mat('#f4f6f7', { roughness: 0.6, transparent: true, opacity: 0.72 });
+    const glass = (a, b, ya, yb) => { const g = placeAlong(L, a, b, ya, yb, 0.012, GLASS()); if (g) g.castShadow = false; };
+    const gaps = (h._doors || []).slice().sort((p, q) => p[0] - q[0]), spans = []; let c = s;
+    for (const [ds, de] of gaps) { if (ds > c) spans.push([c, ds]); c = Math.max(c, de); } if (e > c) spans.push([c, e]);
+    placeAlong(L, s, e, Hh - 0.04, Hh, th, fm); placeAlong(L, s, e, tr - 0.03, tr + 0.03, th, fm); glass(s, e, tr + 0.03, Hh - 0.04);
+    const nU = Math.max(1, Math.round((e - s) / 1.0)); for (let i = 0; i <= nU; i++) { const x = s + ((e - s) * i) / nU; placeAlong(L, x - 0.025, x + 0.025, tr, Hh, th, fm); }
+    for (const [a, b] of spans) {
+      placeAlong(L, a, b, 0, 0.07, th, fm);
+      if (z > 0) { placeAlong(L, a, b, 0.07, z, 0.04, mat('#f5f5f3', { roughness: 0.5 })); placeAlong(L, a, b, z - 0.02, z + 0.02, th, fm); }
+      glass(a, b, Math.max(z + 0.02, 0.07), tr - 0.03);
+      if (h.esmerilado) placeAlong(L, a, b, h.esmerilado[0], h.esmerilado[1], 0.016, frost);
+      const n = Math.max(1, Math.round((b - a) / 1.0)); for (let i = 0; i <= n; i++) { const x = a + ((b - a) * i) / n; placeAlong(L, x - 0.025, x + 0.025, 0, tr, th, fm); }
+    }
+  } else if (h.tipo === 'ventana' || h.tipo === 'balconera') {
     placeAlong(L, s, e, y0, y0 + f, T * 0.6, frameMat); placeAlong(L, s, e, y1 - f, y1, T * 0.6, frameMat);
     placeAlong(L, s, s + f, y0, y1, T * 0.6, frameMat); placeAlong(L, e - f, e, y0, y1, T * 0.6, frameMat);
     const leaves = h.hojas || (e - s > 1.3 ? 2 : 1);
@@ -425,11 +491,13 @@ function buildJoinery(L, s, e, h, T, placeAlong, frameMat, doorMat, home) {
     const g = placeAlong(L, s + f, e - f, y0 + f, y1 - f, 0.012, GLASS()); if (g) g.castShadow = false;
     if (h.tipo === 'ventana') placeAlong(L, s - 0.03, e + 0.03, y0 - 0.03, y0, T + 0.06, mat('#e9e6df', { roughness: 0.5 }));
   } else if (h.tipo === 'puerta' || h.tipo === 'entrada') {
+    if (h.color) doorMat = mat(h.color, { roughness: 0.5 });
     for (const [a, b] of [[s - 0.06, s], [e, e + 0.06]]) placeAlong(L, a, b, 0, y1 + 0.06, T + 0.03, doorMat);
     placeAlong(L, s - 0.06, e + 0.06, y1, y1 + 0.06, T + 0.03, doorMat);
     // Hoja abierta 80° hacia el lado indicado
     const side = h.abre === 'fuera' ? -1 : 1, w = e - s, ang = h.cerrada ? 0 : THREE.MathUtils.degToRad(80);
-    const leaf = new THREE.Mesh(new THREE.BoxGeometry(w - 0.01, y1 - 0.01, 0.04), h.tipo === 'entrada' ? mat('#6b4f3a', { roughness: 0.5 }) : doorMat);
+    const leafMat = h.vidrio ? mat('#dfe8ee', { roughness: 0.1, transparent: true, opacity: 0.45 }) : h.tipo === 'entrada' ? mat('#6b4f3a', { roughness: 0.5 }) : doorMat;
+    const leaf = new THREE.Mesh(new THREE.BoxGeometry(w - 0.01, y1 - 0.01, 0.04), leafMat);
     const right = h.bisagra === 'derecha';
     leaf.castShadow = true; leaf.geometry.translate(((right ? -1 : 1) * (w - 0.01)) / 2, (y1 - 0.01) / 2, 0);
     // Pivote en la bisagra: eje x local = dirección del muro, eje z local = normal del muro
@@ -479,7 +547,7 @@ function drawPlan2D(cfg, lines, scale = 2) {
   g.lineWidth = 1.2 * scale; g.strokeStyle = '#9aa1ab'; g.fillStyle = 'rgba(255,255,255,.7)';
   for (const f of cfg.muebles || []) {
     const def = FURNITURE[f.tipo] || FURNITURE.caja; const [w, d] = f.tam || def.tam;
-    if (['cuadro', 'tv', 'pizarra', 'alfombra', 'lampara', 'lámpara', 'campana', 'viga'].includes(f.tipo) || (f.y || 0) > 1) continue;
+    if (['cuadro', 'tv', 'pizarra', 'alfombra', 'lampara', 'lámpara', 'campana', 'viga', 'rotulo', 'tiraled', 'plafon', 'extintor'].includes(f.tipo) || (f.y || 0) > 1) continue;
     g.save(); g.translate(X(f.pos[0]), Z(f.pos[1])); g.rotate(THREE.MathUtils.degToRad(f.rot || 0));
     g.beginPath(); g.roundRect(-(w * ppm) / 2, -(d * ppm) / 2, w * ppm, d * ppm, 4 * scale); g.fill(); g.stroke();
     if (f.tipo === 'cama') { g.beginPath(); g.moveTo(-(w * ppm) / 2, -(d * ppm) / 2 + 0.4 * ppm); g.lineTo((w * ppm) / 2, -(d * ppm) / 2 + 0.4 * ppm); g.stroke(); }
@@ -499,7 +567,8 @@ function drawPlan2D(cfg, lines, scale = 2) {
       const cuts = hs.filter((h) => h.t > a && h.t < b).sort((x, y) => x.t - y.t);
       for (const h of cuts) {
         const s = h.t - h.ancho / 2, e = h.t + h.ancho / 2;
-        seg(L, cur, s, T, '#1d2330'); cur = e;
+        seg(L, cur, s, T, '#1d2330'); cur = Math.max(cur, e);
+        if (h.tipo === 'mampara') { seg(L, s, e, 0.07, '#ffffff'); seg(L, s, e, 0.03, '#5b8fb9'); continue; }
         if (h.tipo === 'ventana' || h.tipo === 'balconera') { seg(L, s, e, T, '#ffffff'); seg(L, s, e, 0.025, '#5b8fb9'); seg(L, s, e, T, 'rgba(91,143,185,.18)'); }
         if ((h.tipo === 'puerta' || h.tipo === 'entrada') && h.cerrada) seg(L, s, e, 0.04, '#1d2330');
         else if (h.tipo === 'puerta' || h.tipo === 'entrada') {
