@@ -200,8 +200,9 @@ html[data-v="1"] .variantes a[data-variante="1"], html[data-v="2"] .variantes a[
 .perfil:hover .perfil__ico { background: var(--granate); color: #fff; }
 .perfil__n { font: 500 .85rem var(--serif); color: var(--gris-4); }
 .perfil__t { font: 600 1.45rem/1.15 var(--serif); letter-spacing: -.01em; }
-.perfil__d { color: var(--gris-6); font-size: .98rem; padding-right: 40px; }
-.perfil__go { position: absolute; right: 20px; bottom: 20px; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--gris-2); color: var(--granate); transition: background .3s, color .3s, border-color .3s, transform .3s var(--ease); }
+.perfil__d { color: var(--gris-6); font-size: .98rem; }
+.perfil__go { flex: none; align-self: flex-end; margin-top: auto; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--gris-2); color: var(--granate); transition: background .3s, color .3s, border-color .3s, transform .3s var(--ease); }
+.perfil__t, .perfil__d { margin-bottom: 4px; }
 .perfil:hover .perfil__go { background: var(--granate); border-color: var(--granate); color: #fff; transform: translateX(2px); }
 @media (min-width: 640px) { .perfiles { grid-template-columns: 1fr 1fr; gap: 18px; } .perfil { padding: 28px 28px 30px; min-height: 230px; } .perfil__t { font-size: 1.65rem; } }
 @media (min-width: 1100px) { .perfiles--3 { grid-template-columns: repeat(3, 1fr); } }
