@@ -51,8 +51,10 @@
   </div>
 </section>
 <div class="wrap layout layout--contacto">
-  <form class="form" id="form-contacto" novalidate data-form-cita data-mail="contacto@stopsubastas.com" data-ok="Se ha abierto tu programa de correo con la petición preparada. Pulsa «Enviar» para que nos llegue." data-err="Falta algún dato: revisa los campos marcados." data-err-envio="No hemos podido enviar tu petición. Llámanos o escríbenos por WhatsApp al 603 67 80 93." data-enviando="Enviando…">
-    
+  <form class="form" id="form-contacto" action="../enviar.php" method="post" novalidate data-form-cita data-err="Falta algún dato: revisa los campos marcados." data-err-envio="No hemos podido enviar tu petición. Llámanos o escríbenos por WhatsApp al 603 67 80 93." data-enviando="Enviando…">
+    <input type="hidden" name="origen" value="Página de contacto">
+    <input type="hidden" name="t" value="" data-form-t>
+    <div class="form__trampa" aria-hidden="true"><label for="form-contacto-web">No rellenes este campo</label><input id="form-contacto-web" name="web" type="text" tabindex="-1" autocomplete="off"></div>
     <h2 class="form__t">Déjanos tus datos</h2>
     <div class="form__row">
       <div class="field"><label for="form-contacto-nombre">Nombre</label><input id="form-contacto-nombre" name="nombre" autocomplete="name" required></div>
@@ -61,12 +63,13 @@
     <div class="field"><label for="form-contacto-perfil">Tu situación</label>
       <select id="form-contacto-perfil" name="situacion" required data-perfil-select><option value="">Elige una opción</option><option value="Soy el propietario" data-id="propietario">Soy el propietario</option><option value="Soy el ex propietario" data-id="ex-propietario">Soy el ex propietario</option><option value="Soy avalista" data-id="avalista">Soy avalista</option><option value="Soy familiar del propietario y vivo en la casa" data-id="familiar-del-propietario">Soy familiar del propietario y vivo en la casa</option><option value="Soy inquilino" data-id="inquilino">Soy inquilino</option><option value="Vivo en la vivienda sin contrato y quiero regularizar mi situación" data-id="vivo-sin-contrato">Vivo en la vivienda sin contrato y quiero regularizar mi situación</option><option>Otra situación</option></select></div>
     <div class="field"><label for="form-contacto-mensaje">Mensaje <span class="opt">(opcional)</span></label><textarea id="form-contacto-mensaje" name="mensaje" rows="4"></textarea></div>
-    <div class="field field--check"><label><input type="checkbox" name="privacidad" required> <span>He leído y acepto la <a href="../privacidad/">política de privacidad</a>.</span></label></div>
-    <details class="rgpd"><summary>Información básica sobre protección de datos</summary><dl><div><dt>Responsable</dt><dd>AyM Amana Abogados, S.L.</dd></div><div><dt>Finalidad</dt><dd>Atender tu consulta y llamarte.</dd></div><div><dt>Legitimación</dt><dd>Tu petición de información antes de un posible encargo.</dd></div><div><dt>Destinatarios</dt><dd>No cedemos tus datos, salvo obligación legal o si nos pides que un abogado colaborador lleve tu caso.</dd></div><div><dt>Derechos</dt><dd>Acceder, rectificar y suprimir tus datos, entre otros.</dd></div><div><dt>Más información</dt><dd><a href="../privacidad/">Política de privacidad</a></dd></div></dl></details>
+    <div class="form__legal">
+      <p class="form__aviso"><strong>Información básica sobre protección de datos.</strong> <b>Responsable:</b> AyM Amana Abogados, S.L. <b>Finalidad:</b> Atender tu consulta y llamarte. <b>Legitimación:</b> Tu petición de información antes de un posible encargo. <b>Destinatarios:</b> No cedemos tus datos, salvo obligación legal o si nos pides que un abogado colaborador lleve tu caso. <b>Derechos:</b> Acceder, rectificar y suprimir tus datos, entre otros. <a href="../privacidad/">Más información en la política de privacidad</a>.</p>
+      <div class="field field--check"><label><input type="checkbox" name="privacidad" value="acepto" required> <span>He leído y acepto la <a href="../privacidad/">política de privacidad</a>.</span></label></div>
+    </div>
     <p class="form__err" role="alert" hidden></p>
     <button class="btn btn--granate btn--lg btn--block" type="submit">Pide tu cita gratuita <svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
-    <p class="form__ok" role="status" hidden tabindex="-1"></p>
-    <div class="form__pend"><div class="pend pend--bloque" role="note"><b class="pend__k">Pendiente</b><span class="pend__t">activar el envío del formulario (pegar la clave de Web3Forms en contenido/sitio.json); mientras tanto prepara un correo</span></div></div>
+    <p class="form__ok" role="status" hidden tabindex="-1">Recibido. Te contactamos en menos de 24 h.</p>
   </form>
   <aside class="aside">
     <div class="aside__card">

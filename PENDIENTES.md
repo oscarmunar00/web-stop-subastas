@@ -39,7 +39,6 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 - titular de la herramienta Tu situación
 - entradilla (qué va a encontrar el visitante y que no pedimos datos personales)
 - aviso de que el resultado es siempre orientativo
-- activar el envío del formulario (pegar la clave de Web3Forms en contenido/sitio.json); mientras tanto prepara un correo
 
 ## /tu-situacion/propietario/
 - entradilla de la página (1-2 frases para este perfil)
@@ -139,9 +138,6 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 - nombre del socio
 - cargo
 - 2 líneas sobre el socio
-
-## /contacto/
-- activar el envío del formulario (pegar la clave de Web3Forms en contenido/sitio.json); mientras tanto prepara un correo
 
 ## /privacidad/
 - El dossier no incluye el texto de la política de privacidad. Abajo va solo la información básica que ya aparece en el formulario de contacto; hay que completarla antes de publicar.
