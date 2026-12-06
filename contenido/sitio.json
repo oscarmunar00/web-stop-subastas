@@ -101,5 +101,8 @@
   "compromiso": {
     "etiqueta": "Nuestro compromiso",
     "texto": "Ayudamos a familias y residentes que quieren regularizar su situación frente a bancos, fondos e inversores. No representamos a quien ocupa ilegalmente la vivienda de un particular."
-  }
+  },
+  "whatsappBoton": "Escríbenos por WhatsApp",
+  "whatsappCorto": "WhatsApp",
+  "llamarBoton": "Llámanos"
 }

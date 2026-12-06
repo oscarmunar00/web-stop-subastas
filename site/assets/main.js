@@ -58,7 +58,7 @@ document.documentElement.classList.remove('no-js');
 
   // Aparición suave al hacer scroll (solo lo que aún no está a la vista).
   if (motionOk && 'IntersectionObserver' in window) {
-    const targets = $$('.sec__head, .perfiles > li, .datos > li, .pasos-linea > li, .faq-inicio .faq, .intro > div, .linea-tiempo > li, .roles > li, .equipo > li, .bloque, .checks, .cierre__in > div, .faq-tema, .casillas > li, .previa, .qs-inicio > *, .red > div');
+    const targets = $$('.sec__head, .perfiles > li, .datos > li, .faq-inicio .faq, .intro > div, .linea-tiempo > li, .roles > li, .equipo > li, .bloque, .checks, .cierre, .faq-tema, .socios > li, .porque, .red > div');
     const io = new IntersectionObserver((entries) => entries.forEach((e) => {
       if (e.isIntersecting) { e.target.classList.add('rv-in'); io.unobserve(e.target); }
     }), { rootMargin: '0px 0px -8% 0px' });
@@ -134,6 +134,34 @@ document.documentElement.classList.remove('no-js');
       }
     });
   });
+
+  // Portada: elegir caso. Al pulsar un caso se ven algunas de sus preguntas y el botón para empezar.
+  const caso = $('[data-caso]');
+  if (caso) {
+    const tabs = $$('[data-caso-tab]', caso);
+    const pista = $('[data-caso-pista]', caso);
+    const ver = (id) => {
+      tabs.forEach((b) => b.setAttribute('aria-selected', String(b.dataset.casoTab === id)));
+      $$('[data-caso-panel]', caso).forEach((p) => { p.hidden = p.dataset.casoPanel !== id; });
+      if (pista) pista.hidden = true;
+    };
+    tabs.forEach((b, k) => {
+      b.addEventListener('click', () => ver(b.dataset.casoTab));
+      b.addEventListener('keydown', (e) => {
+        const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+        if (!d) return;
+        const n = tabs[(k + d + tabs.length) % tabs.length]; n.focus(); ver(n.dataset.casoTab);
+      });
+    });
+  }
+
+  // Cómo trabajamos: la línea se va dibujando del paso 1 al 4 cuando aparece en pantalla.
+  const pasos = $('[data-pasos]');
+  if (pasos && motionOk && 'IntersectionObserver' in window) {
+    pasos.classList.add('js-pasos');
+    const io2 = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { pasos.classList.add('is-on'); io2.disconnect(); } }), { threshold: .35 });
+    io2.observe(pasos);
+  }
 
   // Cuestionario de «Tu situación»: elegir caso → preguntas (una por pantalla) → resultado → datos de contacto.
   // La puntuación interna se calcula aquí con las reglas de diagnostico.json y solo viaja en el formulario.

@@ -243,19 +243,23 @@ html.js-rota .hero__t .rota > .tachado.is-tachado::after { --tachar: 1; }
 @media (min-width: 900px) { .faq-inicio { grid-template-columns: 4fr 7fr; } }
 
 /* ── Cierre (portada) ── */
-.cierre { background: var(--granate); color: #fff; padding: 64px 0; }
-.cierre__in { display: grid; gap: 36px 72px; }
-.cierre__grande { margin: 0 0 18px; font: 600 clamp(2.1rem, 1.3rem + 4vw, 4.2rem)/1.05 var(--serif); letter-spacing: -.025em; color: #fff; text-wrap: balance; max-width: 15ch; }
-.cierre__resto { margin: 0; font-size: clamp(1.1rem, 1rem + .5vw, 1.35rem); line-height: 1.5; color: rgba(255,255,255,.92); max-width: 40ch; }
-.cierre__cta { padding-top: 28px; border-top: 1px solid rgba(255,255,255,.28); }
-.cierre__t { color: #fff; font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem); margin-bottom: 20px; }
+.cierre-sec { padding-top: 0; }
+.cierre { background: var(--granate); color: #fff; border-radius: 24px; padding: 44px 24px; }
+.cierre__frase { margin: 0 0 28px; font: 600 clamp(1.7rem, 1.2rem + 2.3vw, 2.9rem)/1.2 var(--serif); letter-spacing: -.02em; color: #fff; max-width: 30ch; text-wrap: balance; }
 .cierre__btns { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
 @media (min-width: 560px) { .cierre__btns { flex-direction: row; flex-wrap: wrap; } }
+@media (min-width: 900px) { .cierre { padding: 72px 72px 64px; } }
+
+/* Cómo trabajamos: la línea se dibuja del paso 1 al 4 y cada número se enciende al llegar */
+.js-pasos li:not(:last-child)::before { background: linear-gradient(var(--granate), var(--granate)) no-repeat 0 0 / 100% 0%, var(--granate-100); transition: background-size .7s var(--ease) calc(var(--i) * .7s + .3s); }
+.js-pasos.is-on li:not(:last-child)::before { background-size: 100% 100%, auto; }
+.js-pasos .pasos-linea__n { transition: background .35s ease calc(var(--i) * .7s), color .35s ease calc(var(--i) * .7s), transform .35s var(--ease) calc(var(--i) * .7s); }
+.js-pasos.is-on .pasos-linea__n { background: var(--granate); color: #fff; transform: scale(1.08); }
+.js-pasos li > h3, .js-pasos li > p { opacity: .25; transition: opacity .5s ease calc(var(--i) * .7s); }
+.js-pasos.is-on li > h3, .js-pasos.is-on li > p { opacity: 1; }
 @media (min-width: 900px) {
-  .cierre { padding: 104px 0; }
-  .cierre__in { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: center; }
-  .cierre__cta { padding: 0 0 0 48px; border-top: 0; border-left: 1px solid rgba(255,255,255,.28); }
-  .cierre__btns { flex-direction: column; align-items: flex-start; }
+  .js-pasos li:not(:last-child)::before { background: linear-gradient(var(--granate), var(--granate)) no-repeat 0 0 / 0% 100%, var(--granate-100); }
+  .js-pasos.is-on li:not(:last-child)::before { background-size: 100% 100%, auto; }
 }
 
 /* ── Banda de cita (páginas interiores) ── */
@@ -481,138 +485,157 @@ html.js-rota .hero__t .rota > .tachado.is-tachado::after { --tachar: 1; }
 
 .hero__sub { font: 400 clamp(1.12rem, 1rem + .6vw, 1.42rem)/1.5 var(--sans); color: var(--gris-7); margin: 0 0 30px; max-width: 40ch; }
 
-/* ── Portada: la cédula que acompaña al titular ──
-   Dentro del papel (letra de máquina, la única que no es de la marca): quién va a por ti y el sello STOP.
-   Fuera del papel, en la letra de la web: «Ellos ya tienen a sus expertos. Ahora tú también…». */
+/* ── Portada: la cédula del juzgado que acompaña al titular ──
+   Dentro del papel (letra de máquina, la única que no es de la marca): datos del procedimiento, el sello STOP justo
+   encima de quién va a por ti. Fuera del papel, en la letra de la web: «Ellos ya tienen a sus expertos. Ahora tú…». */
 .hero__in { display: grid; grid-template-areas: "txt" "notif" "gar"; }
 .hero__txt { grid-area: txt; }
 .hero__gar { grid-area: gar; }
-.hero__notif { grid-area: notif; width: 100%; max-width: 400px; margin: 6px 0 40px; justify-self: start; }
-
-.notif { --papel: #fdfdfb; --mono: 'Courier New', Courier, monospace; position: relative; transform: rotate(-1.5deg); filter: drop-shadow(0 1px 0 var(--gris-3)) drop-shadow(0 18px 22px rgba(51,51,51,.16)); }
+.hero__notif { grid-area: notif; width: 100%; max-width: 360px; margin: 8px 0 40px; justify-self: start; }
+.notif { --papel: #fdfdfb; --raya: #e6e6e3; --mono: 'Courier New', Courier, monospace; position: relative; transform: rotate(-2deg); filter: drop-shadow(0 1px 0 var(--gris-2)) drop-shadow(0 18px 22px rgba(51,51,51,.16)); }
 .notif__papel { position: relative; background: var(--papel); color: var(--tinta); padding: 20px 20px 22px; border-radius: 2px; clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%); }
 .notif__papel::before { content: ''; position: absolute; top: 0; right: 0; width: 26px; height: 26px; background: linear-gradient(225deg, transparent 50%, #e4e4e1 50%); }
 .notif__cab { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1.5px solid var(--tinta); margin-bottom: 12px; }
-.notif__sigla { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border: 1.5px solid var(--tinta); border-radius: 50%; font: 700 .7rem/1 var(--mono); letter-spacing: .04em; }
-.notif__org { margin: 0; font: 700 .84rem/1.25 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--tinta); }
-.notif__doc { display: block; font: 400 .84rem/1.3 var(--mono); letter-spacing: 0; text-transform: none; color: var(--tinta); margin-top: 3px; }
-.notif__campos { display: grid; grid-template-columns: auto 1fr; gap: 5px 12px; margin: 0 0 12px; font: .88rem/1.4 var(--mono); }
-.notif__campos dt { color: var(--gris-7); }
-.notif__campos dd { margin: 0; font-weight: 700; color: var(--tinta); }
-.notif__req { margin: 0 0 14px; font: .9rem/1.55 var(--mono); color: var(--tinta); }
-.notif__req strong { background: linear-gradient(transparent 55%, rgba(131,22,25,.2) 55%); }
-.notif__fin { border-top: 3px double var(--gris-3); padding-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
-.notif__partes { font: 700 .98rem/1.45 var(--mono); color: var(--tinta); }
-/* El sello STOP: en granate (el rojo de la marca), en mayúsculas, como un tampón sobre el papel */
-.notif__stop { flex: none; margin: 0; padding: 4px 12px 3px; border: 3.5px solid var(--granate); border-radius: 6px; color: var(--granate); font: 900 2rem/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; transform: rotate(-9deg); box-shadow: inset 0 0 0 2px #fff, inset 0 0 0 3.5px var(--granate); padding: 7px 14px 6px; mix-blend-mode: multiply; }
+.notif__sigla { flex: none; display: grid; place-items: center; width: 38px; height: 38px; border: 1.5px solid var(--tinta); border-radius: 50%; font: 700 .64rem/1 var(--mono); letter-spacing: .04em; }
+.notif__org { margin: 0; font: 700 .78rem/1.25 var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+.notif__doc { display: block; font: 400 .78rem/1.3 var(--mono); letter-spacing: 0; text-transform: none; color: var(--gris-7); margin-top: 2px; }
+.notif__campos { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0 0 12px; font: .82rem/1.4 var(--mono); }
+.notif__campos dt { color: var(--gris-6); }
+.notif__campos dd { margin: 0; font-weight: 700; }
+.notif__lineas { display: grid; gap: 7px; margin-bottom: 12px; }
+.notif__lineas i { display: block; height: 7px; border-radius: 2px; background: var(--raya); }
+.notif__lineas i:nth-child(1) { width: 96%; } .notif__lineas i:nth-child(2) { width: 84%; } .notif__lineas i:nth-child(3) { width: 58%; }
+.notif__req { margin: 0 0 16px; font: .84rem/1.6 var(--mono); }
+.notif__req strong { background: linear-gradient(transparent 52%, rgba(131,22,25,.18) 52%); }
+.notif__fin { border-top: 3px double var(--gris-3); padding-top: 10px; }
+.notif__stop { margin: 0 0 6px; }
+.notif__oct { width: 70px; height: 70px; transform: rotate(-10deg); filter: drop-shadow(0 5px 8px rgba(131,22,25,.25)); }
+.notif__oct .o1 { fill: var(--granate); opacity: .95; }
+.notif__oct .o2 { fill: none; stroke: #fff; stroke-width: 3.2; opacity: .9; }
+.notif__oct text { fill: #fff; font: 800 25px var(--sans); letter-spacing: -.5px; }
+.notif__partes { font: 700 .9rem/1.5 var(--mono); color: var(--tinta); }
 
-/* Fuera del papel: el mensaje */
-.notif__pie { position: relative; margin: 26px 0 0 4px; padding-left: 18px; border-left: 4px solid var(--granate); }
-.notif__t { margin: 0 0 4px; font: 600 1.3rem/1.2 var(--serif); letter-spacing: -.01em; color: var(--tinta); }
-.notif__ahora { margin: 0; font: 600 1.55rem/1.15 var(--serif); letter-spacing: -.015em; color: var(--tinta); text-wrap: balance; }
+/* Fuera del papel */
+.notif__pie { margin: 26px 0 0 4px; padding-left: 18px; border-left: 4px solid var(--granate); }
+.notif__t { margin: 0 0 4px; font: 600 1.25rem/1.2 var(--serif); letter-spacing: -.01em; color: var(--tinta); }
+.notif__ahora { margin: 0; font: 600 1.5rem/1.15 var(--serif); letter-spacing: -.015em; color: var(--tinta); text-wrap: balance; }
 .notif__ahora em { font-style: normal; color: var(--granate); white-space: nowrap; background: linear-gradient(var(--granate), var(--granate)) 0 100% / var(--subraya, 100%) 3px no-repeat; padding-bottom: 2px; }
+@property --subraya { syntax: '<percentage>'; inherits: true; initial-value: 100%; }
 
-/* Animación: cae el sello STOP, aparece «Ellos ya tienen…» y entra «Ahora tú también…» con el subrayado */
-html.js-sello .notif__stop { opacity: 0; transform: rotate(-9deg) scale(2.2); }
+/* Animación: cae el sello STOP sobre la lista, aparece «Ellos ya tienen…» y entra «Ahora tú también…» con el subrayado */
+html.js-sello .notif__oct { opacity: 0; transform: rotate(-10deg) scale(2.2); }
 html.js-sello .notif__t, html.js-sello .notif__ahora { opacity: 0; transform: translateY(12px); }
 html.js-sello .notif__ahora em { --subraya: 0%; }
 html.js-sello .notif__pie { border-left-color: transparent; }
-html.js-sello .is-puesto .notif__stop { opacity: 1; transform: rotate(-9deg) scale(1); transition: opacity .2s ease, transform .45s cubic-bezier(.2, 1.6, .4, 1); }
+html.js-sello .is-puesto .notif__oct { opacity: 1; transform: rotate(-10deg) scale(1); transition: opacity .2s ease, transform .45s cubic-bezier(.2, 1.6, .4, 1); }
 html.js-sello .is-puesto .notif__pie { border-left-color: var(--granate); transition: border-color .4s ease .6s; }
 html.js-sello .is-puesto .notif__t { opacity: 1; transform: none; transition: opacity .5s ease .7s, transform .5s var(--ease) .7s; }
 html.js-sello .is-puesto .notif__ahora { opacity: 1; transform: none; transition: opacity .5s ease 1.4s, transform .5s var(--ease) 1.4s; }
-html.js-sello .is-puesto .notif__ahora em { --subraya: 100%; transition: background-size .6s var(--ease) 2s; }
-@property --subraya { syntax: '<percentage>'; inherits: true; initial-value: 100%; }
-html.js-sello .is-puesto .notif__ahora em { animation: latido 2.4s ease 3s 2; }
-@keyframes latido { 0%, 100% { color: var(--granate); } 50% { color: var(--granate-claro); } }
+html.js-sello .is-puesto .notif__ahora em { --subraya: 100%; transition: --subraya .6s var(--ease) 2s; }
 
-@media (max-width: 559px) {
-  .hero__notif { max-width: 100%; }
-  .notif__papel { padding: 18px 16px 18px; }
-  .notif__org, .notif__doc { font-size: .78rem; }
-  .notif__campos, .notif__req { font-size: .82rem; }
-  .notif__partes { font-size: .9rem; }
-  .notif__stop { font-size: 1.6rem; }
-  .notif__ahora { font-size: 1.4rem; }
-}
-@media (min-width: 560px) and (max-width: 999px) { .hero__notif { max-width: 440px; margin-left: 6px; } }
+@media (max-width: 559px) { .notif__lineas { display: none; } .notif__ahora { font-size: 1.35rem; } }
+@media (min-width: 560px) and (max-width: 999px) { .hero__notif { max-width: 400px; margin-left: 6px; } }
 @media (min-width: 1000px) {
-  .hero__in { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); grid-template-areas: "txt notif" "gar notif"; column-gap: clamp(48px, 6vw, 110px); align-items: center; }
-  .hero__notif { max-width: 440px; margin: 0; justify-self: end; }
-  .notif__papel { padding: 26px 28px 26px; }
-  .notif__sigla { width: 46px; height: 46px; font-size: .74rem; }
-  .notif__org, .notif__doc { font-size: .9rem; }
-  .notif__campos { font-size: .94rem; gap: 6px 16px; margin-bottom: 14px; }
-  .notif__req { font-size: .95rem; }
-  .notif__partes { font-size: 1.05rem; }
-  .notif__stop { font-size: 2.3rem; }
-  .notif__t { font-size: 1.4rem; }
-  .notif__ahora { font-size: 1.75rem; }
+  .hero__in { grid-template-columns: minmax(0, 1fr) minmax(0, 420px); grid-template-areas: "txt notif" "gar notif"; column-gap: clamp(48px, 6vw, 110px); align-items: center; }
+  .hero__notif { max-width: 420px; margin: 0; justify-self: end; }
+  .notif__papel { padding: 28px 30px 26px; }
+  .notif__sigla { width: 44px; height: 44px; font-size: .7rem; }
+  .notif__org, .notif__doc { font-size: .84rem; }
+  .notif__campos { font-size: .9rem; gap: 6px 16px; margin-bottom: 16px; }
+  .notif__lineas { gap: 9px; margin-bottom: 16px; } .notif__lineas i { height: 8px; }
+  .notif__req { font-size: .92rem; }
+  .notif__partes { font-size: .98rem; }
+  .notif__oct { width: 84px; height: 84px; }
+  .notif__t { font-size: 1.35rem; }
+  .notif__ahora { font-size: 1.7rem; }
 }
 
-/* ── Franja «Nuestro compromiso»: para quién trabajamos (en grande) y a quién no representamos ── */
-.compromiso { background: var(--tinta); color: #fff; padding: 40px 0; border-top: 4px solid var(--granate); }
-.compromiso__in { display: grid; gap: 18px; justify-items: start; }
-.compromiso__t { display: flex; align-items: center; gap: 14px; margin: 0; color: #fff; font-size: clamp(1.6rem, 1.3rem + 1.2vw, 2.2rem); }
-.compromiso__ico { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--granate); color: #fff; }
-.compromiso__txt { max-width: 62ch; }
-.compromiso__si { margin: 0 0 14px; font: 400 clamp(1.15rem, 1rem + .6vw, 1.4rem)/1.5 var(--sans); color: #fff; }
-.compromiso__no { margin: 0; display: flex; gap: 10px; align-items: flex-start; font: 700 1rem/1.5 var(--sans); color: rgba(255,255,255,.88); }
-.compromiso__no .ico { flex: none; margin-top: 3px; padding: 2px; border-radius: 50%; background: rgba(255,255,255,.14); color: #fff; box-sizing: content-box; }
+/* ── «Nuestro compromiso»: tarjeta blanca bien visible. En la portada monta sobre el borde del hero ── */
+.compromiso { padding: 40px 0; }
+.compromiso__in { display: grid; gap: 14px 40px; background: #fff; border: 1px solid var(--gris-2); border-left: 6px solid var(--granate); border-radius: var(--radio); box-shadow: var(--sombra-h); padding: 24px 22px; }
+.compromiso__t { display: flex; align-items: center; gap: 12px; margin: 0; font-size: clamp(1.25rem, 1.1rem + .6vw, 1.55rem); color: var(--granate); }
+.compromiso__ico { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--granate-50); color: var(--granate); }
+.compromiso__txt { margin: 0; font: 500 clamp(1.2rem, 1.05rem + .8vw, 1.65rem)/1.45 var(--serif); color: var(--tinta); text-wrap: pretty; }
+.compromiso--portada { position: relative; z-index: 2; padding: 0; margin-top: -32px; }
 @media (min-width: 900px) {
-  .compromiso { padding: 56px 0 60px; }
-  .compromiso__in { grid-template-columns: minmax(0, 1fr); gap: 22px; }
-  .compromiso__txt { max-width: 70ch; }
+  .compromiso__in { grid-template-columns: auto minmax(0, 1fr); align-items: center; padding: 34px 40px; }
+  .compromiso__t { flex-direction: column; align-items: flex-start; gap: 12px; padding-right: 36px; border-right: 1px solid var(--gris-2); }
+  .compromiso--portada { margin-top: -48px; }
 }
 
-/* ── Portada: «Cuéntanos tu caso» con el cuestionario dentro ── */
-.sello-form { display: inline-flex; align-items: center; gap: 7px; vertical-align: middle; margin-left: 6px; padding: 6px 12px; border-radius: 999px; background: var(--granate); color: #fff; font: 700 .82rem/1.2 var(--sans); letter-spacing: .02em; white-space: nowrap; transform: translateY(-4px); }
+/* ── Portada: Quiénes somos y por qué existe STOP Subastas ── */
+.qs-cab { display: grid; gap: 14px 64px; margin-bottom: 40px; }
+.qs-cab h2 { margin: 0; max-width: 18ch; }
+.qs-cab__txt { font-size: 1.1rem; color: var(--gris-7); }
+.qs-cab__txt p:last-child { margin: 0; }
+.socios { display: grid; gap: 24px 48px; }
+.socio { display: flex; gap: 18px; align-items: flex-start; padding-top: 24px; border-top: 1px solid var(--gris-2); }
+.socio__foto { flex: none; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; }
+.socio__foto--ini { display: grid; place-items: center; background: var(--granate-50); color: var(--granate); font: 600 1.35rem var(--serif); }
+.socio__n { margin: 0 0 4px; font-size: 1.4rem; }
+.socio__cargo { margin: 0 0 10px; font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--granate); }
+.socio__txt { margin: 0; color: var(--gris-7); font-size: .98rem; }
+.porque { margin-top: 56px; padding-top: 40px; border-top: 2px solid var(--tinta); display: grid; gap: 22px 64px; }
+.porque__t { margin: 0 0 18px; font-size: clamp(1.6rem, 1.3rem + 1.2vw, 2.2rem); }
+.porque__firma { display: flex; align-items: center; gap: 12px; margin: 0; font: italic 600 1.05rem/1.35 var(--serif); color: var(--granate); }
+.porque__firma .socio__foto { width: 52px; height: 52px; font-size: 1.05rem; font-style: normal; }
+.porque__txt { position: relative; font: 400 clamp(1.08rem, 1rem + .35vw, 1.22rem)/1.7 var(--serif); color: var(--tinta); }
+.porque__txt::before { content: '“'; position: absolute; left: -6px; top: -.62em; font: 600 5rem/1 var(--serif); color: var(--granate-100); pointer-events: none; }
+.porque__txt p { position: relative; }
+.porque__txt p:last-child { margin: 0; }
+.qs-mas { margin: 36px 0 0; }
+@media (min-width: 720px) { .socios { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 900px) {
+  .qs-cab { grid-template-columns: 5fr 7fr; align-items: end; margin-bottom: 52px; }
+  .porque { grid-template-columns: 4fr 8fr; margin-top: 72px; }
+  .porque__txt::before { left: -44px; top: -.42em; font-size: 6rem; }
+}
+
+/* ── Portada: «Cuéntanos tu caso»: una fila con los 6 casos; al pulsar uno, sus preguntas y el botón ── */
+.sello-form { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; margin-left: 6px; padding: 5px 11px; border-radius: 999px; border: 1.5px solid var(--granate); color: var(--granate); font: 700 .78rem/1.2 var(--sans); letter-spacing: .02em; white-space: nowrap; transform: translateY(-4px); }
 .sec--caso .sec__head h2 { max-width: none; }
-.sec--caso .sec__intro { margin: -14px 0 26px; font-size: 1.05rem; }
 .diag--portada { min-height: 0; }
-.casillas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-.casilla { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 14px 14px 12px; border: 1.5px solid var(--gris-2); border-radius: 12px; background: #fff; color: var(--tinta); text-decoration: none; transition: border-color .25s, box-shadow .25s var(--ease), transform .25s var(--ease); }
-.casilla:hover, .casilla:focus-visible { border-color: var(--granate); box-shadow: var(--sombra); transform: translateY(-2px); color: var(--tinta); }
-.casilla__top { display: flex; justify-content: space-between; align-items: center; }
-.casilla__ico { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--granate-50); color: var(--granate); }
-.casilla__n { font: 700 .78rem var(--sans); color: var(--gris-4); }
-.casilla__t { font: 600 1.02rem/1.2 var(--serif); }
-.casilla__d { font-size: .84rem; line-height: 1.4; color: var(--gris-6); }
-.casilla__go { margin-top: auto; padding-top: 6px; display: inline-flex; align-items: center; gap: 6px; font-size: .84rem; font-weight: 700; color: var(--granate); }
-.casilla:hover .casilla__go .ico { transform: translateX(3px); }
-.casilla__go .ico { transition: transform .25s var(--ease); }
-.previa { margin-top: 26px; padding: 20px 20px 18px; border-radius: 12px; background: var(--suave); border: 1px dashed var(--gris-3); }
-.previa__t { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; font-weight: 700; color: var(--tinta); }
-.previa__t .ico { color: var(--granate); }
-.previa__lista { display: flex; flex-wrap: wrap; gap: 8px; counter-reset: q; }
-.previa__lista li { counter-increment: q; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border-radius: 999px; background: #fff; border: 1px solid var(--gris-2); font-size: .88rem; color: var(--gris-7); }
-.previa__lista li::before { content: counter(q); display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--tinta); color: #fff; font-size: .72rem; font-weight: 700; }
-.previa__lista li:last-child { border-color: var(--granate); color: var(--granate); font-weight: 700; }
-.previa__lista li:last-child::before { background: var(--granate); }
-.previa__nota { margin: 12px 0 0; font-size: .86rem; color: var(--gris-6); }
-@media (min-width: 720px) { .casillas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (min-width: 1100px) { .casillas { grid-template-columns: repeat(6, minmax(0, 1fr)); } .casilla__t { font-size: .98rem; } }
+.caso__tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.caso__tab { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 92px; padding: 14px 10px; border: 1.5px solid var(--gris-2); border-radius: 14px; background: #fff; color: var(--tinta); font: 700 .95rem/1.25 var(--sans); text-align: center; cursor: pointer; transition: border-color .2s, background .2s, color .2s, transform .2s var(--ease), box-shadow .2s; }
+.caso__tab .ico { color: var(--granate); transition: color .2s; }
+.caso__tab:hover { border-color: var(--granate); transform: translateY(-2px); box-shadow: var(--sombra); }
+.caso__tab[aria-selected="true"] { background: var(--granate); border-color: var(--granate); color: #fff; box-shadow: var(--sombra); }
+.caso__tab[aria-selected="true"] .ico { color: #fff; }
+.caso__pista { display: flex; align-items: center; gap: 8px; margin: 16px 0 0; font-size: .92rem; color: var(--gris-6); }
+.caso__pista .ico { color: var(--granate); transform: rotate(-90deg); }
+.caso__panel { position: relative; margin-top: 18px; padding: 22px 20px; background: var(--suave); border-radius: 14px; display: grid; gap: 22px 40px; animation: entra .4s var(--ease); }
+.caso__titulo { margin: 0 0 12px; font: 600 1.3rem/1.2 var(--serif); }
+.caso__ej-t { margin: 0 0 10px; font-size: .88rem; font-weight: 700; color: var(--gris-6); }
+.caso__ej ol { display: grid; gap: 8px; counter-reset: e; }
+.caso__ej li { counter-increment: e; display: flex; gap: 10px; align-items: baseline; color: var(--tinta); }
+.caso__ej li::before { content: counter(e); flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #fff; border: 1.5px solid var(--granate); color: var(--granate); font-size: .75rem; font-weight: 700; transform: translateY(-2px); }
+.caso__accion { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.caso__hablar { margin: 8px 0 0; font-size: .9rem; font-weight: 700; color: var(--gris-6); }
+@media (min-width: 640px) { .caso__tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1000px) {
+  .caso__tabs { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .caso__panel { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); padding: 30px 34px; align-items: center; }
+  .caso__accion { padding-left: 40px; border-left: 1px solid var(--gris-3); }
+}
 @media (max-width: 559px) { .sello-form { display: flex; width: fit-content; margin: 12px 0 0; transform: none; } }
 
-/* ── Portada: Quiénes somos con la carta del fundador ── */
-.qs-inicio { display: grid; gap: 36px 72px; }
-.qs-inicio__lead { font-size: 1.1rem; color: var(--gris-7); }
-.qs-inicio__eq-t { font: 700 .95rem/1.3 var(--sans); margin: 28px 0 12px; color: var(--tinta); }
-.mini-equipo { display: grid; gap: 12px; margin-bottom: 28px; }
-.mini-equipo li { display: flex; gap: 14px; align-items: center; }
-.mini-equipo img, .mini-equipo__ini { flex: none; width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
-.mini-equipo__ini { display: grid; place-items: center; background: var(--granate-50); color: var(--granate); font: 600 1.15rem var(--serif); }
-.mini-equipo strong { display: block; font: 600 1.15rem/1.2 var(--serif); }
-.mini-equipo li > span > span { display: block; font-size: .88rem; color: var(--gris-6); }
-/* La carta del fundador: una hoja de libreta (renglones, margen granate y una tira de cinta arriba) */
-.carta { --renglon: 1.8rem; position: relative; margin: 12px 0 0; padding: calc(var(--renglon) * 1.5) 22px calc(var(--renglon) * 1.2) 52px; background-color: #fffef9; background-image: linear-gradient(90deg, transparent 37px, rgba(131,22,25,.55) 37px, rgba(131,22,25,.55) 39px, transparent 39px), repeating-linear-gradient(180deg, transparent 0, transparent calc(var(--renglon) - 1px), #dfe3e8 calc(var(--renglon) - 1px), #dfe3e8 var(--renglon)); background-position: 0 0, 0 calc(var(--renglon) * 1.5 - .45rem); border-radius: 3px; box-shadow: 0 1px 1px rgba(51,51,51,.08), 0 14px 30px -12px rgba(51,51,51,.3); transform: rotate(.8deg); }
-.carta__cinta { position: absolute; top: -14px; left: 50%; width: 120px; height: 30px; transform: translateX(-50%) rotate(-3deg); background: rgba(207,207,210,.55); box-shadow: 0 1px 2px rgba(51,51,51,.1); }
-.carta__t { margin: 0 0 var(--renglon); font: 700 .8rem/var(--renglon) var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--granate); }
-.carta__txt { margin: 0; font: 400 1.04rem/var(--renglon) var(--serif); color: var(--tinta); }
-.carta__txt p { margin: 0 0 var(--renglon); }
-.carta__txt p:first-child { font-weight: 600; font-size: 1.12rem; }
-.carta .firma { margin: 0; font: italic 600 1.15rem/var(--renglon) var(--serif); color: var(--granate); }
-@media (min-width: 900px) { .qs-inicio { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; } .carta { --renglon: 1.9rem; padding-left: 76px; padding-right: 48px; background-image: linear-gradient(90deg, transparent 52px, rgba(131,22,25,.55) 52px, rgba(131,22,25,.55) 54px, transparent 54px), repeating-linear-gradient(180deg, transparent 0, transparent calc(var(--renglon) - 1px), #dfe3e8 calc(var(--renglon) - 1px), #dfe3e8 var(--renglon)); } .carta__txt { font-size: 1.1rem; } .carta__txt p:first-child { font-size: 1.2rem; } }
+/* Contacto directo: WhatsApp y llamar */
+.directo { display: flex; flex-wrap: wrap; gap: 10px; }
+.directo--sm .btn { min-height: 42px; padding: 9px 16px; font-size: .9rem; }
+.btn--wa { background: var(--tinta); color: #fff; --b: var(--tinta); }
+.btn--wa:hover { background: var(--tinta-2); color: #fff; }
+.footer__wa { margin: 6px 0 18px; background: #fff; color: var(--tinta); --b: #fff; }
+.footer__wa:hover { background: var(--gris-1); color: var(--tinta); }
+.wa-flota { position: fixed; right: 14px; bottom: calc(84px + env(safe-area-inset-bottom)); z-index: 50; display: flex; align-items: center; gap: 8px; padding: 12px; border-radius: 999px; background: var(--granate); color: #fff; text-decoration: none; font: 700 .95rem/1 var(--sans); box-shadow: 0 10px 24px -8px rgba(131,22,25,.6); transition: transform .2s var(--ease), background .2s; }
+.wa-flota:hover { background: var(--granate-osc); color: #fff; transform: translateY(-2px); }
+.wa-flota span { display: none; }
+@media (min-width: 900px) { .wa-flota { right: 24px; bottom: 24px; padding: 13px 20px 13px 15px; } .wa-flota span { display: inline; } }
+@media print { .wa-flota { display: none; } }
+
+/* Preguntas: tarjeta de ayuda directa bajo el título */
+.faq-ayuda { margin: 32px 0 24px; padding: 22px; border-radius: var(--radio); background: var(--suave); }
+.faq-ayuda__t { margin: 0 0 6px; font: 600 1.2rem/1.25 var(--serif); }
+.faq-ayuda p { color: var(--gris-7); font-size: .95rem; }
 
 /* Firma de «Por qué existe STOP Subastas» */
 .firma { font: italic 600 1.05rem/1.4 var(--serif); color: var(--granate); margin-top: 22px; }
@@ -660,12 +683,14 @@ html.js-sello .is-puesto .notif__ahora em { animation: latido 2.4s ease 3s 2; }
   .legal td::before { content: attr(data-col); display: block; font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--gris-5); }
 }
 
-@media (max-width: 559px) { .diag--portada { padding: 16px 12px 20px; border-radius: 16px; } .previa { padding: 16px 14px; } }
+@media (max-width: 559px) { .diag--portada { padding: 16px 12px 20px; border-radius: 16px; } }
+.es-inicio .hero { padding-bottom: 84px; } @media (min-width: 900px) { .es-inicio .hero { padding-bottom: 136px; } }
+.caso__panel[hidden], .caso__pista[hidden] { display: none; }
 
-/* ── Portada: justo bajo el hero, la frase de que no representamos a quien ocupa ilegalmente (grande y clara) ── */
-.aviso-ocupa { background: var(--tinta); color: #fff; padding: 40px 0; border-top: 4px solid var(--granate); }
-.aviso-ocupa__in { display: flex; align-items: center; gap: 18px; }
-.aviso-ocupa__ico { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--granate); color: #fff; }
-.aviso-ocupa__t { margin: 0; font: 600 clamp(1.45rem, 1rem + 2.4vw, 2.6rem)/1.2 var(--serif); letter-spacing: -.015em; color: #fff; text-wrap: balance; max-width: 34ch; }
-@media (min-width: 900px) { .aviso-ocupa { padding: 60px 0; } .aviso-ocupa__in { gap: 28px; } .aviso-ocupa__ico { width: 72px; height: 72px; } }
-@media (max-width: 559px) { .aviso-ocupa__in { align-items: flex-start; } .aviso-ocupa__ico { width: 44px; height: 44px; margin-top: 4px; } }
+/* Red de colaboradores en claro (sin cortes oscuros en mitad de la web): cifras en granate */
+.sec--red { border-top: 1px solid var(--gris-2); border-bottom: 1px solid var(--gris-2); }
+.sec--red .red p { color: var(--gris-7); }
+.sec--red .datos li { border-top-color: var(--granate); }
+.sec--red .datos strong { color: var(--granate); }
+.sec--red .datos span { color: var(--gris-6); }
+.footer a.footer__wa, .footer a.footer__wa:hover { color: var(--tinta); text-decoration: none; }

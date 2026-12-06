@@ -42,9 +42,9 @@ Si algo de la web contradice este archivo, manda este archivo.
 - No poner precios ni honorarios en la web (de momento).
 
 ## Mensajes obligatorios
-- Aviso de ocupación (6 dic 2026): ya no es discreto. En la portada, justo bajo el hero, va solo la frase «No representamos
-  a quien ocupa ilegalmente la vivienda de un particular.», bien grande (decisión del cliente, 6 dic 2026: lo demás ya se
-  explica en toda la web). La franja «Nuestro compromiso» completa sigue en Quiénes somos y en el perfil 6. Texto: «Ayudamos a familias y residentes que quieren regularizar su situación
+- Aviso de ocupación (6 dic 2026): ya no es discreto. Va en una tarjeta «Nuestro compromiso» bien visible justo bajo el
+  hero (montada sobre su borde), y se repite en Quiénes somos y en el perfil 6. El cliente quiere la frase completa (probó
+  a dejar solo la segunda y no le gustó): «Ayudamos a familias y residentes que quieren regularizar su situación
   frente a bancos, fondos e inversores. No representamos a quien ocupa ilegalmente la vivienda de un particular.»
   No confundir con plataformas tipo "Stop Desahucios".
 - Tono: combativo y claro, del lado de quien vive en la vivienda. El cliente decide usar expresiones como "fondos buitre"
@@ -102,10 +102,24 @@ Si algo de la web contradice este archivo, manda este archivo.
   Los textos que entrega el cliente se ponen tal cual, sin cambiar palabras.
 - Los 4 pasos de "Cómo trabajamos": Cita gratuita · Análisis y propuesta · Valoras las opciones · Negociamos hasta resolverlo
   (6 dic 2026: el cliente pidió que los títulos se entiendan solos; los títulos 3 y 4 son propuesta de Claude, por revisar).
-- Orden de la portada (6 dic 2026): hero → aviso «No representamos a quien ocupa ilegalmente…» → Quiénes somos y carta del
-  fundador (como hoja de libreta) → red de colaboradores → Cuéntanos tu caso (cuestionario) → Cómo trabajamos → Preguntas
-  → cierre. Criterio del cliente: primero se conoce para qué existe STOP Subastas; después se valora el caso y se explica
-  el proceso.
+- Orden de la portada (6 dic 2026): hero → Nuestro compromiso → Quiénes somos (socios y «Por qué existe STOP Subastas»)
+  → red de colaboradores → Cuéntanos tu caso (cuestionario) → Cómo trabajamos → Preguntas → cierre. Criterio del
+  cliente: primero se conoce para qué existe STOP Subastas; después se valora el caso y se explica el proceso.
+- Cédula del hero (6 dic 2026): papel de juzgado (con sus renglones grises), el sello octogonal STOP justo encima de
+  «Fondos buitre, inversores oportunistas, empresas de desocupación.» y, fuera del papel, «Ellos ya tienen a sus
+  expertos. Ahora tú también tienes a STOP Subastas.», con animación.
+- «Por qué existe STOP Subastas»: profesional y elegante (nada de notas, pósits ni cinta). Los tres párrafos con el mismo
+  estilo: el texto no tiene cortes.
+- Diseño homogéneo (6 dic 2026): sin cortes bruscos de color entre secciones; fondos blanco y gris muy claro, el granate
+  para subrayar. Oscuro solo en el pie; el cierre granate va como panel redondeado.
+- Cuéntanos tu caso (6 dic 2026): poco texto. Una fila con los 6 casos (nombre corto); al pulsar uno se ven 3 de sus
+  preguntas, «Empezar» y la opción de hablar por WhatsApp o teléfono. El cuestionario se abre en la misma portada.
+- Cómo trabajamos en portada: la línea se dibuja del paso 1 al 4 cuando aparece en pantalla.
+- Cierre: la frase entera con el mismo tamaño y peso; debajo, el botón «Pide tu cita gratuita» y WhatsApp.
+- WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
+  formularios. Número de la empresa, sin datos personales de Óscar.
+- Propuesta B de portada (6 dic 2026): diseño completamente distinto con los mismos textos, en `/propuesta-b/`. Solo
+  existe en la vista previa (no va a `site/` ni al sitemap) hasta que el cliente elija.
 - Tipografía: serif (Source Serif) para títulos y frases destacadas; Arial para el texto, etiquetas y botones; letra de
   máquina solo dentro del papel de la cédula.
 - Formularios: script PHP propio (`enviar.php`); nada de Web3Forms ni servicios externos.

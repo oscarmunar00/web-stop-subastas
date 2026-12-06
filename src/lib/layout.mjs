@@ -71,7 +71,6 @@ export function bandaCita(c, S) {
 function footer(c, S, PERFILES) {
   const E = S.empresa;
   const tel = E.telefonoEnlace ? `<a href="${esc(E.telefonoEnlace)}">${t(E.telefono)}</a>` : t(E.telefono);
-  const wa = E.whatsappEnlace ? `<a href="${esc(E.whatsappEnlace)}" rel="noopener">${t(E.whatsapp)}</a>` : t(E.whatsapp);
   return `
 <footer class="footer">
   <div class="wrap footer__grid">
@@ -92,8 +91,8 @@ function footer(c, S, PERFILES) {
       <ul class="footer__contact">
         <li>${icon('mail', 16)} <a href="mailto:${esc(E.correo)}">${esc(E.correo)}</a></li>
         <li>${icon('phone', 16)} ${tel}</li>
-        <li>${icon('whatsapp', 16)} ${wa}</li>
       </ul>
+      ${E.whatsappEnlace ? `<a class="btn btn--wa btn--sm footer__wa" href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 18)} ${t(S.whatsappBoton || 'WhatsApp')}</a>` : ''}
       <address class="footer__addr">${esc(E.titular)}<br>CIF ${esc(E.cif)}<br>${esc(E.domicilio)}</address>
     </div>
   </div>
@@ -106,6 +105,7 @@ function footer(c, S, PERFILES) {
     </ul>
   </div>
 </footer>
+${E.whatsappEnlace ? `<a class="wa-flota" href="${esc(E.whatsappEnlace)}" rel="noopener" aria-label="${esc(plano(S.whatsappBoton || 'WhatsApp'))}">${icon('whatsapp', 26)}<span>${t(S.whatsappCorto || 'WhatsApp')}</span></a>` : ''}
 <div class="barra-movil"><a class="btn btn--granate btn--block" href="${c.u('/contacto/')}">${t(S.botonCita)} ${icon('arrow', 18)}</a></div>`;
 }
 

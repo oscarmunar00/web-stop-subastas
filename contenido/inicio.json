@@ -51,31 +51,21 @@
   "tuSituacion": {
     "etiqueta": "Tu situación",
     "titulo": "Cuéntanos tu caso.",
-    "texto": "Elige la casilla que más se parece a tu caso y responde unas preguntas aquí mismo. Al final verás tu resultado orientativo y nos dejas tus datos para llamarte.",
-    "_ayuda": "Bloque «Cuéntanos tu caso» de la portada: el cuestionario se abre aquí mismo. 'descripciones': la frase corta de cada casilla (PROPUESTA de Claude, 6 dic 2026, pendiente de revisar con Óscar).",
+    "_ayuda": "Bloque «Cuéntanos tu caso» de la portada: una fila con los 6 casos; al pulsar uno se ven algunas de sus preguntas y el botón para empezar, y el cuestionario se abre aquí mismo. 'cortos', 'ejemplos', 'empezar' y 'hablar': PROPUESTA de Claude (6 dic 2026), pendiente de revisar con Óscar.",
     "formulario": "Rellena tu formulario",
-    "descripciones": {
-      "propietario": "Firmé la hipoteca y no puedo pagarla.",
-      "ex-propietario": "La vivienda ya es del banco o de un fondo.",
-      "avalista": "Avalé la hipoteca de otra persona y ahora me reclaman a mí.",
-      "familiar-del-propietario": "La casa es de un familiar y yo vivo en ella.",
-      "inquilino": "Vivo de alquiler en una casa con hipoteca impagada o en subasta.",
-      "vivo-sin-contrato": "Vivo en la casa sin contrato y quiero ponerlo en regla."
+    "enlace": "Ver la página de cada situación",
+    "cortos": {
+      "propietario": "Propietario",
+      "ex-propietario": "Ex propietario",
+      "avalista": "Avalista",
+      "familiar-del-propietario": "Familiar que vive en la casa",
+      "inquilino": "Inquilino",
+      "vivo-sin-contrato": "Vivo sin contrato"
     },
-    "vistaPrevia": {
-      "titulo": "Esto es lo que te vamos a preguntar",
-      "lista": [
-        "En qué punto está tu caso",
-        "Quién reclama la deuda o es dueño de la vivienda",
-        "Cuánto se debe, más o menos",
-        "Cuánto vale la vivienda hoy",
-        "Quién vive en la casa",
-        "Qué te gustaría conseguir",
-        "Tus datos para llamarte"
-      ],
-      "nota": "Entre 6 y 9 preguntas, una por pantalla. En todas puedes contestar «No lo sé»."
-    },
-    "enlace": "Ver la página de cada situación"
+    "pista": "Pulsa tu caso y te enseñamos qué te vamos a preguntar.",
+    "ejemplos": "Te preguntaremos, entre otras cosas:",
+    "empezar": "Empezar: {n} preguntas",
+    "hablar": "¿Prefieres hablar con nosotros?"
   },
   "comoTrabajamos": {
     "etiqueta": "Cómo trabajamos",
