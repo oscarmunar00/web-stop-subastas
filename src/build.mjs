@@ -444,7 +444,7 @@ const porPagina = {};
 for (const [pg, que] of PENDIENTES) (porPagina[pg] ||= new Set()).add(que);
 const reales = Object.keys(porPagina).filter((k) => k && !k.startsWith('/404'));
 const comunes = [...(porPagina['/aviso-legal/'] || [])].filter((q) => reales.every((k) => porPagina[k].has(q)));
-let informe = `# Pendientes de la web (generado por npm run build)\n\nCada línea es un hueco visible en la web marcado como «Pendiente». Se rellena en los archivos de contenido/.\n\n## En todas las páginas (pie)\n${comunes.map((q) => `- ${q}`).join('\n')}\n`;
+let informe = `# Pendientes de la web (generado por npm run build)\n\nCada línea es un hueco visible en la web marcado como «Pendiente». Se rellena en los archivos de contenido/.\n${comunes.length ? `\n## En todas las páginas (pie)\n${comunes.map((q) => `- ${q}`).join('\n')}\n` : ''}`;
 for (const [pg, set] of Object.entries(porPagina)) {
   if (!pg || pg.startsWith('/404')) continue;
   const propios = [...set].filter((q) => !comunes.includes(q));

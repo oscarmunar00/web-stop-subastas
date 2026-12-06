@@ -1,7 +1,7 @@
 # Web de STOP Subastas (stopsubastas.com)
 
 Web estática multipágina, sin WordPress, lista para subir a Hostinger. Sin cookies; la tipografía va alojada en la
-propia web y los formularios se envían con un script PHP propio (`enviar.php`), sin servicios externos. Lee antes `CLAUDE.md` y `Mapa de paginas.md`.
+propia web y los formularios se envían con un script PHP propio (`enviar.php`), sin servicios externos. Lee antes `CLAUDE.md`, `Mapa de paginas.md` y `ESTADO.md` (qué está hecho, qué falta y cómo se trabaja).
 
 ## Dónde está cada cosa
 
@@ -34,6 +34,7 @@ Después, regenera la web.
 npm run build      # genera site/ y PENDIENTES.md
 npm run check      # genera y comprueba que no hay enlaces internos rotos
 npm start          # genera y la abre en http://localhost:3000
+npm run capturas   # genera y rehace las capturas de capturas/ (o solo algunas: npm run capturas -- / /contacto/)
 ```
 
 Para abrir la web sin servidor (doble clic en los archivos): `PREVIEW=1 node src/build.mjs` genera `site-preview/`.

@@ -2,9 +2,6 @@
 
 Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena en los archivos de contenido/.
 
-## En todas las páginas (pie)
-
-
 ## /
 - pregunta principal 1
 - respuesta

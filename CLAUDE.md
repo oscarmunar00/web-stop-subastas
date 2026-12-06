@@ -44,7 +44,7 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Aviso elegante y discreto (no debe destacar demasiado): STOP Subastas **no defiende la ocupación ilegal** ni a quien no
   quiere regularizar su situación. No confundir con plataformas tipo "Stop Desahucios".
 - Tono: combativo y claro, del lado de quien vive en la vivienda. El cliente decide usar expresiones como "fondos buitre"
-  y hablar del acoso que sufren sus clientes. Titular de referencia: "Que gane ~~el banco~~ quien vive en la vivienda".
+  y hablar del acoso que sufren sus clientes. Titular de la portada (decidido 6 dic 2026): "Que gane ~~el banco~~ tu familia".
 - Llamada a la acción: **cita / estudio gratuito**. No explicar honorarios ni forma de cobro en la web.
 - NO hay página de "Comprueba que somos nosotros" (descartada).
 
@@ -84,6 +84,17 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Sin sección de artículos/blog por ahora. Vídeos solo en la web (no redes de momento).
 - El cliente quiere poder cambiar él mismo frases pequeñas: los textos deben vivir en archivos de contenido sencillos,
   separados del diseño.
+
+## Decisiones ya tomadas (no volver a plantearlas salvo que el cliente lo pida)
+- Portada (6 dic 2026): titular "Que gane ~~el banco~~ tu familia" (el banco tachado, "tu familia" en granate cursiva),
+  subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti." Al lado, una cédula de
+  notificación ilustrativa (sin juzgado ni número reales) con el sello de STOP "Ahora tú también". Debajo del hero, franja
+  "Nuestro compromiso". Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
+- Textos de la portada: entregados por el cliente el 6 dic 2026 y aplicados literales en `contenido/inicio.json`.
+  Los textos que entrega el cliente se ponen tal cual, sin cambiar palabras.
+- Los 4 pasos de "Cómo trabajamos": Cita gratuita · Análisis y propuesta · Tú eliges · Hasta el final.
+- Formularios: script PHP propio (`enviar.php`); nada de Web3Forms ni servicios externos.
+- Estado del trabajo, lo que falta y cómo se trabaja: `ESTADO.md` (mantenerlo al día en cada entrega).
 
 ## Marca
 - Colores de la empresa: **granate, gris oscuro neutro (no verdoso) y blanco**. No usar otros colores principales
