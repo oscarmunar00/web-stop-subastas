@@ -1,11 +1,17 @@
 {
-  "_ayuda": "Textos de la portada (/). En el titular, ~~ ~~ tacha una palabra y * * la destaca en granate. 'notificacion' es el papel que acompaña al titular (a la derecha en ordenador, debajo de los botones en móvil).",
+  "_ayuda": "Textos de la portada (/). En el titular, ~~ ~~ tacha una palabra y * * la destaca en granate. 'notificacion' es el papel que acompaña al titular (a la derecha en ordenador, debajo de los botones en móvil). 'tachadoRota': las palabras tachadas que van rotando en el titular (la primera es la del titular y la única que se ve si el visitante tiene desactivadas las animaciones). 'titularLectores': lo que lee un lector de pantalla.",
   "seo": {
     "titulo": "STOP Subastas · Que gane tu familia",
     "descripcion": "Expertos en defender a familias frente a bancos y fondos buitre. Hipoteca impagada, subasta o vivienda ya adjudicada: estudio gratuito y respuesta en menos de 24 h."
   },
   "hero": {
     "titular": "Que gane ~~el banco~~ *tu familia*",
+    "tachadoRota": [
+      "el banco",
+      "el fondo buitre",
+      "el inversor"
+    ],
+    "titularLectores": "Que gane tu familia, no el banco",
     "subtitulo": "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.",
     "notificacion": {
       "_ayuda": "Visual de la portada: una cédula ilustrativa (sin juzgado ni número reales) con el sello de STOP Subastas encima.",

@@ -28,7 +28,3 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 
 ## /quienes-somos/
 - foto
-
-## /privacidad/
-- El dossier no incluye el texto de la política de privacidad. Abajo va solo la información básica que ya aparece en el formulario de contacto; hay que completarla antes de publicar.
-- Origen de las direcciones, base legal, plazo de conservación y cómo ejercer el derecho de oposición.

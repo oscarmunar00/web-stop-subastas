@@ -114,12 +114,18 @@ add('/', (c) => {
   const H = INICIO.hero;
   const principales = FAQ.temas.flatMap((x) => x.preguntas).filter((q) => q.principal).slice(0, 5);
   const N = H.notificacion;
+  // Titular: la palabra tachada rota (el banco → el fondo buitre → el inversor). Todas ocupan la misma celda,
+  // así el ancho es el de la más larga y «tu familia» no se mueve.
+  const rota = (H.tachadoRota || []).filter(Boolean);
+  const titularHero = t(H.titular).replace(/<s class="tachado">.*?<\/s>/, (m) => rota.length > 1
+    ? `<span class="rota" data-rota>${rota.map((w, i) => `<s class="tachado${i ? '' : ' is-on'}">${esc(w)}</s>`).join('')}</span>`
+    : `<span class="rota">${m}</span>`);
   // Portada: titular con «el banco» tachado y, al lado, la notificación en papel con el sello de STOP Subastas.
   const hero = `<section class="hero" aria-labelledby="hero-t">
   <div class="wrap hero__in">
     <div class="hero__txt">
       <p class="kicker">${t(S.logo.lema)}</p>
-      <h1 class="hero__t" id="hero-t">${t(H.titular).replace('<s class="tachado">', '<s class="tachado" data-tachar>')}</h1>
+      <h1 class="hero__t" id="hero-t">${H.titularLectores ? `<span class="visually-hidden">${t(H.titularLectores)}</span>` : ''}<span${H.titularLectores ? ' aria-hidden="true"' : ''}>${titularHero}</span></h1>
       ${H.subtitulo ? `<p class="hero__sub">${t(H.subtitulo)}</p>` : ''}
       <div class="hero__btns">
         <a class="btn btn--granate btn--lg" href="${c.u('/tu-situacion/')}">${t(S.botonDiagnostico)} ${icon('arrow', 18)}</a>
@@ -389,14 +395,13 @@ add('/contacto/', (c) => {
   });
 });
 
-/* ───────────────────────── Legales (texto sin cambios) ───────────────────────── */
-const legal = (path, title, lead, html, upd = '21 de noviembre de 2026') => add(path, (c) => render(c, {
-  title, description: lead,
-  body: phero(c, { etiqueta: 'Información legal', titulo: title, entradilla: lead, migas: [[title, path]], extra: upd ? `<p class="phero__meta">Última actualización: ${upd}</p>` : '' })
-    + `<div class="wrap"><article class="legal">${typeof html === 'function' ? html(c) : html}</article></div>`,
+/* ───────────────────────── Legales (texto aprobado, contenido/legal/) ───────────────────────── */
+const legal = (path, title, description, html, upd) => add(path, (c) => render(c, {
+  title, description,
+  body: phero(c, { etiqueta: 'Información legal', titulo: title, migas: [[title, path]], extra: upd ? `<p class="phero__meta">Última actualización: ${esc(upd)}</p>` : '' })
+    + `<div class="wrap"><article class="legal">${html}</article></div>`,
 }));
-const pendienteLegal = (txt) => p(`PENDIENTE: ${txt}`);
-paginasLegales(legal, { EMPRESA: { ...E, marca: E.marca, telefono: t(E.telefono), telefonoHref: E.telefonoEnlace }, pendiente: pendienteLegal });
+paginasLegales(legal, ROOT);
 
 /* ───────────────────────── 404 ───────────────────────── */
 add('/404/', (c) => render(c, {

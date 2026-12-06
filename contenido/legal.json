@@ -1,0 +1,24 @@
+{
+  "_ayuda": "Páginas legales aprobadas por el cliente (6 dic 2026). El texto de cada una está en contenido/legal/<página>.md, literal del archivo «Textos legales - stopsubastas.md». No tocar sin permiso del cliente. 'fecha' es la fecha de publicación que se muestra como «Última actualización».",
+  "fecha": "6 de diciembre de 2026",
+  "paginas": [
+    {
+      "ruta": "/aviso-legal/",
+      "titulo": "Aviso legal",
+      "archivo": "aviso-legal.md",
+      "descripcion": "Aviso legal de stopsubastas.com: titular de la web, condiciones de uso y responsabilidad."
+    },
+    {
+      "ruta": "/privacidad/",
+      "titulo": "Política de privacidad",
+      "archivo": "privacidad.md",
+      "descripcion": "Cómo tratamos tus datos personales en STOP Subastas."
+    },
+    {
+      "ruta": "/cookies/",
+      "titulo": "Política de cookies",
+      "archivo": "cookies.md",
+      "descripcion": "stopsubastas.com no utiliza cookies."
+    }
+  ]
+}

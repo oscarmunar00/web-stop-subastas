@@ -26,43 +26,35 @@ Nada se inventa:
 - No se abre ningún PR ni se publica en Hostinger sin que el cliente lo pida.
 
 ## Hecho
-- Estructura multipágina completa, con 16 páginas:
-  - Inicio, Tu situación y las 6 páginas de perfil.
-  - Cómo trabajamos, Preguntas frecuentes, Quiénes somos y Contacto.
-  - Aviso legal, privacidad, cookies y 404.
-- Menú, pie, logo vectorizado y colores de marca (granate y gris).
-- Portada definitiva:
-  - Titular «Que gane ~~el banco~~ tu familia» con la cédula y el sello de STOP.
-  - Franja «Nuestro compromiso».
-  - Textos del cliente aplicados (6 dic 2026).
-- Cómo trabajamos: los 4 pasos del cliente.
-- Diagnóstico «Tu situación»:
-  - Herramienta funcionando: elegir perfil, preguntas una a una, resultado y formulario.
-  - Preparada para 6 a 9 preguntas por perfil; el build avisa si no cuadra.
-  - Contenido pendiente.
-- Formularios:
-  - Script PHP propio `enviar.php`, con antispam (campo trampa, tiempo mínimo y límite por IP).
-  - Aviso de privacidad y casilla de aceptación sin marcar.
-  - Probado en local; falta la prueba real en Hostinger.
-- Teléfono y WhatsApp 603 67 80 93 en la web y en el aviso legal.
+- Estructura multipágina completa (16 páginas), menú, pie, logo vectorizado y colores de marca.
+- **Textos del cliente aplicados literalmente** (borrador 1, 6 dic 2026), en todas las páginas: portada, Quiénes somos,
+  Cómo trabajamos, Tu situación y sus 6 perfiles, Preguntas frecuentes y Contacto. Los originales están en `docs/textos-cliente/`.
+- Portada:
+  - titular «Que gane ~~el banco~~ tu familia», con la palabra tachada rotando entre el banco, el fondo buitre y el inversor;
+  - cédula con sello de STOP;
+  - franja «Nuestro compromiso», que se repite en Quiénes somos y en el perfil 6.
+- Cuestionario «Tu situación» completo:
+  - 6 perfiles, bloques comunes, una pregunta por pantalla, «No lo sé» en todas;
+  - resultado según la puntuación interna;
+  - datos de contacto al final;
+  - envío de respuestas y valoración por correo. Probado en local con el PHP real.
+- Legales sustituidos por el texto aprobado (fecha 6 de diciembre de 2026). Primera capa de privacidad y casilla comercial
+  opcional en los formularios. Sin recursos de terceros ni enlace a la plataforma de litigios.
+- Formularios con script PHP propio (`enviar.php`), con antispam: campo trampa, tiempo mínimo y límite por IP.
 
-## Falta (lo tiene que pasar el cliente)
-Por orden de importancia para poder publicar:
-1. **Diagnóstico**: 6-9 preguntas por perfil, con sus respuestas y el resultado de cada perfil (`contenido/diagnostico.json`).
-2. **Páginas de los 6 perfiles**: qué te pasa, plazos, qué esperar, salidas y cómo te ayudamos (`contenido/perfiles.json`).
-3. **Preguntas frecuentes**: preguntas y respuestas. Las 5 principales salen también en la portada.
-4. **Quiénes somos**:
-   - titular, entradilla y por qué existe STOP Subastas
-   - 2 líneas sobre Óscar
-   - nombre, cargo y 2 líneas del socio
-   - fotos de los dos
-5. **Cómo trabajamos**: titular, entradilla, qué hace STOP Subastas / qué decides tú y titular de los compromisos.
-   Si se quiere, un texto más largo para cada paso.
-6. **Tu situación** (página de la herramienta): titular y entradilla.
-7. **Descripciones para Google** de cada página interior.
-8. **Legal**:
-   - política de privacidad definitiva
-   - confirmar «Registro Mercantil de Alicante, hoja A-206121, inscripción 1.ª» (está puesto, pero sin confirmar)
+## Falta (lo tiene que pasar o confirmar el cliente)
+1. **Fotos** de Óscar y Outman (Quiénes somos).
+2. **Páginas de perfil**: la nota de que la información es orientativa y el titular de la tarjeta que invita al cuestionario
+   (no venían en el borrador 1).
+3. **Descripciones para Google de las 6 páginas de perfil**: no venían; de momento se usa su entradilla.
+4. **Confirmar**:
+   - la pregunta frecuente «¿Cómo sé que sois de fiar?» habla de «opiniones de nuestros clientes en Google»: ¿hay ya ficha de Google con opiniones?
+   - el texto de la casilla comercial («Quiero recibir información sobre los servicios de STOP Subastas.»), que no venía en los textos;
+   - qué 5 preguntas salen en la portada (elegidas: 1, 2, 4, 5 y 6);
+   - la puntuación interna (pesos en `contenido/diagnostico.json` → «puntuacion»).
+5. **Textos de resultado detallados** del cuestionario («Tu situación en una frase», «lo que juega a tu favor / lo que hay
+   que vigilar»): el archivo del cuestionario los deja PENDIENTE; ahora se muestran los 4 textos de resultado del borrador 1.
+6. **Revisión final de Óscar** de toda la web montada.
 
 ## Antes de publicar en Hostinger (lo comprueba el cliente)
 - PHP 8 activo y la función `mail()` habilitada.

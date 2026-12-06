@@ -10,11 +10,14 @@ propia web y los formularios se envían con un script PHP propio (`enviar.php`),
   - `inicio.json` — portada: titular, subtítulo y la notificación en papel que lo acompaña.
   - `perfiles.json` — los 6 perfiles de «Tu situación» y el contenido de su página completa.
   - `tu-situacion.json` — textos de la herramienta de diagnóstico.
-  - `diagnostico.json` — **preguntas, respuestas y resultados del diagnóstico** (6 a 9 preguntas por perfil; el build avisa si no cuadra).
+  - `diagnostico.json` — **el cuestionario de «Tu situación»**: bloques comunes, preguntas de cada perfil (6 a 9; el build
+    avisa si no cuadra), etiquetas y reglas de la puntuación interna, y los textos de cada resultado.
+  - `legal.json` y `legal/*.md` — aviso legal, privacidad y cookies (texto aprobado por el cliente; no tocar sin permiso).
   - `como-trabajamos.json`, `preguntas-frecuentes.json`, `quienes-somos.json`, `contacto.json`.
 - `src/` — el diseño y el generador: `build.mjs` (monta las páginas), `lib/layout.mjs` (cabecera, menú, pie),
   `assets/styles.css` (colores y estilos), `assets/main.js` (menú, diagnóstico, buscador, formulario).
-- `src/lib/legal.mjs` — aviso legal, privacidad y cookies, **copiados sin cambios** de la rama anterior.
+- `src/lib/legal.mjs` — convierte los textos legales de `contenido/legal/` a HTML, sin cambiar ni una palabra.
+- `docs/textos-cliente/` — los archivos de textos tal como los entregó el cliente (la fuente de lo que hay en `contenido/`).
 - `site/` — **la web generada**: es lo que se sube a Hostinger (`public_html`).
 - `capturas/` — capturas de revisión (móvil 375 px y ordenador 1440 px).
 - `PENDIENTES.md` — lista de todos los huecos pendientes, por página (se regenera con cada build).
@@ -41,8 +44,9 @@ Para abrir la web sin servidor (doble clic en los archivos): `PREVIEW=1 node src
 
 ## Formulario (script PHP propio en Hostinger)
 
-Los dos formularios (Contacto y cierre del diagnóstico) envían a `enviar.php`, que manda un correo a
-contacto@stopsubastas.com con `mail()` de PHP. Funciona con y sin JavaScript. No usa cookies ni servicios externos.
+Los dos formularios (Contacto y el que aparece tras el resultado del cuestionario) envían a `enviar.php`, que manda un
+correo a contacto@stopsubastas.com con `mail()` de PHP. El del cuestionario añade municipio, horario, las respuestas y la
+valoración interna (Prioritario / Interesante / Seguimiento / Caso particular), que va también en el asunto. El de contacto funciona también sin JavaScript. No usa cookies ni servicios externos.
 - Plantilla: `src/php/enviar.php`. El build genera `site/enviar.php` con los datos de `contenido/sitio.json` →
   `"formulario"` (destino, remitente, asunto, límites) y los mensajes de `contenido/contacto.json`.
 - Antispam: campo trampa oculto (`web`), tiempo mínimo de 3 s desde que se abre la página y límite de envíos por IP
@@ -50,7 +54,8 @@ contacto@stopsubastas.com con `mail()` de PHP. Funciona con y sin JavaScript. No
 - Las IP no se guardan: solo una huella cifrada con sal, que se borra a las 24 h. El registro va en
   `../stopsubastas-formulario/` (fuera de `public_html`); si no se puede escribir ahí, en `public_html/.formulario-limites/`
   protegida con `.htaccess`.
-- Al pie de cada formulario: información básica de protección de datos y casilla de aceptación sin marcar (obligatoria).
+- Al pie de cada formulario: primera capa de protección de datos, casilla de privacidad sin marcar (obligatoria) y casilla
+  de información comercial (opcional, sin marcar).
 
 Requisitos en Hostinger: PHP 8 activo, la función `mail()` habilitada y el buzón `contacto@stopsubastas.com` creado
 (el remitente tiene que ser un buzón real del dominio).

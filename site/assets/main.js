@@ -29,11 +29,24 @@ document.documentElement.classList.remove('no-js');
     window.matchMedia('(min-width: 1140px)').addEventListener('change', (m) => m.matches && set(false));
   }
 
-  // Titular: la raya del tachado se dibuja al cargar.
-  const tachar = $('[data-tachar]');
-  if (tachar && motionOk) {
-    document.documentElement.classList.add('js-tachar');
-    setTimeout(() => tachar.classList.add('is-tachado'), 550);
+  // Titular: la palabra tachada rota (el banco → el fondo buitre → el inversor) y la raya se dibuja en cada cambio.
+  // Con «reducir movimiento» se queda fija en la primera, ya tachada.
+  const rota = $('[data-rota]');
+  if (rota && motionOk) {
+    const palabras = $$('.tachado', rota);
+    let actual = 0;
+    document.documentElement.classList.add('js-rota');
+    const tachar = (el) => setTimeout(() => el.classList.add('is-tachado'), 380);
+    tachar(palabras[0]);
+    if (palabras.length > 1) {
+      setInterval(() => {
+        if (document.hidden) return;
+        palabras[actual].classList.remove('is-on', 'is-tachado');
+        actual = (actual + 1) % palabras.length;
+        palabras[actual].classList.add('is-on');
+        tachar(palabras[actual]);
+      }, 2500);
+    }
   }
 
   // Portada: el sello de STOP Subastas cae sobre la notificación.

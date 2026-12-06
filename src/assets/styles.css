@@ -153,8 +153,14 @@ h1 .pend__k, h2 .pend__k { vertical-align: .28em; font-size: 10.5px; }
 @media (min-width: 900px) { .hero__t { max-width: 10.5em; } .hero__t em { display: block; } }
 .hero__t .tachado { position: relative; text-decoration: none; color: var(--gris-4); font-weight: 400; white-space: nowrap; }
 .hero__t .tachado::after { content: ''; position: absolute; left: -4%; right: -4%; top: 54%; height: .085em; min-height: 4px; background: var(--granate); border-radius: 3px; transform: rotate(-4deg) scaleX(var(--tachar, 1)); transform-origin: left center; transition: transform .75s cubic-bezier(.65, 0, .35, 1); }
-html.js-tachar .hero__t .tachado::after { --tachar: 0; }
-html.js-tachar .hero__t .tachado.is-tachado::after { --tachar: 1; }
+/* Palabra tachada que rota: todas en la misma celda (ancho de la más larga), en su propia línea. */
+.hero__t .rota { display: grid; width: max-content; max-width: 100%; font-size: min(1em, calc((100vw - 44px) / 6.9)); }
+.hero__t .rota > .tachado { grid-area: 1 / 1; justify-self: start; }
+.hero__t .rota > .tachado:not(.is-on) { visibility: hidden; }
+html.js-rota .hero__t .rota > .tachado { visibility: visible; opacity: 0; transform: translateY(.18em); transition: opacity .45s ease, transform .45s ease; }
+html.js-rota .hero__t .rota > .tachado.is-on { opacity: 1; transform: none; }
+html.js-rota .hero__t .rota > .tachado::after { --tachar: 0; }
+html.js-rota .hero__t .rota > .tachado.is-tachado::after { --tachar: 1; }
 .hero__t em, .hero__t .resalte { font-style: italic; color: var(--granate); }
 .hero__btns { display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
 .hero__gar { color: var(--gris-6); }
@@ -386,7 +392,7 @@ html.js-tachar .hero__t .tachado.is-tachado::after { --tachar: 1; }
 
 /* ── Quiénes somos ── */
 .equipo { display: grid; gap: 22px; }
-.ficha { background: #fff; border-radius: var(--radio); overflow: hidden; border: 1px solid var(--gris-2); box-shadow: var(--sombra); display: grid; }
+.ficha { background: #fff; border-radius: var(--radio); overflow: hidden; border: 1px solid var(--gris-2); box-shadow: var(--sombra); display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
 .ficha__foto { position: relative; aspect-ratio: 6 / 5; background: linear-gradient(160deg, var(--gris-1), var(--gris-2)); display: grid; place-items: center; }
 .ficha__foto img { width: 100%; height: 100%; object-fit: cover; }
 .ficha__ini { font: 500 4.5rem var(--serif); color: var(--gris-4); letter-spacing: .02em; }
@@ -567,3 +573,19 @@ html.js-sello .notif__sello.is-puesto { opacity: 1; transform: rotate(-10deg) sc
 .resultado__cita { margin-top: 30px; padding-top: 28px; border-top: 1px solid var(--gris-2); display: grid; gap: 18px; }
 .resultado__cita-t { font-size: clamp(1.35rem, 1.1rem + 1vw, 1.8rem); max-width: 30ch; margin: 0; }
 .resultado__cita .garantias { margin: 0; }
+
+/* Páginas legales: listas y tabla de finalidades (en móvil, cada fila es una ficha) */
+.legal ul { margin: 0 0 1.2em; padding-left: 1.2em; color: var(--gris-7); }
+.legal li { margin-bottom: .45em; }
+.legal strong { color: var(--tinta); }
+.legal__tabla { margin: 0 0 1.4em; }
+.legal table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.legal th, .legal td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--gris-2); color: var(--gris-7); }
+.legal th { background: var(--suave); color: var(--tinta); font-weight: 700; }
+@media (max-width: 639px) {
+  .legal thead { display: none; }
+  .legal tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--gris-2); }
+  .legal td { display: block; border: 0; padding: 4px 0; }
+  .legal td::before { content: attr(data-col); display: block; font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--gris-5); }
+}
+.sec--tinta + .compromiso, .cierre + .compromiso { border-top: 1px solid rgba(255,255,255,.14); }

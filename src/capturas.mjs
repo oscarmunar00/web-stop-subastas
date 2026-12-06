@@ -25,8 +25,13 @@ const todas = [];
 })(SITE, '/');
 const rutas = process.argv.slice(2).length ? process.argv.slice(2) : todas.sort();
 const nombre = (r) => (r === '/' ? 'inicio' : r.replace(/^\/|\/$/g, '').replace(/\//g, '-'));
-// Con todas las páginas, también los dos estados del diagnóstico: una pregunta y el resultado.
-const estados = process.argv.slice(2).length ? [] : [['tu-situacion-pregunta', false], ['tu-situacion-resultado', true]];
+// Con todas las páginas, también el cuestionario (perfil propietario): la primera pregunta, una pregunta de varias
+// respuestas (con dos marcadas) y un resultado. 'respuestas': índice de la opción que se pulsa en cada pregunta.
+const estados = process.argv.slice(2).length ? [] : [
+  ['tu-situacion-pregunta-1', [], []],
+  ['tu-situacion-pregunta-varias', [0, 0, 0, 1, 2, 1], [1, 2]],
+  ['tu-situacion-resultado', [2, 1, 0, 1, 2, 1, [1, 2], 0, 0], []],
+];
 
 const server = http.createServer(async (req, res) => {
   let f = join(SITE, decodeURIComponent(new URL(req.url, 'http://x').pathname));
@@ -56,13 +61,18 @@ for (const r of rutas) {
   }
   console.log(`✓ ${r}`);
 }
-for (const [archivo, hastaElFinal] of estados) {
+for (const [archivo, respuestas, marcar] of estados) {
   for (const [disp, w, h] of [['movil', 375, 812], ['ordenador', 1440, 900]]) {
     const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1 });
     const pg = await ctx.newPage();
     await pg.goto(`${base}/tu-situacion/?perfil=propietario`, { waitUntil: 'networkidle' });
     await pg.waitForTimeout(400);
-    while (hastaElFinal && await pg.isVisible('[data-panel="pregunta"]')) { await pg.click('[data-diag-opts] .opcion'); await pg.waitForTimeout(150); }
+    for (const r of respuestas) {
+      for (const k of [].concat(r)) await pg.locator('[data-diag-opts] .opcion').nth(k).click();
+      if (Array.isArray(r)) await pg.click('.diag__seguir');
+      await pg.waitForTimeout(120);
+    }
+    for (const k of marcar) await pg.locator('[data-diag-opts] .opcion').nth(k).click();
     await pg.evaluate(() => window.scrollTo(0, 0));
     await pg.addStyleTag({ content: '.barra-movil{display:none!important}' });
     await pg.waitForTimeout(800);
