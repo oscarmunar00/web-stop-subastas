@@ -23,8 +23,7 @@ export function ctx(path) {
 
 export function logo(c, S, { claro = false } = {}) {
   return `<a class="logo${claro ? ' logo--claro' : ''}" href="${c.u('/')}" aria-label="${esc(S.empresa.marca)}, ir al inicio">
-    <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M11.7 0h16.6L40 11.7v16.6L28.3 40H11.7L0 28.3V11.7z" fill="currentColor"/><path d="M12 27.5l16-15" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg></span>
-    <span class="logo__txt"><b>${esc(S.logo.marca)}</b> ${esc(S.logo.resto)}<small>${esc(S.logo.lema)}</small></span>
+    <img class="logo__img" src="${c.asset('marca/logo-horizontal.svg')}" alt="${esc(S.empresa.marca)}" width="207" height="40">
   </a>`;
 }
 
@@ -127,7 +126,7 @@ ${desc ? `<meta name="description" content="${esc(desc)}">` : ''}
 <meta property="og:site_name" content="${esc(S.empresa.marca)}">
 <meta property="og:title" content="${esc(fullTitle)}">
 ${desc ? `<meta property="og:description" content="${esc(desc)}">` : ''}
-<meta name="theme-color" content="#6e1a2a">
+<meta name="theme-color" content="#831619">
 <link rel="icon" href="${c.asset('favicon.svg')}" type="image/svg+xml">
 <link rel="preload" href="${c.asset('fonts/source-serif-4.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${c.asset('styles.css')}">

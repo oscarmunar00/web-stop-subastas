@@ -57,4 +57,5 @@ Sube el contenido de `site/` (incluido `.htaccess`, que configura la página 404
 ## Marca
 
 Colores en `src/assets/styles.css` (variables `--granate`, `--tinta`…). Títulos en Source Serif 4 (licencia OFL,
-`src/assets/fonts/`), texto en Arial. El logo es provisional: falta el logo de las tarjetas de visita.
+`src/assets/fonts/`), texto en Arial. Logo en `src/assets/marca/`: vectorizado (SVG) del logo original del cliente
+(`logo-original.jpg`); granate #831619 y gris #333333 sacados de ese logo.
