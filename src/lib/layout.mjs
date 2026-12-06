@@ -128,7 +128,7 @@ ${desc ? `<meta name="description" content="${esc(desc)}">` : ''}
 ${desc ? `<meta property="og:description" content="${esc(desc)}">` : ''}
 <meta name="theme-color" content="#831619">
 <link rel="icon" href="${c.asset('favicon.svg')}" type="image/svg+xml">
-<link rel="preload" href="${c.asset('fonts/source-serif-4.woff2')}" as="font" type="font/woff2" crossorigin>
+${PREVIEW ? '' : `<link rel="preload" href="${c.asset('fonts/source-serif-4.woff2')}" as="font" type="font/woff2" crossorigin>`}
 <link rel="stylesheet" href="${c.asset('styles.css')}">
 ${head}
 ${schema ? `<script type="application/ld+json">${JSON.stringify(schema)}</script>` : ''}

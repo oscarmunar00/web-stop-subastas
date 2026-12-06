@@ -1,7 +1,7 @@
 // Generador de la web estática de STOP Subastas.
 // Uso: node src/build.mjs  → escribe la web completa en ./site
 // Los textos viven en ./contenido/*.json; este archivo solo monta las páginas.
-import { mkdirSync, writeFileSync, rmSync, cpSync } from 'node:fs';
+import { mkdirSync, writeFileSync, readFileSync, rmSync, cpSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -381,6 +381,11 @@ setPagina('/404.html');
 const notFound = pages.find((x) => x.path === '/404/').render({ path: '/404/', u: (h) => h, asset: (f) => '/assets/' + f });
 writeFileSync(join(OUT, '404.html'), notFound);
 cpSync(join(ROOT, 'src/assets'), join(OUT, 'assets'), { recursive: true });
+// Vista previa sin servidor (PREVIEW=1): el navegador no carga fuentes desde file://, así que van dentro del CSS.
+if (process.env.PREVIEW === '1') {
+  const css = join(OUT, 'assets/styles.css');
+  writeFileSync(css, readFileSync(css, 'utf8').replace(/url\('fonts\/([^']+)'\)/g, (_, f) => `url(data:font/woff2;base64,${readFileSync(join(ROOT, 'src/assets/fonts', f)).toString('base64')})`));
+}
 
 const urls = pages.filter((x) => x.path !== '/404/').map((x) => `  <url><loc>${E.dominio}${x.path}</loc></url>`).join('\n');
 writeFileSync(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
