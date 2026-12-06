@@ -49,20 +49,16 @@ document.documentElement.classList.remove('no-js');
     }
   }
 
-  // Portada: el sello de STOP Subastas cae sobre la notificación.
-  const sello = $('.notif__sello');
-  const ponerSello = () => {
-    if (!sello || !motionOk || !sello.offsetParent) return;
+  // Portada: cae el sello STOP en la cédula y, debajo, entra «Ellos ya tienen a sus expertos. Ahora tú también…».
+  const cedula = $('.hero__notif');
+  if (cedula && motionOk) {
     document.documentElement.classList.add('js-sello');
-    sello.classList.remove('is-puesto');
-    void sello.offsetWidth;
-    setTimeout(() => sello.classList.add('is-puesto'), 500);
-  };
-  ponerSello();
+    setTimeout(() => cedula.classList.add('is-puesto'), 600);
+  }
 
   // Aparición suave al hacer scroll (solo lo que aún no está a la vista).
   if (motionOk && 'IntersectionObserver' in window) {
-    const targets = $$('.sec__head, .perfiles > li, .datos > li, .pasos-linea > li, .faq-inicio .faq, .intro > div, .linea-tiempo > li, .roles > li, .equipo > li, .bloque, .checks, .cierre__in, .faq-tema');
+    const targets = $$('.sec__head, .perfiles > li, .datos > li, .pasos-linea > li, .faq-inicio .faq, .intro > div, .linea-tiempo > li, .roles > li, .equipo > li, .bloque, .checks, .cierre__in > div, .faq-tema, .casillas > li, .previa, .qs-inicio > *, .red > div');
     const io = new IntersectionObserver((entries) => entries.forEach((e) => {
       if (e.isIntersecting) { e.target.classList.add('rv-in'); io.unobserve(e.target); }
     }), { rootMargin: '0px 0px -8% 0px' });

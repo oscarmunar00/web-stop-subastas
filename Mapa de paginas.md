@@ -18,25 +18,27 @@ Inicio · Tu situación · Cómo trabajamos · Preguntas frecuentes · Quiénes 
 Botón destacado en el menú: **Pide tu cita gratuita** (lleva a Contacto).
 
 ## 1. Inicio (`/`)
-Objetivo: impactar en 5 segundos y llevar al visitante a "Tu situación" o a pedir cita.
-Cada bloque es un resumen corto con botón a su página. La portada NO repite el contenido de las demás.
-- **Hero** (elegido el 6 dic 2026, boceto 1): «Que gane ~~el banco~~ tu familia» (6 dic 2026). La palabra tachada rota en bucle:
-  «el banco» → «el fondo buitre» → «el inversor» (unos 2,5 s cada una, la raya se dibuja en cada cambio; fija en «el banco»
-  con «reducir movimiento»; lector de pantalla: «Que gane tu familia, no el banco»), con el subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti."
-  Al lado del titular (debajo de los botones en móvil), en pequeño y sin competir con él, una cédula de notificación
-  ilustrativa (estilo juzgado, sin órgano ni número reales: procedimiento de ejecución hipotecaria, ejecutante un fondo,
-  requerimiento con "señalándose subasta pública") que termina en "Fondos buitre, inversores oportunistas, empresas de
-  desocupación. Ellos ya tienen a sus expertos." y lleva encima el sello de STOP con "Ahora tú también."
-  Botones: "Analiza tu situación" y "Pide tu cita gratuita".
-- **Franja «Nuestro compromiso»** (justo debajo del hero, a todo el ancho, sobria pero visible): a quién ayudamos y que
-  no representamos a quien ocupa ilegalmente la vivienda de un particular.
-- **Quiénes somos en breve**: qué hacemos y de qué lado estamos (3-4 líneas). Enlace a Quiénes somos.
-- **Tu situación**: los 6 perfiles como tarjetas grandes clicables que llevan directas al cuestionario (ver página 2).
-- **Datos de confianza**: +15 despachos colaboradores · abogados con +25 años de ejercicio · toda España · respuesta en menos de 24 h.
-- **Cómo trabajamos**: 3-4 pasos en una línea. Enlace a la página.
+Objetivo: impactar en 5 segundos, dar confianza y llevar al visitante a contar su caso o a pedir cita.
+Revisión de Óscar (6 dic 2026): la portada es más completa y el cuestionario se rellena en la misma página. Orden:
+- **Hero**: «Que gane ~~el banco~~ tu familia» (la palabra tachada rota: el banco → el fondo buitre → el inversor; fija
+  con «reducir movimiento»; lector de pantalla: «Que gane tu familia, no el banco») y el subtítulo «Mientras los fondos
+  buitre negocian con tu casa, nosotros negociamos por ti.». Botones: «Analiza tu situación» (baja al cuestionario) y
+  «Pide tu cita gratuita». Al lado (debajo en móvil), una cédula ilustrativa más legible: dentro del papel, la lista
+  «Fondos buitre, inversores oportunistas, empresas de desocupación.» y justo después un sello STOP en granate y
+  mayúsculas. Fuera del papel, con animación: «Ellos ya tienen a sus expertos. Ahora tú también tienes a STOP Subastas.»
+- **Nuestro compromiso**: franja oscura a todo el ancho, título en serif con icono, la frase de a quién ayudamos en
+  grande y debajo «No representamos a quien ocupa ilegalmente la vivienda de un particular». Se repite en Quiénes
+  somos y en el perfil 6.
+- **Cuéntanos tu caso** + distintivo «Rellena tu formulario»: 6 casillas pequeñas en una fila (2 por fila en móvil),
+  cada una con una frase corta (propuesta, por revisar), vista previa de lo que se pregunta y el cuestionario completo
+  dentro de la propia portada (preguntas, resultado y datos de contacto).
+- **Quiénes somos**: titular y texto, quién está detrás (Óscar y Outman, socios directores) y la carta del fundador
+  entera («Por qué existe STOP Subastas», con firma). Enlace a Quiénes somos.
+- **Red de colaboradores** (igual que en Quiénes somos): «Cuando hay que ir al juzgado, no vas solo.» y 4 datos.
+- **Cómo trabajamos**: los 4 pasos. Enlace a la página.
 - **Preguntas frecuentes**: las 5 principales, desplegables. Enlace a la página.
-- **Cierre**: llamada a la cita gratuita.
-- El aviso de ocupación ya no es discreto: es la franja «Nuestro compromiso», que se repite en Quiénes somos y en el perfil 6.
+- **Cierre granate**: «Cada día que pasa, el banco gana terreno.» en grande y el resto de la frase debajo; al lado,
+  «Pide tu cita gratuita» con los botones y las garantías. Sin círculo decorativo.
 
 ## 2. Tu situación (`/tu-situacion/`)
 Objetivo: portal de ayuda. El visitante entiende su situación y sus salidas ANTES de llamar.
@@ -66,6 +68,8 @@ El perfil 6 lleva además la franja «Nuestro compromiso».
 ## 3. Cómo trabajamos (`/como-trabajamos/`)
 Objetivo: quitar miedo e incertidumbre. Proceso paso a paso desde la cita gratuita hasta el acuerdo.
 Sin honorarios ni forma de cobro. Textos: entregados (borrador 1, 6 dic 2026).
+Pasos: Cita gratuita · Análisis y propuesta · Valoras las opciones · Negociamos hasta resolverlo (títulos 3 y 4: propuesta
+de Claude del 6 dic 2026, por revisar).
 
 ## 4. Preguntas frecuentes (`/preguntas-frecuentes/`)
 Objetivo: resolver dudas y dar confianza. Agrupadas por tema, desplegables, con buscador simple si es fácil.

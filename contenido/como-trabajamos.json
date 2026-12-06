@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Textos de /como-trabajamos/. Sin honorarios ni forma de cobro. Los pasos se usan también, resumidos, en la portada.",
+  "_ayuda": "Textos de /como-trabajamos/. Sin honorarios ni forma de cobro. Los pasos se usan también, resumidos, en la portada. Títulos de los pasos 3 y 4: PROPUESTA de Claude (6 dic 2026), pendiente de revisar con Óscar.",
   "seo": {
     "titulo": "Cómo trabajamos",
     "descripcion": "Cómo trabajamos en STOP Subastas: cita gratuita, estudio de tu documentación, propuesta de soluciones con números reales y negociación hasta regularizar tu situación."
@@ -19,12 +19,12 @@
       "texto": "Revisamos tu escritura, las notificaciones y el estado del procedimiento. Después te explicamos qué opciones tienes de verdad, qué supone cada una y cuánto dinero hay en juego en cada caso."
     },
     {
-      "titulo": "Tú eliges",
+      "titulo": "Valoras las opciones",
       "resumen": "Decides qué solución quieres y trabajamos para hacerla realidad.",
       "texto": "La decisión es siempre tuya. Una vez que eliges, preparamos la estrategia y nos ponemos a trabajar: tú dejas de lidiar solo con el banco o el fondo."
     },
     {
-      "titulo": "Hasta el final",
+      "titulo": "Negociamos hasta resolverlo",
       "resumen": "Negociamos, llamamos y hacemos lo que haga falta hasta dejar tu situación regularizada al 100 %.",
       "texto": "Negociamos con el banco, el fondo o el inversor, preparamos la documentación y, si hace falta ir al juzgado, coordinamos a los abogados colaboradores. No damos el caso por cerrado hasta que tu situación queda resuelta."
     }

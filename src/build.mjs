@@ -51,13 +51,22 @@ const datosConfianza = (lista, cls = '') => `<ul class="datos${cls ? ' ' + cls :
 const cabSeccion = (etiqueta, titulo, aside = '', id = '') => `<div class="sec__head${aside ? ' sec__head--split' : ''}"><div>${etiqueta ? `<p class="kicker">${t(etiqueta)}</p>` : ''}<h2${id ? ` id="${id}"` : ''}>${t(titulo)}</h2></div>${aside}</div>`;
 
 // Franja «Nuestro compromiso» (portada, Quiénes somos y perfil 6).
-const franjaCompromiso = (id = 'comp-t') => S.compromiso ? `
+const franjaCompromiso = (id = 'comp-t') => {
+  if (!S.compromiso) return '';
+  // La primera frase dice para quién trabajamos (en grande); la segunda, a quién no representamos.
+  const txt = S.compromiso.texto; const k = txt.indexOf('. ');
+  const [si, no] = k > 0 ? [txt.slice(0, k + 1), txt.slice(k + 2)] : [txt, ''];
+  return `
 <section class="compromiso" aria-labelledby="${id}">
   <div class="wrap compromiso__in">
-    <h2 class="compromiso__t" id="${id}">${icon('check', 22)} ${t(S.compromiso.etiqueta)}</h2>
-    <div class="compromiso__txt">${p(S.compromiso.texto)}</div>
+    <h2 class="compromiso__t" id="${id}"><span class="compromiso__ico">${icon('shield', 26)}</span>${t(S.compromiso.etiqueta)}</h2>
+    <div class="compromiso__txt">
+      <p class="compromiso__si">${t(si)}</p>
+      ${no ? `<p class="compromiso__no">${icon('x', 18)} <span>${t(no)}</span></p>` : ''}
+    </div>
   </div>
-</section>` : '';
+</section>`;
+};
 
 const tarjetasPerfil = (c, { hrefDe = (x) => `/tu-situacion/${x.id}/`, cls = '', excluir = '' } = {}) => `<ul class="perfiles${cls ? ' ' + cls : ''}">${PERFILES.filter((x) => x.id !== excluir).map((x, i) => `
   <li><a class="perfil" href="${c.u(hrefDe(x))}">
@@ -110,17 +119,40 @@ function formulario(c, id = 'form-cita', { titulo = true, diag = false } = {}) {
 }
 
 /* ───────────────────────── 1. Inicio ───────────────────────── */
+// Cierre granate de la portada: la frase de urgencia en grande y, al lado, la cita gratuita.
+const cierre = (c) => {
+  const txt = plano(INICIO.cierre.texto);
+  const k = txt.indexOf('. ');
+  const [frase, resto] = k > 0 ? [INICIO.cierre.texto.slice(0, k + 1), INICIO.cierre.texto.slice(k + 2)] : [INICIO.cierre.texto, ''];
+  return `<section class="cierre" aria-labelledby="cierre-t">
+  <div class="wrap cierre__in">
+    <div class="cierre__frase">
+      <p class="cierre__grande">${t(frase)}</p>
+      ${resto ? `<p class="cierre__resto">${t(resto)}</p>` : ''}
+    </div>
+    <div class="cierre__cta">
+      <h2 class="cierre__t" id="cierre-t">${t(INICIO.cierre.titulo)}</h2>
+      <div class="cierre__btns"><a class="btn btn--blanco btn--lg" href="${c.u('/contacto/')}">${t(S.botonCita)} ${icon('arrow', 18)}</a><a class="btn btn--linea-claro btn--lg" href="#tu-caso">${t(S.botonDiagnostico)}</a></div>
+      ${garantias('garantias--claro')}
+    </div>
+  </div>
+</section>`;
+};
+
 add('/', (c) => {
   const H = INICIO.hero;
   const principales = FAQ.temas.flatMap((x) => x.preguntas).filter((q) => q.principal).slice(0, 5);
   const N = H.notificacion;
+  const TSI = INICIO.tuSituacion;
+  const QI = INICIO.quienesSomos;
   // Titular: la palabra tachada rota (el banco → el fondo buitre → el inversor). Todas ocupan la misma celda,
   // así el ancho es el de la más larga y «tu familia» no se mueve.
   const rota = (H.tachadoRota || []).filter(Boolean);
   const titularHero = t(H.titular).replace(/<s class="tachado">.*?<\/s>/, (m) => rota.length > 1
     ? `<span class="rota" data-rota>${rota.map((w, i) => `<s class="tachado${i ? '' : ' is-on'}">${esc(w)}</s>`).join('')}</span>`
     : `<span class="rota">${m}</span>`);
-  // Portada: titular con «el banco» tachado y, al lado, la notificación en papel con el sello de STOP Subastas.
+  // Portada: titular y, al lado, la cédula. Dentro del papel: quiénes van a por ti y el sello STOP.
+  // Fuera del papel, debajo: «Ellos ya tienen a sus expertos. Ahora tú también tienes a STOP Subastas».
   const hero = `<section class="hero" aria-labelledby="hero-t">
   <div class="wrap hero__in">
     <div class="hero__txt">
@@ -128,7 +160,7 @@ add('/', (c) => {
       <h1 class="hero__t" id="hero-t">${H.titularLectores ? `<span class="visually-hidden">${t(H.titularLectores)}</span>` : ''}<span${H.titularLectores ? ' aria-hidden="true"' : ''}>${titularHero}</span></h1>
       ${H.subtitulo ? `<p class="hero__sub">${t(H.subtitulo)}</p>` : ''}
       <div class="hero__btns">
-        <a class="btn btn--granate btn--lg" href="${c.u('/tu-situacion/')}">${t(S.botonDiagnostico)} ${icon('arrow', 18)}</a>
+        <a class="btn btn--granate btn--lg" href="#tu-caso">${t(S.botonDiagnostico)} ${icon('arrow', 18)}</a>
         <a class="btn btn--linea btn--lg" href="${c.u('/contacto/')}">${t(S.botonCita)}</a>
       </div>
     </div>
@@ -136,42 +168,61 @@ add('/', (c) => {
       <div class="notif"><div class="notif__papel">
         <div class="notif__cab"><span class="notif__sigla" aria-hidden="true">${esc(N.sigla)}</span><p class="notif__org">${t(N.organo)}<span class="notif__doc">${t(N.documento)}</span></p></div>
         <dl class="notif__campos">${(N.campos || []).map(([k, v]) => `<dt>${t(k)}</dt><dd>${t(v)}</dd>`).join('')}</dl>
-        <div class="notif__lineas" aria-hidden="true"><i></i><i></i><i></i></div>
         <p class="notif__req">${t(N.requerimiento)}</p>
         <div class="notif__fin">
           <ul class="notif__partes">${(N.partes || []).map((x) => `<li>${t(x)}</li>`).join('')}</ul>
-          <p class="notif__t">${t(N.texto)}</p>
+          ${N.stop ? `<p class="notif__stop" data-sello>${t(N.stop)}</p>` : ''}
         </div>
-        </div>
-        <p class="notif__sello"><svg class="notif__oct" viewBox="0 0 100 100" aria-hidden="true"><path class="o1" d="M29.3 0h41.4L100 29.3v41.4L70.7 100H29.3L0 70.7V29.3z"/><path class="o2" d="M31.4 6h37.2L94 31.4v37.2L68.6 94H31.4L6 68.6V31.4z"/><text x="50" y="59" text-anchor="middle">STOP</text></svg><span>${t(N.sello)}</span></p>
+      </div></div>
+      <div class="notif__pie">
+        <p class="notif__t">${t(N.texto)}</p>
+        <p class="notif__ahora">${t(N.sello)}</p>
       </div>
     </aside>` : ''}
     ${garantias('hero__gar')}
   </div>
 </section>`;
+  const P = QS.porQue;
   return render(c, {
     title: INICIO.seo.titulo, description: INICIO.seo.descripcion, banda: false, schema: ORG_SCHEMA, bodyClass: 'es-inicio',
     body: `
 ${hero}
 ${franjaCompromiso()}
 
-<section class="sec sec--intro" aria-labelledby="qs-t">
-  <div class="wrap intro">
-    <div><p class="kicker">${t(INICIO.quienesSomos.etiqueta)}</p><h2 id="qs-t">${t(INICIO.quienesSomos.titulo)}</h2></div>
-    <div class="intro__body">${p(INICIO.quienesSomos.texto)}${enlaceMas(c, '/quienes-somos/', INICIO.quienesSomos.enlace)}</div>
-  </div>
-</section>
-
-<section class="sec sec--suave" aria-labelledby="sit-t">
+<section class="sec sec--suave sec--caso" id="tu-caso" aria-labelledby="sit-t">
   <div class="wrap">
-    ${cabSeccion(INICIO.tuSituacion.etiqueta, INICIO.tuSituacion.titulo, enlaceMas(c, '/tu-situacion/', INICIO.tuSituacion.enlace), 'sit-t')}
-    ${INICIO.tuSituacion.texto ? p(INICIO.tuSituacion.texto, 'sec__intro') : ''}
-    ${tarjetasPerfil(c, { hrefDe: (x) => `/tu-situacion/?perfil=${x.id}`, cls: 'perfiles--3' })}
+    <div class="sec__head sec__head--split">
+      <div><p class="kicker">${t(TSI.etiqueta)}</p><h2 id="sit-t">${t(TSI.titulo)}${TSI.formulario ? ` <span class="sello-form">${icon('letter', 18)} ${t(TSI.formulario)}</span>` : ''}</h2></div>
+      ${enlaceMas(c, '/tu-situacion/', TSI.enlace)}
+    </div>
+    ${TSI.texto ? p(TSI.texto, 'sec__intro') : ''}
+    ${cuestionario(c, { portada: true })}
   </div>
 </section>
 
-<section class="sec sec--tinta sec--datos" aria-label="Datos de confianza">
-  <div class="wrap">${datosConfianza(S.datosConfianza)}</div>
+<section class="sec" aria-labelledby="qs-t">
+  <div class="wrap qs-inicio">
+    <div class="qs-inicio__txt">
+      <p class="kicker">${t(QI.etiqueta)}</p>
+      <h2 id="qs-t">${t(QI.titulo)}</h2>
+      ${p(QI.texto, 'qs-inicio__lead')}
+      ${QI.equipoTitulo ? `<h3 class="qs-inicio__eq-t">${t(QI.equipoTitulo)}</h3>` : ''}
+      <ul class="mini-equipo">${QS.equipo.fichas.map((f) => `<li>${f.foto ? `<img src="${esc(f.foto)}" alt="" width="56" height="56" loading="lazy">` : `<span class="mini-equipo__ini" aria-hidden="true">${esc(iniciales(f.nombre))}</span>`}<span><strong>${t(f.nombre)}</strong><span>${t(f.cargo)}</span></span></li>`).join('')}</ul>
+      ${enlaceMas(c, '/quienes-somos/', QI.enlace)}
+    </div>
+    <figure class="carta">
+      <p class="carta__t">${t(P.titulo)}</p>
+      <blockquote class="carta__txt">${p(P.texto)}</blockquote>
+      ${P.firma ? `<figcaption class="firma">${t(P.firma)}</figcaption>` : ''}
+    </figure>
+  </div>
+</section>
+
+<section class="sec sec--tinta" aria-labelledby="red-t">
+  <div class="wrap red">
+    <div><h2 id="red-t">${t(QS.red.titulo)}</h2>${p(QS.red.texto)}</div>
+    ${datosConfianza(QS.red.datos, 'datos--red')}
+  </div>
 </section>
 
 <section class="sec" aria-labelledby="ct-t">
@@ -188,14 +239,7 @@ ${franjaCompromiso()}
   </div>
 </section>
 
-<section class="cierre" aria-labelledby="cierre-t">
-  <div class="wrap cierre__in">
-    <h2 class="cierre__t" id="cierre-t">${t(INICIO.cierre.titulo)}</h2>
-    <div class="cierre__txt">${p(INICIO.cierre.texto)}</div>
-    <div class="cierre__btns"><a class="btn btn--blanco btn--lg" href="${c.u('/contacto/')}">${t(S.botonCita)} ${icon('arrow', 18)}</a><a class="btn btn--linea-claro btn--lg" href="${c.u('/tu-situacion/')}">${t(S.botonDiagnostico)}</a></div>
-    ${garantias('garantias--claro')}
-  </div>
-</section>`,
+${cierre(c)}`,
   });
 });
 
@@ -208,7 +252,8 @@ const preguntasPerfil = (id) => (DIAG.perfiles[id]?.preguntas || []).map((q) => 
 for (const x of PERFILES) {
   for (const q of preguntasPerfil(x.id)) if (!q.respuestas.some((r) => (r.etiquetas || []).includes('nolose'))) console.warn(`⚠ diagnostico.json: «${q.texto}» (${x.id}) no tiene «No lo sé».`);
 }
-add('/tu-situacion/', (c) => {
+// Cuestionario «Tu situación»: el mismo componente en /tu-situacion/ y, con casillas compactas, en la portada.
+function cuestionario(c, { portada = false } = {}) {
   // Datos que usa el cuestionario en el navegador (textos ya convertidos a HTML).
   const datos = {
     textos: { progreso: TS.preguntas.progreso, varias: t(TS.preguntas.varias), continuar: t(TS.preguntas.continuar), anio: t(TS.preguntas.anio) },
@@ -221,23 +266,33 @@ add('/tu-situacion/', (c) => {
     }])),
   };
   const R = TS.resultado;
-  return render(c, {
-    title: TS.seo.titulo, description: TS.seo.descripcion, banda: false,
-    body: phero(c, { etiqueta: TS.etiqueta, titulo: TS.titulo, entradilla: TS.entradilla, migas: [['Tu situación', '/tu-situacion/']] }) + `
-<section class="sec sec--top0">
-  <div class="wrap">
-    <div class="diag" data-diag>
-      <ol class="diag__steps" aria-label="Pasos">${TS.pasos.map((x, i) => `<li data-step="${i + 1}"${i === 0 ? ' aria-current="step"' : ''}><span>${i + 1}</span> ${t(x)}</li>`).join('')}</ol>
-      <div class="diag__bar" aria-hidden="true"><i data-diag-bar></i></div>
-
-      <div class="diag__panel" data-panel="elegir">
-        <h2 class="diag__t">${t(TS.elegir.titulo)}</h2>
+  const TSI = INICIO.tuSituacion;
+  const VP = TSI.vistaPrevia;
+  const elegir = portada ? `
+        <ul class="casillas">${PERFILES.map((x, i) => `
+          <li><a class="casilla" href="${c.u(`/tu-situacion/${x.id}/`)}" data-elegir="${x.id}">
+            <span class="casilla__top"><span class="casilla__ico">${icon(ICONO_PERFIL[x.id], 18)}</span><span class="casilla__n">0${i + 1}</span></span>
+            <span class="casilla__t">${t(x.titulo)}</span>
+            ${(TSI.descripciones || {})[x.id] || x.resumen ? `<span class="casilla__d">${t((TSI.descripciones || {})[x.id] || x.resumen)}</span>` : ''}
+            <span class="casilla__go">${t(TS.preguntas.empezar || 'Empezar')} ${icon('arrow', 16)}</span>
+          </a></li>`).join('')}</ul>
+        ${VP ? `<div class="previa">
+          <p class="previa__t">${icon('letter', 18)} ${t(VP.titulo)}</p>
+          <ol class="previa__lista">${VP.lista.map((x) => `<li>${t(x)}</li>`).join('')}</ol>
+          ${VP.nota ? `<p class="previa__nota">${t(VP.nota)}</p>` : ''}
+        </div>` : ''}` : `
         <ul class="perfiles perfiles--diag perfiles--3">${PERFILES.map((x, i) => `
           <li><a class="perfil" href="${c.u(`/tu-situacion/${x.id}/`)}" data-elegir="${x.id}">
             <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 18)}</span><span class="perfil__n">0${i + 1}</span></span>
             <span class="perfil__t">${t(x.titulo)}</span>${x.resumen ? `<span class="perfil__d">${t(x.resumen)}</span>` : ''}<span class="perfil__go">${icon('arrow', 20)}</span>
           </a></li>`).join('')}</ul>
-        <p class="diag__leer">${t(TS.elegir.leerPagina)}: ${PERFILES.map((x) => `<a href="${c.u(`/tu-situacion/${x.id}/`)}">${t(x.titulo)}</a>`).join(' · ')}</p>
+        <p class="diag__leer">${t(TS.elegir.leerPagina)}: ${PERFILES.map((x) => `<a href="${c.u(`/tu-situacion/${x.id}/`)}">${t(x.titulo)}</a>`).join(' · ')}</p>`;
+  return `<div class="diag${portada ? ' diag--portada' : ''}" data-diag>
+      <ol class="diag__steps" aria-label="Pasos">${TS.pasos.map((x, i) => `<li data-step="${i + 1}"${i === 0 ? ' aria-current="step"' : ''}><span>${i + 1}</span> ${t(x)}</li>`).join('')}</ol>
+      <div class="diag__bar" aria-hidden="true"><i data-diag-bar></i></div>
+
+      <div class="diag__panel" data-panel="elegir">
+        ${portada ? '' : `<h2 class="diag__t">${t(TS.elegir.titulo)}</h2>`}${elegir}
       </div>
 
       <div class="diag__panel" data-panel="pregunta" hidden>
@@ -261,7 +316,15 @@ add('/tu-situacion/', (c) => {
         <div class="diag__nav"><button type="button" class="link-btn" data-diag-reset>${icon('refresh', 18)} ${t(R.repetir)}</button><a class="mas" data-diag-pagina href="${c.u('/tu-situacion/')}">${t(R.leerPagina)} ${icon('arrow', 18)}</a></div>
       </div>
     </div>
-    <script type="application/json" id="diag-datos">${JSON.stringify(datos).replace(/</g, '\\u003c')}</script>
+    <script type="application/json" id="diag-datos">${JSON.stringify(datos).replace(/</g, '\\u003c')}</script>`;
+}
+add('/tu-situacion/', (c) => {
+  return render(c, {
+    title: TS.seo.titulo, description: TS.seo.descripcion, banda: false,
+    body: phero(c, { etiqueta: TS.etiqueta, titulo: TS.titulo, entradilla: TS.entradilla, migas: [['Tu situación', '/tu-situacion/']] }) + `
+<section class="sec sec--top0">
+  <div class="wrap">
+    ${cuestionario(c)}
   </div>
 </section>`,
   });

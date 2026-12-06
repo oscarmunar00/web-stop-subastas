@@ -62,8 +62,10 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Multipágina de verdad. **No una landing**: la portada no puede ser un único scroll largo que lo cuente todo.
   Reglas para que no acabe siendo una landing:
   - Cada página es un archivo/ruta propia con un solo objetivo. Nada de secciones con anclas (#) en una sola página.
-  - La portada es corta y hace de recibidor: dice quién eres en una frase y reparte al visitante según su situación
-    hacia la página que le toca. No repite el contenido de las demás páginas.
+  - La portada hace de recibidor y reparte al visitante hacia la página que le toca. **Cambio pedido por el cliente
+    (6 dic 2026, revisión de la portada)**: la portada ya no es corta. Lleva el cuestionario dentro (se abre en la misma
+    página), Quiénes somos completo con la carta del fundador y la red de colaboradores como en Quiénes somos. Cada bloque
+    sigue enlazando a su página. El botón «Analiza tu situación» del hero baja al cuestionario (#tu-caso).
   - Menú de navegación real con las páginas; cada página interior tiene contenido propio y suficiente.
   - Antes de diseñar nada, presenta el mapa de páginas (ruta, para quién, objetivo, contenido) y espera aprobación.
 - Mapa de páginas (cerrado el 6 dic 2026; detalle en `Mapa de paginas.md`):
@@ -97,7 +99,12 @@ Si algo de la web contradice este archivo, manda este archivo.
   "Nuestro compromiso". Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
 - Textos de la portada: entregados por el cliente el 6 dic 2026 y aplicados literales en `contenido/inicio.json`.
   Los textos que entrega el cliente se ponen tal cual, sin cambiar palabras.
-- Los 4 pasos de "Cómo trabajamos": Cita gratuita · Análisis y propuesta · Tú eliges · Hasta el final.
+- Los 4 pasos de "Cómo trabajamos": Cita gratuita · Análisis y propuesta · Valoras las opciones · Negociamos hasta resolverlo
+  (6 dic 2026: el cliente pidió que los títulos se entiendan solos; los títulos 3 y 4 son propuesta de Claude, por revisar).
+- Orden de la portada (6 dic 2026): hero → Nuestro compromiso → Cuéntanos tu caso (cuestionario) → Quiénes somos y carta
+  del fundador → red de colaboradores → Cómo trabajamos → Preguntas → cierre.
+- Tipografía: serif (Source Serif) para títulos y frases destacadas; Arial para el texto, etiquetas y botones; letra de
+  máquina solo dentro del papel de la cédula.
 - Formularios: script PHP propio (`enviar.php`); nada de Web3Forms ni servicios externos.
 - Estado del trabajo, lo que falta y cómo se trabaja: `ESTADO.md` (mantenerlo al día en cada entrega).
 

@@ -40,6 +40,15 @@ Nada se inventa:
   - envío de respuestas y valoración por correo. Probado en local con el PHP real.
 - Legales sustituidos por el texto aprobado (fecha 6 de diciembre de 2026). Primera capa de privacidad y casilla comercial
   opcional en los formularios. Sin recursos de terceros ni enlace a la plataforma de litigios.
+- **Revisión de la portada de Óscar (6 dic 2026), primera vuelta hecha**:
+  - cédula más legible, sello STOP tras la lista y «Ellos ya tienen a sus expertos. Ahora tú también tienes a STOP Subastas» fuera del papel, con animación;
+  - «Nuestro compromiso» más grande y cuadrado;
+  - tipografía unificada (serif para títulos, Arial para texto, letra de máquina solo en el papel);
+  - «Cuéntanos tu caso» con 6 casillas en fila, vista previa de las preguntas y el cuestionario dentro de la portada;
+  - Quiénes somos con la carta del fundador y la red de colaboradores como en Quiénes somos;
+  - nuevo orden de la portada;
+  - títulos de los pasos 3 y 4;
+  - cierre sin círculo y con la frase «Cada día que pasa…» destacada.
 - Formularios con script PHP propio (`enviar.php`), con antispam: campo trampa, tiempo mínimo y límite por IP.
 
 ## Falta (lo tiene que pasar o confirmar el cliente)
@@ -54,7 +63,12 @@ Nada se inventa:
    - la puntuación interna (pesos en `contenido/diagnostico.json` → «puntuacion»).
 5. **Textos de resultado detallados** del cuestionario («Tu situación en una frase», «lo que juega a tu favor / lo que hay
    que vigilar»): el archivo del cuestionario los deja PENDIENTE; ahora se muestran los 4 textos de resultado del borrador 1.
-6. **Revisión final de Óscar** de toda la web montada.
+6. **Revisar con calma las propuestas de texto de Claude** (6 dic 2026):
+   - las frases cortas de las 6 casillas de «Cuéntanos tu caso» (`contenido/inicio.json` → tuSituacion.descripciones);
+   - la entradilla de ese bloque, «Rellena tu formulario» y la vista previa de preguntas;
+   - «Quién está detrás»;
+   - los títulos de los pasos 3 y 4 («Valoras las opciones», «Negociamos hasta resolverlo»).
+7. **Revisión final de Óscar** de toda la web montada.
 
 ## Antes de publicar en Hostinger (lo comprueba el cliente)
 - PHP 8 activo y la función `mail()` habilitada.

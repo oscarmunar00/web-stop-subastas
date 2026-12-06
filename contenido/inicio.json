@@ -14,7 +14,7 @@
     "titularLectores": "Que gane tu familia, no el banco",
     "subtitulo": "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.",
     "notificacion": {
-      "_ayuda": "Visual de la portada: una cédula ilustrativa (sin juzgado ni número reales) con el sello de STOP Subastas encima.",
+      "_ayuda": "Visual de la portada: una cédula ilustrativa (sin juzgado ni número reales). Dentro del papel: la lista de 'partes' y el sello 'stop'. Fuera del papel, debajo: 'texto' y 'sello', con animación.",
       "sigla": "JPI",
       "organo": "Juzgado de Primera Instancia",
       "documento": "Cédula de notificación y requerimiento",
@@ -37,20 +37,45 @@
         "Fondos buitre, inversores oportunistas, empresas de desocupación."
       ],
       "texto": "Ellos ya tienen a sus expertos.",
-      "sello": "Ahora tú también."
+      "sello": "Ahora tú también tienes a *STOP Subastas*.",
+      "stop": "STOP"
     }
   },
   "quienesSomos": {
     "etiqueta": "Quiénes somos",
     "titulo": "Expertos en defender a familias frente a los fondos buitre.",
     "texto": "Somos una asesoría jurídica y financiera especializada en ayudar a familias que no pueden pagar su hipoteca y a cualquier persona que viva en una vivienda embargada, en subasta o ya en manos del banco. Estudiamos tu caso, diseñamos la estrategia que mejor protege a tu familia y negociamos para defender lo que más os importa.",
-    "enlace": "Conoce quiénes somos"
+    "enlace": "Conoce quiénes somos",
+    "equipoTitulo": "Quién está detrás"
   },
   "tuSituacion": {
     "etiqueta": "Tu situación",
     "titulo": "Cuéntanos tu caso.",
-    "texto": "",
-    "enlace": "Ver todas las situaciones"
+    "texto": "Elige la casilla que más se parece a tu caso y responde unas preguntas aquí mismo. Al final verás tu resultado orientativo y nos dejas tus datos para llamarte.",
+    "_ayuda": "Bloque «Cuéntanos tu caso» de la portada: el cuestionario se abre aquí mismo. 'descripciones': la frase corta de cada casilla (PROPUESTA de Claude, 6 dic 2026, pendiente de revisar con Óscar).",
+    "formulario": "Rellena tu formulario",
+    "descripciones": {
+      "propietario": "Firmé la hipoteca y no puedo pagarla.",
+      "ex-propietario": "La vivienda ya es del banco o de un fondo.",
+      "avalista": "Avalé la hipoteca de otra persona y ahora me reclaman a mí.",
+      "familiar-del-propietario": "La casa es de un familiar y yo vivo en ella.",
+      "inquilino": "Vivo de alquiler en una casa con hipoteca impagada o en subasta.",
+      "vivo-sin-contrato": "Vivo en la casa sin contrato y quiero ponerlo en regla."
+    },
+    "vistaPrevia": {
+      "titulo": "Esto es lo que te vamos a preguntar",
+      "lista": [
+        "En qué punto está tu caso",
+        "Quién reclama la deuda o es dueño de la vivienda",
+        "Cuánto se debe, más o menos",
+        "Cuánto vale la vivienda hoy",
+        "Quién vive en la casa",
+        "Qué te gustaría conseguir",
+        "Tus datos para llamarte"
+      ],
+      "nota": "Entre 6 y 9 preguntas, una por pantalla. En todas puedes contestar «No lo sé»."
+    },
+    "enlace": "Ver la página de cada situación"
   },
   "comoTrabajamos": {
     "etiqueta": "Cómo trabajamos",

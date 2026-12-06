@@ -191,7 +191,7 @@ html.js-rota .hero__t .rota > .tachado.is-tachado::after { --tachar: 1; }
 .perfil__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
 .perfil__ico { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--gris-2); color: var(--gris-6); transition: border-color .3s, color .3s; }
 .perfil:hover .perfil__ico { border-color: var(--granate); color: var(--granate); }
-.perfil__n { font: 500 .85rem var(--serif); color: var(--gris-4); }
+.perfil__n { font: 700 .8rem var(--sans); color: var(--gris-4); }
 .perfil__t { font: 600 1.45rem/1.15 var(--serif); letter-spacing: -.01em; }
 .perfil__d { color: var(--gris-6); font-size: .98rem; }
 .perfil__go { flex: none; align-self: flex-end; margin-top: auto; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--gris-2); color: var(--granate); transition: background .3s, color .3s, border-color .3s, transform .3s var(--ease); }
@@ -243,14 +243,20 @@ html.js-rota .hero__t .rota > .tachado.is-tachado::after { --tachar: 1; }
 @media (min-width: 900px) { .faq-inicio { grid-template-columns: 4fr 7fr; } }
 
 /* ── Cierre (portada) ── */
-.cierre { background: var(--granate); color: #fff; padding: 72px 0; position: relative; overflow: hidden; }
-.cierre::after { content: ''; position: absolute; right: -120px; top: -120px; width: 420px; height: 420px; border-radius: 50%; border: 1px solid rgba(255,255,255,.14); box-shadow: 0 0 0 60px rgba(255,255,255,.03), 0 0 0 120px rgba(255,255,255,.025); pointer-events: none; }
-.cierre__in { position: relative; z-index: 1; text-align: left; }
-.cierre__t { color: #fff; font-size: clamp(2.2rem, 1.4rem + 4vw, 4.2rem); letter-spacing: -.025em; margin-bottom: 16px; max-width: 14ch; }
-.cierre__txt { max-width: 52ch; font-size: 1.1rem; color: rgba(255,255,255,.86); margin-bottom: 26px; }
-.cierre__btns { display: flex; flex-direction: column; gap: 12px; margin-bottom: 26px; }
+.cierre { background: var(--granate); color: #fff; padding: 64px 0; }
+.cierre__in { display: grid; gap: 36px 72px; }
+.cierre__grande { margin: 0 0 18px; font: 600 clamp(2.1rem, 1.3rem + 4vw, 4.2rem)/1.05 var(--serif); letter-spacing: -.025em; color: #fff; text-wrap: balance; max-width: 15ch; }
+.cierre__resto { margin: 0; font-size: clamp(1.1rem, 1rem + .5vw, 1.35rem); line-height: 1.5; color: rgba(255,255,255,.92); max-width: 40ch; }
+.cierre__cta { padding-top: 28px; border-top: 1px solid rgba(255,255,255,.28); }
+.cierre__t { color: #fff; font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem); margin-bottom: 20px; }
+.cierre__btns { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
 @media (min-width: 560px) { .cierre__btns { flex-direction: row; flex-wrap: wrap; } }
-@media (min-width: 900px) { .cierre { padding: 112px 0; } }
+@media (min-width: 900px) {
+  .cierre { padding: 104px 0; }
+  .cierre__in { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: center; }
+  .cierre__cta { padding: 0 0 0 48px; border-top: 0; border-left: 1px solid rgba(255,255,255,.28); }
+  .cierre__btns { flex-direction: column; align-items: flex-start; }
+}
 
 /* ── Banda de cita (páginas interiores) ── */
 .banda { background: var(--granate); color: #fff; padding: 52px 0; }
@@ -475,73 +481,135 @@ html.js-rota .hero__t .rota > .tachado.is-tachado::after { --tachar: 1; }
 
 .hero__sub { font: 400 clamp(1.12rem, 1rem + .6vw, 1.42rem)/1.5 var(--sans); color: var(--gris-7); margin: 0 0 30px; max-width: 40ch; }
 
-/* ── Portada: la notificación en papel que acompaña al titular ── */
+/* ── Portada: la cédula que acompaña al titular ──
+   Dentro del papel (letra de máquina, la única que no es de la marca): quién va a por ti y el sello STOP.
+   Fuera del papel, en la letra de la web: «Ellos ya tienen a sus expertos. Ahora tú también…». */
 .hero__in { display: grid; grid-template-areas: "txt" "notif" "gar"; }
 .hero__txt { grid-area: txt; }
 .hero__gar { grid-area: gar; }
-.hero__notif { grid-area: notif; width: 100%; max-width: 340px; margin: 8px 0 54px; justify-self: start; }
-/* El papel: cédula con cabecera, campos, requerimiento y el sello de STOP encima */
-.notif { --papel: #fdfdfb; --raya: #e6e6e3; --mono: 'Courier New', Courier, monospace; position: relative; transform: rotate(-2deg); filter: drop-shadow(0 1px 0 var(--gris-2)) drop-shadow(0 18px 22px rgba(51,51,51,.16)); }
-.notif__papel { position: relative; background: var(--papel); color: var(--tinta); padding: 20px 20px 24px; border-radius: 2px; clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%); }
+.hero__notif { grid-area: notif; width: 100%; max-width: 400px; margin: 6px 0 40px; justify-self: start; }
+
+.notif { --papel: #fdfdfb; --mono: 'Courier New', Courier, monospace; position: relative; transform: rotate(-1.5deg); filter: drop-shadow(0 1px 0 var(--gris-3)) drop-shadow(0 18px 22px rgba(51,51,51,.16)); }
+.notif__papel { position: relative; background: var(--papel); color: var(--tinta); padding: 20px 20px 22px; border-radius: 2px; clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%); }
 .notif__papel::before { content: ''; position: absolute; top: 0; right: 0; width: 26px; height: 26px; background: linear-gradient(225deg, transparent 50%, #e4e4e1 50%); }
 .notif__cab { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1.5px solid var(--tinta); margin-bottom: 12px; }
-.notif__sigla { flex: none; display: grid; place-items: center; width: 38px; height: 38px; border: 1.5px solid var(--tinta); border-radius: 50%; font: 700 .62rem/1 var(--mono); letter-spacing: .04em; }
-.notif__org { margin: 0; font: 700 .74rem/1.25 var(--mono); letter-spacing: .06em; text-transform: uppercase; }
-.notif__doc { display: block; font: 400 .74rem/1.3 var(--mono); letter-spacing: 0; text-transform: none; color: var(--gris-7); margin-top: 2px; }
-.notif__campos { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0 0 12px; font: .78rem/1.4 var(--mono); }
-.notif__campos dt { color: var(--gris-5); }
-.notif__campos dd { margin: 0; font-weight: 700; }
-.notif__lineas { display: grid; gap: 7px; margin-bottom: 12px; }
-.notif__lineas i { display: block; height: 7px; border-radius: 2px; background: var(--raya); }
-.notif__lineas i:nth-child(1) { width: 96%; } .notif__lineas i:nth-child(2) { width: 84%; } .notif__lineas i:nth-child(3) { width: 58%; }
-.notif__req { margin: 0 0 14px; font: .8rem/1.6 var(--mono); }
-.notif__req strong { background: linear-gradient(transparent 52%, rgba(131,22,25,.18) 52%); }
-.notif__fin { border-top: 3px double var(--gris-3); padding-top: 12px; padding-right: 64px; }
-.notif__partes { font: .8rem/1.5 var(--mono); color: var(--gris-7); margin-bottom: 6px; }
-.notif__t { font: 600 1.12rem/1.2 var(--serif); letter-spacing: -.01em; margin: 0; color: var(--tinta); }
-/* Sello: la señal de STOP y debajo «Ahora tú también.» */
-.notif__sello { position: absolute; right: -16px; bottom: -30px; margin: 0; display: grid; justify-items: center; transform: rotate(-10deg); }
-.notif__oct { width: 92px; height: 92px; filter: drop-shadow(0 6px 10px rgba(131,22,25,.25)); }
-.notif__oct .o1 { fill: var(--granate); opacity: .94; }
-.notif__oct .o2 { fill: none; stroke: #fff; stroke-width: 3.2; opacity: .9; }
-.notif__oct text { fill: #fff; font: 800 25px var(--sans); letter-spacing: -.5px; }
-.notif__sello span { margin-top: -12px; position: relative; padding: 4px 9px; border: 2px solid var(--granate); border-radius: 4px; background: rgba(255,255,255,.94); color: var(--granate); font: 800 .7rem/1.1 var(--sans); text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
-html.js-sello .notif__sello { opacity: 0; transform: rotate(-10deg) scale(1.7); transition: opacity .25s ease, transform .45s cubic-bezier(.2, 1.6, .4, 1); }
-html.js-sello .notif__sello.is-puesto { opacity: 1; transform: rotate(-10deg) scale(1); }
+.notif__sigla { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border: 1.5px solid var(--tinta); border-radius: 50%; font: 700 .7rem/1 var(--mono); letter-spacing: .04em; }
+.notif__org { margin: 0; font: 700 .84rem/1.25 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--tinta); }
+.notif__doc { display: block; font: 400 .84rem/1.3 var(--mono); letter-spacing: 0; text-transform: none; color: var(--tinta); margin-top: 3px; }
+.notif__campos { display: grid; grid-template-columns: auto 1fr; gap: 5px 12px; margin: 0 0 12px; font: .88rem/1.4 var(--mono); }
+.notif__campos dt { color: var(--gris-7); }
+.notif__campos dd { margin: 0; font-weight: 700; color: var(--tinta); }
+.notif__req { margin: 0 0 14px; font: .9rem/1.55 var(--mono); color: var(--tinta); }
+.notif__req strong { background: linear-gradient(transparent 55%, rgba(131,22,25,.2) 55%); }
+.notif__fin { border-top: 3px double var(--gris-3); padding-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.notif__partes { font: 700 .98rem/1.45 var(--mono); color: var(--tinta); }
+/* El sello STOP: en granate (el rojo de la marca), en mayúsculas, como un tampón sobre el papel */
+.notif__stop { flex: none; margin: 0; padding: 4px 12px 3px; border: 3.5px solid var(--granate); border-radius: 6px; color: var(--granate); font: 900 2rem/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; transform: rotate(-9deg); box-shadow: inset 0 0 0 2px #fff, inset 0 0 0 3.5px var(--granate); padding: 7px 14px 6px; mix-blend-mode: multiply; }
+
+/* Fuera del papel: el mensaje */
+.notif__pie { position: relative; margin: 26px 0 0 4px; padding-left: 18px; border-left: 4px solid var(--granate); }
+.notif__t { margin: 0 0 4px; font: 600 1.3rem/1.2 var(--serif); letter-spacing: -.01em; color: var(--tinta); }
+.notif__ahora { margin: 0; font: 600 1.55rem/1.15 var(--serif); letter-spacing: -.015em; color: var(--tinta); text-wrap: balance; }
+.notif__ahora em { font-style: normal; color: var(--granate); white-space: nowrap; background: linear-gradient(var(--granate), var(--granate)) 0 100% / var(--subraya, 100%) 3px no-repeat; padding-bottom: 2px; }
+
+/* Animación: cae el sello STOP, aparece «Ellos ya tienen…» y entra «Ahora tú también…» con el subrayado */
+html.js-sello .notif__stop { opacity: 0; transform: rotate(-9deg) scale(2.2); }
+html.js-sello .notif__t, html.js-sello .notif__ahora { opacity: 0; transform: translateY(12px); }
+html.js-sello .notif__ahora em { --subraya: 0%; }
+html.js-sello .notif__pie { border-left-color: transparent; }
+html.js-sello .is-puesto .notif__stop { opacity: 1; transform: rotate(-9deg) scale(1); transition: opacity .2s ease, transform .45s cubic-bezier(.2, 1.6, .4, 1); }
+html.js-sello .is-puesto .notif__pie { border-left-color: var(--granate); transition: border-color .4s ease .6s; }
+html.js-sello .is-puesto .notif__t { opacity: 1; transform: none; transition: opacity .5s ease .7s, transform .5s var(--ease) .7s; }
+html.js-sello .is-puesto .notif__ahora { opacity: 1; transform: none; transition: opacity .5s ease 1.4s, transform .5s var(--ease) 1.4s; }
+html.js-sello .is-puesto .notif__ahora em { --subraya: 100%; transition: background-size .6s var(--ease) 2s; }
+@property --subraya { syntax: '<percentage>'; inherits: true; initial-value: 100%; }
+html.js-sello .is-puesto .notif__ahora em { animation: latido 2.4s ease 3s 2; }
+@keyframes latido { 0%, 100% { color: var(--granate); } 50% { color: var(--granate-claro); } }
+
 @media (max-width: 559px) {
-  .hero__notif { max-width: 320px; }
-  .notif__lineas { display: none; }
-  .notif__campos, .notif__req, .notif__partes { font-size: .74rem; }
-  .notif__sello { right: -2px; bottom: -34px; }
-  .notif__oct { width: 76px; height: 76px; }
-  .notif__sello span { font-size: .64rem; }
+  .hero__notif { max-width: 100%; }
+  .notif__papel { padding: 18px 16px 18px; }
+  .notif__org, .notif__doc { font-size: .78rem; }
+  .notif__campos, .notif__req { font-size: .82rem; }
+  .notif__partes { font-size: .9rem; }
+  .notif__stop { font-size: 1.6rem; }
+  .notif__ahora { font-size: 1.4rem; }
 }
-@media (min-width: 560px) and (max-width: 999px) { .hero__notif { max-width: 400px; margin-left: 6px; } }
+@media (min-width: 560px) and (max-width: 999px) { .hero__notif { max-width: 440px; margin-left: 6px; } }
 @media (min-width: 1000px) {
-  .hero__in { grid-template-columns: minmax(0, 1fr) minmax(0, 420px); grid-template-areas: "txt notif" "gar notif"; column-gap: clamp(48px, 6vw, 110px); align-items: center; }
-  .hero__t { font-size: clamp(3.6rem, 1.6rem + 3.7vw, 5.4rem); }
-  .hero__notif { max-width: 420px; margin: 0; justify-self: end; }
-  .notif__papel { padding: 28px 30px 32px; }
-  .notif__sigla { width: 44px; height: 44px; font-size: .7rem; }
-  .notif__org, .notif__doc { font-size: .82rem; }
-  .notif__campos { font-size: .86rem; gap: 6px 16px; margin-bottom: 16px; }
-  .notif__lineas { gap: 9px; margin-bottom: 16px; } .notif__lineas i { height: 8px; }
-  .notif__req, .notif__partes { font-size: .88rem; }
-  .notif__t { font-size: 1.32rem; }
-  .notif__fin { padding-right: 84px; }
-  .notif__sello { right: -30px; bottom: -36px; }
-  .notif__oct { width: 116px; height: 116px; }
-  .notif__sello span { font-size: .8rem; }
+  .hero__in { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); grid-template-areas: "txt notif" "gar notif"; column-gap: clamp(48px, 6vw, 110px); align-items: center; }
+  .hero__notif { max-width: 440px; margin: 0; justify-self: end; }
+  .notif__papel { padding: 26px 28px 26px; }
+  .notif__sigla { width: 46px; height: 46px; font-size: .74rem; }
+  .notif__org, .notif__doc { font-size: .9rem; }
+  .notif__campos { font-size: .94rem; gap: 6px 16px; margin-bottom: 14px; }
+  .notif__req { font-size: .95rem; }
+  .notif__partes { font-size: 1.05rem; }
+  .notif__stop { font-size: 2.3rem; }
+  .notif__t { font-size: 1.4rem; }
+  .notif__ahora { font-size: 1.75rem; }
 }
 
-/* ── Portada: franja «Nuestro compromiso» (bajo el hero, a todo el ancho) ── */
-.compromiso { background: var(--tinta); color: #fff; padding: 26px 0; }
-.compromiso__in { display: grid; gap: 10px 48px; }
-.compromiso__t { display: flex; align-items: center; gap: 10px; margin: 0; color: #fff; font: 700 .8rem/1.2 var(--sans); letter-spacing: .16em; text-transform: uppercase; }
-.compromiso__t .ico { flex: none; box-sizing: border-box; width: 30px; height: 30px; padding: 5px; border-radius: 50%; background: var(--granate); color: #fff; }
-.compromiso__txt { font: 400 clamp(1.02rem, .95rem + .35vw, 1.2rem)/1.55 var(--serif); color: rgba(255,255,255,.9); max-width: 78ch; }
-.compromiso__txt p { margin: 0; }
-@media (min-width: 900px) { .compromiso { padding: 30px 0; } .compromiso__in { grid-template-columns: auto 1fr; align-items: center; } .compromiso__t { white-space: nowrap; } }
+/* ── Franja «Nuestro compromiso»: para quién trabajamos (en grande) y a quién no representamos ── */
+.compromiso { background: var(--tinta); color: #fff; padding: 40px 0; border-top: 4px solid var(--granate); }
+.compromiso__in { display: grid; gap: 18px; justify-items: start; }
+.compromiso__t { display: flex; align-items: center; gap: 14px; margin: 0; color: #fff; font-size: clamp(1.6rem, 1.3rem + 1.2vw, 2.2rem); }
+.compromiso__ico { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--granate); color: #fff; }
+.compromiso__txt { max-width: 62ch; }
+.compromiso__si { margin: 0 0 14px; font: 400 clamp(1.15rem, 1rem + .6vw, 1.4rem)/1.5 var(--sans); color: #fff; }
+.compromiso__no { margin: 0; display: flex; gap: 10px; align-items: flex-start; font: 700 1rem/1.5 var(--sans); color: rgba(255,255,255,.88); }
+.compromiso__no .ico { flex: none; margin-top: 3px; padding: 2px; border-radius: 50%; background: rgba(255,255,255,.14); color: #fff; box-sizing: content-box; }
+@media (min-width: 900px) {
+  .compromiso { padding: 56px 0 60px; }
+  .compromiso__in { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .compromiso__txt { max-width: 70ch; }
+}
+
+/* ── Portada: «Cuéntanos tu caso» con el cuestionario dentro ── */
+.sello-form { display: inline-flex; align-items: center; gap: 7px; vertical-align: middle; margin-left: 6px; padding: 6px 12px; border-radius: 999px; background: var(--granate); color: #fff; font: 700 .82rem/1.2 var(--sans); letter-spacing: .02em; white-space: nowrap; transform: translateY(-4px); }
+.sec--caso .sec__head h2 { max-width: none; }
+.sec--caso .sec__intro { margin: -14px 0 26px; font-size: 1.05rem; }
+.diag--portada { min-height: 0; }
+.casillas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.casilla { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 14px 14px 12px; border: 1.5px solid var(--gris-2); border-radius: 12px; background: #fff; color: var(--tinta); text-decoration: none; transition: border-color .25s, box-shadow .25s var(--ease), transform .25s var(--ease); }
+.casilla:hover, .casilla:focus-visible { border-color: var(--granate); box-shadow: var(--sombra); transform: translateY(-2px); color: var(--tinta); }
+.casilla__top { display: flex; justify-content: space-between; align-items: center; }
+.casilla__ico { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--granate-50); color: var(--granate); }
+.casilla__n { font: 700 .78rem var(--sans); color: var(--gris-4); }
+.casilla__t { font: 600 1.02rem/1.2 var(--serif); }
+.casilla__d { font-size: .84rem; line-height: 1.4; color: var(--gris-6); }
+.casilla__go { margin-top: auto; padding-top: 6px; display: inline-flex; align-items: center; gap: 6px; font-size: .84rem; font-weight: 700; color: var(--granate); }
+.casilla:hover .casilla__go .ico { transform: translateX(3px); }
+.casilla__go .ico { transition: transform .25s var(--ease); }
+.previa { margin-top: 26px; padding: 20px 20px 18px; border-radius: 12px; background: var(--suave); border: 1px dashed var(--gris-3); }
+.previa__t { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; font-weight: 700; color: var(--tinta); }
+.previa__t .ico { color: var(--granate); }
+.previa__lista { display: flex; flex-wrap: wrap; gap: 8px; counter-reset: q; }
+.previa__lista li { counter-increment: q; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border-radius: 999px; background: #fff; border: 1px solid var(--gris-2); font-size: .88rem; color: var(--gris-7); }
+.previa__lista li::before { content: counter(q); display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--tinta); color: #fff; font-size: .72rem; font-weight: 700; }
+.previa__lista li:last-child { border-color: var(--granate); color: var(--granate); font-weight: 700; }
+.previa__lista li:last-child::before { background: var(--granate); }
+.previa__nota { margin: 12px 0 0; font-size: .86rem; color: var(--gris-6); }
+@media (min-width: 720px) { .casillas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .casillas { grid-template-columns: repeat(6, minmax(0, 1fr)); } .casilla__t { font-size: .98rem; } }
+@media (max-width: 559px) { .sello-form { display: flex; width: fit-content; margin: 12px 0 0; transform: none; } }
+
+/* ── Portada: Quiénes somos con la carta del fundador ── */
+.qs-inicio { display: grid; gap: 36px 72px; }
+.qs-inicio__lead { font-size: 1.1rem; color: var(--gris-7); }
+.qs-inicio__eq-t { font: 700 .95rem/1.3 var(--sans); margin: 28px 0 12px; color: var(--tinta); }
+.mini-equipo { display: grid; gap: 12px; margin-bottom: 28px; }
+.mini-equipo li { display: flex; gap: 14px; align-items: center; }
+.mini-equipo img, .mini-equipo__ini { flex: none; width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
+.mini-equipo__ini { display: grid; place-items: center; background: var(--granate-50); color: var(--granate); font: 600 1.15rem var(--serif); }
+.mini-equipo strong { display: block; font: 600 1.15rem/1.2 var(--serif); }
+.mini-equipo li > span > span { display: block; font-size: .88rem; color: var(--gris-6); }
+.carta { position: relative; margin: 0; padding: 30px 24px 28px; background: #fff; border: 1px solid var(--gris-2); border-top: 4px solid var(--granate); border-radius: 4px var(--radio) var(--radio) var(--radio); box-shadow: var(--sombra-h); }
+.carta__t { margin: 0 0 16px; font: 700 .8rem/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--granate); }
+.carta__txt { margin: 0; font-size: 1.04rem; color: var(--gris-7); }
+.carta__txt p:first-child { font: 600 clamp(1.2rem, 1.05rem + .6vw, 1.45rem)/1.4 var(--serif); color: var(--tinta); }
+.carta .firma { margin: 18px 0 0; }
+@media (min-width: 900px) { .qs-inicio { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; } .carta { padding: 40px 44px 36px; } }
 
 /* Firma de «Por qué existe STOP Subastas» */
 .firma { font: italic 600 1.05rem/1.4 var(--serif); color: var(--granate); margin-top: 22px; }
@@ -588,4 +656,5 @@ html.js-sello .notif__sello.is-puesto { opacity: 1; transform: rotate(-10deg) sc
   .legal td { display: block; border: 0; padding: 4px 0; }
   .legal td::before { content: attr(data-col); display: block; font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--gris-5); }
 }
-.sec--tinta + .compromiso, .cierre + .compromiso { border-top: 1px solid rgba(255,255,255,.14); }
+
+@media (max-width: 559px) { .diag--portada { padding: 16px 12px 20px; border-radius: 16px; } .previa { padding: 16px 14px; } }
