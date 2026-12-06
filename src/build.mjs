@@ -52,7 +52,7 @@ const cabSeccion = (etiqueta, titulo, aside = '', id = '') => `<div class="sec__
 
 const tarjetasPerfil = (c, { hrefDe = (x) => `/tu-situacion/${x.id}/`, cls = '', excluir = '' } = {}) => `<ul class="perfiles${cls ? ' ' + cls : ''}">${PERFILES.filter((x) => x.id !== excluir).map((x, i) => `
   <li><a class="perfil" href="${c.u(hrefDe(x))}">
-    <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 24)}</span><span class="perfil__n">0${i + 1}</span></span>
+    <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 18)}</span><span class="perfil__n">0${i + 1}</span></span>
     <span class="perfil__t">${t(x.titulo)}</span>
     ${x.resumen ? `<span class="perfil__d">${t(x.resumen)}</span>` : ''}
     <span class="perfil__go">${icon('arrow', 20)}</span>
@@ -132,6 +132,13 @@ add('/', (c) => {
     title: INICIO.seo.titulo, description: INICIO.seo.descripcion, banda: false, schema: ORG_SCHEMA, bodyClass: 'es-inicio',
     body: `
 ${hero}
+${INICIO.compromiso ? `
+<section class="compromiso" aria-labelledby="comp-t">
+  <div class="wrap compromiso__in">
+    <h2 class="compromiso__t" id="comp-t">${icon('check', 22)} ${t(INICIO.compromiso.etiqueta)}</h2>
+    <div class="compromiso__txt">${p(INICIO.compromiso.texto)}</div>
+  </div>
+</section>` : ''}
 
 <section class="sec sec--intro" aria-labelledby="qs-t">
   <div class="wrap intro">
@@ -205,7 +212,7 @@ add('/tu-situacion/', (c) => {
         <h2 class="diag__t">${t(TS.elegir.titulo)}</h2>
         <ul class="perfiles perfiles--diag perfiles--3">${PERFILES.map((x, i) => `
           <li><a class="perfil" href="${c.u(`/tu-situacion/${x.id}/`)}" data-elegir="${x.id}">
-            <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 24)}</span><span class="perfil__n">0${i + 1}</span></span>
+            <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 18)}</span><span class="perfil__n">0${i + 1}</span></span>
             <span class="perfil__t">${t(x.titulo)}</span>${x.resumen ? `<span class="perfil__d">${t(x.resumen)}</span>` : ''}<span class="perfil__go">${icon('arrow', 20)}</span>
           </a></li>`).join('')}</ul>
         <p class="diag__leer">${t(TS.elegir.leerPagina)}: ${PERFILES.map((x) => `<a href="${c.u(`/tu-situacion/${x.id}/`)}">${t(x.titulo)}</a>`).join(' · ')}</p>
@@ -248,7 +255,7 @@ for (const x of PERFILES) {
   add(`/tu-situacion/${x.id}/`, (c) => render(c, {
     title: x.titulo, description: x.seoDescripcion,
     body: phero(c, { etiqueta: PP.etiqueta, titulo: x.titulo, entradilla: x.entradilla, migas: [['Tu situación', '/tu-situacion/'], [x.titulo, `/tu-situacion/${x.id}/`]], cls: 'phero--perfil',
-      extra: x.resumen ? `<p class="phero__resumen">${icon(ICONO_PERFIL[x.id], 20)} ${t(x.resumen)}</p>` : '' }) + `
+      extra: x.resumen ? `<p class="phero__resumen">${icon(ICONO_PERFIL[x.id], 18)} ${t(x.resumen)}</p>` : '' }) + `
 <div class="wrap layout">
   <article class="prosa">
     ${Object.entries(TB).map(([k, v], i) => `<section class="bloque"><h2><span class="bloque__n">0${i + 1}</span>${t(v)}</h2>${p(x.bloques[k])}</section>`).join('')}

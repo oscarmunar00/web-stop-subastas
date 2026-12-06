@@ -27,8 +27,10 @@ Cada bloque es un resumen corto con botón a su página. La portada NO repite el
   requerimiento con "señalándose subasta pública") que termina en "Fondos buitre, inversores oportunistas, empresas de
   desocupación. Ellos ya tienen a sus expertos." y lleva encima el sello de STOP con "Ahora tú también."
   Botones: "Analiza tu situación" y "Pide tu cita gratuita".
+- **Franja «Nuestro compromiso»** (justo debajo del hero, a todo el ancho, sobria pero visible): a quién ayudamos y que
+  no representamos a quien ocupa ilegalmente la vivienda de un particular.
 - **Quiénes somos en breve**: qué hacemos y de qué lado estamos (3-4 líneas). Enlace a Quiénes somos.
-- **Tu situación**: los 6 perfiles como tarjetas grandes clicables (ver página 2).
+- **Tu situación**: los 6 perfiles como tarjetas grandes clicables que llevan directas al cuestionario (ver página 2).
 - **Datos de confianza**: +15 despachos colaboradores · abogados con +25 años de ejercicio · toda España · respuesta en menos de 24 h.
 - **Cómo trabajamos**: 3-4 pasos en una línea. Enlace a la página.
 - **Preguntas frecuentes**: las 5 principales, desplegables. Enlace a la página.

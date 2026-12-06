@@ -6,21 +6,12 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 
 
 ## /
-- titular corto (qué hacemos y de qué lado estamos)
-- 3-4 líneas: qué hacemos y de qué lado estamos
-- titular de la sección de perfiles
-- titular del resumen del proceso
-- resumen del paso en una línea
-- paso 2
-- paso 3
-- titular de las preguntas principales
 - pregunta principal 1
 - respuesta
 - pregunta principal 2
 - pregunta principal 3
 - pregunta principal 4
 - pregunta principal 5
-- frase de cierre que invita a pedir la cita gratuita
 
 ## /tu-situacion/
 - pregunta 1
@@ -103,12 +94,6 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 ## /como-trabajamos/
 - titular de la página Cómo trabajamos
 - entradilla que quite miedo e incertidumbre sobre el proceso
-- qué pasa en la cita gratuita y qué necesitas traer
-- paso 2
-- explicación del paso 2
-- paso 3
-- explicación del paso 3
-- cómo se llega al acuerdo y qué pasa después
 - qué hace STOP Subastas en tu caso
 - qué decides tú en cada momento
 - titular de los compromisos

@@ -2,7 +2,7 @@
   "_ayuda": "Textos de la portada (/). En el titular, ~~ ~~ tacha una palabra y * * la destaca en granate. 'notificacion' es el papel que acompaña al titular (a la derecha en ordenador, debajo de los botones en móvil).",
   "seo": {
     "titulo": "STOP Subastas · Que gane quien vive en la vivienda",
-    "descripcion": "PENDIENTE: descripción para Google de la portada (1-2 frases)"
+    "descripcion": "Expertos en defender a familias frente a bancos y fondos buitre. Hipoteca impagada, subasta o vivienda ya adjudicada: estudio gratuito y respuesta en menos de 24 h."
   },
   "hero": {
     "titular": "Que gane ~~el banco~~ *quien vive en la vivienda*",
@@ -34,30 +34,34 @@
       "sello": "Ahora tú también."
     }
   },
+  "compromiso": {
+    "etiqueta": "Nuestro compromiso",
+    "texto": "Ayudamos a familias y residentes que quieren regularizar su situación frente a bancos, fondos e inversores. No representamos a quien ocupa ilegalmente la vivienda de un particular."
+  },
   "quienesSomos": {
     "etiqueta": "Quiénes somos",
-    "titulo": "PENDIENTE: titular corto (qué hacemos y de qué lado estamos)",
-    "texto": "PENDIENTE: 3-4 líneas: qué hacemos y de qué lado estamos",
+    "titulo": "Expertos en defender a familias frente a los fondos buitre.",
+    "texto": "Somos una asesoría jurídica y financiera especializada en ayudar a familias que no pueden pagar su hipoteca y a cualquier persona que viva en una vivienda embargada, en subasta o ya en manos del banco. Estudiamos tu caso, diseñamos la estrategia que mejor protege a tu familia y negociamos para defender lo que más os importa.",
     "enlace": "Conoce quiénes somos"
   },
   "tuSituacion": {
     "etiqueta": "Tu situación",
-    "titulo": "PENDIENTE: titular de la sección de perfiles",
+    "titulo": "Cuéntanos tu caso.",
     "texto": "",
     "enlace": "Ver todas las situaciones"
   },
   "comoTrabajamos": {
     "etiqueta": "Cómo trabajamos",
-    "titulo": "PENDIENTE: titular del resumen del proceso",
+    "titulo": "Te ayudamos a encontrar la solución.",
     "enlace": "Ver cómo trabajamos"
   },
   "preguntas": {
     "etiqueta": "Preguntas frecuentes",
-    "titulo": "PENDIENTE: titular de las preguntas principales",
+    "titulo": "Lo que nos preguntan todas las familias antes de llamarnos.",
     "enlace": "Ver todas las preguntas"
   },
   "cierre": {
     "titulo": "Pide tu cita gratuita",
-    "texto": "PENDIENTE: frase de cierre que invita a pedir la cita gratuita"
+    "texto": "Cada día que pasa, el banco gana terreno. Cuéntanos tu caso hoy: es gratis y te llamamos en menos de 24 horas."
   }
 }

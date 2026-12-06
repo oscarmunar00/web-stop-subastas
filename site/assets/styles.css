@@ -183,8 +183,8 @@ html.js-tachar .hero__t .tachado.is-tachado::after { --tachar: 1; }
 .perfil:hover { transform: translateY(-3px); box-shadow: var(--sombra-h); border-color: var(--gris-3); color: var(--tinta); }
 .perfil:hover::before { transform: scaleX(1); }
 .perfil__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
-.perfil__ico { width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; background: var(--granate-50); color: var(--granate); transition: background .3s, color .3s; }
-.perfil:hover .perfil__ico { background: var(--granate); color: #fff; }
+.perfil__ico { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--gris-2); color: var(--gris-6); transition: border-color .3s, color .3s; }
+.perfil:hover .perfil__ico { border-color: var(--granate); color: var(--granate); }
 .perfil__n { font: 500 .85rem var(--serif); color: var(--gris-4); }
 .perfil__t { font: 600 1.45rem/1.15 var(--serif); letter-spacing: -.01em; }
 .perfil__d { color: var(--gris-6); font-size: .98rem; }
@@ -538,3 +538,12 @@ html.js-sello .notif__sello.is-puesto { opacity: 1; transform: rotate(-10deg) sc
   .notif__oct { width: 116px; height: 116px; }
   .notif__sello span { font-size: .8rem; }
 }
+
+/* ── Portada: franja «Nuestro compromiso» (bajo el hero, a todo el ancho) ── */
+.compromiso { background: var(--tinta); color: #fff; padding: 26px 0; }
+.compromiso__in { display: grid; gap: 10px 48px; }
+.compromiso__t { display: flex; align-items: center; gap: 10px; margin: 0; color: #fff; font: 700 .8rem/1.2 var(--sans); letter-spacing: .16em; text-transform: uppercase; }
+.compromiso__t .ico { flex: none; box-sizing: border-box; width: 30px; height: 30px; padding: 5px; border-radius: 50%; background: var(--granate); color: #fff; }
+.compromiso__txt { font: 400 clamp(1.02rem, .95rem + .35vw, 1.2rem)/1.55 var(--serif); color: rgba(255,255,255,.9); max-width: 78ch; }
+.compromiso__txt p { margin: 0; }
+@media (min-width: 900px) { .compromiso { padding: 30px 0; } .compromiso__in { grid-template-columns: auto 1fr; align-items: center; } .compromiso__t { white-space: nowrap; } }

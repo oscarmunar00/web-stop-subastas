@@ -1,6 +1,5 @@
 {
   "_ayuda": "Textos de /como-trabajamos/. Sin honorarios ni forma de cobro. Los pasos se usan también, resumidos, en la portada.",
-
   "seo": {
     "titulo": "Cómo trabajamos",
     "descripcion": "PENDIENTE: descripción para Google de Cómo trabajamos"
@@ -8,23 +7,50 @@
   "etiqueta": "Cómo trabajamos",
   "titulo": "PENDIENTE: titular de la página Cómo trabajamos",
   "entradilla": "PENDIENTE: entradilla que quite miedo e incertidumbre sobre el proceso",
-
   "pasos": [
-    { "titulo": "Cita gratuita", "resumen": "PENDIENTE: resumen del paso en una línea", "texto": "PENDIENTE: qué pasa en la cita gratuita y qué necesitas traer" },
-    { "titulo": "PENDIENTE: paso 2", "resumen": "PENDIENTE: resumen del paso en una línea", "texto": "PENDIENTE: explicación del paso 2" },
-    { "titulo": "PENDIENTE: paso 3", "resumen": "PENDIENTE: resumen del paso en una línea", "texto": "PENDIENTE: explicación del paso 3" },
-    { "titulo": "Acuerdo", "resumen": "PENDIENTE: resumen del paso en una línea", "texto": "PENDIENTE: cómo se llega al acuerdo y qué pasa después" }
+    {
+      "titulo": "Cita gratuita",
+      "resumen": "Nos cuentas tu caso, sin compromiso.",
+      "texto": "Nos cuentas tu caso, sin compromiso."
+    },
+    {
+      "titulo": "Análisis y propuesta",
+      "resumen": "Estudiamos tu documentación y te proponemos las soluciones posibles, con números reales.",
+      "texto": "Estudiamos tu documentación y te proponemos las soluciones posibles, con números reales."
+    },
+    {
+      "titulo": "Tú eliges",
+      "resumen": "Decides qué solución quieres y trabajamos para hacerla realidad.",
+      "texto": "Decides qué solución quieres y trabajamos para hacerla realidad."
+    },
+    {
+      "titulo": "Hasta el final",
+      "resumen": "Negociamos, llamamos y hacemos lo que haga falta hasta dejar tu situación regularizada al 100 %.",
+      "texto": "Negociamos, llamamos y hacemos lo que haga falta hasta dejar tu situación regularizada al 100 %."
+    }
   ],
-
   "compromisos": {
     "titulo": "PENDIENTE: titular de los compromisos",
-    "lista": ["Estudio del caso gratuito", "Te contactamos en menos de 24 h", "Atendemos en toda España", "PENDIENTE: otro compromiso (si lo hay)"]
+    "lista": [
+      "Estudio del caso gratuito",
+      "Te contactamos en menos de 24 h",
+      "Atendemos en toda España",
+      "PENDIENTE: otro compromiso (si lo hay)"
+    ]
   },
-
   "quienHaceQue": {
     "titulo": "Quién hace cada cosa",
-    "nosotros": { "nombre": "STOP Subastas", "texto": "PENDIENTE: qué hace STOP Subastas en tu caso" },
-    "abogados": { "nombre": "Despachos de abogados colaboradores", "texto": "Llevan la tramitación judicial. Más de 15 despachos colaboradores, con abogados de más de 25 años de ejercicio." },
-    "tu": { "nombre": "Tú", "texto": "PENDIENTE: qué decides tú en cada momento" }
+    "nosotros": {
+      "nombre": "STOP Subastas",
+      "texto": "PENDIENTE: qué hace STOP Subastas en tu caso"
+    },
+    "abogados": {
+      "nombre": "Despachos de abogados colaboradores",
+      "texto": "Llevan la tramitación judicial. Más de 15 despachos colaboradores, con abogados de más de 25 años de ejercicio."
+    },
+    "tu": {
+      "nombre": "Tú",
+      "texto": "PENDIENTE: qué decides tú en cada momento"
+    }
   }
 }
