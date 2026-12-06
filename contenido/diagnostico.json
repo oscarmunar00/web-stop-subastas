@@ -1,0 +1,317 @@
+{
+  "_ayuda": "Preguntas, respuestas y resultados del diagnóstico de /tu-situacion/. Una pregunta por pantalla, de 4 a 5 por perfil. Cada respuesta puede llevar una 'nota' que se añade al resultado (déjala vacía si no hace falta). Los resultados son siempre orientativos.",
+  "perfiles": {
+    "hipoteca-impagada": {
+      "preguntas": [
+        {
+          "texto": "PENDIENTE: pregunta 1 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        },
+        {
+          "texto": "PENDIENTE: pregunta 2 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        },
+        {
+          "texto": "PENDIENTE: pregunta 3 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        },
+        {
+          "texto": "PENDIENTE: pregunta 4 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        }
+      ],
+      "resultado": {
+        "pasando": "PENDIENTE: qué te está pasando",
+        "plazos": "PENDIENTE: qué plazos corren",
+        "llegara": "PENDIENTE: qué te va a llegar",
+        "salidas": "PENDIENTE: qué salidas existen"
+      }
+    },
+    "vivienda-subastada": {
+      "preguntas": [
+        {
+          "texto": "PENDIENTE: pregunta 1 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        },
+        {
+          "texto": "PENDIENTE: pregunta 2 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        },
+        {
+          "texto": "PENDIENTE: pregunta 3 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        },
+        {
+          "texto": "PENDIENTE: pregunta 4 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        }
+      ],
+      "resultado": {
+        "pasando": "PENDIENTE: qué te está pasando",
+        "plazos": "PENDIENTE: qué plazos corren",
+        "llegara": "PENDIENTE: qué te va a llegar",
+        "salidas": "PENDIENTE: qué salidas existen"
+      }
+    },
+    "inquilino-u-ocupante": {
+      "preguntas": [
+        {
+          "texto": "PENDIENTE: pregunta 1 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        },
+        {
+          "texto": "PENDIENTE: pregunta 2 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        },
+        {
+          "texto": "PENDIENTE: pregunta 3 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        },
+        {
+          "texto": "PENDIENTE: pregunta 4 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        }
+      ],
+      "resultado": {
+        "pasando": "PENDIENTE: qué te está pasando",
+        "plazos": "PENDIENTE: qué plazos corren",
+        "llegara": "PENDIENTE: qué te va a llegar",
+        "salidas": "PENDIENTE: qué salidas existen"
+      }
+    },
+    "avalista-o-familiar": {
+      "preguntas": [
+        {
+          "texto": "PENDIENTE: pregunta 1 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        },
+        {
+          "texto": "PENDIENTE: pregunta 2 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        },
+        {
+          "texto": "PENDIENTE: pregunta 3 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        },
+        {
+          "texto": "PENDIENTE: pregunta 4 (sin pedir datos personales)",
+          "respuestas": [
+            {
+              "texto": "PENDIENTE: respuesta A",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta B",
+              "nota": ""
+            },
+            {
+              "texto": "PENDIENTE: respuesta C",
+              "nota": ""
+            }
+          ]
+        }
+      ],
+      "resultado": {
+        "pasando": "PENDIENTE: qué te está pasando",
+        "plazos": "PENDIENTE: qué plazos corren",
+        "llegara": "PENDIENTE: qué te va a llegar",
+        "salidas": "PENDIENTE: qué salidas existen"
+      }
+    }
+  }
+}

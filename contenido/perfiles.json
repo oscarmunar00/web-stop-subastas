@@ -1,0 +1,78 @@
+{
+  "_ayuda": "Los cuatro perfiles de 'Tu situación' y el contenido de la página completa de cada uno. Las preguntas del diagnóstico van aparte, en diagnostico.json.",
+
+  "perfiles": [
+    {
+      "id": "hipoteca-impagada",
+      "titulo": "Hipoteca impagada",
+      "resumen": "Impago de la hipoteca, incluido el proceso hasta la subasta.",
+      "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
+      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para quien no puede pagar la hipoteca o tiene la subasta en curso)",
+      "bloques": {
+        "pasando": "PENDIENTE: qué te está pasando",
+        "plazos": "PENDIENTE: plazos que corren en esta situación",
+        "esperar": "PENDIENTE: qué esperar (qué te va a llegar y cuándo)",
+        "salidas": "PENDIENTE: posibles salidas (siempre orientativas)",
+        "ayuda": "PENDIENTE: cómo te ayudamos en este caso"
+      }
+    },
+    {
+      "id": "vivienda-subastada",
+      "titulo": "Vivienda subastada",
+      "resumen": "La vivienda ya se ha subastado y el ejecutado sigue viviendo en ella.",
+      "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
+      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para quien sigue viviendo en la vivienda ya subastada)",
+      "bloques": {
+        "pasando": "PENDIENTE: qué te está pasando",
+        "plazos": "PENDIENTE: plazos que corren en esta situación",
+        "esperar": "PENDIENTE: qué esperar (qué te va a llegar y cuándo)",
+        "salidas": "PENDIENTE: posibles salidas (siempre orientativas)",
+        "ayuda": "PENDIENTE: cómo te ayudamos en este caso"
+      }
+    },
+    {
+      "id": "inquilino-u-ocupante",
+      "titulo": "Inquilino u ocupante",
+      "resumen": "Inquilino u ocupante que quiere regularizar su situación.",
+      "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
+      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para el inquilino u ocupante que quiere regularizar)",
+      "bloques": {
+        "pasando": "PENDIENTE: qué te está pasando",
+        "plazos": "PENDIENTE: plazos que corren en esta situación",
+        "esperar": "PENDIENTE: qué esperar (qué te va a llegar y cuándo)",
+        "salidas": "PENDIENTE: posibles salidas (siempre orientativas)",
+        "ayuda": "PENDIENTE: cómo te ayudamos en este caso"
+      }
+    },
+    {
+      "id": "avalista-o-familiar",
+      "titulo": "Avalista o familiar",
+      "resumen": "Avalista o familiar del deudor.",
+      "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
+      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para el avalista o familiar del deudor)",
+      "bloques": {
+        "pasando": "PENDIENTE: qué te está pasando",
+        "plazos": "PENDIENTE: plazos que corren en esta situación",
+        "esperar": "PENDIENTE: qué esperar (qué te va a llegar y cuándo)",
+        "salidas": "PENDIENTE: posibles salidas (siempre orientativas)",
+        "ayuda": "PENDIENTE: cómo te ayudamos en este caso"
+      }
+    }
+  ],
+
+  "titulosBloques": {
+    "pasando": "Qué te está pasando",
+    "plazos": "Plazos",
+    "esperar": "Qué esperar",
+    "salidas": "Posibles salidas",
+    "ayuda": "Cómo te ayudamos"
+  },
+
+  "paginaPerfil": {
+    "etiqueta": "Tu situación",
+    "avisoOrientativo": "PENDIENTE: nota breve de que la información es orientativa y cada caso se estudia por separado",
+    "diagnosticoTitulo": "PENDIENTE: titular que invita a hacer el diagnóstico",
+    "diagnosticoBoton": "Analiza tu situación",
+    "otrosPerfiles": "Otras situaciones"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "_ayuda": "Preguntas frecuentes, agrupadas por tema. 'principal': true las muestra en la portada (máximo 5). 'video': deja vacío si no hay vídeo; si lo hay, pon la ruta del archivo (p. ej. /videos/pregunta-1.mp4) y se mostrará junto a la respuesta.",
+
+  "seo": {
+    "titulo": "Preguntas frecuentes",
+    "descripcion": "PENDIENTE: descripción para Google de Preguntas frecuentes"
+  },
+  "etiqueta": "Preguntas frecuentes",
+  "titulo": "PENDIENTE: titular de la página de preguntas",
+  "entradilla": "PENDIENTE: entradilla de la página",
+  "buscador": "Busca en las preguntas",
+  "sinResultados": "No encontramos ninguna pregunta con esas palabras.",
+  "noEncuentras": {
+    "titulo": "¿No encuentras tu pregunta?",
+    "texto": "PENDIENTE: frase que invita a preguntar en la cita gratuita"
+  },
+
+  "temas": [
+    {
+      "titulo": "PENDIENTE: tema 1",
+      "preguntas": [
+        { "pregunta": "PENDIENTE: pregunta principal 1", "respuesta": "PENDIENTE: respuesta", "principal": true, "video": "" },
+        { "pregunta": "PENDIENTE: pregunta principal 2", "respuesta": "PENDIENTE: respuesta", "principal": true, "video": "" },
+        { "pregunta": "PENDIENTE: pregunta", "respuesta": "PENDIENTE: respuesta", "principal": false, "video": "" }
+      ]
+    },
+    {
+      "titulo": "PENDIENTE: tema 2",
+      "preguntas": [
+        { "pregunta": "PENDIENTE: pregunta principal 3", "respuesta": "PENDIENTE: respuesta", "principal": true, "video": "" },
+        { "pregunta": "PENDIENTE: pregunta", "respuesta": "PENDIENTE: respuesta", "principal": false, "video": "" },
+        { "pregunta": "PENDIENTE: pregunta", "respuesta": "PENDIENTE: respuesta", "principal": false, "video": "" }
+      ]
+    },
+    {
+      "titulo": "PENDIENTE: tema 3",
+      "preguntas": [
+        { "pregunta": "PENDIENTE: pregunta principal 4", "respuesta": "PENDIENTE: respuesta", "principal": true, "video": "" },
+        { "pregunta": "PENDIENTE: pregunta principal 5", "respuesta": "PENDIENTE: respuesta", "principal": true, "video": "" },
+        { "pregunta": "PENDIENTE: pregunta", "respuesta": "PENDIENTE: respuesta", "principal": false, "video": "" }
+      ]
+    }
+  ]
+}

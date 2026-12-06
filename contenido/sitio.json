@@ -1,0 +1,90 @@
+{
+  "_ayuda": "Datos y textos comunes a toda la web. Cambia solo lo que va entre comillas a la derecha de los dos puntos. Un texto que empieza por 'PENDIENTE:' se ve en la web como un recuadro de pendiente.",
+  "empresa": {
+    "marca": "STOP Subastas",
+    "titular": "AyM Amana Abogados, S.L.",
+    "cif": "B88655519",
+    "domicilio": "Carrer de Sant Bartomeu, 35, local 57, 03560 El Campello (Alicante)",
+    "registro": "Registro Mercantil de Alicante, hoja A-206121, inscripción 1.ª",
+    "correo": "contacto@stopsubastas.com",
+    "telefono": "PENDIENTE: número de teléfono",
+    "telefonoEnlace": "",
+    "whatsapp": "PENDIENTE: número de WhatsApp",
+    "whatsappEnlace": "",
+    "dominio": "https://stopsubastas.com"
+  },
+  "logo": {
+    "marca": "STOP",
+    "resto": "Subastas",
+    "lema": "Asesoría jurídica y financiera"
+  },
+  "menu": [
+    {
+      "texto": "Inicio",
+      "enlace": "/"
+    },
+    {
+      "texto": "Tu situación",
+      "enlace": "/tu-situacion/"
+    },
+    {
+      "texto": "Cómo trabajamos",
+      "enlace": "/como-trabajamos/"
+    },
+    {
+      "texto": "Preguntas frecuentes",
+      "enlace": "/preguntas-frecuentes/"
+    },
+    {
+      "texto": "Quiénes somos",
+      "enlace": "/quienes-somos/"
+    },
+    {
+      "texto": "Contacto",
+      "enlace": "/contacto/"
+    }
+  ],
+  "botonCita": "Pide tu cita gratuita",
+  "botonDiagnostico": "Analiza tu situación",
+  "datosConfianza": [
+    {
+      "cifra": "+15",
+      "texto": "despachos colaboradores"
+    },
+    {
+      "cifra": "+25 años",
+      "texto": "de ejercicio de los abogados colaboradores"
+    },
+    {
+      "cifra": "España",
+      "texto": "atendemos en toda España"
+    },
+    {
+      "cifra": "< 24 h",
+      "texto": "respuesta en menos de 24 h"
+    }
+  ],
+  "garantias": [
+    "Estudio del caso gratuito",
+    "Te contactamos en menos de 24 h",
+    "Atendemos en toda España"
+  ],
+  "avisoOcupacion": "STOP Subastas no defiende la ocupación ilegal ni a quien no quiere regularizar su situación.",
+  "pie": {
+    "naturaleza": "STOP Subastas es una marca comercial de AyM Amana Abogados, S.L. Es una asesoría jurídica y financiera, no un despacho de abogados: la tramitación judicial la llevan despachos de abogados colaboradores.",
+    "legales": [
+      {
+        "texto": "Aviso legal",
+        "enlace": "/aviso-legal/"
+      },
+      {
+        "texto": "Privacidad",
+        "enlace": "/privacidad/"
+      },
+      {
+        "texto": "Cookies",
+        "enlace": "/cookies/"
+      }
+    ]
+  }
+}

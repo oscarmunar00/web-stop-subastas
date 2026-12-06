@@ -1,0 +1,39 @@
+{
+  "_ayuda": "Textos de la página /tu-situacion/ (la herramienta). Las preguntas, respuestas y resultados están en diagnostico.json.",
+
+  "seo": {
+    "titulo": "Tu situación",
+    "descripcion": "PENDIENTE: descripción para Google de la página Tu situación"
+  },
+  "etiqueta": "Portal de ayuda",
+  "titulo": "PENDIENTE: titular de la herramienta Tu situación",
+  "entradilla": "PENDIENTE: entradilla (qué va a encontrar el visitante y que no pedimos datos personales)",
+
+  "pasos": ["Elige tu caso", "Responde unas preguntas", "Tu resultado"],
+
+  "elegir": {
+    "titulo": "Elige tu caso",
+    "leerPagina": "Leer la página completa"
+  },
+  "preguntas": {
+    "progreso": "Pregunta {n} de {total}",
+    "atras": "Atrás",
+    "cambiarCaso": "Cambiar de caso"
+  },
+  "resultado": {
+    "etiqueta": "Tu resultado orientativo",
+    "titulos": {
+      "pasando": "Qué te está pasando",
+      "plazos": "Qué plazos corren",
+      "llegara": "Qué te va a llegar",
+      "salidas": "Qué salidas existen"
+    },
+    "notasRespuestas": "Según lo que nos has contado",
+    "aviso": "PENDIENTE: aviso de que el resultado es siempre orientativo",
+    "repetir": "Empezar de nuevo",
+    "leerPagina": "Leer la página completa de tu caso"
+  },
+  "cierre": {
+    "titulo": "Cada caso tiene números distintos. Pide tu cita gratuita y lo vemos con los tuyos."
+  }
+}

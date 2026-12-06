@@ -1,0 +1,57 @@
+{
+  "_ayuda": "Textos de /contacto/ y del formulario corto (que también aparece al final del diagnóstico).",
+  "seo": {
+    "titulo": "Contacto · Pide tu cita gratuita",
+    "descripcion": "PENDIENTE: descripción para Google de Contacto"
+  },
+  "etiqueta": "Contacto",
+  "titulo": "Pide tu cita gratuita",
+  "entradilla": "Te contactamos en menos de 24 h.",
+  "canales": {
+    "titulo": "Otras formas de contactar",
+    "telefono": "Teléfono",
+    "whatsapp": "WhatsApp",
+    "correo": "Correo"
+  },
+  "formulario": {
+    "titulo": "Déjanos tus datos",
+    "nombre": "Nombre",
+    "telefono": "Teléfono",
+    "perfil": "Tu situación",
+    "perfilElige": "Elige una opción",
+    "perfilOtra": "Otra situación",
+    "mensaje": "Mensaje",
+    "opcional": "(opcional)",
+    "consentimiento": "He leído y acepto la",
+    "enviar": "Pide tu cita gratuita",
+    "error": "Falta algún dato: revisa los campos marcados.",
+    "ok": "Se ha abierto tu programa de correo con la petición preparada. Pulsa «Enviar» para que nos llegue.",
+    "pendienteEnvio": "PENDIENTE: conectar el formulario a un sistema de envío (ahora prepara un correo a contacto@stopsubastas.com)",
+    "consentimientoEnlace": "política de privacidad"
+  },
+  "rgpd": {
+    "titulo": "Información básica sobre protección de datos",
+    "filas": [
+      [
+        "Responsable",
+        "AyM Amana Abogados, S.L."
+      ],
+      [
+        "Finalidad",
+        "Atender tu consulta y llamarte."
+      ],
+      [
+        "Legitimación",
+        "Tu petición de información antes de un posible encargo."
+      ],
+      [
+        "Destinatarios",
+        "No cedemos tus datos, salvo obligación legal o si nos pides que un abogado colaborador lleve tu caso."
+      ],
+      [
+        "Derechos",
+        "Acceder, rectificar y suprimir tus datos, entre otros."
+      ]
+    ]
+  }
+}

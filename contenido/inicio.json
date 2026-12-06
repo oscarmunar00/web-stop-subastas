@@ -1,0 +1,42 @@
+{
+  "_ayuda": "Textos de la portada (/). En el titular, ~~ ~~ marca la palabra tachada y * * la parte destacada en granate.",
+  "seo": {
+    "titulo": "STOP Subastas · Que gane quien vive en la vivienda",
+    "descripcion": "PENDIENTE: descripción para Google de la portada (1-2 frases)"
+  },
+  "hero": {
+    "titular": "Que gane ~~el banco~~ *quien vive en la vivienda*",
+    "subtitulos": [
+      "¿Los fondos buitre te están acosando para quedarse tu casa? Aquí empieza tu defensa.",
+      "Fondos buitre, inversores oportunistas, empresas de desocupación. Ellos ya tienen a sus expertos. Ahora tú también.",
+      "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti."
+    ],
+    "mostrarSelectorVariantes": true
+  },
+  "quienesSomos": {
+    "etiqueta": "Quiénes somos",
+    "titulo": "PENDIENTE: titular corto (qué hacemos y de qué lado estamos)",
+    "texto": "PENDIENTE: 3-4 líneas: qué hacemos y de qué lado estamos",
+    "enlace": "Conoce quiénes somos"
+  },
+  "tuSituacion": {
+    "etiqueta": "Tu situación",
+    "titulo": "PENDIENTE: titular de la sección de perfiles",
+    "texto": "",
+    "enlace": "Ver todas las situaciones"
+  },
+  "comoTrabajamos": {
+    "etiqueta": "Cómo trabajamos",
+    "titulo": "PENDIENTE: titular del resumen del proceso",
+    "enlace": "Ver cómo trabajamos"
+  },
+  "preguntas": {
+    "etiqueta": "Preguntas frecuentes",
+    "titulo": "PENDIENTE: titular de las preguntas principales",
+    "enlace": "Ver todas las preguntas"
+  },
+  "cierre": {
+    "titulo": "Pide tu cita gratuita",
+    "texto": "PENDIENTE: frase de cierre que invita a pedir la cita gratuita"
+  }
+}

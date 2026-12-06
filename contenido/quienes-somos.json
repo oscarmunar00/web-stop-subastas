@@ -1,0 +1,35 @@
+{
+  "_ayuda": "Textos de /quienes-somos/. Para añadir un colaborador al equipo, copia una ficha entera (de { a }) y cambia los datos. 'foto': ruta de la imagen (p. ej. /assets/equipo/oscar.jpg); vacío = hueco de foto pendiente.",
+
+  "seo": {
+    "titulo": "Quiénes somos",
+    "descripcion": "PENDIENTE: descripción para Google de Quiénes somos"
+  },
+  "etiqueta": "Quiénes somos",
+  "titulo": "PENDIENTE: titular de Quiénes somos (100% del lado de los afectados)",
+  "entradilla": "PENDIENTE: entradilla de la página",
+
+  "porQue": {
+    "titulo": "Por qué existe STOP Subastas",
+    "texto": "PENDIENTE: por qué existe STOP Subastas (2-3 párrafos)"
+  },
+
+  "equipo": {
+    "titulo": "El equipo",
+    "fichas": [
+      { "nombre": "Óscar Munar Gisbert", "cargo": "Director", "texto": "PENDIENTE: 2 líneas sobre Óscar", "foto": "" },
+      { "nombre": "PENDIENTE: nombre del socio", "cargo": "PENDIENTE: cargo", "texto": "PENDIENTE: 2 líneas sobre el socio", "foto": "" }
+    ]
+  },
+
+  "red": {
+    "titulo": "Red de abogados colaboradores",
+    "texto": "La tramitación judicial la llevan despachos de abogados colaboradores.",
+    "datos": [
+      { "cifra": "+15", "texto": "despachos colaboradores" },
+      { "cifra": "+25 años", "texto": "de ejercicio de los abogados colaboradores" },
+      { "cifra": "Universidad de Alicante", "texto": "colaboramos con abogados que son profesores de la Universidad de Alicante" },
+      { "cifra": "Toda España", "texto": "atendemos en toda España" }
+    ]
+  }
+}
