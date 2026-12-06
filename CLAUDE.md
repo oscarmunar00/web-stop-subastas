@@ -77,8 +77,10 @@ Si algo de la web contradice este archivo, manda este archivo.
   4. Preguntas frecuentes: en texto para el lanzamiento, con hueco por pregunta para un vídeo corto de Óscar.
   5. Quiénes somos: equipo con fichas (lanzamiento: solo Óscar y su socio; quizá 2-3 colaboradores más adelante). Abogados colaboradores mencionados sin nombres ni fotos; aviso
      discreto sobre la ocupación ilegal.
-  6. Contacto y páginas legales en el pie. El formulario envía los datos de verdad a contacto＠stopsubastas.com con
-     Web3Forms (servicio compatible con web estática; la clave de acceso va en `contenido/sitio.json`).
+  6. Contacto y páginas legales en el pie. Los formularios (contacto y diagnóstico) envían los datos de verdad a
+     contacto＠stopsubastas.com con un script PHP propio alojado en Hostinger (`enviar.php`), sin servicios externos.
+     Antispam propio: campo trampa oculto y límite de envíos por IP. Al pie de cada formulario, aviso breve de
+     privacidad y casilla de aceptación sin marcar.
 - Sin sección de artículos/blog por ahora. Vídeos solo en la web (no redes de momento).
 - El cliente quiere poder cambiar él mismo frases pequeñas: los textos deben vivir en archivos de contenido sencillos,
   separados del diseño.

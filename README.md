@@ -1,7 +1,7 @@
 # Web de STOP Subastas (stopsubastas.com)
 
 Web estática multipágina, sin WordPress, lista para subir a Hostinger. Sin cookies; la tipografía va alojada en la
-propia web y el único servicio externo es Web3Forms, para enviar el formulario. Lee antes `CLAUDE.md` y `Mapa de paginas.md`.
+propia web y los formularios se envían con un script PHP propio (`enviar.php`), sin servicios externos. Lee antes `CLAUDE.md` y `Mapa de paginas.md`.
 
 ## Dónde está cada cosa
 
@@ -41,14 +41,21 @@ Para quitar el selector antes de publicar: `contenido/inicio.json` → `"mostrar
 
 Para abrir la web sin servidor (doble clic en los archivos): `PREVIEW=1 node src/build.mjs` genera `site-preview/`.
 
-## Formulario (Web3Forms)
+## Formulario (script PHP propio en Hostinger)
 
-Los dos formularios (Contacto y cierre del diagnóstico) envían los datos a contacto@stopsubastas.com con
-[Web3Forms](https://web3forms.com), que funciona en una web estática sin servidor propio.
-1. En web3forms.com, escribe `contacto@stopsubastas.com` en «Create your Access Key» y confirma el correo.
-2. Pega la clave recibida en `contenido/sitio.json` → `"formulario"` → `"clave"`.
-3. `npm run build` y sube `site/` de nuevo.
-Sin clave, el formulario abre el programa de correo del visitante y la web muestra un aviso «Pendiente».
+Los dos formularios (Contacto y cierre del diagnóstico) envían a `enviar.php`, que manda un correo a
+contacto@stopsubastas.com con `mail()` de PHP. Funciona con y sin JavaScript. No usa cookies ni servicios externos.
+- Plantilla: `src/php/enviar.php`. El build genera `site/enviar.php` con los datos de `contenido/sitio.json` →
+  `"formulario"` (destino, remitente, asunto, límites) y los mensajes de `contenido/contacto.json`.
+- Antispam: campo trampa oculto (`web`), tiempo mínimo de 3 s desde que se abre la página y límite de envíos por IP
+  (3 por hora y 6 por día) más un tope de 150 al día para toda la web. A los robots se les responde «ok» sin enviar nada.
+- Las IP no se guardan: solo una huella cifrada con sal, que se borra a las 24 h. El registro va en
+  `../stopsubastas-formulario/` (fuera de `public_html`); si no se puede escribir ahí, en `public_html/.formulario-limites/`
+  protegida con `.htaccess`.
+- Al pie de cada formulario: información básica de protección de datos y casilla de aceptación sin marcar (obligatoria).
+
+Requisitos en Hostinger: PHP 8 activo, la función `mail()` habilitada y el buzón `contacto@stopsubastas.com` creado
+(el remitente tiene que ser un buzón real del dominio).
 
 ## Subir a Hostinger
 
