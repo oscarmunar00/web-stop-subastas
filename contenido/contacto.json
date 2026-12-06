@@ -25,9 +25,11 @@
     "consentimiento": "He leído y acepto la",
     "enviar": "Pide tu cita gratuita",
     "error": "Falta algún dato: revisa los campos marcados.",
-    "ok": "Se ha abierto tu programa de correo con la petición preparada. Pulsa «Enviar» para que nos llegue.",
-    "pendienteEnvio": "PENDIENTE: conectar el formulario a un sistema de envío (ahora prepara un correo a contacto@stopsubastas.com)",
-    "consentimientoEnlace": "política de privacidad"
+    "ok": "Recibido. Te contactamos en menos de 24 h.",
+    "consentimientoEnlace": "política de privacidad",
+    "okCorreo": "Se ha abierto tu programa de correo con la petición preparada. Pulsa «Enviar» para que nos llegue.",
+    "enviando": "Enviando…",
+    "errorEnvio": "No hemos podido enviar tu petición. Llámanos o escríbenos por WhatsApp al 603 67 80 93."
   },
   "rgpd": {
     "titulo": "Información básica sobre protección de datos",

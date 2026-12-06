@@ -27,11 +27,20 @@ const E = S.empresa;
 const pages = [];
 const add = (path, render) => pages.push({ path, render });
 const render = (c, opts) => page(c, S, PERFILES, opts);
-const ICONO_PERFIL = { 'hipoteca-impagada': 'wallet', 'vivienda-subastada': 'gavel', 'inquilino-u-ocupante': 'key', 'avalista-o-familiar': 'users' };
+const ICONO_PERFIL = Object.fromEntries(PERFILES.map((x) => [x.id, x.icono || 'home']));
+const FORM = S.formulario || {};
+
+// Comprobación del diagnóstico: entre minimoPreguntas y maximoPreguntas por perfil.
+for (const x of PERFILES) {
+  const n = DIAG.perfiles[x.id]?.preguntas?.length ?? 0;
+  if (n < (DIAG.minimoPreguntas || 0) || n > (DIAG.maximoPreguntas || Infinity)) console.warn(`⚠ diagnostico.json: el perfil «${x.id}» tiene ${n} preguntas (deben ser entre ${DIAG.minimoPreguntas} y ${DIAG.maximoPreguntas}).`);
+}
+for (const id of Object.keys(DIAG.perfiles)) if (!PERFILES.some((x) => x.id === id)) console.warn(`⚠ diagnostico.json: «${id}» no es ningún perfil de perfiles.json.`);
 
 const ORG_SCHEMA = {
   '@context': 'https://schema.org', '@type': 'ProfessionalService',
   name: E.marca, legalName: E.titular, taxID: E.cif, url: E.dominio, email: E.correo, areaServed: 'ES',
+  ...(E.telefonoEnlace ? { telephone: E.telefonoEnlace.replace('tel:', '') } : {}),
   address: { '@type': 'PostalAddress', streetAddress: 'Carrer de Sant Bartomeu, 35, local 57', postalCode: '03560', addressLocality: 'El Campello', addressRegion: 'Alicante', addressCountry: 'ES' },
 };
 
@@ -45,7 +54,7 @@ const tarjetasPerfil = (c, { hrefDe = (x) => `/tu-situacion/${x.id}/`, cls = '',
   <li><a class="perfil" href="${c.u(hrefDe(x))}">
     <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 24)}</span><span class="perfil__n">0${i + 1}</span></span>
     <span class="perfil__t">${t(x.titulo)}</span>
-    <span class="perfil__d">${t(x.resumen)}</span>
+    ${x.resumen ? `<span class="perfil__d">${t(x.resumen)}</span>` : ''}
     <span class="perfil__go">${icon('arrow', 20)}</span>
   </a></li>`).join('')}</ul>`;
 
@@ -62,21 +71,24 @@ const faqItem = (q, i, idp) => `<details class="faq__item" data-faq-item>
 // Formulario corto de cita (Contacto y cierre del diagnóstico).
 function formulario(c, id = 'form-cita', { titulo = true } = {}) {
   const F = CO.formulario;
-  return `<form class="form" id="${id}" novalidate data-form-cita data-mail="${esc(E.correo)}" data-ok="${esc(F.ok)}" data-err="${esc(F.error)}">
+  // Con clave de Web3Forms el formulario envía de verdad (también sin JavaScript); sin clave, prepara un correo.
+  const envio = FORM.clave ? ` action="${esc(FORM.servicio)}" method="POST" data-servicio="${esc(FORM.servicio)}"` : '';
+  return `<form class="form" id="${id}" novalidate data-form-cita${envio} data-mail="${esc(E.correo)}" data-ok="${esc(FORM.clave ? F.ok : F.okCorreo)}" data-err="${esc(F.error)}" data-err-envio="${esc(F.errorEnvio)}" data-enviando="${esc(F.enviando)}">
+    ${FORM.clave ? `<input type="hidden" name="access_key" value="${esc(FORM.clave)}"><input type="hidden" name="subject" value="${esc(FORM.asunto)}"><input type="hidden" name="from_name" value="Web ${esc(E.marca)}"><input type="hidden" name="origen" value="${esc(id === 'form-diag' ? 'Diagnóstico Tu situación' : 'Página de contacto')}"><input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">` : ''}
     ${titulo ? `<h2 class="form__t">${t(F.titulo)}</h2>` : ''}
     <div class="form__row">
       <div class="field"><label for="${id}-nombre">${t(F.nombre)}</label><input id="${id}-nombre" name="nombre" autocomplete="name" required></div>
       <div class="field"><label for="${id}-telefono">${t(F.telefono)}</label><input id="${id}-telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required></div>
     </div>
     <div class="field"><label for="${id}-perfil">${t(F.perfil)}</label>
-      <select id="${id}-perfil" name="perfil" required data-perfil-select><option value="">${esc(F.perfilElige)}</option>${PERFILES.map((x) => `<option value="${x.id}">${esc(plano(x.titulo))}</option>`).join('')}<option value="otra">${esc(F.perfilOtra)}</option></select></div>
+      <select id="${id}-perfil" name="situacion" required data-perfil-select><option value="">${esc(F.perfilElige)}</option>${PERFILES.map((x) => `<option value="${esc(plano(x.titulo))}" data-id="${x.id}">${esc(plano(x.titulo))}</option>`).join('')}<option>${esc(F.perfilOtra)}</option></select></div>
     <div class="field"><label for="${id}-mensaje">${t(F.mensaje)} <span class="opt">${t(F.opcional)}</span></label><textarea id="${id}-mensaje" name="mensaje" rows="4"></textarea></div>
     <div class="field field--check"><label><input type="checkbox" name="privacidad" required> <span>${t(F.consentimiento)} <a href="${c.u('/privacidad/')}">${t(F.consentimientoEnlace)}</a>.</span></label></div>
     <details class="rgpd"><summary>${t(CO.rgpd.titulo)}</summary><dl>${CO.rgpd.filas.map(([k, v]) => `<div><dt>${t(k)}</dt><dd>${t(v)}</dd></div>`).join('')}<div><dt>Más información</dt><dd><a href="${c.u('/privacidad/')}">Política de privacidad</a></dd></div></dl></details>
     <p class="form__err" role="alert" hidden></p>
     <button class="btn btn--granate btn--lg btn--block" type="submit">${t(F.enviar)} ${icon('arrow', 18)}</button>
     <p class="form__ok" role="status" hidden tabindex="-1"></p>
-    ${F.pendienteEnvio ? `<div class="form__pend">${p(F.pendienteEnvio)}</div>` : ''}
+    ${FORM.clave ? '' : `<div class="form__pend">${p('PENDIENTE: activar el envío del formulario (pegar la clave de Web3Forms en contenido/sitio.json); mientras tanto prepara un correo')}</div>`}
   </form>`;
 }
 
@@ -118,7 +130,7 @@ add('/', (c) => {
   <div class="wrap">
     ${cabSeccion(INICIO.tuSituacion.etiqueta, INICIO.tuSituacion.titulo, enlaceMas(c, '/tu-situacion/', INICIO.tuSituacion.enlace), 'sit-t')}
     ${INICIO.tuSituacion.texto ? p(INICIO.tuSituacion.texto, 'sec__intro') : ''}
-    ${tarjetasPerfil(c, { hrefDe: (x) => `/tu-situacion/?perfil=${x.id}` })}
+    ${tarjetasPerfil(c, { hrefDe: (x) => `/tu-situacion/?perfil=${x.id}`, cls: 'perfiles--3' })}
   </div>
 </section>
 
@@ -177,10 +189,10 @@ add('/tu-situacion/', (c) => {
 
       <div class="diag__panel" data-panel="elegir">
         <h2 class="diag__t">${t(TS.elegir.titulo)}</h2>
-        <ul class="perfiles perfiles--diag">${PERFILES.map((x, i) => `
+        <ul class="perfiles perfiles--diag perfiles--3">${PERFILES.map((x, i) => `
           <li><a class="perfil" href="${c.u(`/tu-situacion/${x.id}/`)}" data-elegir="${x.id}">
             <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 24)}</span><span class="perfil__n">0${i + 1}</span></span>
-            <span class="perfil__t">${t(x.titulo)}</span><span class="perfil__d">${t(x.resumen)}</span><span class="perfil__go">${icon('arrow', 20)}</span>
+            <span class="perfil__t">${t(x.titulo)}</span>${x.resumen ? `<span class="perfil__d">${t(x.resumen)}</span>` : ''}<span class="perfil__go">${icon('arrow', 20)}</span>
           </a></li>`).join('')}</ul>
         <p class="diag__leer">${t(TS.elegir.leerPagina)}: ${PERFILES.map((x) => `<a href="${c.u(`/tu-situacion/${x.id}/`)}">${t(x.titulo)}</a>`).join(' · ')}</p>
       </div>
@@ -222,7 +234,7 @@ for (const x of PERFILES) {
   add(`/tu-situacion/${x.id}/`, (c) => render(c, {
     title: x.titulo, description: x.seoDescripcion,
     body: phero(c, { etiqueta: PP.etiqueta, titulo: x.titulo, entradilla: x.entradilla, migas: [['Tu situación', '/tu-situacion/'], [x.titulo, `/tu-situacion/${x.id}/`]], cls: 'phero--perfil',
-      extra: `<p class="phero__resumen">${icon(ICONO_PERFIL[x.id], 20)} ${t(x.resumen)}</p>` }) + `
+      extra: x.resumen ? `<p class="phero__resumen">${icon(ICONO_PERFIL[x.id], 20)} ${t(x.resumen)}</p>` : '' }) + `
 <div class="wrap layout">
   <article class="prosa">
     ${Object.entries(TB).map(([k, v], i) => `<section class="bloque"><h2><span class="bloque__n">0${i + 1}</span>${t(v)}</h2>${p(x.bloques[k])}</section>`).join('')}

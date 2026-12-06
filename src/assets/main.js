@@ -82,12 +82,13 @@ document.documentElement.classList.remove('no-js');
     });
   }
 
-  // Formularios de cita: validan y preparan un correo.
-  // PENDIENTE: conectar con el sistema de envío definitivo (formulario PHP en Hostinger o servicio de formularios).
+  // Formularios de cita: validan y envían a Web3Forms (si hay clave en contenido/sitio.json)
+  // o, si no la hay, preparan un correo en el programa del visitante.
   $$('[data-form-cita]').forEach((form) => {
     const err = $('.form__err', form);
     const ok = $('.form__ok', form);
-    form.addEventListener('submit', (e) => {
+    const boton = $('button[type=submit]', form);
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
       const bad = $$('[required]', form).filter((f) => (f.type === 'checkbox' ? !f.checked : !f.value.trim()));
       $$('[aria-invalid]', form).forEach((f) => f.removeAttribute('aria-invalid'));
@@ -100,13 +101,31 @@ document.documentElement.classList.remove('no-js');
       }
       err.hidden = true;
       const d = new FormData(form);
-      const sel = $('select[name=perfil]', form);
-      const perfil = sel.options[sel.selectedIndex].text;
-      const body = [`Nombre: ${d.get('nombre')}`, `Teléfono: ${d.get('telefono')}`, `Situación: ${perfil}`, '', `Mensaje: ${d.get('mensaje') || '—'}`].join('\n');
-      window.location.href = `mailto:${form.dataset.mail}?subject=${encodeURIComponent('Cita gratuita: ' + perfil)}&body=${encodeURIComponent(body)}`;
-      ok.textContent = form.dataset.ok;
-      ok.hidden = false;
-      ok.focus();
+      const fin = () => { ok.textContent = form.dataset.ok; ok.hidden = false; ok.focus(); };
+      if (form.dataset.servicio) {
+        const txt = boton.innerHTML;
+        boton.disabled = true;
+        boton.textContent = form.dataset.enviando;
+        try {
+          d.set('privacidad', 'Aceptada');
+          const r = await fetch(form.dataset.servicio, { method: 'POST', headers: { Accept: 'application/json' }, body: d });
+          const j = await r.json().catch(() => ({}));
+          if (!r.ok || j.success === false) throw new Error(j.message || String(r.status));
+          form.reset();
+          $$('.field, .form__row, .rgpd, button[type=submit]', form).forEach((el) => { el.hidden = true; });
+          fin();
+        } catch (x) {
+          err.textContent = form.dataset.errEnvio;
+          err.hidden = false;
+        } finally {
+          boton.disabled = false;
+          boton.innerHTML = txt;
+        }
+        return;
+      }
+      const body = [`Nombre: ${d.get('nombre')}`, `Teléfono: ${d.get('telefono')}`, `Situación: ${d.get('situacion')}`, '', `Mensaje: ${d.get('mensaje') || '—'}`].join('\n');
+      window.location.href = `mailto:${form.dataset.mail}?subject=${encodeURIComponent('Cita gratuita: ' + d.get('situacion'))}&body=${encodeURIComponent(body)}`;
+      fin();
     });
   });
 
@@ -118,7 +137,7 @@ document.documentElement.classList.remove('no-js');
     const panels = Object.fromEntries($$('[data-panel]', diag).map((p) => [p.dataset.panel, p]));
     const steps = $$('.diag__steps li', diag);
     const bar = $('[data-diag-bar]', diag);
-    const formSel = $('#form-diag select[name=perfil]');
+    const formSel = $('#form-diag select[name=situacion]');
     let perfil = null;
     let i = 0;
     let respuestas = [];
@@ -171,7 +190,7 @@ document.documentElement.classList.remove('no-js');
       $('[data-diag-notas]', diag).hidden = !notas.length;
       $('[data-diag-notas-in]', diag).innerHTML = notas.join('');
       $('[data-diag-pagina]', diag).href = P.pagina;
-      if (formSel) formSel.value = perfil;
+      if (formSel) { const o = formSel.querySelector(`option[data-id="${perfil}"]`); if (o) formSel.value = o.value; }
       mostrar('resultado', 3, 100);
       $('[data-diag-rt]', diag).focus({ preventScroll: true });
       scrollArriba();

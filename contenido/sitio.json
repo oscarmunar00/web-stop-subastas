@@ -7,10 +7,10 @@
     "domicilio": "Carrer de Sant Bartomeu, 35, local 57, 03560 El Campello (Alicante)",
     "registro": "Registro Mercantil de Alicante, hoja A-206121, inscripción 1.ª",
     "correo": "contacto@stopsubastas.com",
-    "telefono": "PENDIENTE: número de teléfono",
-    "telefonoEnlace": "",
-    "whatsapp": "PENDIENTE: número de WhatsApp",
-    "whatsappEnlace": "",
+    "telefono": "603 67 80 93",
+    "telefonoEnlace": "tel:+34603678093",
+    "whatsapp": "603 67 80 93",
+    "whatsappEnlace": "https://wa.me/34603678093",
     "dominio": "https://stopsubastas.com"
   },
   "logo": {
@@ -86,5 +86,11 @@
         "enlace": "/cookies/"
       }
     ]
+  },
+  "formulario": {
+    "_ayuda": "Envío del formulario con Web3Forms (web3forms.com). Pega aquí la 'Access Key' que te llega por correo. Mientras esté vacía, el formulario abre el programa de correo del visitante.",
+    "servicio": "https://api.web3forms.com/submit",
+    "clave": "",
+    "asunto": "Nueva petición de cita gratuita desde stopsubastas.com"
   }
 }

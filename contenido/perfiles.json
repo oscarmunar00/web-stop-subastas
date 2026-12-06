@@ -1,13 +1,13 @@
 {
-  "_ayuda": "Los cuatro perfiles de 'Tu situación' y el contenido de la página completa de cada uno. Las preguntas del diagnóstico van aparte, en diagnostico.json.",
-
+  "_ayuda": "Los seis perfiles de 'Tu situación' (tarjetas de la portada, diagnóstico, formulario y página completa de cada uno). 'id' es también la dirección de su página: /tu-situacion/<id>/ (no lo cambies sin avisar). 'resumen' es la línea pequeña bajo el título (puede ir vacía). 'icono': home, building, file, users, key, door, wallet, gavel, hand. Las preguntas del diagnóstico van aparte, en diagnostico.json.",
   "perfiles": [
     {
-      "id": "hipoteca-impagada",
-      "titulo": "Hipoteca impagada",
-      "resumen": "Impago de la hipoteca, incluido el proceso hasta la subasta.",
+      "id": "propietario",
+      "titulo": "Soy el propietario",
+      "resumen": "Firmé la hipoteca.",
+      "icono": "home",
       "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
-      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para quien no puede pagar la hipoteca o tiene la subasta en curso)",
+      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para este perfil)",
       "bloques": {
         "pasando": "PENDIENTE: qué te está pasando",
         "plazos": "PENDIENTE: plazos que corren en esta situación",
@@ -17,11 +17,12 @@
       }
     },
     {
-      "id": "vivienda-subastada",
-      "titulo": "Vivienda subastada",
-      "resumen": "La vivienda ya se ha subastado y el ejecutado sigue viviendo en ella.",
+      "id": "ex-propietario",
+      "titulo": "Soy el ex propietario",
+      "resumen": "La vivienda ya es del banco o de un fondo.",
+      "icono": "building",
       "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
-      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para quien sigue viviendo en la vivienda ya subastada)",
+      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para este perfil)",
       "bloques": {
         "pasando": "PENDIENTE: qué te está pasando",
         "plazos": "PENDIENTE: plazos que corren en esta situación",
@@ -31,11 +32,12 @@
       }
     },
     {
-      "id": "inquilino-u-ocupante",
-      "titulo": "Inquilino u ocupante",
-      "resumen": "Inquilino u ocupante que quiere regularizar su situación.",
+      "id": "avalista",
+      "titulo": "Soy avalista",
+      "resumen": "",
+      "icono": "file",
       "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
-      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para el inquilino u ocupante que quiere regularizar)",
+      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para este perfil)",
       "bloques": {
         "pasando": "PENDIENTE: qué te está pasando",
         "plazos": "PENDIENTE: plazos que corren en esta situación",
@@ -45,11 +47,42 @@
       }
     },
     {
-      "id": "avalista-o-familiar",
-      "titulo": "Avalista o familiar",
-      "resumen": "Avalista o familiar del deudor.",
+      "id": "familiar-del-propietario",
+      "titulo": "Soy familiar del propietario y vivo en la casa",
+      "resumen": "",
+      "icono": "users",
       "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
-      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para el avalista o familiar del deudor)",
+      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para este perfil)",
+      "bloques": {
+        "pasando": "PENDIENTE: qué te está pasando",
+        "plazos": "PENDIENTE: plazos que corren en esta situación",
+        "esperar": "PENDIENTE: qué esperar (qué te va a llegar y cuándo)",
+        "salidas": "PENDIENTE: posibles salidas (siempre orientativas)",
+        "ayuda": "PENDIENTE: cómo te ayudamos en este caso"
+      }
+    },
+    {
+      "id": "inquilino",
+      "titulo": "Soy inquilino",
+      "resumen": "",
+      "icono": "key",
+      "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
+      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para este perfil)",
+      "bloques": {
+        "pasando": "PENDIENTE: qué te está pasando",
+        "plazos": "PENDIENTE: plazos que corren en esta situación",
+        "esperar": "PENDIENTE: qué esperar (qué te va a llegar y cuándo)",
+        "salidas": "PENDIENTE: posibles salidas (siempre orientativas)",
+        "ayuda": "PENDIENTE: cómo te ayudamos en este caso"
+      }
+    },
+    {
+      "id": "vivo-sin-contrato",
+      "titulo": "Vivo en la vivienda sin contrato y quiero regularizar mi situación",
+      "resumen": "",
+      "icono": "door",
+      "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
+      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para este perfil)",
       "bloques": {
         "pasando": "PENDIENTE: qué te está pasando",
         "plazos": "PENDIENTE: plazos que corren en esta situación",
@@ -59,7 +92,6 @@
       }
     }
   ],
-
   "titulosBloques": {
     "pasando": "Qué te está pasando",
     "plazos": "Plazos",
@@ -67,7 +99,6 @@
     "salidas": "Posibles salidas",
     "ayuda": "Cómo te ayudamos"
   },
-
   "paginaPerfil": {
     "etiqueta": "Tu situación",
     "avisoOrientativo": "PENDIENTE: nota breve de que la información es orientativa y cada caso se estudia por separado",
