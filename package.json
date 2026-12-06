@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node src/build.mjs",
+    "check": "node src/build.mjs && node src/comprobar-enlaces.mjs site",
     "start": "node src/build.mjs && npx --yes serve site"
   }
 }

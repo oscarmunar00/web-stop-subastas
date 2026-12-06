@@ -37,3 +37,13 @@ const P = {
 export function icon(name, size = 24, cls = '') {
   return `<svg class="ico${cls ? ' ' + cls : ''}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[name] || P.info}</svg>`;
 }
+
+// Iconos añadidos para el rediseño de diciembre de 2026.
+Object.assign(P, {
+  play: '<path d="M6 4l14 8-14 8z"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  arrowL: '<path d="M19 12H5M12 19l-7-7 7-7"/>',
+  user: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+  globe: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/>',
+  menu: '<path d="M3 6h18M3 12h18M3 18h18"/>',
+});

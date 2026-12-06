@@ -1,35 +1,51 @@
-# Web de STOP Subastas
+# Web de STOP Subastas (stopsubastas.com)
 
-Web estática, sin cookies ni servicios de terceros (la tipografía va alojada en la propia web).
+Web estática multipágina, sin WordPress, lista para subir a Hostinger. Sin cookies ni servicios de terceros
+(la tipografía va alojada en la propia web). Lee antes `CLAUDE.md` y `Mapa de paginas.md`.
 
-## Cómo funciona
+## Dónde está cada cosa
 
-- `contenido/` — los textos originales del dossier (Markdown), como referencia.
-- `src/content/` — los textos que usa la web: datos de empresa, situaciones, servicios, plazos, fases, glosario.
-- `src/build.mjs` — monta todas las páginas.
-- `src/assets/` — estilos (`styles.css`), interacción (`main.js`), fuentes y favicon.
-- `site/` — **la web generada**, lista para subir a cualquier hosting estático.
+- `contenido/` — **todos los textos**, en archivos sencillos (uno por página). Aquí se cambian las frases.
+  - `sitio.json` — datos de empresa, teléfono, WhatsApp, menú, pie, datos de confianza, aviso de ocupación.
+  - `inicio.json` — portada, con las tres variantes del subtítulo.
+  - `perfiles.json` — los 4 perfiles de «Tu situación» y el contenido de su página completa.
+  - `tu-situacion.json` — textos de la herramienta de diagnóstico.
+  - `diagnostico.json` — **preguntas, respuestas y resultados del diagnóstico** (archivo de datos).
+  - `como-trabajamos.json`, `preguntas-frecuentes.json`, `quienes-somos.json`, `contacto.json`.
+- `src/` — el diseño y el generador: `build.mjs` (monta las páginas), `lib/layout.mjs` (cabecera, menú, pie),
+  `assets/styles.css` (colores y estilos), `assets/main.js` (menú, diagnóstico, buscador, formulario).
+- `src/lib/legal.mjs` — aviso legal, privacidad y cookies, **copiados sin cambios** de la rama anterior.
+- `site/` — **la web generada**: es lo que se sube a Hostinger (`public_html`).
+- `capturas/` — capturas de revisión (móvil 375 px y ordenador 1440 px).
+- `PENDIENTES.md` — lista de todos los huecos pendientes, por página (se regenera con cada build).
 
-Para regenerar la web después de cambiar algo:
+## Cómo cambiar un texto
 
-```
-npm run build      # genera site/
+Abre el archivo de `contenido/` y cambia solo lo que va entre comillas a la derecha de los dos puntos.
+- Un texto que empieza por `PENDIENTE:` se ve en la web como un recuadro rayado «Pendiente».
+- `~~palabra~~` la tacha, `*texto*` lo destaca en granate y cursiva, `**texto**` lo pone en negrita.
+- Para varios párrafos, deja una línea en blanco escribiendo `\n\n` entre ellos.
+
+Después, regenera la web.
+
+## Construir y previsualizar
+
+```bash
+npm run build      # genera site/ y PENDIENTES.md
+npm run check      # genera y comprueba que no hay enlaces internos rotos
 npm start          # genera y la abre en http://localhost:3000
 ```
 
-## Cambios rápidos
+Variantes de la portada: `/`, `/?v=2`, `/?v=3` (o el selector «Vista previa · subtítulo» de la portada).
+Para quitar el selector antes de publicar: `contenido/inicio.json` → `"mostrarSelectorVariantes": false`.
 
-- **Teléfono, correo, dirección, horario:** `src/content/datos.mjs` → `EMPRESA`.
-- **Colores:** `src/assets/styles.css` → variables `--brand`, `--accent` al principio.
-- **Logo:** función `logo()` en `src/lib/layout.mjs` y `src/assets/favicon.svg`.
+Para abrir la web sin servidor (doble clic en los archivos): `PREVIEW=1 node src/build.mjs` genera `site-preview/`.
 
-## Pendiente
+## Subir a Hostinger
 
-Los huecos marcados en el dossier se ven en la web con un recuadro amarillo «PENDIENTE»
-(búscalos con `grep -rn pendiente src/`):
+Sube el contenido de `site/` (incluido `.htaccess`, que configura la página 404 y la caché) a `public_html`.
 
-- Texto propio de las 10 páginas de «Tu situación» (ahora se montan con lo que dicen las guías).
-- Casos reales y reseñas de Google.
-- Cómo cobráis (Cómo trabajamos), horario de atención, acreditación de la visita.
-- Política de privacidad completa.
-- Envío del formulario: ahora prepara un correo en el programa del usuario; falta conectarlo a un sistema de envío.
+## Marca
+
+Colores en `src/assets/styles.css` (variables `--granate`, `--tinta`…). Títulos en Source Serif 4 (licencia OFL,
+`src/assets/fonts/`), texto en Arial. El logo es provisional: falta el logo de las tarjetas de visita.
