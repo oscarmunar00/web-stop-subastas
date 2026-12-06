@@ -75,8 +75,8 @@ Textos y fotos: PENDIENTE.
 
 ## 6. Contacto (`/contacto/`)
 Formulario corto (nombre, teléfono, perfil, mensaje opcional, consentimiento de privacidad), teléfono, WhatsApp,
-correo contacto＠stopsubastas.com, "te contactamos en menos de 24 h". Teléfono y WhatsApp: 603 67 80 93.
-Los formularios (contacto y diagnóstico) envían los datos a contacto＠stopsubastas.com con un script PHP propio en Hostinger,
+correo contacto@stopsubastas.com, "te contactamos en menos de 24 h". Teléfono y WhatsApp: 603 67 80 93.
+Los formularios (contacto y diagnóstico) envían los datos a contacto@stopsubastas.com con un script PHP propio en Hostinger,
 con antispam propio (campo trampa oculto y límite de envíos por IP), aviso breve de privacidad y casilla de aceptación sin marcar.
 
 ## Pie (todas las páginas)

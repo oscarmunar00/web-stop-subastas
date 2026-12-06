@@ -1,679 +1,864 @@
 {
-  "_ayuda": "Preguntas, respuestas y resultados del diagnóstico de /tu-situacion/. Cada perfil lleva entre 6 y 9 preguntas (una por pantalla); para añadir una, copia un bloque { \"texto\": ..., \"respuestas\": [...] } entero dentro de 'preguntas'. Cada pregunta puede tener las respuestas que quieras (2 a 5 es lo cómodo en el móvil). Cada respuesta puede llevar una 'nota' que se añade al resultado bajo 'Según lo que nos has contado' (déjala vacía si no hace falta). El resultado (4 bloques) es siempre orientativo. No pidas datos personales en las preguntas.",
+  "_ayuda": "Cuestionario de /tu-situacion/ (texto del cliente: docs/textos-cliente/Textos - Tu situacion (cuestionario).md). 'bloques' son las preguntas comunes (A-G); un perfil las usa con {\"bloque\": \"A\"} y puede cambiarles el 'texto' o las 'respuestas'. Cada perfil lleva entre 6 y 9 preguntas, una por pantalla. 'tipo': sin poner = una respuesta; 'varias' = se pueden marcar varias; 'año' = el visitante escribe un año. Toda pregunta lleva «No lo sé». Las 'etiquetas' de cada respuesta alimentan la puntuación interna, que el visitante no ve y que se envía con el formulario: urgencia-alta, urgencia-media, acreedor-fondo, acreedor-banco, acreedor-particular, deuda-hasta:N, valor-desde:N (si el valor parte de una cifra igual o mayor que el máximo de la deuda, hay patrimonio que defender), patrimonio, capacidad-si, capacidad-no, vacia, nolose y otra.",
   "minimoPreguntas": 6,
   "maximoPreguntas": 9,
+  "bloques": {
+    "A": {
+      "nombre": "Fase",
+      "texto": "¿En qué punto está?",
+      "respuestas": [
+        {
+          "texto": "Debo cuotas, pero no ha llegado nada del juzgado"
+        },
+        {
+          "texto": "Me ha llegado una demanda o un requerimiento del juzgado",
+          "etiquetas": [
+            "urgencia-media"
+          ]
+        },
+        {
+          "texto": "Ya hay fecha de subasta",
+          "etiquetas": [
+            "urgencia-alta"
+          ]
+        },
+        {
+          "texto": "Ya se ha subastado",
+          "etiquetas": [
+            "urgencia-media"
+          ]
+        },
+        {
+          "texto": "No lo sé",
+          "etiquetas": [
+            "nolose"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "nombre": "Acreedor",
+      "texto": "¿Quién reclama la deuda o es dueño ahora de la vivienda?",
+      "respuestas": [
+        {
+          "texto": "El banco con el que firmé",
+          "etiquetas": [
+            "acreedor-banco"
+          ]
+        },
+        {
+          "texto": "Un fondo o una empresa que gestiona la deuda (Hipoges, Servihabitat, etc.)",
+          "etiquetas": [
+            "acreedor-fondo"
+          ]
+        },
+        {
+          "texto": "Un particular que compró en subasta",
+          "etiquetas": [
+            "acreedor-particular"
+          ]
+        },
+        {
+          "texto": "No lo sé",
+          "etiquetas": [
+            "nolose"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "nombre": "Deuda",
+      "texto": "¿Cuánto se debe, más o menos?",
+      "respuestas": [
+        {
+          "texto": "Menos de 50.000 €",
+          "etiquetas": [
+            "deuda-hasta:50000"
+          ]
+        },
+        {
+          "texto": "50.000-100.000 €",
+          "etiquetas": [
+            "deuda-hasta:100000"
+          ]
+        },
+        {
+          "texto": "100.000-200.000 €",
+          "etiquetas": [
+            "deuda-hasta:200000"
+          ]
+        },
+        {
+          "texto": "Más de 200.000 €",
+          "etiquetas": [
+            "deuda-hasta:999999999"
+          ]
+        },
+        {
+          "texto": "No lo sé",
+          "etiquetas": [
+            "nolose"
+          ]
+        }
+      ]
+    },
+    "D": {
+      "nombre": "Valor",
+      "texto": "¿Cuánto crees que vale la vivienda hoy?",
+      "respuestas": [
+        {
+          "texto": "Menos de 100.000 €",
+          "etiquetas": [
+            "valor-desde:0"
+          ]
+        },
+        {
+          "texto": "100.000-200.000 €",
+          "etiquetas": [
+            "valor-desde:100000"
+          ]
+        },
+        {
+          "texto": "200.000-350.000 €",
+          "etiquetas": [
+            "valor-desde:200000"
+          ]
+        },
+        {
+          "texto": "Más de 350.000 €",
+          "etiquetas": [
+            "valor-desde:350000"
+          ]
+        },
+        {
+          "texto": "No lo sé",
+          "etiquetas": [
+            "nolose"
+          ]
+        }
+      ]
+    },
+    "E": {
+      "nombre": "Quién vive",
+      "texto": "¿Quién vive en la vivienda?",
+      "tipo": "varias",
+      "respuestas": [
+        {
+          "texto": "Vivo solo/a"
+        },
+        {
+          "texto": "Pareja"
+        },
+        {
+          "texto": "Menores de edad"
+        },
+        {
+          "texto": "Personas mayores o dependientes"
+        },
+        {
+          "texto": "Otras personas"
+        },
+        {
+          "texto": "No lo sé",
+          "etiquetas": [
+            "nolose"
+          ]
+        }
+      ]
+    },
+    "F": {
+      "nombre": "Objetivo",
+      "texto": "¿Qué te gustaría conseguir?",
+      "respuestas": [
+        {
+          "texto": "Quedarme en la vivienda"
+        },
+        {
+          "texto": "Vender o salir con algo de dinero"
+        },
+        {
+          "texto": "Ganar tiempo para organizarme"
+        },
+        {
+          "texto": "No lo sé, quiero que me orienten",
+          "etiquetas": [
+            "nolose"
+          ]
+        }
+      ]
+    },
+    "G": {
+      "nombre": "Capacidad",
+      "texto": "Si se llegara a un acuerdo, ¿podrías pagar algo?",
+      "respuestas": [
+        {
+          "texto": "Sí, una cuota mensual razonable",
+          "etiquetas": [
+            "capacidad-si"
+          ]
+        },
+        {
+          "texto": "Tengo ahorros o alguien que me ayudaría",
+          "etiquetas": [
+            "capacidad-si"
+          ]
+        },
+        {
+          "texto": "Ahora mismo no",
+          "etiquetas": [
+            "capacidad-no"
+          ]
+        },
+        {
+          "texto": "No lo sé",
+          "etiquetas": [
+            "nolose"
+          ]
+        }
+      ]
+    }
+  },
   "perfiles": {
     "propietario": {
       "preguntas": [
         {
-          "texto": "PENDIENTE: pregunta 1",
+          "bloque": "A"
+        },
+        {
+          "bloque": "B"
+        },
+        {
+          "texto": "¿Es tu vivienda habitual?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Sí"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "No"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 2",
+          "bloque": "C"
+        },
+        {
+          "bloque": "D"
+        },
+        {
+          "texto": "¿Hay otras cargas o embargos sobre la vivienda?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Sí"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "No"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 3",
-          "respuestas": [
-            {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
-            }
-          ]
+          "bloque": "E"
         },
         {
-          "texto": "PENDIENTE: pregunta 4",
-          "respuestas": [
-            {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
-            }
-          ]
+          "bloque": "F"
         },
         {
-          "texto": "PENDIENTE: pregunta 5",
-          "respuestas": [
-            {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
-            }
-          ]
-        },
-        {
-          "texto": "PENDIENTE: pregunta 6",
-          "respuestas": [
-            {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
-            }
-          ]
+          "bloque": "G"
         }
-      ],
-      "resultado": {
-        "pasando": "PENDIENTE: qué te está pasando",
-        "plazos": "PENDIENTE: qué plazos corren",
-        "llegara": "PENDIENTE: qué te va a llegar",
-        "salidas": "PENDIENTE: qué salidas existen"
-      }
+      ]
     },
     "ex-propietario": {
       "preguntas": [
         {
-          "texto": "PENDIENTE: pregunta 1",
+          "texto": "¿Cuándo pasó a ser del banco o del fondo?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Menos de 6 meses"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "6-12 meses"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "Más de un año"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 2",
+          "bloque": "B",
+          "texto": "¿De quién es ahora la vivienda?"
+        },
+        {
+          "texto": "¿Te ha llegado fecha de lanzamiento (desalojo)?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Sí",
+              "etiquetas": [
+                "urgencia-alta"
+              ]
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "No"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 3",
+          "texto": "¿Te ha contactado alguien para que te vayas?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Banco o fondo"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "Empresa de desocupación"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "Nadie"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 4",
+          "texto": "¿Te siguen reclamando deuda después de la subasta?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Sí"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "No"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 5",
+          "bloque": "E"
+        },
+        {
+          "bloque": "F",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Quedarme pagando un alquiler"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "Recuperar la vivienda comprándola"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "Salir con una compensación"
+            },
+            {
+              "texto": "Ganar tiempo"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 6",
-          "respuestas": [
-            {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
-            }
-          ]
+          "bloque": "G"
         }
-      ],
-      "resultado": {
-        "pasando": "PENDIENTE: qué te está pasando",
-        "plazos": "PENDIENTE: qué plazos corren",
-        "llegara": "PENDIENTE: qué te va a llegar",
-        "salidas": "PENDIENTE: qué salidas existen"
-      }
+      ]
     },
     "avalista": {
       "preguntas": [
         {
-          "texto": "PENDIENTE: pregunta 1",
+          "bloque": "A"
+        },
+        {
+          "texto": "¿Te han reclamado a ti o embargado algo?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Me han reclamado",
+              "etiquetas": [
+                "urgencia-media"
+              ]
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "Me han embargado nómina, cuentas o bienes",
+              "etiquetas": [
+                "urgencia-media"
+              ]
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "Todavía no"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 2",
+          "texto": "¿Qué tienes a tu nombre que pueda estar en riesgo?",
+          "tipo": "varias",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Vivienda propia",
+              "etiquetas": [
+                "patrimonio"
+              ]
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "Nómina o pensión",
+              "etiquetas": [
+                "patrimonio"
+              ]
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "Ahorros",
+              "etiquetas": [
+                "patrimonio"
+              ]
+            },
+            {
+              "texto": "Nada relevante"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 3",
+          "texto": "¿El titular de la hipoteca sigue pagando algo?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Sí"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "No"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 4",
+          "texto": "¿Vives en la vivienda hipotecada?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Sí"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "No"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 5",
-          "respuestas": [
-            {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
-            }
-          ]
+          "bloque": "C"
         },
         {
-          "texto": "PENDIENTE: pregunta 6",
+          "bloque": "F",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Proteger mis bienes"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "Liberarme del aval"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "Ayudar al titular a salvar la vivienda"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         }
-      ],
-      "resultado": {
-        "pasando": "PENDIENTE: qué te está pasando",
-        "plazos": "PENDIENTE: qué plazos corren",
-        "llegara": "PENDIENTE: qué te va a llegar",
-        "salidas": "PENDIENTE: qué salidas existen"
-      }
+      ]
     },
     "familiar-del-propietario": {
       "preguntas": [
         {
-          "texto": "PENDIENTE: pregunta 1",
+          "texto": "¿Qué relación tienes con el propietario?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Hijo/a"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "Padre o madre"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "Pareja"
+            },
+            {
+              "texto": "Otra",
+              "etiquetas": [
+                "otra"
+              ]
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 2",
+          "texto": "El propietario…",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Vive conmigo"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "No vive aquí"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "Ha fallecido"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 3",
-          "respuestas": [
-            {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
-            }
-          ]
+          "bloque": "A"
         },
         {
-          "texto": "PENDIENTE: pregunta 4",
-          "respuestas": [
-            {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
-            }
-          ]
+          "bloque": "B"
         },
         {
-          "texto": "PENDIENTE: pregunta 5",
-          "respuestas": [
-            {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
-            }
-          ]
+          "bloque": "E"
         },
         {
-          "texto": "PENDIENTE: pregunta 6",
-          "respuestas": [
-            {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
-            }
-          ]
+          "bloque": "F"
+        },
+        {
+          "bloque": "G"
         }
-      ],
-      "resultado": {
-        "pasando": "PENDIENTE: qué te está pasando",
-        "plazos": "PENDIENTE: qué plazos corren",
-        "llegara": "PENDIENTE: qué te va a llegar",
-        "salidas": "PENDIENTE: qué salidas existen"
-      }
+      ]
     },
     "inquilino": {
       "preguntas": [
         {
-          "texto": "PENDIENTE: pregunta 1",
+          "texto": "¿Tienes contrato de alquiler por escrito?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Sí"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "No"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "Lo tuve, pero venció"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 2",
+          "texto": "¿Desde qué año vives en la vivienda?",
+          "tipo": "año",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 3",
+          "texto": "¿Pagas la renta al día?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Sí"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "No"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "No sé a quién pagar"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 4",
+          "texto": "¿A quién pagas ahora?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Al propietario de siempre"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "Al banco o al fondo"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "A nadie"
+            },
+            {
+              "texto": "Otro",
+              "etiquetas": [
+                "otra"
+              ]
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 5",
+          "texto": "¿Te ha llegado algo del juzgado, del banco o de un nuevo dueño?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Sí",
+              "etiquetas": [
+                "urgencia-media"
+              ]
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "No"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 6",
+          "bloque": "F",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Seguir viviendo aquí"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "Comprar la vivienda"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "Salir con una compensación"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
+        },
+        {
+          "bloque": "G"
         }
-      ],
-      "resultado": {
-        "pasando": "PENDIENTE: qué te está pasando",
-        "plazos": "PENDIENTE: qué plazos corren",
-        "llegara": "PENDIENTE: qué te va a llegar",
-        "salidas": "PENDIENTE: qué salidas existen"
-      }
+      ]
     },
     "vivo-sin-contrato": {
       "preguntas": [
         {
-          "texto": "PENDIENTE: pregunta 1",
+          "texto": "¿Cómo llegaste a vivir aquí?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Era de un familiar o conocido"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "Pagaba a alguien sin contrato"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "La vivienda estaba vacía",
+              "etiquetas": [
+                "vacia"
+              ]
+            },
+            {
+              "texto": "Otra situación",
+              "etiquetas": [
+                "otra"
+              ]
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 2",
+          "texto": "¿Desde cuándo vives aquí?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Menos de 1 año"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "1-3 años"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "Más de 3 años"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 3",
+          "texto": "¿Te ha llegado alguna notificación, demanda o visita?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Sí",
+              "etiquetas": [
+                "urgencia-media"
+              ]
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "No"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 4",
+          "bloque": "E"
+        },
+        {
+          "bloque": "F",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Un alquiler en regla"
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "Comprar la vivienda"
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "Una salida pactada"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         },
         {
-          "texto": "PENDIENTE: pregunta 5",
+          "texto": "¿Podrías pagar un alquiler o una compra?",
           "respuestas": [
             {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Alquiler sí",
+              "etiquetas": [
+                "capacidad-si"
+              ]
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
+              "texto": "Compra con ayuda o financiación",
+              "etiquetas": [
+                "capacidad-si"
+              ]
             },
             {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
-            }
-          ]
-        },
-        {
-          "texto": "PENDIENTE: pregunta 6",
-          "respuestas": [
-            {
-              "texto": "PENDIENTE: respuesta A",
-              "nota": ""
+              "texto": "Ahora mismo no",
+              "etiquetas": [
+                "capacidad-no"
+              ]
             },
             {
-              "texto": "PENDIENTE: respuesta B",
-              "nota": ""
-            },
-            {
-              "texto": "PENDIENTE: respuesta C",
-              "nota": ""
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
             }
           ]
         }
-      ],
-      "resultado": {
-        "pasando": "PENDIENTE: qué te está pasando",
-        "plazos": "PENDIENTE: qué plazos corren",
-        "llegara": "PENDIENTE: qué te va a llegar",
-        "salidas": "PENDIENTE: qué salidas existen"
-      }
+      ]
+    }
+  },
+  "puntuacion": {
+    "_ayuda": "Orden de las reglas: 1) perfil 6 con «La vivienda estaba vacía» y «Ahora mismo no» puede pagar (encaje bajo) → Caso particular. 2) Urgencia alta (fecha de subasta o de lanzamiento) → Prioritario. 3) Si la proporción de «No lo sé» u «Otra» llega a 'casoParticularDesde' → Caso particular. 4) Si la suma de 'puntos' llega a 'interesanteDesde' → Interesante. 5) Si no → Seguimiento.",
+    "puntos": {
+      "urgencia-media": 2,
+      "acreedor-fondo": 2,
+      "acreedor-banco": 1,
+      "patrimonio": 2,
+      "capacidad-si": 1
+    },
+    "interesanteDesde": 3,
+    "casoParticularDesde": 0.5
+  },
+  "resultados": {
+    "prioritario": {
+      "nombre": "Prioritario",
+      "texto": "Tu situación tiene fechas en juego, y cada día cuenta. En casos como el tuyo solemos valorar negociar con el acreedor antes de la fecha, buscar una solución que te dé tiempo y revisar si el procedimiento tiene defectos que puedan alegarse. Pide tu cita gratuita hoy: cuanto antes lo veamos, más opciones tendrás."
+    },
+    "interesante": {
+      "nombre": "Interesante",
+      "texto": "Tu caso tiene margen para negociar. Según lo que nos cuentas, las vías que solemos valorar son negociar con el banco o el fondo para que puedas quedarte, buscar una venta o un acuerdo que proteja lo que es tuyo, o pactar tu salida en las mejores condiciones posibles. Lo vemos contigo con números reales en una cita gratuita."
+    },
+    "seguimiento": {
+      "nombre": "Seguimiento",
+      "texto": "Estás a tiempo de adelantarte. En esta fase suele haber más opciones que cuando el procedimiento avanza. Pide tu cita gratuita y te explicamos qué puede pasar y cómo prepararte."
+    },
+    "casoParticular": {
+      "nombre": "Caso particular",
+      "texto": "Tu caso tiene particularidades que hay que ver con calma. Cuéntanoslo en una cita gratuita y te diremos qué opciones reales tienes."
     }
   }
 }

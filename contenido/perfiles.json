@@ -1,19 +1,19 @@
 {
-  "_ayuda": "Los seis perfiles de 'Tu situación' (tarjetas de la portada, diagnóstico, formulario y página completa de cada uno). 'id' es también la dirección de su página: /tu-situacion/<id>/ (no lo cambies sin avisar). 'resumen' es la línea pequeña bajo el título (puede ir vacía). 'icono': home, building, file, users, key, door, wallet, gavel, hand. Las preguntas del diagnóstico van aparte, en diagnostico.json.",
+  "_ayuda": "Los seis perfiles de 'Tu situación' (tarjetas de la portada, diagnóstico, formulario y página completa de cada uno). 'id' es también la dirección de su página: /tu-situacion/<id>/ (no lo cambies sin avisar). 'resumen' es la línea pequeña bajo el título (puede ir vacía). 'icono': home, building, file, users, key, door, wallet, gavel, hand. Las preguntas del diagnóstico van aparte, en diagnostico.json. 'seoDescripcion': si está vacía, se usa la entradilla. En 'salidas', cada opción separada por punto y coma (;) se muestra como un punto de una lista. 'compromiso': true muestra la franja «Nuestro compromiso» en esa página.",
   "perfiles": [
     {
       "id": "propietario",
       "titulo": "Soy el propietario",
       "resumen": "Firmé la hipoteca.",
       "icono": "home",
-      "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
-      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para este perfil)",
+      "seoDescripcion": "",
+      "entradilla": "Si no puedes pagar la hipoteca, no estás solo y no todo está perdido. Cuanto antes actúes, más opciones tendrás.",
       "bloques": {
-        "pasando": "PENDIENTE: qué te está pasando",
-        "plazos": "PENDIENTE: plazos que corren en esta situación",
-        "esperar": "PENDIENTE: qué esperar (qué te va a llegar y cuándo)",
-        "salidas": "PENDIENTE: posibles salidas (siempre orientativas)",
-        "ayuda": "PENDIENTE: cómo te ayudamos en este caso"
+        "pasando": "Cuando dejas de pagar varias cuotas, el banco o el fondo que compró tu deuda puede reclamarte todo el préstamo y pedir al juzgado que la vivienda salga a subasta.",
+        "plazos": "Desde que te llega la notificación del juzgado, los plazos para reaccionar son de días, no de meses. No esperes a la fecha de la subasta para pedir ayuda.",
+        "esperar": "Notificaciones del juzgado, llamadas o cartas del banco, del fondo o de empresas que gestionan la deuda, y a veces visitas a tu casa.",
+        "salidas": "negociar una refinanciación o un plan de pagos; quedarte en la vivienda con un acuerdo; vender antes de la subasta en mejores condiciones; revisar si hay cláusulas o defectos que puedan alegarse.",
+        "ayuda": "Estudiamos tu préstamo y tu procedimiento, calculamos qué te conviene y negociamos por ti con el banco o el fondo."
       }
     },
     {
@@ -21,14 +21,14 @@
       "titulo": "Soy el ex propietario",
       "resumen": "La vivienda ya es del banco o de un fondo.",
       "icono": "building",
-      "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
-      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para este perfil)",
+      "seoDescripcion": "",
+      "entradilla": "Aunque la vivienda ya no esté a tu nombre, todavía puede haber salida. Muchas familias no lo saben y firman lo primero que les ofrecen.",
       "bloques": {
-        "pasando": "PENDIENTE: qué te está pasando",
-        "plazos": "PENDIENTE: plazos que corren en esta situación",
-        "esperar": "PENDIENTE: qué esperar (qué te va a llegar y cuándo)",
-        "salidas": "PENDIENTE: posibles salidas (siempre orientativas)",
-        "ayuda": "PENDIENTE: cómo te ayudamos en este caso"
+        "pasando": "Tras la subasta, la vivienda pasó al banco, a un fondo o a un comprador. El nuevo dueño quiere recuperarla, y a veces te sigue reclamando parte de la deuda.",
+        "plazos": "Si te llega una fecha de lanzamiento (desalojo), el tiempo para negociar se acorta mucho. Actúa en cuanto recibas cualquier notificación.",
+        "esperar": "Cartas o visitas del nuevo propietario o de empresas de desocupación con ofertas para que entregues las llaves.",
+        "salidas": "negociar quedarte con un alquiler; recuperar la vivienda comprándola; pactar tu salida con una compensación justa; revisar si la deuda que queda puede reducirse o cancelarse.",
+        "ayuda": "Antes de que firmes nada o entregues las llaves, valoramos tu caso y negociamos con el nuevo propietario para defender lo que más os importa."
       }
     },
     {
@@ -36,14 +36,14 @@
       "titulo": "Soy avalista",
       "resumen": "",
       "icono": "file",
-      "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
-      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para este perfil)",
+      "seoDescripcion": "",
+      "entradilla": "Avalar una hipoteca puede poner en riesgo tu propia casa y tu nómina. Conocer tus opciones a tiempo marca la diferencia.",
       "bloques": {
-        "pasando": "PENDIENTE: qué te está pasando",
-        "plazos": "PENDIENTE: plazos que corren en esta situación",
-        "esperar": "PENDIENTE: qué esperar (qué te va a llegar y cuándo)",
-        "salidas": "PENDIENTE: posibles salidas (siempre orientativas)",
-        "ayuda": "PENDIENTE: cómo te ayudamos en este caso"
+        "pasando": "Si el titular deja de pagar, el banco o el fondo puede reclamarte la deuda a ti, aunque la vivienda no sea tuya.",
+        "plazos": "Cuando te notifican la reclamación, los plazos para reaccionar son cortos. No esperes a que te embarguen.",
+        "esperar": "Reclamaciones del banco o del fondo y, si no se llega a un acuerdo, posibles embargos de tu nómina, cuentas o bienes.",
+        "salidas": "negociar un acuerdo que limite tu responsabilidad; buscar una solución conjunta con el titular; revisar las condiciones del aval; valorar la Ley de Segunda Oportunidad si la deuda es inasumible.",
+        "ayuda": "Analizamos tu aval y tu patrimonio y negociamos para proteger tus bienes."
       }
     },
     {
@@ -51,14 +51,14 @@
       "titulo": "Soy familiar del propietario y vivo en la casa",
       "resumen": "",
       "icono": "users",
-      "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
-      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para este perfil)",
+      "seoDescripcion": "",
+      "entradilla": "Si la vivienda de tu familia está en riesgo, tú también tienes mucho que perder. Podemos ayudaros a todos.",
       "bloques": {
-        "pasando": "PENDIENTE: qué te está pasando",
-        "plazos": "PENDIENTE: plazos que corren en esta situación",
-        "esperar": "PENDIENTE: qué esperar (qué te va a llegar y cuándo)",
-        "salidas": "PENDIENTE: posibles salidas (siempre orientativas)",
-        "ayuda": "PENDIENTE: cómo te ayudamos en este caso"
+        "pasando": "La deuda es del propietario, pero el procedimiento afecta a todos los que vivís en la casa.",
+        "plazos": "Los plazos los marca el procedimiento del propietario. Cuanto antes lo revisemos, más margen habrá.",
+        "esperar": "Notificaciones dirigidas al propietario o a los ocupantes de la vivienda, y visitas del banco, del fondo o de sus representantes.",
+        "salidas": "buscar con el propietario una solución que os permita quedaros; negociar un acuerdo con el acreedor; pactar una salida ordenada y en buenas condiciones.",
+        "ayuda": "Hablamos con toda la familia, estudiamos el caso y negociamos una solución que tenga en cuenta a todos los que vivís en la casa."
       }
     },
     {
@@ -66,14 +66,14 @@
       "titulo": "Soy inquilino",
       "resumen": "",
       "icono": "key",
-      "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
-      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para este perfil)",
+      "seoDescripcion": "",
+      "entradilla": "Que la vivienda que alquilas salga a subasta no significa que tengas que irte mañana. Tu contrato tiene valor.",
       "bloques": {
-        "pasando": "PENDIENTE: qué te está pasando",
-        "plazos": "PENDIENTE: plazos que corren en esta situación",
-        "esperar": "PENDIENTE: qué esperar (qué te va a llegar y cuándo)",
-        "salidas": "PENDIENTE: posibles salidas (siempre orientativas)",
-        "ayuda": "PENDIENTE: cómo te ayudamos en este caso"
+        "pasando": "Tu casero ha dejado de pagar su hipoteca y la vivienda está en ejecución, en subasta o ya tiene un nuevo propietario.",
+        "plazos": "Según la fecha de tu contrato y tu situación, en muchos casos tienes derecho a seguir viviendo durante un tiempo. Revísalo antes de firmar nada.",
+        "esperar": "Notificaciones del juzgado o del nuevo propietario y, a veces, ofertas para que dejes la vivienda.",
+        "salidas": "seguir viviendo con tu contrato; firmar un nuevo alquiler con el nuevo propietario; comprar la vivienda; pactar tu salida con una compensación.",
+        "ayuda": "Revisamos tu contrato, te explicamos tus derechos y negociamos con el nuevo propietario."
       }
     },
     {
@@ -81,15 +81,16 @@
       "titulo": "Vivo en la vivienda sin contrato y quiero regularizar mi situación",
       "resumen": "",
       "icono": "door",
-      "seoDescripcion": "PENDIENTE: descripción para Google de esta página",
-      "entradilla": "PENDIENTE: entradilla de la página (1-2 frases para este perfil)",
+      "seoDescripcion": "",
+      "entradilla": "Si vives en una vivienda sin contrato y quieres ponerte en regla, podemos ayudarte a regularizar tu situación con el banco o el fondo propietario.",
       "bloques": {
-        "pasando": "PENDIENTE: qué te está pasando",
-        "plazos": "PENDIENTE: plazos que corren en esta situación",
-        "esperar": "PENDIENTE: qué esperar (qué te va a llegar y cuándo)",
-        "salidas": "PENDIENTE: posibles salidas (siempre orientativas)",
-        "ayuda": "PENDIENTE: cómo te ayudamos en este caso"
-      }
+        "pasando": "Vives en una vivienda que es de un banco o de un fondo sin un título que te ampare, y quieres una solución legal y estable.",
+        "plazos": "Si ya te ha llegado una demanda o una fecha de lanzamiento, el margen es corto. Actúa cuanto antes.",
+        "esperar": "Requerimientos, visitas de empresas de desocupación o una demanda judicial.",
+        "salidas": "firmar un alquiler regularizado; comprar la vivienda; pactar una salida ordenada.",
+        "ayuda": "Negociamos con el propietario un acuerdo legal y estable. Solo trabajamos con quien quiere regularizar su situación: no defendemos la ocupación ilegal de viviendas de particulares."
+      },
+      "compromiso": true
     }
   ],
   "titulosBloques": {

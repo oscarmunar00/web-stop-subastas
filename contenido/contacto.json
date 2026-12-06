@@ -2,11 +2,11 @@
   "_ayuda": "Textos de /contacto/ y del formulario corto (que también aparece al final del diagnóstico).",
   "seo": {
     "titulo": "Contacto · Pide tu cita gratuita",
-    "descripcion": "PENDIENTE: descripción para Google de Contacto"
+    "descripcion": "Contacta con STOP Subastas: estudio gratuito de tu caso y respuesta en menos de 24 h. Teléfono y WhatsApp 603 67 80 93."
   },
   "etiqueta": "Contacto",
-  "titulo": "Pide tu cita gratuita",
-  "entradilla": "Te contactamos en menos de 24 h.",
+  "titulo": "Cuéntanos tu caso.",
+  "entradilla": "Rellena el formulario o escríbenos por WhatsApp. Te contactamos en menos de 24 horas, y el estudio de tu caso es gratuito.",
   "canales": {
     "titulo": "Otras formas de contactar",
     "telefono": "Teléfono",
@@ -29,11 +29,15 @@
     "consentimientoEnlace": "política de privacidad",
     "enviando": "Enviando…",
     "errorEnvio": "No hemos podido enviar tu petición. Llámanos o escríbenos por WhatsApp al 603 67 80 93.",
-    "errorDatos": "Revisa el nombre, el teléfono, tu situación y la casilla de privacidad.",
-    "errorLimite": "Ya hemos recibido varias peticiones desde tu conexión. Si es urgente, llámanos o escríbenos por WhatsApp al 603 67 80 93."
+    "errorDatos": "Revisa los datos marcados y la casilla de privacidad.",
+    "errorLimite": "Ya hemos recibido varias peticiones desde tu conexión. Si es urgente, llámanos o escríbenos por WhatsApp al 603 67 80 93.",
+    "municipio": "Municipio",
+    "horario": "Mejor horario para llamarte",
+    "mensajeDiag": "¿Algo más que debamos saber?",
+    "comercial": "Quiero recibir información sobre los servicios de STOP Subastas."
   },
   "rgpd": {
-    "titulo": "Información básica sobre protección de datos",
+    "_ayuda": "Primera capa de información (guía AEPD) al pie de cada formulario.",
     "filas": [
       [
         "Responsable",
@@ -41,20 +45,18 @@
       ],
       [
         "Finalidad",
-        "Atender tu consulta y llamarte."
-      ],
-      [
-        "Legitimación",
-        "Tu petición de información antes de un posible encargo."
-      ],
-      [
-        "Destinatarios",
-        "No cedemos tus datos, salvo obligación legal o si nos pides que un abogado colaborador lleve tu caso."
+        "estudiar tu caso y contactarte."
       ],
       [
         "Derechos",
-        "Acceder, rectificar y suprimir tus datos, entre otros."
+        "acceso, rectificación, supresión y otros, en contacto@stopsubastas.com."
       ]
-    ]
+    ],
+    "masInfo": "Más información en la",
+    "masInfoEnlace": "Política de privacidad"
+  },
+  "oficina": {
+    "titulo": "Oficina",
+    "texto": "Carrer de Sant Bartomeu, 35, local 57, 03560 El Campello (Alicante). Con cita previa."
   }
 }

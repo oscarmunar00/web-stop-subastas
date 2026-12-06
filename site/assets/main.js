@@ -126,18 +126,20 @@ document.documentElement.classList.remove('no-js');
     });
   });
 
-  // Diagnóstico de «Tu situación»: elegir caso → preguntas → resultado.
+  // Cuestionario de «Tu situación»: elegir caso → preguntas (una por pantalla) → resultado → datos de contacto.
+  // La puntuación interna se calcula aquí con las reglas de diagnostico.json y solo viaja en el formulario.
   const diag = $('[data-diag]');
   const datosEl = $('#diag-datos');
   if (diag && datosEl) {
     const D = JSON.parse(datosEl.textContent);
+    const T = D.textos;
     const panels = Object.fromEntries($$('[data-panel]', diag).map((p) => [p.dataset.panel, p]));
     const steps = $$('.diag__steps li', diag);
     const bar = $('[data-diag-bar]', diag);
-    const formSel = $('#form-diag select[name=situacion]');
+    const ayuda = $('[data-diag-ayuda]', diag);
     let perfil = null;
     let i = 0;
-    let respuestas = [];
+    let resp = [];   // por pregunta: lista de índices elegidos, o { anio } si escribió el año
 
     const mostrar = (nombre, paso, pct) => {
       Object.entries(panels).forEach(([k, p]) => { p.hidden = k !== nombre; });
@@ -152,47 +154,142 @@ document.documentElement.classList.remove('no-js');
       if (window.scrollY > top) window.scrollTo({ top, behavior: motionOk ? 'smooth' : 'auto' });
     };
     const elegir = () => { perfil = null; mostrar('elegir', 1, 8); };
+    const siguiente = () => { const P = D.perfiles[perfil]; if (i + 1 < P.preguntas.length) { i++; pregunta(); } else resultado(); };
+    const boton = (html, cls = 'opcion') => { const b = document.createElement('button'); b.type = 'button'; b.className = cls; b.innerHTML = html; return b; };
+    const letra = (k) => `<span class="opcion__l">${String.fromCharCode(65 + k)}</span>`;
+
     const pregunta = () => {
       const P = D.perfiles[perfil];
-      if (!P.preguntas.length) return resultado();
       const Q = P.preguntas[i];
       $$('[data-diag-perfil]', diag).forEach((el) => { el.innerHTML = P.titulo; });
-      $('[data-diag-progreso]', diag).textContent = D.progreso.replace('{n}', i + 1).replace('{total}', P.preguntas.length);
+      $('[data-diag-progreso]', diag).textContent = T.progreso.replace('{n}', i + 1).replace('{total}', P.preguntas.length);
       const h = $('[data-diag-q]', diag);
       h.innerHTML = Q.texto;
       const opts = $('[data-diag-opts]', diag);
       opts.innerHTML = '';
       opts.setAttribute('aria-label', h.textContent);
-      Q.respuestas.forEach((r, k) => {
-        const b = document.createElement('button');
-        b.type = 'button';
-        b.className = 'opcion';
-        b.innerHTML = `<span class="opcion__l">${String.fromCharCode(65 + k)}</span><span>${r.texto}</span>`;
-        b.addEventListener('click', () => {
-          respuestas[i] = k;
-          if (i + 1 < P.preguntas.length) { i++; pregunta(); } else resultado();
+      opts.className = 'diag__opts' + (Q.tipo === 'varias' ? ' diag__opts--varias' : '');
+      ayuda.hidden = Q.tipo !== 'varias';
+      ayuda.innerHTML = Q.tipo === 'varias' ? T.varias : '';
+      const previa = resp[i];
+
+      if (Q.tipo === 'año') {
+        // El visitante escribe el año; también puede contestar «No lo sé».
+        const fila = document.createElement('div');
+        fila.className = 'opcion-anio';
+        const idIn = `diag-anio-${i}`;
+        fila.innerHTML = `<label for="${idIn}" class="visually-hidden">${T.anio}</label><input id="${idIn}" type="text" inputmode="numeric" maxlength="4" placeholder="${T.anio}" autocomplete="off">`;
+        const input = $('input', fila);
+        const seguir = boton(T.continuar, 'btn btn--granate');
+        const valido = () => /^(19|20)\d\d$/.test(input.value.trim()) && Number(input.value) <= new Date().getFullYear();
+        if (previa && previa.anio) input.value = previa.anio;
+        seguir.disabled = !valido();
+        input.addEventListener('input', () => { input.value = input.value.replace(/\D/g, '').slice(0, 4); seguir.disabled = !valido(); });
+        input.addEventListener('keydown', (e) => { if (e.key === 'Enter' && valido()) seguir.click(); });
+        seguir.addEventListener('click', () => { resp[i] = { anio: input.value.trim() }; siguiente(); });
+        fila.appendChild(seguir);
+        opts.appendChild(fila);
+        Q.respuestas.forEach((r, k) => {
+          const b = boton(`${letra(k)}<span>${r.texto}</span>`);
+          b.addEventListener('click', () => { resp[i] = [k]; siguiente(); });
+          opts.appendChild(b);
         });
-        opts.appendChild(b);
-      });
+      } else if (Q.tipo === 'varias') {
+        // Varias respuestas; «No lo sé» es excluyente.
+        const elegidas = new Set(Array.isArray(previa) ? previa : []);
+        const seguir = boton(T.continuar, 'btn btn--granate diag__seguir');
+        const pintar = () => {
+          $$('.opcion', opts).forEach((b, k) => b.setAttribute('aria-pressed', String(elegidas.has(k))));
+          seguir.disabled = !elegidas.size;
+        };
+        Q.respuestas.forEach((r, k) => {
+          const exclusiva = r.etiquetas.includes('nolose');
+          const b = boton(`<span class="opcion__l opcion__l--check" aria-hidden="true"></span><span>${r.texto}</span>`);
+          b.addEventListener('click', () => {
+            if (elegidas.has(k)) elegidas.delete(k);
+            else {
+              if (exclusiva) elegidas.clear();
+              else Q.respuestas.forEach((x, j) => { if (x.etiquetas.includes('nolose')) elegidas.delete(j); });
+              elegidas.add(k);
+            }
+            pintar();
+          });
+          opts.appendChild(b);
+        });
+        seguir.addEventListener('click', () => { resp[i] = [...elegidas].sort(); siguiente(); });
+        opts.appendChild(seguir);
+        pintar();
+      } else {
+        Q.respuestas.forEach((r, k) => {
+          const b = boton(`${letra(k)}<span>${r.texto}</span>`);
+          if (Array.isArray(previa) && previa.includes(k)) b.classList.add('is-previa');
+          b.addEventListener('click', () => { resp[i] = [k]; siguiente(); });
+          opts.appendChild(b);
+        });
+      }
       mostrar('pregunta', 2, 15 + (70 * i) / P.preguntas.length);
       panels.pregunta.style.animation = 'none'; void panels.pregunta.offsetWidth; panels.pregunta.style.animation = '';
       h.focus({ preventScroll: true });
       scrollArriba();
     };
+
+    // Puntuación interna (reglas en diagnostico.json → «puntuacion»). El visitante no la ve.
+    const valorar = () => {
+      const P = D.perfiles[perfil];
+      const R = D.puntuacion;
+      const etiquetas = [];
+      let dudas = 0;
+      P.preguntas.forEach((Q, j) => {
+        const r = resp[j];
+        if (!Array.isArray(r)) return;
+        const et = r.flatMap((k) => Q.respuestas[k].etiquetas);
+        if (et.includes('nolose') || et.includes('otra')) dudas++;
+        etiquetas.push(...et);
+      });
+      const tiene = (x) => etiquetas.includes(x);
+      const num = (pref) => { const e = etiquetas.find((x) => x.startsWith(pref)); return e ? Number(e.slice(pref.length)) : null; };
+      const deuda = num('deuda-hasta:');
+      const valor = num('valor-desde:');
+      const patrimonio = tiene('patrimonio') || (deuda !== null && valor !== null && valor >= deuda);
+      const urgencia = tiene('urgencia-alta') ? 'alta' : tiene('urgencia-media') ? 'media' : 'baja';
+      const acreedor = tiene('acreedor-fondo') ? 'fondo o gestora' : tiene('acreedor-banco') ? 'banco original' : tiene('acreedor-particular') ? 'particular' : 'sin dato';
+      const capacidad = tiene('capacidad-si') ? 'sí' : tiene('capacidad-no') ? 'ahora no' : 'sin dato';
+      const encajeBajo = tiene('vacia') && tiene('capacidad-no');
+      const puntos = Object.entries(R.puntos).reduce((n, [k, v]) => n + ((k === 'patrimonio' ? patrimonio : tiene(k)) ? v : 0), 0);
+      const proporcion = dudas / P.preguntas.length;
+      const clave = encajeBajo ? 'casoParticular'
+        : urgencia === 'alta' ? 'prioritario'
+        : proporcion >= R.casoParticularDesde ? 'casoParticular'
+        : puntos >= R.interesanteDesde ? 'interesante' : 'seguimiento';
+      const indicadores = [`Urgencia: ${urgencia}`, `Patrimonio a proteger: ${patrimonio ? 'sí' : 'no'}`, `Acreedor: ${acreedor}`, `Capacidad de pago: ${capacidad}`,
+        `Encaje: ${encajeBajo ? 'bajo (vivienda vacía y sin capacidad de pago)' : 'normal'}`, `Puntos: ${puntos}`, `«No lo sé» u «Otra»: ${dudas} de ${P.preguntas.length}`].join(' · ');
+      const respuestas = P.preguntas.map((Q, j) => {
+        const r = resp[j];
+        const txt = r && !Array.isArray(r) ? r.anio : (r || []).map((k) => Q.respuestas[k].plano).join(', ');
+        return `${j + 1}. ${Q.plano}\n   → ${txt || '—'}`;
+      }).join('\n');
+      return { clave, indicadores, respuestas };
+    };
+
     const resultado = () => {
       const P = D.perfiles[perfil];
-      $$('[data-res]', diag).forEach((el) => { el.innerHTML = P.resultado[el.dataset.res] || ''; });
+      const v = valorar();
+      const R = D.resultados[v.clave];
       $$('[data-diag-perfil]', diag).forEach((el) => { el.innerHTML = P.titulo; });
-      const notas = respuestas.map((k, j) => P.preguntas[j] && P.preguntas[j].respuestas[k] && P.preguntas[j].respuestas[k].nota).filter(Boolean);
-      $('[data-diag-notas]', diag).hidden = !notas.length;
-      $('[data-diag-notas-in]', diag).innerHTML = notas.join('');
+      $('[data-diag-texto]', diag).innerHTML = R.texto;
       $('[data-diag-pagina]', diag).href = P.pagina;
-      if (formSel) { const o = formSel.querySelector(`option[data-id="${perfil}"]`); if (o) formSel.value = o.value; }
+      const f = $('#form-diag');
+      if (f) {
+        $('[data-diag-situacion]', f).value = P.plano;
+        $('[data-diag-valoracion]', f).value = R.nombre;
+        $('[data-diag-indicadores]', f).value = v.indicadores;
+        $('[data-diag-respuestas]', f).value = v.respuestas;
+      }
       mostrar('resultado', 3, 100);
       $('[data-diag-rt]', diag).focus({ preventScroll: true });
       scrollArriba();
     };
-    const empezar = (id) => { if (!D.perfiles[id]) return elegir(); perfil = id; i = 0; respuestas = []; pregunta(); };
+    const empezar = (id) => { if (!D.perfiles[id]) return elegir(); perfil = id; i = 0; resp = []; pregunta(); };
 
     $$('[data-elegir]', diag).forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); empezar(a.dataset.elegir); }));
     $('[data-diag-atras]', diag).addEventListener('click', () => { if (i > 0) { i--; pregunta(); } else elegir(); });

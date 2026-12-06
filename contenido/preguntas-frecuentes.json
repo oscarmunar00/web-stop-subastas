@@ -1,43 +1,86 @@
 {
   "_ayuda": "Preguntas frecuentes, agrupadas por tema. 'principal': true las muestra en la portada (máximo 5). 'video': deja vacío si no hay vídeo; si lo hay, pon la ruta del archivo (p. ej. /videos/pregunta-1.mp4) y se mostrará junto a la respuesta.",
-
   "seo": {
     "titulo": "Preguntas frecuentes",
-    "descripcion": "PENDIENTE: descripción para Google de Preguntas frecuentes"
+    "descripcion": "Preguntas frecuentes sobre hipotecas impagadas, subastas y viviendas adjudicadas: qué hacer, cuánto cuesta el estudio y cómo trabajamos."
   },
   "etiqueta": "Preguntas frecuentes",
-  "titulo": "PENDIENTE: titular de la página de preguntas",
-  "entradilla": "PENDIENTE: entradilla de la página",
+  "titulo": "Lo que nos preguntan todas las familias antes de llamarnos.",
+  "entradilla": "Si tienes una duda que no está aquí, escríbenos. Te contestamos en menos de 24 horas.",
   "buscador": "Busca en las preguntas",
   "sinResultados": "No encontramos ninguna pregunta con esas palabras.",
   "noEncuentras": {
     "titulo": "¿No encuentras tu pregunta?",
-    "texto": "PENDIENTE: frase que invita a preguntar en la cita gratuita"
+    "texto": "Escríbenos o llámanos y te respondemos en menos de 24 horas."
   },
-
   "temas": [
     {
-      "titulo": "PENDIENTE: tema 1",
+      "titulo": "Sobre nosotros",
       "preguntas": [
-        { "pregunta": "PENDIENTE: pregunta principal 1", "respuesta": "PENDIENTE: respuesta", "principal": true, "video": "" },
-        { "pregunta": "PENDIENTE: pregunta principal 2", "respuesta": "PENDIENTE: respuesta", "principal": true, "video": "" },
-        { "pregunta": "PENDIENTE: pregunta", "respuesta": "PENDIENTE: respuesta", "principal": false, "video": "" }
+        {
+          "pregunta": "¿Cuánto cuesta el estudio de mi caso?",
+          "respuesta": "Nada. La primera cita y el estudio de tu caso son gratuitos y sin compromiso.",
+          "principal": true,
+          "video": ""
+        },
+        {
+          "pregunta": "¿Sois abogados?",
+          "respuesta": "Somos una asesoría jurídica y financiera formada por graduados en Derecho. Cuando tu caso necesita ir al juzgado, lo llevan abogados colaboradores con más de 25 años de ejercicio, y nosotros seguimos a tu lado.",
+          "principal": true,
+          "video": ""
+        },
+        {
+          "pregunta": "¿Atendéis fuera de Alicante?",
+          "respuesta": "Sí. Atendemos en toda España, por teléfono, por videollamada o en persona.",
+          "principal": false,
+          "video": ""
+        }
       ]
     },
     {
-      "titulo": "PENDIENTE: tema 2",
+      "titulo": "Mi situación",
       "preguntas": [
-        { "pregunta": "PENDIENTE: pregunta principal 3", "respuesta": "PENDIENTE: respuesta", "principal": true, "video": "" },
-        { "pregunta": "PENDIENTE: pregunta", "respuesta": "PENDIENTE: respuesta", "principal": false, "video": "" },
-        { "pregunta": "PENDIENTE: pregunta", "respuesta": "PENDIENTE: respuesta", "principal": false, "video": "" }
+        {
+          "pregunta": "No puedo pagar la hipoteca, ¿voy a perder mi casa?",
+          "respuesta": "No necesariamente. Casi siempre hay margen para negociar, y cuanto antes actúes, más opciones tendrás.",
+          "principal": true,
+          "video": ""
+        },
+        {
+          "pregunta": "Mi casa ya se ha subastado, ¿todavía se puede hacer algo?",
+          "respuesta": "En muchos casos, sí. Aunque la vivienda ya sea del banco o de un fondo, se puede negociar quedarte con un alquiler, recuperarla comprándola o pactar tu salida en mejores condiciones.",
+          "principal": true,
+          "video": ""
+        },
+        {
+          "pregunta": "Me ha llegado una carta o una visita de una empresa de desocupación, ¿qué hago?",
+          "respuesta": "No firmes nada ni entregues las llaves sin asesorarte antes. Llámanos: estudiamos la oferta y te decimos si es justa.",
+          "principal": true,
+          "video": ""
+        },
+        {
+          "pregunta": "Soy avalista, ¿me pueden quitar mi casa?",
+          "respuesta": "Si el titular no paga, el acreedor puede reclamarte la deuda a ti. Hay formas de negociar y de proteger tus bienes: cuanto antes lo veamos, mejor.",
+          "principal": false,
+          "video": ""
+        }
       ]
     },
     {
-      "titulo": "PENDIENTE: tema 3",
+      "titulo": "Cómo trabajamos",
       "preguntas": [
-        { "pregunta": "PENDIENTE: pregunta principal 4", "respuesta": "PENDIENTE: respuesta", "principal": true, "video": "" },
-        { "pregunta": "PENDIENTE: pregunta principal 5", "respuesta": "PENDIENTE: respuesta", "principal": true, "video": "" },
-        { "pregunta": "PENDIENTE: pregunta", "respuesta": "PENDIENTE: respuesta", "principal": false, "video": "" }
+        {
+          "pregunta": "¿Qué documentos necesito para la cita?",
+          "respuesta": "Con lo que tengas es suficiente para empezar: la escritura de la hipoteca, las cartas o notificaciones que te hayan llegado y tu DNI. Si te falta algo, te ayudamos a conseguirlo.",
+          "principal": false,
+          "video": ""
+        },
+        {
+          "pregunta": "¿Cómo sé que sois de fiar?",
+          "respuesta": "STOP Subastas es la marca de AyM Amana Abogados, S.L., una empresa inscrita en el Registro Mercantil de Alicante, con oficina en El Campello. Puedes venir a vernos, comprobar nuestros datos en el aviso legal y leer las opiniones de nuestros clientes en Google.",
+          "principal": false,
+          "video": ""
+        }
       ]
     }
   ]

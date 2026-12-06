@@ -2,55 +2,56 @@
   "_ayuda": "Textos de /como-trabajamos/. Sin honorarios ni forma de cobro. Los pasos se usan también, resumidos, en la portada.",
   "seo": {
     "titulo": "Cómo trabajamos",
-    "descripcion": "PENDIENTE: descripción para Google de Cómo trabajamos"
+    "descripcion": "Cómo trabajamos en STOP Subastas: cita gratuita, estudio de tu documentación, propuesta de soluciones con números reales y negociación hasta regularizar tu situación."
   },
   "etiqueta": "Cómo trabajamos",
-  "titulo": "PENDIENTE: titular de la página Cómo trabajamos",
-  "entradilla": "PENDIENTE: entradilla que quite miedo e incertidumbre sobre el proceso",
+  "titulo": "Te ayudamos a encontrar la solución.",
+  "entradilla": "Cuando recibes una notificación del juzgado o la visita de un fondo, lo peor es no saber qué viene después. Por eso te explicamos cada paso antes de darlo.",
   "pasos": [
     {
       "titulo": "Cita gratuita",
       "resumen": "Nos cuentas tu caso, sin compromiso.",
-      "texto": "Nos cuentas tu caso, sin compromiso."
+      "texto": "Hablamos contigo por teléfono, por videollamada o en persona. Nos cuentas qué ha pasado, qué te ha llegado y qué te preocupa. No te cobramos nada por escucharte ni por estudiar tu caso."
     },
     {
       "titulo": "Análisis y propuesta",
       "resumen": "Estudiamos tu documentación y te proponemos las soluciones posibles, con números reales.",
-      "texto": "Estudiamos tu documentación y te proponemos las soluciones posibles, con números reales."
+      "texto": "Revisamos tu escritura, las notificaciones y el estado del procedimiento. Después te explicamos qué opciones tienes de verdad, qué supone cada una y cuánto dinero hay en juego en cada caso."
     },
     {
       "titulo": "Tú eliges",
       "resumen": "Decides qué solución quieres y trabajamos para hacerla realidad.",
-      "texto": "Decides qué solución quieres y trabajamos para hacerla realidad."
+      "texto": "La decisión es siempre tuya. Una vez que eliges, preparamos la estrategia y nos ponemos a trabajar: tú dejas de lidiar solo con el banco o el fondo."
     },
     {
       "titulo": "Hasta el final",
       "resumen": "Negociamos, llamamos y hacemos lo que haga falta hasta dejar tu situación regularizada al 100 %.",
-      "texto": "Negociamos, llamamos y hacemos lo que haga falta hasta dejar tu situación regularizada al 100 %."
+      "texto": "Negociamos con el banco, el fondo o el inversor, preparamos la documentación y, si hace falta ir al juzgado, coordinamos a los abogados colaboradores. No damos el caso por cerrado hasta que tu situación queda resuelta."
     }
   ],
   "compromisos": {
-    "titulo": "PENDIENTE: titular de los compromisos",
+    "titulo": "Lo que puedes esperar de nosotros",
     "lista": [
-      "Estudio del caso gratuito",
-      "Te contactamos en menos de 24 h",
-      "Atendemos en toda España",
-      "PENDIENTE: otro compromiso (si lo hay)"
+      "Estudio de tu caso gratuito y sin compromiso.",
+      "Te contactamos en menos de 24 horas.",
+      "Te explicamos cada opción con números antes de que decidas nada.",
+      "Tú decides; nosotros ejecutamos.",
+      "Atendemos en toda España."
     ]
   },
   "quienHaceQue": {
     "titulo": "Quién hace cada cosa",
     "nosotros": {
-      "nombre": "STOP Subastas",
-      "texto": "PENDIENTE: qué hace STOP Subastas en tu caso"
+      "nombre": "Lo que hace STOP Subastas",
+      "texto": "Estudiar tu caso, proponerte soluciones, negociar con el banco o el fondo, preparar la documentación y coordinar a los abogados cuando hace falta."
     },
     "abogados": {
       "nombre": "Despachos de abogados colaboradores",
       "texto": "Llevan la tramitación judicial. Más de 15 despachos colaboradores, con abogados de más de 25 años de ejercicio."
     },
     "tu": {
-      "nombre": "Tú",
-      "texto": "PENDIENTE: qué decides tú en cada momento"
+      "nombre": "Lo que decides tú",
+      "texto": "Qué solución quieres y si aceptas o no cada acuerdo. Nunca firmamos nada por ti sin tu aprobación."
     }
   }
 }

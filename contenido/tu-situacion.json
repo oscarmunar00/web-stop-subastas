@@ -1,16 +1,17 @@
 {
-  "_ayuda": "Textos de la página /tu-situacion/ (la herramienta). Las preguntas, respuestas y resultados están en diagnostico.json.",
-
+  "_ayuda": "Textos de la página /tu-situacion/ (la herramienta). Las preguntas, la puntuación interna y los textos de resultado están en diagnostico.json.",
   "seo": {
     "titulo": "Tu situación",
-    "descripcion": "PENDIENTE: descripción para Google de la página Tu situación"
+    "descripcion": "Descubre qué está pasando con tu vivienda y qué salidas tienes: hipoteca impagada, subasta, vivienda adjudicada, avalista, familiar o inquilino."
   },
   "etiqueta": "Portal de ayuda",
-  "titulo": "PENDIENTE: titular de la herramienta Tu situación",
-  "entradilla": "PENDIENTE: entradilla (qué va a encontrar el visitante y que no pedimos datos personales)",
-
-  "pasos": ["Elige tu caso", "Responde unas preguntas", "Tu resultado"],
-
+  "titulo": "Cuéntanos tu caso.",
+  "entradilla": "Elige tu situación y responde unas preguntas rápidas. Al final verás las vías que solemos valorar en casos como el tuyo, y podrás pedir tu cita gratuita para estudiarlo con números reales.",
+  "pasos": [
+    "Elige tu caso",
+    "Responde unas preguntas",
+    "Tu resultado"
+  ],
   "elegir": {
     "titulo": "Elige tu caso",
     "leerPagina": "Leer la página completa"
@@ -18,18 +19,14 @@
   "preguntas": {
     "progreso": "Pregunta {n} de {total}",
     "atras": "Atrás",
-    "cambiarCaso": "Cambiar de caso"
+    "cambiarCaso": "Cambiar de caso",
+    "continuar": "Continuar",
+    "varias": "Puedes marcar varias respuestas.",
+    "anio": "Año"
   },
   "resultado": {
     "etiqueta": "Tu resultado orientativo",
-    "titulos": {
-      "pasando": "Qué te está pasando",
-      "plazos": "Qué plazos corren",
-      "llegara": "Qué te va a llegar",
-      "salidas": "Qué salidas existen"
-    },
-    "notasRespuestas": "Según lo que nos has contado",
-    "aviso": "PENDIENTE: aviso de que el resultado es siempre orientativo",
+    "aviso": "El resultado es una orientación general. Cada caso tiene sus propios detalles, y por eso lo estudiamos contigo en una cita gratuita.",
     "repetir": "Empezar de nuevo",
     "leerPagina": "Leer la página completa de tu caso"
   },

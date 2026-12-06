@@ -1,6 +1,7 @@
 <?php
 /*
- * STOP Subastas — envío de los formularios de cita (Contacto y diagnóstico de «Tu situación»).
+ * STOP Subastas — envío de los formularios de cita (Contacto y cuestionario de «Tu situación»).
+ * El cuestionario manda además el municipio, el horario, sus respuestas y la valoración interna (el visitante no la ve).
  * Va en la raíz de la web (public_html/enviar.php) y manda los datos por correo con mail() de PHP.
  *
  * Plantilla: src/php/enviar.php. Los valores entre {{ }} los rellena «npm run build» con lo que hay en
@@ -26,6 +27,7 @@ const MAX_POR_DIA    = {{MAX_POR_DIA}};      // envíos por IP en 24 horas
 const MAX_TOTAL_DIA  = {{MAX_TOTAL_DIA}};    // envíos de toda la web en 24 horas (protege el cupo de correo)
 const SEGUNDOS_MIN   = 3;                    // un humano tarda más que esto en rellenar el formulario
 const SITUACIONES    = {{SITUACIONES}};
+const VALORACIONES   = {{VALORACIONES}};
 const TEXTOS         = {{TEXTOS}};
 
 /* ───────── Respuesta: JSON para la web (JavaScript) o página sencilla si el navegador no usa JavaScript ───────── */
@@ -134,27 +136,37 @@ $nombre    = $linea(campo('nombre', 100));
 $telefono  = $linea(campo('telefono', 30));
 $situacion = $linea(campo('situacion', 120));
 $mensaje   = campo('mensaje', 3000);
-$origen    = $linea(campo('origen', 60));
+$esDiag    = ($_POST['formulario'] ?? '') === 'diagnostico';
 $acepta    = isset($_POST['privacidad']) && $_POST['privacidad'] !== '';
+$comercial = isset($_POST['comercial']) && $_POST['comercial'] !== '';
+$municipio   = $linea(campo('municipio', 100));
+$horario     = $linea(campo('horario', 100));
+$valoracion  = $linea(campo('valoracion', 40));
+$indicadores = $linea(campo('indicadores', 400));
+$respuestas  = campo('respuestas', 5000);
 
-if (mb_strlen($nombre) < 2 || !preg_match('/^[0-9+().\s-]{6,30}$/', $telefono) || !in_array($situacion, SITUACIONES, true) || !$acepta) {
-    responder(false, 'datos', 422);
-}
+$malos = mb_strlen($nombre) < 2 || !preg_match('/^[0-9+().\s-]{6,30}$/', $telefono) || !in_array($situacion, SITUACIONES, true) || !$acepta;
+if ($esDiag) $malos = $malos || mb_strlen($municipio) < 2 || $horario === '' || !in_array($valoracion, VALORACIONES, true);
+if ($malos) responder(false, 'datos', 422);
 
 $limite = comprobar_limites();
 if ($limite !== '') responder(false, $limite, 429);
 
 /* ───────── Correo ───────── */
 $cuerpo = "Nueva petición de cita gratuita desde la web.\n\n"
+        . ($esDiag ? "VALORACIÓN INTERNA: $valoracion\n$indicadores\n\n" : '')
         . "Nombre: $nombre\n"
         . "Teléfono: $telefono\n"
+        . ($esDiag ? "Municipio: $municipio\nMejor horario para llamar: $horario\n" : '')
         . "Situación: $situacion\n"
-        . "Formulario: " . ($origen !== '' ? $origen : '—') . "\n"
+        . "Formulario: " . ($esDiag ? 'Cuestionario «Tu situación»' : 'Página de contacto') . "\n"
         . "Fecha: " . date('d/m/Y H:i') . "\n\n"
-        . "Mensaje:\n" . ($mensaje !== '' ? $mensaje : '—') . "\n\n"
-        . "El remitente ha aceptado la política de privacidad.\n";
+        . ($esDiag ? "Respuestas del cuestionario:\n" . ($respuestas !== '' ? $respuestas : '—') . "\n\n" : '')
+        . ($esDiag ? "¿Algo más que debamos saber?\n" : "Mensaje:\n") . ($mensaje !== '' ? $mensaje : '—') . "\n\n"
+        . "Ha aceptado la política de privacidad.\n"
+        . "Información comercial: " . ($comercial ? 'SÍ quiere recibirla.' : 'no la ha pedido.') . "\n";
 
-$asunto = mb_encode_mimeheader(ASUNTO . ' · ' . $situacion, 'UTF-8', 'B', "\r\n");
+$asunto = mb_encode_mimeheader(($esDiag ? "[$valoracion] " : '') . ASUNTO . ' · ' . $situacion, 'UTF-8', 'B', "\r\n");
 $cabeceras = implode("\r\n", [
     'From: ' . mb_encode_mimeheader(NOMBRE_REMITE, 'UTF-8', 'B') . ' <' . REMITENTE . '>',
     'MIME-Version: 1.0',

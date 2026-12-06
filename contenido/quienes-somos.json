@@ -1,35 +1,54 @@
 {
   "_ayuda": "Textos de /quienes-somos/. Para añadir un colaborador al equipo, copia una ficha entera (de { a }) y cambia los datos. 'foto': ruta de la imagen (p. ej. /assets/equipo/oscar.jpg); vacío = hueco de foto pendiente.",
-
   "seo": {
     "titulo": "Quiénes somos",
-    "descripcion": "PENDIENTE: descripción para Google de Quiénes somos"
+    "descripcion": "Quiénes somos: Óscar Munar Gisbert y Outman Amal, socios directores de STOP Subastas, asesoría jurídica y financiera que defiende a familias frente a bancos y fondos."
   },
   "etiqueta": "Quiénes somos",
-  "titulo": "PENDIENTE: titular de Quiénes somos (100% del lado de los afectados)",
-  "entradilla": "PENDIENTE: entradilla de la página",
-
+  "titulo": "Expertos en defender a familias frente a los fondos buitre.",
+  "entradilla": "Somos una asesoría jurídica y financiera especializada en viviendas con hipoteca impagada, en subasta o ya en manos del banco. Y estamos de un solo lado: el de las familias.",
   "porQue": {
     "titulo": "Por qué existe STOP Subastas",
-    "texto": "PENDIENTE: por qué existe STOP Subastas (2-3 párrafos)"
+    "texto": "Entré en este sector por la otra puerta: la de los inversores. Me propusieron trabajar para quienes compran deudas y viviendas de familias en apuros, y vi cómo funcionaba por dentro: personas que no conocen sus derechos, acuerdos injustos presentados como la única salida y prisa para que firmen cuanto antes.\n\nDije que no. Una casa no es un activo más: es lo que te permite dormir tranquilo, criar a tus hijos, estudiar, trabajar… respirar sin una piedra en el pecho. No iba a ganar dinero aprovechándome de que alguien está asustado y no sabe lo que tiene.\n\nAsí que hice lo contrario. Fundé STOP Subastas, y hoy lo hago junto a Outman Amal, para poner al servicio de las familias todo lo que sabemos de cómo piensan y negocian los fondos. Es el camino largo, pero es el único que encaja con nuestros valores.",
+    "firma": "— Óscar Munar Gisbert, fundador"
   },
-
   "equipo": {
     "titulo": "El equipo",
     "fichas": [
-      { "nombre": "Óscar Munar Gisbert", "cargo": "Director", "texto": "PENDIENTE: 2 líneas sobre Óscar", "foto": "" },
-      { "nombre": "PENDIENTE: nombre del socio", "cargo": "PENDIENTE: cargo", "texto": "PENDIENTE: 2 líneas sobre el socio", "foto": "" }
+      {
+        "nombre": "Óscar Munar Gisbert",
+        "cargo": "Socio director · Asesor jurídico y analista",
+        "texto": "Graduado en Derecho. Estudia cada caso y diseña la estrategia jurídica y la negociación con bancos y fondos.",
+        "foto": ""
+      },
+      {
+        "nombre": "Outman Amal",
+        "cargo": "Socio director · Experto inmobiliario y analista",
+        "texto": "Graduado en Derecho y con amplia experiencia en el sector inmobiliario. Valora cada vivienda y estructura cada operación para que nuestro cliente obtenga el mayor beneficio posible.",
+        "foto": ""
+      }
     ]
   },
-
   "red": {
-    "titulo": "Red de abogados colaboradores",
-    "texto": "La tramitación judicial la llevan despachos de abogados colaboradores.",
+    "titulo": "Cuando hay que ir al juzgado, no vas solo.",
+    "texto": "Trabajamos con más de 15 despachos colaboradores. Cuando tu caso necesita defensa judicial, la asumen abogados con más de 25 años de ejercicio, entre ellos profesores de la Universidad de Alicante. Nosotros seguimos a tu lado durante todo el proceso.",
     "datos": [
-      { "cifra": "+15", "texto": "despachos colaboradores" },
-      { "cifra": "+25 años", "texto": "de ejercicio de los abogados colaboradores" },
-      { "cifra": "Universidad de Alicante", "texto": "colaboramos con abogados que son profesores de la Universidad de Alicante" },
-      { "cifra": "Toda España", "texto": "atendemos en toda España" }
+      {
+        "cifra": "+15",
+        "texto": "despachos colaboradores"
+      },
+      {
+        "cifra": "+25 años",
+        "texto": "de ejercicio de los abogados colaboradores"
+      },
+      {
+        "cifra": "Universidad de Alicante",
+        "texto": "colaboramos con abogados que son profesores de la Universidad de Alicante"
+      },
+      {
+        "cifra": "Toda España",
+        "texto": "atendemos en toda España"
+      }
     ]
   }
 }

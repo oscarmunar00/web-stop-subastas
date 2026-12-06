@@ -6,7 +6,7 @@ Si algo de la web contradice este archivo, manda este archivo.
 ## Quién es el cliente (el dueño de la web)
 - Óscar Munar Gisbert ("Tito Paco"), director de STOP Subastas. No sabe editar webs: tú construyes y mantienes.
 - STOP Subastas es una marca comercial. **Titular de la web: AyM Amana Abogados S.L.** (SL, no SLP), CIF B88655519,
-  domicilio social Carrer Sant Bartomeu 35, local 57, 03560 El Campello (Alicante). Correo: contacto＠stopsubastas.com.
+  domicilio social Carrer Sant Bartomeu 35, local 57, 03560 El Campello (Alicante). Correo: contacto@stopsubastas.com.
 - Teléfono y WhatsApp (confirmados por el cliente, 6 dic 2026): 603 67 80 93. Van en la web y en el aviso legal.
 - Nunca pongas a Óscar Munar como titular ni datos personales suyos en aviso legal, privacidad o pie.
 - Hosting: Hostinger. Sin WordPress. Web estática. Solo en español.
@@ -21,9 +21,10 @@ Si algo de la web contradice este archivo, manda este archivo.
   presenta como un despacho serio con servicios**.
 
 ## Equipo
-- Óscar y su socio son juristas graduados en Derecho, ambos cursando el máster de abogacía. **Ninguno es abogado
+- Equipo (6 dic 2026): **Óscar Munar Gisbert y Outman Amal, socios directores.**
+- Óscar y Outman son juristas graduados en Derecho, ambos cursando el máster de abogacía. **Ninguno es abogado
   colegiado**: nunca presentarlos como abogados ni a STOP Subastas como despacho de abogados.
-- El socio tiene amplia experiencia en el sector inmobiliario y la pone al servicio de los afectados, no de los
+- Outman tiene amplia experiencia en el sector inmobiliario y la pone al servicio de los afectados, no de los
   inversores. Punto fuerte de la marca: están 100% del lado de las personas afectadas.
 
 ## Datos que SÍ se pueden afirmar (confirmados por el cliente)
@@ -41,10 +42,14 @@ Si algo de la web contradice este archivo, manda este archivo.
 - No poner precios ni honorarios en la web (de momento).
 
 ## Mensajes obligatorios
-- Aviso elegante y discreto (no debe destacar demasiado): STOP Subastas **no defiende la ocupación ilegal** ni a quien no
-  quiere regularizar su situación. No confundir con plataformas tipo "Stop Desahucios".
+- Aviso de ocupación (6 dic 2026): ya no es discreto. Va en una franja «Nuestro compromiso» visible bajo el hero, y se
+  repite en Quiénes somos y en el perfil 6. Texto: «Ayudamos a familias y residentes que quieren regularizar su situación
+  frente a bancos, fondos e inversores. No representamos a quien ocupa ilegalmente la vivienda de un particular.»
+  No confundir con plataformas tipo "Stop Desahucios".
 - Tono: combativo y claro, del lado de quien vive en la vivienda. El cliente decide usar expresiones como "fondos buitre"
-  y hablar del acoso que sufren sus clientes. Titular de la portada (decidido 6 dic 2026): "Que gane ~~el banco~~ tu familia".
+  y hablar del acoso que sufren sus clientes.
+- Titular de referencia: «Que gane ~~el banco~~ tu familia». La palabra tachada rota entre «el banco», «el fondo buitre»
+  y «el inversor».
 - Llamada a la acción: **cita / estudio gratuito**. No explicar honorarios ni forma de cobro en la web.
 - NO hay página de "Comprueba que somos nosotros" (descartada).
 
@@ -75,10 +80,10 @@ Si algo de la web contradice este archivo, manda este archivo.
      6. Vivo en la vivienda sin contrato y quiero regularizar mi situación
   3. Cómo trabajamos.
   4. Preguntas frecuentes: en texto para el lanzamiento, con hueco por pregunta para un vídeo corto de Óscar.
-  5. Quiénes somos: equipo con fichas (lanzamiento: solo Óscar y su socio; quizá 2-3 colaboradores más adelante). Abogados colaboradores mencionados sin nombres ni fotos; aviso
-     discreto sobre la ocupación ilegal.
+  5. Quiénes somos: equipo con fichas (lanzamiento: Óscar y Outman; quizá 2-3 colaboradores más adelante). Abogados
+     colaboradores mencionados sin nombres ni fotos; franja «Nuestro compromiso» sobre la ocupación ilegal.
   6. Contacto y páginas legales en el pie. Los formularios (contacto y diagnóstico) envían los datos de verdad a
-     contacto＠stopsubastas.com con un script PHP propio alojado en Hostinger (`enviar.php`), sin servicios externos.
+     contacto@stopsubastas.com con un script PHP propio alojado en Hostinger (`enviar.php`), sin servicios externos.
      Antispam propio: campo trampa oculto y límite de envíos por IP. Al pie de cada formulario, aviso breve de
      privacidad y casilla de aceptación sin marcar.
 - Sin sección de artículos/blog por ahora. Vídeos solo en la web (no redes de momento).
@@ -108,5 +113,5 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Cada decisión de diseño o texto se justifica por lo que necesita el visitante, no por estética.
 
 ## Páginas legales
-- Aviso legal, privacidad y cookies ya están corregidos y actualizados (dic 2026) a nombre de AyM Amana Abogados S.L.
-  No los reescribas salvo que te lo pidan; solo mantén sus datos coherentes con los de arriba.
+- Aviso legal, privacidad y cookies se sustituyen (6 dic 2026) por el texto aprobado de «Textos legales - stopsubastas.md»,
+  a nombre de AyM Amana Abogados S.L. A partir de ahí, **no tocarlas sin permiso del cliente**.

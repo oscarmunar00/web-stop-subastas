@@ -50,6 +50,15 @@ const garantias = (cls = '') => `<ul class="garantias${cls ? ' ' + cls : ''}">${
 const datosConfianza = (lista, cls = '') => `<ul class="datos${cls ? ' ' + cls : ''}">${lista.map((d) => `<li><strong>${t(d.cifra)}</strong><span>${t(d.texto)}</span></li>`).join('')}</ul>`;
 const cabSeccion = (etiqueta, titulo, aside = '', id = '') => `<div class="sec__head${aside ? ' sec__head--split' : ''}"><div>${etiqueta ? `<p class="kicker">${t(etiqueta)}</p>` : ''}<h2${id ? ` id="${id}"` : ''}>${t(titulo)}</h2></div>${aside}</div>`;
 
+// Franja «Nuestro compromiso» (portada, Quiénes somos y perfil 6).
+const franjaCompromiso = (id = 'comp-t') => S.compromiso ? `
+<section class="compromiso" aria-labelledby="${id}">
+  <div class="wrap compromiso__in">
+    <h2 class="compromiso__t" id="${id}">${icon('check', 22)} ${t(S.compromiso.etiqueta)}</h2>
+    <div class="compromiso__txt">${p(S.compromiso.texto)}</div>
+  </div>
+</section>` : '';
+
 const tarjetasPerfil = (c, { hrefDe = (x) => `/tu-situacion/${x.id}/`, cls = '', excluir = '' } = {}) => `<ul class="perfiles${cls ? ' ' + cls : ''}">${PERFILES.filter((x) => x.id !== excluir).map((x, i) => `
   <li><a class="perfil" href="${c.u(hrefDe(x))}">
     <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 18)}</span><span class="perfil__n">0${i + 1}</span></span>
@@ -68,25 +77,31 @@ const faqItem = (q, i, idp) => `<details class="faq__item" data-faq-item>
   </div>
 </details>`;
 
-// Formulario corto de cita (Contacto y cierre del diagnóstico).
-function formulario(c, id = 'form-cita', { titulo = true } = {}) {
+// Formulario de cita: en Contacto y, tras el resultado, en el cuestionario de «Tu situación» (diag: true).
+function formulario(c, id = 'form-cita', { titulo = true, diag = false } = {}) {
   const F = CO.formulario;
+  const campo = (name, label, attrs = '', opcional = false) => `<div class="field"><label for="${id}-${name}">${t(label)}${opcional ? ` <span class="opt">${t(F.opcional)}</span>` : ''}</label><input id="${id}-${name}" name="${name}" ${attrs}${opcional ? '' : ' required'}></div>`;
   // Envía a enviar.php (script propio en Hostinger). Funciona también sin JavaScript.
   return `<form class="form" id="${id}" action="${c.u(FORM.script)}" method="post" novalidate data-form-cita data-err="${esc(F.error)}" data-err-envio="${esc(F.errorEnvio)}" data-enviando="${esc(F.enviando)}">
-    <input type="hidden" name="origen" value="${esc(id === 'form-diag' ? 'Diagnóstico Tu situación' : 'Página de contacto')}">
+    <input type="hidden" name="formulario" value="${diag ? 'diagnostico' : 'contacto'}">
     <input type="hidden" name="t" value="" data-form-t>
     <div class="form__trampa" aria-hidden="true"><label for="${id}-web">No rellenes este campo</label><input id="${id}-web" name="web" type="text" tabindex="-1" autocomplete="off"></div>
     ${titulo ? `<h2 class="form__t">${t(F.titulo)}</h2>` : ''}
-    <div class="form__row">
-      <div class="field"><label for="${id}-nombre">${t(F.nombre)}</label><input id="${id}-nombre" name="nombre" autocomplete="name" required></div>
-      <div class="field"><label for="${id}-telefono">${t(F.telefono)}</label><input id="${id}-telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required></div>
-    </div>
+    ${diag ? `<input type="hidden" name="situacion" value="" data-diag-situacion>
+    <input type="hidden" name="valoracion" value="" data-diag-valoracion>
+    <input type="hidden" name="indicadores" value="" data-diag-indicadores>
+    <input type="hidden" name="respuestas" value="" data-diag-respuestas>
+    <div class="form__row">${campo('municipio', F.municipio, 'autocomplete="address-level2"')}${campo('nombre', F.nombre, 'autocomplete="name"')}</div>
+    <div class="form__row">${campo('telefono', F.telefono, 'type="tel" autocomplete="tel" inputmode="tel"')}${campo('horario', F.horario)}</div>
+    <div class="field"><label for="${id}-mensaje">${t(F.mensajeDiag)} <span class="opt">${t(F.opcional)}</span></label><textarea id="${id}-mensaje" name="mensaje" rows="3"></textarea></div>` : `
+    <div class="form__row">${campo('nombre', F.nombre, 'autocomplete="name"')}${campo('telefono', F.telefono, 'type="tel" autocomplete="tel" inputmode="tel"')}</div>
     <div class="field"><label for="${id}-perfil">${t(F.perfil)}</label>
-      <select id="${id}-perfil" name="situacion" required data-perfil-select><option value="">${esc(F.perfilElige)}</option>${PERFILES.map((x) => `<option value="${esc(plano(x.titulo))}" data-id="${x.id}">${esc(plano(x.titulo))}</option>`).join('')}<option>${esc(F.perfilOtra)}</option></select></div>
-    <div class="field"><label for="${id}-mensaje">${t(F.mensaje)} <span class="opt">${t(F.opcional)}</span></label><textarea id="${id}-mensaje" name="mensaje" rows="4"></textarea></div>
+      <select id="${id}-perfil" name="situacion" required><option value="">${esc(F.perfilElige)}</option>${PERFILES.map((x) => `<option value="${esc(plano(x.titulo))}">${esc(plano(x.titulo))}</option>`).join('')}<option>${esc(F.perfilOtra)}</option></select></div>
+    <div class="field"><label for="${id}-mensaje">${t(F.mensaje)} <span class="opt">${t(F.opcional)}</span></label><textarea id="${id}-mensaje" name="mensaje" rows="4"></textarea></div>`}
     <div class="form__legal">
-      <p class="form__aviso"><strong>${t(CO.rgpd.titulo)}.</strong> ${CO.rgpd.filas.map(([k, v]) => `<b>${t(k)}:</b> ${t(v)}`).join(' ')} <a href="${c.u('/privacidad/')}">Más información en la política de privacidad</a>.</p>
+      <p class="form__aviso">${CO.rgpd.filas.map(([k, v]) => `<b>${t(k)}:</b> ${t(v)}`).join(' ')} ${t(CO.rgpd.masInfo)} <a href="${c.u('/privacidad/')}">${t(CO.rgpd.masInfoEnlace)}</a>.</p>
       <div class="field field--check"><label><input type="checkbox" name="privacidad" value="acepto" required> <span>${t(F.consentimiento)} <a href="${c.u('/privacidad/')}">${t(F.consentimientoEnlace)}</a>.</span></label></div>
+      <div class="field field--check"><label><input type="checkbox" name="comercial" value="si"> <span>${t(F.comercial)} <span class="opt">${t(F.opcional)}</span></span></label></div>
     </div>
     <p class="form__err" role="alert" hidden></p>
     <button class="btn btn--granate btn--lg btn--block" type="submit">${t(F.enviar)} ${icon('arrow', 18)}</button>
@@ -132,13 +147,7 @@ add('/', (c) => {
     title: INICIO.seo.titulo, description: INICIO.seo.descripcion, banda: false, schema: ORG_SCHEMA, bodyClass: 'es-inicio',
     body: `
 ${hero}
-${INICIO.compromiso ? `
-<section class="compromiso" aria-labelledby="comp-t">
-  <div class="wrap compromiso__in">
-    <h2 class="compromiso__t" id="comp-t">${icon('check', 22)} ${t(INICIO.compromiso.etiqueta)}</h2>
-    <div class="compromiso__txt">${p(INICIO.compromiso.texto)}</div>
-  </div>
-</section>` : ''}
+${franjaCompromiso()}
 
 <section class="sec sec--intro" aria-labelledby="qs-t">
   <div class="wrap intro">
@@ -184,19 +193,26 @@ ${INICIO.compromiso ? `
   });
 });
 
-/* ───────────────────────── 2. Tu situación (herramienta) ───────────────────────── */
+/* ───────────────────────── 2. Tu situación (cuestionario) ───────────────────────── */
+// Preguntas de cada perfil con los bloques comunes ya resueltos (diagnostico.json).
+const preguntasPerfil = (id) => (DIAG.perfiles[id]?.preguntas || []).map((q) => {
+  const base = q.bloque ? DIAG.bloques[q.bloque] : {};
+  return { ...base, ...q };
+});
+for (const x of PERFILES) {
+  for (const q of preguntasPerfil(x.id)) if (!q.respuestas.some((r) => (r.etiquetas || []).includes('nolose'))) console.warn(`⚠ diagnostico.json: «${q.texto}» (${x.id}) no tiene «No lo sé».`);
+}
 add('/tu-situacion/', (c) => {
-  // Datos que usa el diagnóstico en el navegador (textos ya convertidos a HTML).
+  // Datos que usa el cuestionario en el navegador (textos ya convertidos a HTML).
   const datos = {
-    progreso: TS.preguntas.progreso,
-    perfiles: Object.fromEntries(PERFILES.map((x) => {
-      const d = DIAG.perfiles[x.id] || { preguntas: [], resultado: {} };
-      return [x.id, {
-        titulo: t(x.titulo), pagina: c.u(`/tu-situacion/${x.id}/`),
-        preguntas: d.preguntas.map((q) => ({ texto: t(q.texto), respuestas: q.respuestas.map((r) => ({ texto: t(r.texto), nota: r.nota ? p(r.nota) : '' })) })),
-        resultado: Object.fromEntries(Object.keys(TS.resultado.titulos).map((k) => [k, p(d.resultado[k] || '')])),
-      }];
-    })),
+    textos: { progreso: TS.preguntas.progreso, varias: t(TS.preguntas.varias), continuar: t(TS.preguntas.continuar), anio: t(TS.preguntas.anio) },
+    puntuacion: DIAG.puntuacion,
+    resultados: Object.fromEntries(Object.entries(DIAG.resultados).map(([k, v]) => [k, { nombre: plano(v.nombre), texto: p(v.texto) }])),
+    perfiles: Object.fromEntries(PERFILES.map((x) => [x.id, {
+      titulo: t(x.titulo), plano: plano(x.titulo), pagina: c.u(`/tu-situacion/${x.id}/`),
+      preguntas: preguntasPerfil(x.id).map((q) => ({ texto: t(q.texto), plano: plano(q.texto), tipo: q.tipo || 'una',
+        respuestas: q.respuestas.map((r) => ({ texto: t(r.texto), plano: plano(r.texto), etiquetas: r.etiquetas || [] })) })),
+    }])),
   };
   const R = TS.resultado;
   return render(c, {
@@ -204,7 +220,7 @@ add('/tu-situacion/', (c) => {
     body: phero(c, { etiqueta: TS.etiqueta, titulo: TS.titulo, entradilla: TS.entradilla, migas: [['Tu situación', '/tu-situacion/']] }) + `
 <section class="sec sec--top0">
   <div class="wrap">
-    <div class="diag" data-diag aria-live="polite">
+    <div class="diag" data-diag>
       <ol class="diag__steps" aria-label="Pasos">${TS.pasos.map((x, i) => `<li data-step="${i + 1}"${i === 0 ? ' aria-current="step"' : ''}><span>${i + 1}</span> ${t(x)}</li>`).join('')}</ol>
       <div class="diag__bar" aria-hidden="true"><i data-diag-bar></i></div>
 
@@ -219,8 +235,9 @@ add('/tu-situacion/', (c) => {
       </div>
 
       <div class="diag__panel" data-panel="pregunta" hidden>
-        <p class="diag__meta"><span data-diag-perfil></span><span data-diag-progreso></span></p>
+        <p class="diag__meta"><span data-diag-perfil></span><span data-diag-progreso aria-live="polite"></span></p>
         <h2 class="diag__q" data-diag-q tabindex="-1"></h2>
+        <p class="diag__ayuda" data-diag-ayuda hidden></p>
         <div class="diag__opts" data-diag-opts role="group"></div>
         <div class="diag__nav"><button type="button" class="link-btn" data-diag-atras>${icon('arrowL', 18)} ${t(TS.preguntas.atras)}</button><button type="button" class="link-btn" data-diag-reset>${t(TS.preguntas.cambiarCaso)}</button></div>
       </div>
@@ -228,37 +245,36 @@ add('/tu-situacion/', (c) => {
       <div class="diag__panel" data-panel="resultado" hidden>
         <p class="kicker">${t(R.etiqueta)} · <span data-diag-perfil></span></p>
         <h2 class="diag__t" tabindex="-1" data-diag-rt>${t(TS.pasos[2])}</h2>
-        <div class="resultado">${Object.entries(R.titulos).map(([k, v], i) => `<section class="resultado__b"><h3><span>${i + 1}</span>${t(v)}</h3><div data-res="${k}"></div></section>`).join('')}</div>
-        <section class="resultado__notas" data-diag-notas hidden><h3>${t(R.notasRespuestas)}</h3><div data-diag-notas-in></div></section>
-        <div class="resultado__aviso">${p(R.aviso)}</div>
+        <div class="resultado__texto" data-diag-texto></div>
+        <div class="resultado__aviso">${icon('info', 18)} <div>${p(R.aviso)}</div></div>
+        <div class="resultado__cita">
+          <h3 class="resultado__cita-t">${t(TS.cierre.titulo)}</h3>
+          ${garantias()}
+          ${formulario(c, 'form-diag', { titulo: false, diag: true })}
+        </div>
         <div class="diag__nav"><button type="button" class="link-btn" data-diag-reset>${icon('refresh', 18)} ${t(R.repetir)}</button><a class="mas" data-diag-pagina href="${c.u('/tu-situacion/')}">${t(R.leerPagina)} ${icon('arrow', 18)}</a></div>
       </div>
     </div>
     <script type="application/json" id="diag-datos">${JSON.stringify(datos).replace(/</g, '\\u003c')}</script>
-  </div>
-</section>
-
-<section class="sec sec--suave cierre-diag" aria-labelledby="cd-t">
-  <div class="wrap cierre-diag__in">
-    <div>
-      <h2 id="cd-t" class="cierre-diag__t">${t(TS.cierre.titulo)}</h2>
-      ${garantias()}
-    </div>
-    ${formulario(c, 'form-diag', { titulo: false })}
   </div>
 </section>`,
   });
 });
 
 /* ───────────────────────── 2b. Páginas de cada perfil ───────────────────────── */
+// «Posibles salidas»: cada opción separada por «;» se muestra como un punto de la lista.
+const mayus = (x) => x.charAt(0).toUpperCase() + x.slice(1);
+const bloquePerfil = (k, txt) => (k === 'salidas' && !esPendiente(txt) && txt.includes(';'))
+  ? `<ul class="salidas">${txt.split(';').map((x) => x.trim().replace(/\.$/, '')).filter(Boolean).map((x) => `<li>${t(mayus(x))}</li>`).join('')}</ul>`
+  : p(txt);
 for (const x of PERFILES) {
   add(`/tu-situacion/${x.id}/`, (c) => render(c, {
-    title: x.titulo, description: x.seoDescripcion,
+    title: x.titulo, description: x.seoDescripcion || plano(x.entradilla),
     body: phero(c, { etiqueta: PP.etiqueta, titulo: x.titulo, entradilla: x.entradilla, migas: [['Tu situación', '/tu-situacion/'], [x.titulo, `/tu-situacion/${x.id}/`]], cls: 'phero--perfil',
       extra: x.resumen ? `<p class="phero__resumen">${icon(ICONO_PERFIL[x.id], 18)} ${t(x.resumen)}</p>` : '' }) + `
 <div class="wrap layout">
   <article class="prosa">
-    ${Object.entries(TB).map(([k, v], i) => `<section class="bloque"><h2><span class="bloque__n">0${i + 1}</span>${t(v)}</h2>${p(x.bloques[k])}</section>`).join('')}
+    ${Object.entries(TB).map(([k, v], i) => `<section class="bloque"><h2><span class="bloque__n">0${i + 1}</span>${t(v)}</h2>${bloquePerfil(k, x.bloques[k])}</section>`).join('')}
     <div class="nota-orient">${icon('info', 18)} <div>${p(PP.avisoOrientativo)}</div></div>
   </article>
   <aside class="aside">
@@ -274,6 +290,7 @@ for (const x of PERFILES) {
     </div>
   </aside>
 </div>
+${x.compromiso ? franjaCompromiso(`comp-${x.id}`) : ''}
 <section class="sec sec--suave" aria-labelledby="otros-t">
   <div class="wrap">${cabSeccion('', PP.otrosPerfiles, '', 'otros-t')}${tarjetasPerfil(c, { excluir: x.id, cls: 'perfiles--3' })}</div>
 </section>`,
@@ -325,7 +342,7 @@ add('/quienes-somos/', (c) => render(c, {
 <section class="sec sec--top0" aria-labelledby="pq-t">
   <div class="wrap intro">
     <div><h2 id="pq-t">${t(QS.porQue.titulo)}</h2></div>
-    <div class="intro__body">${p(QS.porQue.texto)}</div>
+    <div class="intro__body">${p(QS.porQue.texto)}${QS.porQue.firma ? `<p class="firma">${t(QS.porQue.firma)}</p>` : ''}</div>
   </div>
 </section>
 <section class="sec sec--suave" aria-labelledby="eq-t">
@@ -343,9 +360,7 @@ add('/quienes-somos/', (c) => render(c, {
     ${datosConfianza(QS.red.datos, 'datos--red')}
   </div>
 </section>
-<section class="sec sec--aviso">
-  <div class="wrap"><p class="aviso-ocupacion aviso-ocupacion--caja">${icon('info', 18)} ${t(S.avisoOcupacion)}</p></div>
-</section>`,
+${franjaCompromiso('comp-qs')}`,
 }));
 
 /* ───────────────────────── 6. Contacto ───────────────────────── */
@@ -366,6 +381,7 @@ add('/contacto/', (c) => {
         ${canal('mail', K.correo, E.correo, `mailto:${E.correo}`)}
       </ul>
     </div>
+    ${CO.oficina ? `<div class="aside__card"><h2>${t(CO.oficina.titulo)}</h2><p class="oficina">${icon('pin', 20)} <span>${t(CO.oficina.texto)}</span></p></div>` : ''}
     <div class="aside__card aside__card--cita">${garantias('garantias--claro')}</div>
     <address class="aside__addr">${esc(E.titular)} · CIF ${esc(E.cif)}<br>${esc(E.domicilio)}</address>
   </aside>
@@ -411,7 +427,8 @@ cpSync(join(ROOT, 'src/assets'), join(OUT, 'assets'), { recursive: true });
   const arr = (o) => `[${Object.entries(o).map(([k, v]) => `'${q(k)}' => '${q(v)}'`).join(', ')}]`;
   const situaciones = `[${[...PERFILES.map((x) => plano(x.titulo)), plano(F.perfilOtra)].map((s) => `'${q(s)}'`).join(', ')}]`;
   const textos = arr({ ok: plano(F.ok), datos: plano(F.errorDatos), limite: plano(F.errorLimite), saturado: plano(F.errorEnvio), envio: plano(F.errorEnvio), error: plano(F.errorEnvio) });
-  const valores = { DESTINO: q(FORM.destino), REMITENTE: q(FORM.remitente), NOMBRE_REMITE: q(FORM.nombreRemitente), ASUNTO: q(FORM.asunto), MAX_POR_HORA: Number(FORM.maxPorHora) || 3, MAX_POR_DIA: Number(FORM.maxPorDia) || 6, MAX_TOTAL_DIA: Number(FORM.maxTotalDia) || 150, SITUACIONES: situaciones, TEXTOS: textos };
+  const valoraciones = `[${Object.values(DIAG.resultados).map((v) => `'${q(plano(v.nombre))}'`).join(', ')}]`;
+  const valores = { VALORACIONES: valoraciones, DESTINO: q(FORM.destino), REMITENTE: q(FORM.remitente), NOMBRE_REMITE: q(FORM.nombreRemitente), ASUNTO: q(FORM.asunto), MAX_POR_HORA: Number(FORM.maxPorHora) || 3, MAX_POR_DIA: Number(FORM.maxPorDia) || 6, MAX_TOTAL_DIA: Number(FORM.maxTotalDia) || 150, SITUACIONES: situaciones, TEXTOS: textos };
   const plantilla = readFileSync(join(ROOT, 'src/php/enviar.php'), 'utf8').replace(/\{\{(\w+)\}\}/g, (m, k) => (k in valores ? String(valores[k]) : m));
   writeFileSync(join(OUT, FORM.script.replace(/^\//, '')), plantilla);
 }
