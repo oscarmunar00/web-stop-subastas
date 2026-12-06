@@ -28,7 +28,7 @@ Cada bloque es un resumen corto con botón a su página. La portada NO repite el
     3. "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti."
   Botones: "Analiza tu situación" y "Pide tu cita gratuita".
 - **Quiénes somos en breve**: qué hacemos y de qué lado estamos (3-4 líneas). Enlace a Quiénes somos.
-- **Tu situación**: los 4 perfiles como tarjetas grandes clicables (ver página 2).
+- **Tu situación**: los 6 perfiles como tarjetas grandes clicables (ver página 2).
 - **Datos de confianza**: +15 despachos colaboradores · abogados con +25 años de ejercicio · toda España · respuesta en menos de 24 h.
 - **Cómo trabajamos**: 3-4 pasos en una línea. Enlace a la página.
 - **Preguntas frecuentes**: las 5 principales, desplegables. Enlace a la página.
@@ -38,18 +38,20 @@ Cada bloque es un resumen corto con botón a su página. La portada NO repite el
 ## 2. Tu situación (`/tu-situacion/`)
 Objetivo: portal de ayuda. El visitante entiende su situación y sus salidas ANTES de llamar.
 Se vive como una sola herramienta:
-1. Elige tu caso (4 perfiles).
-2. Responde 4-5 preguntas sencillas (una por pantalla, barra de progreso, sin pedir datos personales).
+1. Elige tu caso (6 perfiles).
+2. Responde entre 6 y 9 preguntas sencillas por perfil (una por pantalla, barra de progreso, sin pedir datos personales).
 3. Resultado: qué te está pasando, qué plazos corren, qué te va a llegar y qué salidas existen (siempre orientativo).
 4. Cierre: "Cada caso tiene números distintos. Pide tu cita gratuita y lo vemos con los tuyos." + formulario corto.
 
 Las preguntas, respuestas y resultados van en un archivo de datos (no en el código). Contenido: PENDIENTE.
 
-Además, cada perfil tiene su página completa (para Google y para quien prefiere leer):
-- `/tu-situacion/hipoteca-impagada/` — impago de la hipoteca, incluido el proceso hasta la subasta.
-- `/tu-situacion/vivienda-subastada/` — la vivienda ya se ha subastado y el ejecutado sigue viviendo en ella.
-- `/tu-situacion/inquilino-u-ocupante/` — inquilino u ocupante que quiere regularizar su situación.
-- `/tu-situacion/avalista-o-familiar/` — avalista o familiar del deudor.
+Además, cada perfil tiene su página completa (para Google y para quien prefiere leer). Perfiles (actualizado 6 dic 2026):
+- `/tu-situacion/propietario/` — Soy el propietario (firmé la hipoteca).
+- `/tu-situacion/ex-propietario/` — Soy el ex propietario (la vivienda ya es del banco o de un fondo).
+- `/tu-situacion/avalista/` — Soy avalista.
+- `/tu-situacion/familiar-del-propietario/` — Soy familiar del propietario y vivo en la casa.
+- `/tu-situacion/inquilino/` — Soy inquilino.
+- `/tu-situacion/vivo-sin-contrato/` — Vivo en la vivienda sin contrato y quiero regularizar mi situación.
 Estructura de cada una: qué te está pasando · plazos · qué esperar · posibles salidas · cómo te ayudamos · botón al diagnóstico · cita gratuita.
 
 ## 3. Cómo trabajamos (`/como-trabajamos/`)
@@ -71,7 +73,8 @@ Textos y fotos: PENDIENTE.
 
 ## 6. Contacto (`/contacto/`)
 Formulario corto (nombre, teléfono, perfil, mensaje opcional, consentimiento de privacidad), teléfono, WhatsApp,
-correo contacto＠stopsubastas.com, "te contactamos en menos de 24 h". Teléfono y WhatsApp: PENDIENTE.
+correo contacto＠stopsubastas.com, "te contactamos en menos de 24 h". Teléfono y WhatsApp: 603 67 80 93.
+El formulario envía los datos de verdad a contacto＠stopsubastas.com con Web3Forms (compatible con web estática en Hostinger).
 
 ## Pie (todas las páginas)
 Titular AyM Amana Abogados S.L., enlaces a aviso legal, privacidad y cookies (ya hechos, no reescribir), contacto.

@@ -7,6 +7,7 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Óscar Munar Gisbert ("Tito Paco"), director de STOP Subastas. No sabe editar webs: tú construyes y mantienes.
 - STOP Subastas es una marca comercial. **Titular de la web: AyM Amana Abogados S.L.** (SL, no SLP), CIF B88655519,
   domicilio social Carrer Sant Bartomeu 35, local 57, 03560 El Campello (Alicante). Correo: contacto＠stopsubastas.com.
+- Teléfono y WhatsApp (confirmados por el cliente, 6 dic 2026): 603 67 80 93. Van en la web y en el aviso legal.
 - Nunca pongas a Óscar Munar como titular ni datos personales suyos en aviso legal, privacidad o pie.
 - Hosting: Hostinger. Sin WordPress. Web estática. Solo en español.
 
@@ -63,16 +64,21 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Mapa de páginas (cerrado el 6 dic 2026; detalle en `Mapa de paginas.md`):
   1. Inicio: hero impactante, breve presentación (qué hacemos, quiénes somos), acceso a "Tu situación", resumen de
      cómo trabajamos, preguntas más frecuentes y llamada a la cita gratuita. Cada bloque resume y enlaza a su página.
-  2. Tu situación: portal de ayuda. El visitante elige su perfil, responde unas preguntas y ve qué le está pasando,
-     plazos, qué esperar y posibles salidas (siempre orientativas), y cierra pidiendo cita gratuita. Cada perfil tiene
-     también su propia página con contenido completo. Perfiles: hipoteca impagada (incluye subasta en curso);
-     vivienda ya subastada en la que sigue viviendo el ejecutado (REO); inquilino u ocupante que quiere regularizar;
-     avalista o familiar.
+  2. Tu situación: portal de ayuda. El visitante elige su perfil, responde unas preguntas (entre 6 y 9 por perfil) y ve qué
+     le está pasando, plazos, qué esperar y posibles salidas (siempre orientativas), y cierra pidiendo cita gratuita. Cada
+     perfil tiene también su propia página con contenido completo. Perfiles (6, actualizado 6 dic 2026):
+     1. Soy el propietario (firmé la hipoteca)
+     2. Soy el ex propietario (la vivienda ya es del banco o de un fondo)
+     3. Soy avalista
+     4. Soy familiar del propietario y vivo en la casa
+     5. Soy inquilino
+     6. Vivo en la vivienda sin contrato y quiero regularizar mi situación
   3. Cómo trabajamos.
   4. Preguntas frecuentes: en texto para el lanzamiento, con hueco por pregunta para un vídeo corto de Óscar.
   5. Quiénes somos: equipo con fichas (lanzamiento: solo Óscar y su socio; quizá 2-3 colaboradores más adelante). Abogados colaboradores mencionados sin nombres ni fotos; aviso
      discreto sobre la ocupación ilegal.
-  6. Contacto y páginas legales en el pie.
+  6. Contacto y páginas legales en el pie. El formulario envía los datos de verdad a contacto＠stopsubastas.com con
+     Web3Forms (servicio compatible con web estática; la clave de acceso va en `contenido/sitio.json`).
 - Sin sección de artículos/blog por ahora. Vídeos solo en la web (no redes de momento).
 - El cliente quiere poder cambiar él mismo frases pequeñas: los textos deben vivir en archivos de contenido sencillos,
   separados del diseño.
