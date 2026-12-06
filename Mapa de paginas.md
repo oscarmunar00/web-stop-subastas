@@ -20,12 +20,14 @@ Botón destacado en el menú: **Pide tu cita gratuita** (lleva a Contacto).
 ## 1. Inicio (`/`)
 Objetivo: impactar en 5 segundos y llevar al visitante a "Tu situación" o a pedir cita.
 Cada bloque es un resumen corto con botón a su página. La portada NO repite el contenido de las demás.
-- **Hero**: titular "Que gane ~~el banco~~ quien vive en la vivienda" (la palabra tachada, efecto visual).
-  Debajo, subtítulo. Monta las TRES variantes para que el cliente las compare (selector temporal solo en vista previa,
-  o tres versiones de la portada: `/`, `/?v=2`, `/?v=3`):
-    1. "¿Los fondos buitre te están acosando para quedarse tu casa? Aquí empieza tu defensa."
-    2. "Fondos buitre, inversores oportunistas, empresas de desocupación. Ellos ya tienen a sus expertos. Ahora tú también."
-    3. "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti."
+- **Hero**: TRES BOCETOS de portada distintos (cambio del 6 dic 2026: no tres subtítulos, sino tres portadas con su propio
+  titular y su propio diseño), para que el cliente elija. Selector temporal en la vista previa, o `/`, `/?v=2`, `/?v=3`:
+    1. «Que gane ~~el banco~~ quien vive en la vivienda» (la palabra tachada, efecto visual), con el subtítulo
+       "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti."
+    2. «Te están acosando»: "¿Te están acosando el banco, los fondos buitre o los inversores?" + "Aquí empieza tu defensa."
+       (idea del cliente; redacción abierta a cambios). Fondo gris oscuro con la señal de STOP.
+    3. «Notificación judicial»: la portada se ve como una notificación en papel: "Fondos buitre, inversores oportunistas,
+       empresas de desocupación. Ellos ya tienen a sus expertos." y un sello de STOP Subastas: "Ahora tú también."
   Botones: "Analiza tu situación" y "Pide tu cita gratuita".
 - **Quiénes somos en breve**: qué hacemos y de qué lado estamos (3-4 líneas). Enlace a Quiénes somos.
 - **Tu situación**: los 6 perfiles como tarjetas grandes clicables (ver página 2).

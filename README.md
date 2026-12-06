@@ -36,8 +36,9 @@ npm run check      # genera y comprueba que no hay enlaces internos rotos
 npm start          # genera y la abre en http://localhost:3000
 ```
 
-Variantes de la portada: `/`, `/?v=2`, `/?v=3` (o el selector «Vista previa · subtítulo» de la portada).
-Para quitar el selector antes de publicar: `contenido/inicio.json` → `"mostrarSelectorVariantes": false`.
+Bocetos de la portada (tres diseños distintos): `/`, `/?v=2`, `/?v=3`, o el selector «Vista previa · portada»
+que aparece bajo la cabecera. Al elegir uno: en `contenido/inicio.json` pon `"bocetoElegido"` al número elegido y
+`"mostrarSelectorBocetos": false`; la portada se queda solo con ese diseño.
 
 Para abrir la web sin servidor (doble clic en los archivos): `PREVIEW=1 node src/build.mjs` genera `site-preview/`.
 
