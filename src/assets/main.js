@@ -36,7 +36,7 @@ document.documentElement.classList.remove('no-js');
     setTimeout(() => tachar.classList.add('is-tachado'), 550);
   }
 
-  // Boceto «Notificación»: el sello de STOP Subastas cae sobre el papel.
+  // Portada: el sello de STOP Subastas cae sobre la notificación.
   const sello = $('.notif__sello');
   const ponerSello = () => {
     if (!sello || !motionOk || !sello.offsetParent) return;
@@ -61,15 +61,6 @@ document.documentElement.classList.remove('no-js');
       io.observe(el);
     });
   }
-
-  // Selector de bocetos de portada (vista previa): cambia sin recargar.
-  $$('.bocetos a').forEach((a) => a.addEventListener('click', (e) => {
-    e.preventDefault();
-    const v = a.dataset.variante;
-    document.documentElement.setAttribute('data-v', v);
-    try { history.replaceState(null, '', v === '1' ? location.pathname : `${location.pathname}?v=${v}`); } catch (x) { /* vista previa en un marco */ }
-    ponerSello();
-  }));
 
   // Buscador de preguntas frecuentes
   const q = $('[data-faq-buscar]');

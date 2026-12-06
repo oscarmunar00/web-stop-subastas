@@ -1,38 +1,22 @@
 {
-  "_ayuda": "Textos de la portada (/). 'bocetos': las tres portadas que se comparan en la vista previa (cada una con su diseño). En los titulares, ~~ ~~ tacha una palabra y * * la destaca en granate. Cuando el cliente elija, pon 'bocetoElegido' a 1, 2 o 3 y 'mostrarSelectorBocetos' a false.",
+  "_ayuda": "Textos de la portada (/). En el titular, ~~ ~~ tacha una palabra y * * la destaca en granate. 'notificacion' es el papel que acompaña al titular (a la derecha en ordenador, debajo de los botones en móvil).",
   "seo": {
     "titulo": "STOP Subastas · Que gane quien vive en la vivienda",
     "descripcion": "PENDIENTE: descripción para Google de la portada (1-2 frases)"
   },
   "hero": {
-    "mostrarSelectorBocetos": true,
-    "bocetoElegido": 1,
-    "bocetos": [
-      {
-        "nombre": "Que gane quien vive",
-        "estilo": "tachado",
-        "titular": "Que gane ~~el banco~~ *quien vive en la vivienda*",
-        "subtitulo": "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti."
-      },
-      {
-        "nombre": "Te están acosando",
-        "estilo": "stop",
-        "titular": "¿Te están acosando el banco, los fondos buitre o los inversores?",
-        "destacado": "Aquí empieza tu defensa."
-      },
-      {
-        "nombre": "Notificación",
-        "estilo": "notificacion",
-        "etiqueta": "Notificación",
-        "partes": [
-          "Fondos buitre,",
-          "inversores oportunistas,",
-          "empresas de desocupación."
-        ],
-        "titular": "Ellos ya tienen a sus expertos.",
-        "sello": "Ahora tú también."
-      }
-    ]
+    "titular": "Que gane ~~el banco~~ *quien vive en la vivienda*",
+    "subtitulo": "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.",
+    "notificacion": {
+      "etiqueta": "Notificación",
+      "partes": [
+        "Fondos buitre,",
+        "inversores oportunistas,",
+        "empresas de desocupación."
+      ],
+      "texto": "Ellos ya tienen a sus expertos.",
+      "sello": "Ahora tú también."
+    }
   },
   "quienesSomos": {
     "etiqueta": "Quiénes somos",

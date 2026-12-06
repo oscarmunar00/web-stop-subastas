@@ -7,7 +7,7 @@ propia web y los formularios se envían con un script PHP propio (`enviar.php`),
 
 - `contenido/` — **todos los textos**, en archivos sencillos (uno por página). Aquí se cambian las frases.
   - `sitio.json` — datos de empresa, teléfono, WhatsApp, menú, pie, datos de confianza, aviso de ocupación.
-  - `inicio.json` — portada, con las tres variantes del subtítulo.
+  - `inicio.json` — portada: titular, subtítulo y la notificación en papel que lo acompaña.
   - `perfiles.json` — los 6 perfiles de «Tu situación» y el contenido de su página completa.
   - `tu-situacion.json` — textos de la herramienta de diagnóstico.
   - `diagnostico.json` — **preguntas, respuestas y resultados del diagnóstico** (6 a 9 preguntas por perfil; el build avisa si no cuadra).
@@ -35,10 +35,6 @@ npm run build      # genera site/ y PENDIENTES.md
 npm run check      # genera y comprueba que no hay enlaces internos rotos
 npm start          # genera y la abre en http://localhost:3000
 ```
-
-Bocetos de la portada (tres diseños distintos): `/`, `/?v=2`, `/?v=3`, o el selector «Vista previa · portada»
-que aparece bajo la cabecera. Al elegir uno: en `contenido/inicio.json` pon `"bocetoElegido"` al número elegido y
-`"mostrarSelectorBocetos": false`; la portada se queda solo con ese diseño.
 
 Para abrir la web sin servidor (doble clic en los archivos): `PREVIEW=1 node src/build.mjs` genera `site-preview/`.
 
