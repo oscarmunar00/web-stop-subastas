@@ -8,11 +8,27 @@
     "titular": "Que gane ~~el banco~~ *quien vive en la vivienda*",
     "subtitulo": "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.",
     "notificacion": {
-      "etiqueta": "Notificación",
+      "_ayuda": "Visual de la portada: una cédula ilustrativa (sin juzgado ni número reales) con el sello de STOP Subastas encima.",
+      "sigla": "JPI",
+      "organo": "Juzgado de Primera Instancia",
+      "documento": "Cédula de notificación y requerimiento",
+      "campos": [
+        [
+          "Procedimiento",
+          "Ejecución hipotecaria"
+        ],
+        [
+          "Ejecutante",
+          "Fondo de inversión, S.à r.l."
+        ],
+        [
+          "Ejecutado",
+          "D./D.ª ________"
+        ]
+      ],
+      "requerimiento": "Se le requiere de pago, **señalándose subasta pública** del inmueble para el día ___ de ________.",
       "partes": [
-        "Fondos buitre,",
-        "inversores oportunistas,",
-        "empresas de desocupación."
+        "Fondos buitre, inversores oportunistas, empresas de desocupación."
       ],
       "texto": "Ellos ya tienen a sus expertos.",
       "sello": "Ahora tú también."

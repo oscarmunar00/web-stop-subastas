@@ -99,7 +99,6 @@ add('/', (c) => {
   const H = INICIO.hero;
   const principales = FAQ.temas.flatMap((x) => x.preguntas).filter((q) => q.principal).slice(0, 5);
   const N = H.notificacion;
-  const octogono = (cls) => `<svg class="${cls}" viewBox="0 0 100 100" aria-hidden="true"><path d="M29.3 0h41.4L100 29.3v41.4L70.7 100H29.3L0 70.7V29.3z"/><text x="50" y="60" text-anchor="middle">STOP</text></svg>`;
   // Portada: titular con «el banco» tachado y, al lado, la notificación en papel con el sello de STOP Subastas.
   const hero = `<section class="hero" aria-labelledby="hero-t">
   <div class="wrap hero__in">
@@ -112,14 +111,18 @@ add('/', (c) => {
         <a class="btn btn--linea btn--lg" href="${c.u('/contacto/')}">${t(S.botonCita)}</a>
       </div>
     </div>
-    ${N ? `<aside class="hero__notif" aria-label="${esc(plano(N.etiqueta))}">
-      <div class="notif">
-        <div class="notif__cab"><span class="notif__etq">${t(N.etiqueta)}</span><span class="notif__ref" aria-hidden="true"><i></i><i></i></span></div>
-        <div class="notif__lineas" aria-hidden="true"><i></i><i></i></div>
-        <ul class="notif__partes">${(N.partes || []).map((x) => `<li>${t(x)}</li>`).join('')}</ul>
-        <p class="notif__t">${t(N.texto)}</p>
-        <div class="notif__lineas notif__lineas--pie" aria-hidden="true"><i></i><i></i></div>
-        <p class="notif__sello"><span>${octogono('notif__oct')}${t(N.sello)}</span></p>
+    ${N ? `<aside class="hero__notif" aria-label="${esc(plano(N.documento))}">
+      <div class="notif"><div class="notif__papel">
+        <div class="notif__cab"><span class="notif__sigla" aria-hidden="true">${esc(N.sigla)}</span><p class="notif__org">${t(N.organo)}<span class="notif__doc">${t(N.documento)}</span></p></div>
+        <dl class="notif__campos">${(N.campos || []).map(([k, v]) => `<dt>${t(k)}</dt><dd>${t(v)}</dd>`).join('')}</dl>
+        <div class="notif__lineas" aria-hidden="true"><i></i><i></i><i></i></div>
+        <p class="notif__req">${t(N.requerimiento)}</p>
+        <div class="notif__fin">
+          <ul class="notif__partes">${(N.partes || []).map((x) => `<li>${t(x)}</li>`).join('')}</ul>
+          <p class="notif__t">${t(N.texto)}</p>
+        </div>
+        </div>
+        <p class="notif__sello"><svg class="notif__oct" viewBox="0 0 100 100" aria-hidden="true"><path class="o1" d="M29.3 0h41.4L100 29.3v41.4L70.7 100H29.3L0 70.7V29.3z"/><path class="o2" d="M31.4 6h37.2L94 31.4v37.2L68.6 94H31.4L6 68.6V31.4z"/><text x="50" y="59" text-anchor="middle">STOP</text></svg><span>${t(N.sello)}</span></p>
       </div>
     </aside>` : ''}
     ${garantias('hero__gar')}
