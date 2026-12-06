@@ -3,8 +3,7 @@
 Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena en los archivos de contenido/.
 
 ## En todas las páginas (pie)
-- número de teléfono
-- número de WhatsApp
+
 
 ## /
 - titular corto (qué hacemos y de qué lado estamos)
@@ -24,13 +23,15 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 - frase de cierre que invita a pedir la cita gratuita
 
 ## /tu-situacion/
-- pregunta 1 (sin pedir datos personales)
+- pregunta 1
 - respuesta A
 - respuesta B
 - respuesta C
-- pregunta 2 (sin pedir datos personales)
-- pregunta 3 (sin pedir datos personales)
-- pregunta 4 (sin pedir datos personales)
+- pregunta 2
+- pregunta 3
+- pregunta 4
+- pregunta 5
+- pregunta 6
 - qué te está pasando
 - qué plazos corren
 - qué te va a llegar
@@ -38,10 +39,10 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 - titular de la herramienta Tu situación
 - entradilla (qué va a encontrar el visitante y que no pedimos datos personales)
 - aviso de que el resultado es siempre orientativo
-- conectar el formulario a un sistema de envío (ahora prepara un correo a contacto@stopsubastas.com)
+- activar el envío del formulario (pegar la clave de Web3Forms en contenido/sitio.json); mientras tanto prepara un correo
 
-## /tu-situacion/hipoteca-impagada/
-- entradilla de la página (1-2 frases para quien no puede pagar la hipoteca o tiene la subasta en curso)
+## /tu-situacion/propietario/
+- entradilla de la página (1-2 frases para este perfil)
 - qué te está pasando
 - plazos que corren en esta situación
 - qué esperar (qué te va a llegar y cuándo)
@@ -50,8 +51,8 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 - nota breve de que la información es orientativa y cada caso se estudia por separado
 - titular que invita a hacer el diagnóstico
 
-## /tu-situacion/vivienda-subastada/
-- entradilla de la página (1-2 frases para quien sigue viviendo en la vivienda ya subastada)
+## /tu-situacion/ex-propietario/
+- entradilla de la página (1-2 frases para este perfil)
 - qué te está pasando
 - plazos que corren en esta situación
 - qué esperar (qué te va a llegar y cuándo)
@@ -60,8 +61,8 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 - nota breve de que la información es orientativa y cada caso se estudia por separado
 - titular que invita a hacer el diagnóstico
 
-## /tu-situacion/inquilino-u-ocupante/
-- entradilla de la página (1-2 frases para el inquilino u ocupante que quiere regularizar)
+## /tu-situacion/avalista/
+- entradilla de la página (1-2 frases para este perfil)
 - qué te está pasando
 - plazos que corren en esta situación
 - qué esperar (qué te va a llegar y cuándo)
@@ -70,8 +71,28 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 - nota breve de que la información es orientativa y cada caso se estudia por separado
 - titular que invita a hacer el diagnóstico
 
-## /tu-situacion/avalista-o-familiar/
-- entradilla de la página (1-2 frases para el avalista o familiar del deudor)
+## /tu-situacion/familiar-del-propietario/
+- entradilla de la página (1-2 frases para este perfil)
+- qué te está pasando
+- plazos que corren en esta situación
+- qué esperar (qué te va a llegar y cuándo)
+- posibles salidas (siempre orientativas)
+- cómo te ayudamos en este caso
+- nota breve de que la información es orientativa y cada caso se estudia por separado
+- titular que invita a hacer el diagnóstico
+
+## /tu-situacion/inquilino/
+- entradilla de la página (1-2 frases para este perfil)
+- qué te está pasando
+- plazos que corren en esta situación
+- qué esperar (qué te va a llegar y cuándo)
+- posibles salidas (siempre orientativas)
+- cómo te ayudamos en este caso
+- nota breve de que la información es orientativa y cada caso se estudia por separado
+- titular que invita a hacer el diagnóstico
+
+## /tu-situacion/vivo-sin-contrato/
+- entradilla de la página (1-2 frases para este perfil)
 - qué te está pasando
 - plazos que corren en esta situación
 - qué esperar (qué te va a llegar y cuándo)
@@ -120,7 +141,7 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 - 2 líneas sobre el socio
 
 ## /contacto/
-- conectar el formulario a un sistema de envío (ahora prepara un correo a contacto@stopsubastas.com)
+- activar el envío del formulario (pegar la clave de Web3Forms en contenido/sitio.json); mientras tanto prepara un correo
 
 ## /privacidad/
 - El dossier no incluye el texto de la política de privacidad. Abajo va solo la información básica que ya aparece en el formulario de contacto; hay que completarla antes de publicar.

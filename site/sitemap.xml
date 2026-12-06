@@ -2,10 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://stopsubastas.com/</loc></url>
   <url><loc>https://stopsubastas.com/tu-situacion/</loc></url>
-  <url><loc>https://stopsubastas.com/tu-situacion/hipoteca-impagada/</loc></url>
-  <url><loc>https://stopsubastas.com/tu-situacion/vivienda-subastada/</loc></url>
-  <url><loc>https://stopsubastas.com/tu-situacion/inquilino-u-ocupante/</loc></url>
-  <url><loc>https://stopsubastas.com/tu-situacion/avalista-o-familiar/</loc></url>
+  <url><loc>https://stopsubastas.com/tu-situacion/propietario/</loc></url>
+  <url><loc>https://stopsubastas.com/tu-situacion/ex-propietario/</loc></url>
+  <url><loc>https://stopsubastas.com/tu-situacion/avalista/</loc></url>
+  <url><loc>https://stopsubastas.com/tu-situacion/familiar-del-propietario/</loc></url>
+  <url><loc>https://stopsubastas.com/tu-situacion/inquilino/</loc></url>
+  <url><loc>https://stopsubastas.com/tu-situacion/vivo-sin-contrato/</loc></url>
   <url><loc>https://stopsubastas.com/como-trabajamos/</loc></url>
   <url><loc>https://stopsubastas.com/preguntas-frecuentes/</loc></url>
   <url><loc>https://stopsubastas.com/quienes-somos/</loc></url>
