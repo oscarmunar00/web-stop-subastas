@@ -27,9 +27,10 @@
     "error": "Falta algún dato: revisa los campos marcados.",
     "ok": "Recibido. Te contactamos en menos de 24 h.",
     "consentimientoEnlace": "política de privacidad",
-    "okCorreo": "Se ha abierto tu programa de correo con la petición preparada. Pulsa «Enviar» para que nos llegue.",
     "enviando": "Enviando…",
-    "errorEnvio": "No hemos podido enviar tu petición. Llámanos o escríbenos por WhatsApp al 603 67 80 93."
+    "errorEnvio": "No hemos podido enviar tu petición. Llámanos o escríbenos por WhatsApp al 603 67 80 93.",
+    "errorDatos": "Revisa el nombre, el teléfono, tu situación y la casilla de privacidad.",
+    "errorLimite": "Ya hemos recibido varias peticiones desde tu conexión. Si es urgente, llámanos o escríbenos por WhatsApp al 603 67 80 93."
   },
   "rgpd": {
     "titulo": "Información básica sobre protección de datos",

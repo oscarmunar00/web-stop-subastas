@@ -481,3 +481,11 @@ html[data-v="1"] .variantes a[data-variante="1"], html[data-v="2"] .variantes a[
   html { scroll-behavior: auto; }
 }
 @media print { .header, .barra-movil, .variantes, .banda, .menu-movil { display: none !important; } }
+
+/* Formularios: aviso de privacidad al pie y campo trampa antispam */
+.form__legal { display: grid; gap: 12px; padding-top: 16px; border-top: 1px solid var(--gris-2); }
+.form__aviso { margin: 0; font-size: .8rem; line-height: 1.5; color: var(--gris-6); }
+.form__aviso b, .form__aviso strong { color: var(--gris-7); }
+.form__trampa { position: absolute !important; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.form { position: relative; }
+.form [hidden] { display: none !important; }

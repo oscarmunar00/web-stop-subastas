@@ -88,9 +88,14 @@
     ]
   },
   "formulario": {
-    "_ayuda": "Envío del formulario con Web3Forms (web3forms.com). Pega aquí la 'Access Key' que te llega por correo. Mientras esté vacía, el formulario abre el programa de correo del visitante.",
-    "servicio": "https://api.web3forms.com/submit",
-    "clave": "",
-    "asunto": "Nueva petición de cita gratuita desde stopsubastas.com"
+    "_ayuda": "Envío de los formularios con el script propio enviar.php (en Hostinger). 'remitente' tiene que ser un buzón que exista en el dominio. Límites antispam: envíos por IP por hora y por día, y total de la web por día.",
+    "script": "/enviar.php",
+    "destino": "contacto@stopsubastas.com",
+    "remitente": "contacto@stopsubastas.com",
+    "nombreRemitente": "Web STOP Subastas",
+    "asunto": "Petición de cita gratuita",
+    "maxPorHora": 3,
+    "maxPorDia": 6,
+    "maxTotalDia": 150
   }
 }

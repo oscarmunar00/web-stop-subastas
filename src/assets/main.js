@@ -82,8 +82,10 @@ document.documentElement.classList.remove('no-js');
     });
   }
 
-  // Formularios de cita: validan y envían a Web3Forms (si hay clave en contenido/sitio.json)
-  // o, si no la hay, preparan un correo en el programa del visitante.
+  // Formularios de cita: validan y envían a enviar.php (script propio en Hostinger).
+  // Sin JavaScript, el formulario se envía igual y enviar.php muestra una página de respuesta.
+  const abierto = String(Date.now());
+  $$('[data-form-t]').forEach((i) => { i.value = abierto; });
   $$('[data-form-cita]').forEach((form) => {
     const err = $('.form__err', form);
     const ok = $('.form__ok', form);
@@ -100,32 +102,24 @@ document.documentElement.classList.remove('no-js');
         return;
       }
       err.hidden = true;
-      const d = new FormData(form);
-      const fin = () => { ok.textContent = form.dataset.ok; ok.hidden = false; ok.focus(); };
-      if (form.dataset.servicio) {
-        const txt = boton.innerHTML;
-        boton.disabled = true;
-        boton.textContent = form.dataset.enviando;
-        try {
-          d.set('privacidad', 'Aceptada');
-          const r = await fetch(form.dataset.servicio, { method: 'POST', headers: { Accept: 'application/json' }, body: d });
-          const j = await r.json().catch(() => ({}));
-          if (!r.ok || j.success === false) throw new Error(j.message || String(r.status));
-          form.reset();
-          $$('.field, .form__row, .rgpd, button[type=submit]', form).forEach((el) => { el.hidden = true; });
-          fin();
-        } catch (x) {
-          err.textContent = form.dataset.errEnvio;
-          err.hidden = false;
-        } finally {
-          boton.disabled = false;
-          boton.innerHTML = txt;
-        }
-        return;
+      const txt = boton.innerHTML;
+      boton.disabled = true;
+      boton.textContent = form.dataset.enviando;
+      try {
+        const r = await fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+        const j = await r.json();
+        if (!j.ok) { err.textContent = j.mensaje || form.dataset.errEnvio; err.hidden = false; return; }
+        form.reset();
+        $$('.field, .form__row, .form__legal, button[type=submit]', form).forEach((el) => { el.hidden = true; });
+        ok.hidden = false;
+        ok.focus();
+      } catch (x) {
+        err.textContent = form.dataset.errEnvio;
+        err.hidden = false;
+      } finally {
+        boton.disabled = false;
+        boton.innerHTML = txt;
       }
-      const body = [`Nombre: ${d.get('nombre')}`, `Teléfono: ${d.get('telefono')}`, `Situación: ${d.get('situacion')}`, '', `Mensaje: ${d.get('mensaje') || '—'}`].join('\n');
-      window.location.href = `mailto:${form.dataset.mail}?subject=${encodeURIComponent('Cita gratuita: ' + d.get('situacion'))}&body=${encodeURIComponent(body)}`;
-      fin();
     });
   });
 

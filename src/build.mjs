@@ -71,10 +71,11 @@ const faqItem = (q, i, idp) => `<details class="faq__item" data-faq-item>
 // Formulario corto de cita (Contacto y cierre del diagnóstico).
 function formulario(c, id = 'form-cita', { titulo = true } = {}) {
   const F = CO.formulario;
-  // Con clave de Web3Forms el formulario envía de verdad (también sin JavaScript); sin clave, prepara un correo.
-  const envio = FORM.clave ? ` action="${esc(FORM.servicio)}" method="POST" data-servicio="${esc(FORM.servicio)}"` : '';
-  return `<form class="form" id="${id}" novalidate data-form-cita${envio} data-mail="${esc(E.correo)}" data-ok="${esc(FORM.clave ? F.ok : F.okCorreo)}" data-err="${esc(F.error)}" data-err-envio="${esc(F.errorEnvio)}" data-enviando="${esc(F.enviando)}">
-    ${FORM.clave ? `<input type="hidden" name="access_key" value="${esc(FORM.clave)}"><input type="hidden" name="subject" value="${esc(FORM.asunto)}"><input type="hidden" name="from_name" value="Web ${esc(E.marca)}"><input type="hidden" name="origen" value="${esc(id === 'form-diag' ? 'Diagnóstico Tu situación' : 'Página de contacto')}"><input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">` : ''}
+  // Envía a enviar.php (script propio en Hostinger). Funciona también sin JavaScript.
+  return `<form class="form" id="${id}" action="${c.u(FORM.script)}" method="post" novalidate data-form-cita data-err="${esc(F.error)}" data-err-envio="${esc(F.errorEnvio)}" data-enviando="${esc(F.enviando)}">
+    <input type="hidden" name="origen" value="${esc(id === 'form-diag' ? 'Diagnóstico Tu situación' : 'Página de contacto')}">
+    <input type="hidden" name="t" value="" data-form-t>
+    <div class="form__trampa" aria-hidden="true"><label for="${id}-web">No rellenes este campo</label><input id="${id}-web" name="web" type="text" tabindex="-1" autocomplete="off"></div>
     ${titulo ? `<h2 class="form__t">${t(F.titulo)}</h2>` : ''}
     <div class="form__row">
       <div class="field"><label for="${id}-nombre">${t(F.nombre)}</label><input id="${id}-nombre" name="nombre" autocomplete="name" required></div>
@@ -83,12 +84,13 @@ function formulario(c, id = 'form-cita', { titulo = true } = {}) {
     <div class="field"><label for="${id}-perfil">${t(F.perfil)}</label>
       <select id="${id}-perfil" name="situacion" required data-perfil-select><option value="">${esc(F.perfilElige)}</option>${PERFILES.map((x) => `<option value="${esc(plano(x.titulo))}" data-id="${x.id}">${esc(plano(x.titulo))}</option>`).join('')}<option>${esc(F.perfilOtra)}</option></select></div>
     <div class="field"><label for="${id}-mensaje">${t(F.mensaje)} <span class="opt">${t(F.opcional)}</span></label><textarea id="${id}-mensaje" name="mensaje" rows="4"></textarea></div>
-    <div class="field field--check"><label><input type="checkbox" name="privacidad" required> <span>${t(F.consentimiento)} <a href="${c.u('/privacidad/')}">${t(F.consentimientoEnlace)}</a>.</span></label></div>
-    <details class="rgpd"><summary>${t(CO.rgpd.titulo)}</summary><dl>${CO.rgpd.filas.map(([k, v]) => `<div><dt>${t(k)}</dt><dd>${t(v)}</dd></div>`).join('')}<div><dt>Más información</dt><dd><a href="${c.u('/privacidad/')}">Política de privacidad</a></dd></div></dl></details>
+    <div class="form__legal">
+      <p class="form__aviso"><strong>${t(CO.rgpd.titulo)}.</strong> ${CO.rgpd.filas.map(([k, v]) => `<b>${t(k)}:</b> ${t(v)}`).join(' ')} <a href="${c.u('/privacidad/')}">Más información en la política de privacidad</a>.</p>
+      <div class="field field--check"><label><input type="checkbox" name="privacidad" value="acepto" required> <span>${t(F.consentimiento)} <a href="${c.u('/privacidad/')}">${t(F.consentimientoEnlace)}</a>.</span></label></div>
+    </div>
     <p class="form__err" role="alert" hidden></p>
     <button class="btn btn--granate btn--lg btn--block" type="submit">${t(F.enviar)} ${icon('arrow', 18)}</button>
-    <p class="form__ok" role="status" hidden tabindex="-1"></p>
-    ${FORM.clave ? '' : `<div class="form__pend">${p('PENDIENTE: activar el envío del formulario (pegar la clave de Web3Forms en contenido/sitio.json); mientras tanto prepara un correo')}</div>`}
+    <p class="form__ok" role="status" hidden tabindex="-1">${t(F.ok)}</p>
   </form>`;
 }
 
@@ -381,6 +383,19 @@ setPagina('/404.html');
 const notFound = pages.find((x) => x.path === '/404/').render({ path: '/404/', u: (h) => h, asset: (f) => '/assets/' + f });
 writeFileSync(join(OUT, '404.html'), notFound);
 cpSync(join(ROOT, 'src/assets'), join(OUT, 'assets'), { recursive: true });
+
+// Script de envío de los formularios (PHP propio en Hostinger), con los datos de contenido/.
+{
+  const F = CO.formulario;
+  const php = { "'": "\\'", '\\': '\\\\' };
+  const q = (s) => String(s).replace(/['\\]/g, (m) => php[m]);
+  const arr = (o) => `[${Object.entries(o).map(([k, v]) => `'${q(k)}' => '${q(v)}'`).join(', ')}]`;
+  const situaciones = `[${[...PERFILES.map((x) => plano(x.titulo)), plano(F.perfilOtra)].map((s) => `'${q(s)}'`).join(', ')}]`;
+  const textos = arr({ ok: plano(F.ok), datos: plano(F.errorDatos), limite: plano(F.errorLimite), saturado: plano(F.errorEnvio), envio: plano(F.errorEnvio), error: plano(F.errorEnvio) });
+  const valores = { DESTINO: q(FORM.destino), REMITENTE: q(FORM.remitente), NOMBRE_REMITE: q(FORM.nombreRemitente), ASUNTO: q(FORM.asunto), MAX_POR_HORA: Number(FORM.maxPorHora) || 3, MAX_POR_DIA: Number(FORM.maxPorDia) || 6, MAX_TOTAL_DIA: Number(FORM.maxTotalDia) || 150, SITUACIONES: situaciones, TEXTOS: textos };
+  const plantilla = readFileSync(join(ROOT, 'src/php/enviar.php'), 'utf8').replace(/\{\{(\w+)\}\}/g, (m, k) => (k in valores ? String(valores[k]) : m));
+  writeFileSync(join(OUT, FORM.script.replace(/^\//, '')), plantilla);
+}
 // Vista previa sin servidor (PREVIEW=1): el navegador no carga fuentes desde file://, así que van dentro del CSS.
 if (process.env.PREVIEW === '1') {
   const css = join(OUT, 'assets/styles.css');

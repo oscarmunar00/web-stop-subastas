@@ -1,0 +1,171 @@
+<?php
+/*
+ * STOP Subastas — envío de los formularios de cita (Contacto y diagnóstico de «Tu situación»).
+ * Va en la raíz de la web (public_html/enviar.php) y manda los datos por correo con mail() de PHP.
+ *
+ * Plantilla: src/php/enviar.php. Los valores entre {{ }} los rellena «npm run build» con lo que hay en
+ * contenido/sitio.json y contenido/contacto.json. No edites site/enviar.php a mano.
+ *
+ * Antispam sin servicios externos:
+ *   - Campo trampa oculto («web»): las personas no lo ven; si llega relleno, es un robot.
+ *   - Tiempo mínimo: si el formulario se envía en menos de unos segundos desde que se abrió la página, es un robot.
+ *   - Límite de envíos por IP (por hora y por día) y límite total diario.
+ *     Las IP no se guardan: se guarda una huella cifrada (hash con sal) que se borra sola al pasar 24 h.
+ * No usa cookies ni sesiones.
+ */
+
+declare(strict_types=1);
+date_default_timezone_set('Europe/Madrid');
+
+const DESTINO        = '{{DESTINO}}';
+const REMITENTE      = '{{REMITENTE}}';      // Debe ser un buzón real del dominio (en Hostinger).
+const NOMBRE_REMITE  = '{{NOMBRE_REMITE}}';
+const ASUNTO         = '{{ASUNTO}}';
+const MAX_POR_HORA   = {{MAX_POR_HORA}};     // envíos por IP en una hora
+const MAX_POR_DIA    = {{MAX_POR_DIA}};      // envíos por IP en 24 horas
+const MAX_TOTAL_DIA  = {{MAX_TOTAL_DIA}};    // envíos de toda la web en 24 horas (protege el cupo de correo)
+const SEGUNDOS_MIN   = 3;                    // un humano tarda más que esto en rellenar el formulario
+const SITUACIONES    = {{SITUACIONES}};
+const TEXTOS         = {{TEXTOS}};
+
+/* ───────── Respuesta: JSON para la web (JavaScript) o página sencilla si el navegador no usa JavaScript ───────── */
+function responder(bool $ok, string $clave, int $estado = 200): void
+{
+    $msg = TEXTOS[$clave] ?? TEXTOS['error'];
+    http_response_code($estado);
+    header('Cache-Control: no-store');
+    header('X-Content-Type-Options: nosniff');
+    if (str_contains($_SERVER['HTTP_ACCEPT'] ?? '', 'application/json')) {
+        header('Content-Type: application/json; charset=utf-8');
+        echo json_encode(['ok' => $ok, 'codigo' => $clave, 'mensaje' => $msg], JSON_UNESCAPED_UNICODE);
+        exit;
+    }
+    header('Content-Type: text/html; charset=utf-8');
+    $m = htmlspecialchars($msg, ENT_QUOTES, 'UTF-8');
+    $t = $ok ? 'Petición recibida' : 'No se ha podido enviar';
+    echo "<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+       . "<meta name=\"robots\" content=\"noindex\"><title>$t | STOP Subastas</title><link rel=\"stylesheet\" href=\"/assets/styles.css\"></head>"
+       . "<body><main class=\"wrap\" style=\"padding:64px 20px;max-width:640px\"><p><img src=\"/assets/marca/logo-horizontal.svg\" alt=\"STOP Subastas\" height=\"40\"></p>"
+       . "<h1 style=\"font-size:2.2rem;margin-top:32px\">$t</h1><p>$m</p>"
+       . "<p><a class=\"btn btn--granate\" href=\"/\">Volver a la web</a></p></main></body></html>";
+    exit;
+}
+
+/* ───────── Límite de envíos por IP ───────── */
+function carpeta_limites(): string
+{
+    // Preferimos guardar fuera de public_html; si no se puede, en una carpeta protegida junto al script.
+    foreach ([dirname(__DIR__) . '/stopsubastas-formulario', __DIR__ . '/.formulario-limites'] as $dir) {
+        if (is_dir($dir) || @mkdir($dir, 0750, true)) {
+            if (is_writable($dir)) {
+                if (str_starts_with($dir, __DIR__) && !is_file("$dir/.htaccess")) {
+                    @file_put_contents("$dir/.htaccess", "<IfModule mod_authz_core.c>\n  Require all denied\n</IfModule>\n<IfModule !mod_authz_core.c>\n  Deny from all\n</IfModule>\n");
+                }
+                return $dir;
+            }
+        }
+    }
+    return '';
+}
+
+function huella_ip(string $dir): string
+{
+    $salFile = "$dir/sal.txt";
+    if (!is_file($salFile)) @file_put_contents($salFile, bin2hex(random_bytes(32)), LOCK_EX);
+    $sal = (string) @file_get_contents($salFile);
+    return hash('sha256', $sal . '|' . ($_SERVER['REMOTE_ADDR'] ?? ''));
+}
+
+/** Devuelve '' si se puede enviar, o la clave del error. Registra el intento si se permite. */
+function comprobar_limites(): string
+{
+    $dir = carpeta_limites();
+    if ($dir === '') return '';           // sin carpeta escribible no bloqueamos a nadie (se avisa en el registro)
+    $ahora = time();
+    $fh = @fopen("$dir/registro.json", 'c+');
+    if (!$fh) return '';
+    flock($fh, LOCK_EX);
+    $datos = json_decode((string) stream_get_contents($fh), true) ?: [];
+    // Borra lo que tenga más de 24 horas.
+    foreach ($datos as $k => $marcas) {
+        $datos[$k] = array_values(array_filter($marcas, fn($t) => $t > $ahora - 86400));
+        if (!$datos[$k]) unset($datos[$k]);
+    }
+    $yo = huella_ip($dir);
+    $mias = $datos[$yo] ?? [];
+    $ultimaHora = count(array_filter($mias, fn($t) => $t > $ahora - 3600));
+    $total = array_sum(array_map('count', $datos));
+    $error = '';
+    if ($ultimaHora >= MAX_POR_HORA || count($mias) >= MAX_POR_DIA) $error = 'limite';
+    elseif ($total >= MAX_TOTAL_DIA) $error = 'saturado';
+    else $datos[$yo][] = $ahora;
+    ftruncate($fh, 0);
+    rewind($fh);
+    fwrite($fh, json_encode($datos));
+    fflush($fh);
+    flock($fh, LOCK_UN);
+    fclose($fh);
+    return $error;
+}
+
+/* ───────── Validación ───────── */
+function campo(string $nombre, int $max): string
+{
+    $v = $_POST[$nombre] ?? '';
+    if (!is_string($v)) return '';
+    $v = preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/u', '', $v) ?? '';   // quita caracteres de control
+    $v = trim($v);
+    return mb_substr($v, 0, $max, 'UTF-8');
+}
+$linea = fn(string $s): string => trim(preg_replace('/\s+/u', ' ', $s) ?? '');   // una sola línea (sin saltos)
+
+if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
+    header('Allow: POST');
+    responder(false, 'error', 405);
+}
+
+// Robots: campo trampa relleno o envío demasiado rápido. Se les responde «ok» para no darles pistas.
+$trampa = $_POST['web'] ?? '';
+$abierto = (int) ($_POST['t'] ?? 0);                 // milisegundos, lo pone el JavaScript al cargar la página
+$rapido = $abierto > 0 && (microtime(true) * 1000 - $abierto) < SEGUNDOS_MIN * 1000;
+if ($trampa !== '' || $rapido) responder(true, 'ok');
+
+$nombre    = $linea(campo('nombre', 100));
+$telefono  = $linea(campo('telefono', 30));
+$situacion = $linea(campo('situacion', 120));
+$mensaje   = campo('mensaje', 3000);
+$origen    = $linea(campo('origen', 60));
+$acepta    = isset($_POST['privacidad']) && $_POST['privacidad'] !== '';
+
+if (mb_strlen($nombre) < 2 || !preg_match('/^[0-9+().\s-]{6,30}$/', $telefono) || !in_array($situacion, SITUACIONES, true) || !$acepta) {
+    responder(false, 'datos', 422);
+}
+
+$limite = comprobar_limites();
+if ($limite !== '') responder(false, $limite, 429);
+
+/* ───────── Correo ───────── */
+$cuerpo = "Nueva petición de cita gratuita desde la web.\n\n"
+        . "Nombre: $nombre\n"
+        . "Teléfono: $telefono\n"
+        . "Situación: $situacion\n"
+        . "Formulario: " . ($origen !== '' ? $origen : '—') . "\n"
+        . "Fecha: " . date('d/m/Y H:i') . "\n\n"
+        . "Mensaje:\n" . ($mensaje !== '' ? $mensaje : '—') . "\n\n"
+        . "El remitente ha aceptado la política de privacidad.\n";
+
+$asunto = mb_encode_mimeheader(ASUNTO . ' · ' . $situacion, 'UTF-8', 'B', "\r\n");
+$cabeceras = implode("\r\n", [
+    'From: ' . mb_encode_mimeheader(NOMBRE_REMITE, 'UTF-8', 'B') . ' <' . REMITENTE . '>',
+    'MIME-Version: 1.0',
+    'Content-Type: text/plain; charset=UTF-8',
+    'Content-Transfer-Encoding: 8bit',
+    'X-Mailer: stopsubastas.com',
+]);
+
+$enviado = @mail(DESTINO, $asunto, $cuerpo, $cabeceras, '-f' . REMITENTE);
+if (!$enviado) {
+    error_log('STOP Subastas: mail() ha fallado al enviar el formulario.');
+    responder(false, 'envio', 500);
+}
+responder(true, 'ok');
