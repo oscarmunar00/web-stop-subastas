@@ -51,11 +51,15 @@ const datosConfianza = (lista, cls = '') => `<ul class="datos${cls ? ' ' + cls :
 const cabSeccion = (etiqueta, titulo, aside = '', id = '') => `<div class="sec__head${aside ? ' sec__head--split' : ''}"><div>${etiqueta ? `<p class="kicker">${t(etiqueta)}</p>` : ''}<h2${id ? ` id="${id}"` : ''}>${t(titulo)}</h2></div>${aside}</div>`;
 
 // Franja «Nuestro compromiso» (portada, Quiénes somos y perfil 6).
-const franjaCompromiso = (id = 'comp-t') => {
+const franjaCompromiso = (id = 'comp-t', { soloNo = false } = {}) => {
   if (!S.compromiso) return '';
   // La primera frase dice para quién trabajamos (en grande); la segunda, a quién no representamos.
   const txt = S.compromiso.texto; const k = txt.indexOf('. ');
   const [si, no] = k > 0 ? [txt.slice(0, k + 1), txt.slice(k + 2)] : [txt, ''];
+  if (soloNo && no) return `
+<section class="aviso-ocupa" aria-label="${esc(plano(no))}">
+  <div class="wrap aviso-ocupa__in"><span class="aviso-ocupa__ico" aria-hidden="true">${icon('x', 30)}</span><p class="aviso-ocupa__t">${t(no)}</p></div>
+</section>`;
   return `
 <section class="compromiso" aria-labelledby="${id}">
   <div class="wrap compromiso__in">
@@ -187,7 +191,7 @@ add('/', (c) => {
     title: INICIO.seo.titulo, description: INICIO.seo.descripcion, banda: false, schema: ORG_SCHEMA, bodyClass: 'es-inicio',
     body: `
 ${hero}
-${franjaCompromiso()}
+${franjaCompromiso('comp-t', { soloNo: true })}
 
 <section class="sec sec--suave sec--caso" id="tu-caso" aria-labelledby="sit-t">
   <div class="wrap">

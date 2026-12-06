@@ -26,9 +26,9 @@ Revisión de Óscar (6 dic 2026): la portada es más completa y el cuestionario 
   «Pide tu cita gratuita». Al lado (debajo en móvil), una cédula ilustrativa más legible: dentro del papel, la lista
   «Fondos buitre, inversores oportunistas, empresas de desocupación.» y justo después un sello STOP en granate y
   mayúsculas. Fuera del papel, con animación: «Ellos ya tienen a sus expertos. Ahora tú también tienes a STOP Subastas.»
-- **Nuestro compromiso**: franja oscura a todo el ancho, título en serif con icono, la frase de a quién ayudamos en
-  grande y debajo «No representamos a quien ocupa ilegalmente la vivienda de un particular». Se repite en Quiénes
-  somos y en el perfil 6.
+- **Aviso de ocupación** (cambio del cliente, 6 dic 2026): franja oscura justo bajo el hero con una sola frase, bien
+  grande: «No representamos a quien ocupa ilegalmente la vivienda de un particular.». La franja «Nuestro compromiso»
+  completa queda en Quiénes somos y en el perfil 6.
 - **Cuéntanos tu caso** + distintivo «Rellena tu formulario»: 6 casillas pequeñas en una fila (2 por fila en móvil),
   cada una con una frase corta (propuesta, por revisar), vista previa de lo que se pregunta y el cuestionario completo
   dentro de la propia portada (preguntas, resultado y datos de contacto).

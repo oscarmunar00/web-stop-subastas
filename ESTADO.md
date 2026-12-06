@@ -42,7 +42,8 @@ Nada se inventa:
   opcional en los formularios. Sin recursos de terceros ni enlace a la plataforma de litigios.
 - **Revisión de la portada de Óscar (6 dic 2026), primera vuelta hecha**:
   - cédula más legible, sello STOP tras la lista y «Ellos ya tienen a sus expertos. Ahora tú también tienes a STOP Subastas» fuera del papel, con animación;
-  - «Nuestro compromiso» más grande y cuadrado;
+  - bajo el hero, solo «No representamos a quien ocupa ilegalmente la vivienda de un particular.», bien grande
+    (la franja «Nuestro compromiso» completa sigue en Quiénes somos y en el perfil 6);
   - tipografía unificada (serif para títulos, Arial para texto, letra de máquina solo en el papel);
   - «Cuéntanos tu caso» con 6 casillas en fila, vista previa de las preguntas y el cuestionario dentro de la portada;
   - Quiénes somos con la carta del fundador y la red de colaboradores como en Quiénes somos;

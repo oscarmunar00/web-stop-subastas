@@ -42,8 +42,9 @@ Si algo de la web contradice este archivo, manda este archivo.
 - No poner precios ni honorarios en la web (de momento).
 
 ## Mensajes obligatorios
-- Aviso de ocupación (6 dic 2026): ya no es discreto. Va en una franja «Nuestro compromiso» visible bajo el hero, y se
-  repite en Quiénes somos y en el perfil 6. Texto: «Ayudamos a familias y residentes que quieren regularizar su situación
+- Aviso de ocupación (6 dic 2026): ya no es discreto. En la portada, justo bajo el hero, va solo la frase «No representamos
+  a quien ocupa ilegalmente la vivienda de un particular.», bien grande (decisión del cliente, 6 dic 2026: lo demás ya se
+  explica en toda la web). La franja «Nuestro compromiso» completa sigue en Quiénes somos y en el perfil 6. Texto: «Ayudamos a familias y residentes que quieren regularizar su situación
   frente a bancos, fondos e inversores. No representamos a quien ocupa ilegalmente la vivienda de un particular.»
   No confundir con plataformas tipo "Stop Desahucios".
 - Tono: combativo y claro, del lado de quien vive en la vivienda. El cliente decide usar expresiones como "fondos buitre"
@@ -95,13 +96,13 @@ Si algo de la web contradice este archivo, manda este archivo.
 ## Decisiones ya tomadas (no volver a plantearlas salvo que el cliente lo pida)
 - Portada (6 dic 2026): titular "Que gane ~~el banco~~ tu familia" (el banco tachado, "tu familia" en granate cursiva),
   subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti." Al lado, una cédula de
-  notificación ilustrativa (sin juzgado ni número reales) con el sello de STOP "Ahora tú también". Debajo del hero, franja
-  "Nuestro compromiso". Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
+  notificación ilustrativa (sin juzgado ni número reales) con el sello de STOP "Ahora tú también". Debajo del hero, el aviso
+  «No representamos a quien ocupa ilegalmente la vivienda de un particular.» en grande. Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
 - Textos de la portada: entregados por el cliente el 6 dic 2026 y aplicados literales en `contenido/inicio.json`.
   Los textos que entrega el cliente se ponen tal cual, sin cambiar palabras.
 - Los 4 pasos de "Cómo trabajamos": Cita gratuita · Análisis y propuesta · Valoras las opciones · Negociamos hasta resolverlo
   (6 dic 2026: el cliente pidió que los títulos se entiendan solos; los títulos 3 y 4 son propuesta de Claude, por revisar).
-- Orden de la portada (6 dic 2026): hero → Nuestro compromiso → Cuéntanos tu caso (cuestionario) → Quiénes somos y carta
+- Orden de la portada (6 dic 2026): hero → aviso «No representamos a quien ocupa ilegalmente…» → Cuéntanos tu caso (cuestionario) → Quiénes somos y carta
   del fundador → red de colaboradores → Cómo trabajamos → Preguntas → cierre.
 - Tipografía: serif (Source Serif) para títulos y frases destacadas; Arial para el texto, etiquetas y botones; letra de
   máquina solo dentro del papel de la cédula.

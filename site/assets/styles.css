@@ -658,3 +658,11 @@ html.js-sello .is-puesto .notif__ahora em { animation: latido 2.4s ease 3s 2; }
 }
 
 @media (max-width: 559px) { .diag--portada { padding: 16px 12px 20px; border-radius: 16px; } .previa { padding: 16px 14px; } }
+
+/* ── Portada: justo bajo el hero, la frase de que no representamos a quien ocupa ilegalmente (grande y clara) ── */
+.aviso-ocupa { background: var(--tinta); color: #fff; padding: 40px 0; border-top: 4px solid var(--granate); }
+.aviso-ocupa__in { display: flex; align-items: center; gap: 18px; }
+.aviso-ocupa__ico { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--granate); color: #fff; }
+.aviso-ocupa__t { margin: 0; font: 600 clamp(1.45rem, 1rem + 2.4vw, 2.6rem)/1.2 var(--serif); letter-spacing: -.015em; color: #fff; text-wrap: balance; max-width: 34ch; }
+@media (min-width: 900px) { .aviso-ocupa { padding: 60px 0; } .aviso-ocupa__in { gap: 28px; } .aviso-ocupa__ico { width: 72px; height: 72px; } }
+@media (max-width: 559px) { .aviso-ocupa__in { align-items: flex-start; } .aviso-ocupa__ico { width: 44px; height: 44px; margin-top: 4px; } }
