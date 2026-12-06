@@ -36,6 +36,17 @@ document.documentElement.classList.remove('no-js');
     setTimeout(() => tachar.classList.add('is-tachado'), 550);
   }
 
+  // Boceto «Notificación»: el sello de STOP Subastas cae sobre el papel.
+  const sello = $('.notif__sello');
+  const ponerSello = () => {
+    if (!sello || !motionOk || !sello.offsetParent) return;
+    document.documentElement.classList.add('js-sello');
+    sello.classList.remove('is-puesto');
+    void sello.offsetWidth;
+    setTimeout(() => sello.classList.add('is-puesto'), 500);
+  };
+  ponerSello();
+
   // Aparición suave al hacer scroll (solo lo que aún no está a la vista).
   if (motionOk && 'IntersectionObserver' in window) {
     const targets = $$('.sec__head, .perfiles > li, .datos > li, .pasos-linea > li, .faq-inicio .faq, .intro > div, .linea-tiempo > li, .roles > li, .equipo > li, .bloque, .checks, .cierre__in, .faq-tema');
@@ -51,12 +62,13 @@ document.documentElement.classList.remove('no-js');
     });
   }
 
-  // Selector de variantes del subtítulo (vista previa): cambia sin recargar.
-  $$('.variantes a').forEach((a) => a.addEventListener('click', (e) => {
+  // Selector de bocetos de portada (vista previa): cambia sin recargar.
+  $$('.bocetos a').forEach((a) => a.addEventListener('click', (e) => {
     e.preventDefault();
     const v = a.dataset.variante;
     document.documentElement.setAttribute('data-v', v);
-    history.replaceState(null, '', v === '1' ? location.pathname : `${location.pathname}?v=${v}`);
+    try { history.replaceState(null, '', v === '1' ? location.pathname : `${location.pathname}?v=${v}`); } catch (x) { /* vista previa en un marco */ }
+    ponerSello();
   }));
 
   // Buscador de preguntas frecuentes

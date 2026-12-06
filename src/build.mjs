@@ -98,28 +98,68 @@ function formulario(c, id = 'form-cita', { titulo = true } = {}) {
 add('/', (c) => {
   const H = INICIO.hero;
   const principales = FAQ.temas.flatMap((x) => x.preguntas).filter((q) => q.principal).slice(0, 5);
-  const selector = H.mostrarSelectorVariantes
-    ? `<nav class="variantes" aria-label="Vista previa: variantes del subtítulo"><span>Vista previa · subtítulo</span>${H.subtitulos.map((_, i) => `<a href="${c.u(i ? `/?v=${i + 1}` : '/')}" data-variante="${i + 1}">${i + 1}</a>`).join('')}</nav>`
+  const B = H.bocetos;
+  const elegido = Math.min(Math.max(Number(H.bocetoElegido) || 1, 1), B.length);
+  const conSelector = H.mostrarSelectorBocetos;
+  const selector = conSelector
+    ? `<nav class="bocetos" aria-label="Vista previa: elige boceto de portada"><div class="wrap bocetos__in"><span class="bocetos__l">Vista previa · portada</span><div class="bocetos__opts">${B.map((b, i) => `<a href="${c.u(i ? `/?v=${i + 1}` : '/')}" data-variante="${i + 1}"><b>${i + 1}</b> ${esc(b.nombre)}</a>`).join('')}</div></div></nav>`
     : '';
-  return render(c, {
-    title: INICIO.seo.titulo, description: INICIO.seo.descripcion, banda: false, schema: ORG_SCHEMA, bodyClass: 'es-inicio',
-    // Elige la variante del subtítulo antes de pintar (/?v=2, /?v=3) para que no parpadee.
-    head: `<script>(function(){var v=new URLSearchParams(location.search).get('v');document.documentElement.setAttribute('data-v',v==='2'||v==='3'?v:'1')})()</script>`,
-    body: `
-<section class="hero" aria-labelledby="hero-t">
+  const botones = (claro = false) => `<div class="hero__btns">
+      <a class="btn ${claro ? 'btn--blanco' : 'btn--granate'} btn--lg" href="${c.u('/tu-situacion/')}">${t(S.botonDiagnostico)} ${icon('arrow', 18)}</a>
+      <a class="btn ${claro ? 'btn--linea-claro' : 'btn--linea'} btn--lg" href="${c.u('/contacto/')}">${t(S.botonCita)}</a>
+    </div>`;
+  const octogono = (cls) => `<svg class="${cls}" viewBox="0 0 100 100" aria-hidden="true"><path d="M29.3 0h41.4L100 29.3v41.4L70.7 100H29.3L0 70.7V29.3z"/><text x="50" y="60" text-anchor="middle">STOP</text></svg>`;
+  const heroes = {
+    // Boceto 1: titular tipográfico con «el banco» tachado.
+    tachado: (b, n) => `<section class="hero hero--tachado" data-boceto="${n}" aria-labelledby="hero-t${n}">
   <div class="wrap hero__in">
-    ${selector}
     <p class="kicker">${t(S.logo.lema)}</p>
-    <h1 class="hero__t" id="hero-t">${t(H.titular).replace('<s class="tachado">', '<s class="tachado" data-tachar>')}</h1>
-    <div class="hero__subs">${H.subtitulos.map((s, i) => `<p class="hero__sub" data-sub="${i + 1}">${t(s)}</p>`).join('')}</div>
-    <div class="hero__btns">
-      <a class="btn btn--granate btn--lg" href="${c.u('/tu-situacion/')}">${t(S.botonDiagnostico)} ${icon('arrow', 18)}</a>
-      <a class="btn btn--linea btn--lg" href="${c.u('/contacto/')}">${t(S.botonCita)}</a>
-    </div>
+    <h1 class="hero__t" id="hero-t${n}">${t(b.titular).replace('<s class="tachado">', '<s class="tachado" data-tachar>')}</h1>
+    ${b.subtitulo ? `<p class="hero__sub">${t(b.subtitulo)}</p>` : ''}
+    ${botones()}
     ${garantias('hero__gar')}
   </div>
   <svg class="hero__art" viewBox="0 0 400 400" aria-hidden="true"><path d="M40 190 200 60l160 130M80 160v200h240V160" /><path d="M170 360V260h60v100" /><path d="M200 60v-30" opacity=".5"/></svg>
-</section>
+</section>`,
+    // Boceto 2: fondo gris oscuro y la señal de STOP como imagen.
+    stop: (b, n) => `<section class="hero hero--stop" data-boceto="${n}" aria-labelledby="hero-t${n}">
+  ${octogono('hero-stop__oct')}
+  <div class="wrap hero__in">
+    <p class="kicker kicker--light">${t(S.logo.lema)}</p>
+    <h1 class="hero-stop__t" id="hero-t${n}">${t(b.titular)}</h1>
+    ${b.destacado ? `<p class="hero-stop__dest"><span>${t(b.destacado)}</span></p>` : ''}
+    ${botones(true)}
+    ${garantias('garantias--claro')}
+  </div>
+</section>`,
+    // Boceto 3: la portada como una notificación en papel, con el sello de STOP Subastas.
+    notificacion: (b, n) => `<section class="hero hero--notif" data-boceto="${n}" aria-labelledby="hero-t${n}">
+  <div class="wrap hero-notif__in">
+    <article class="notif">
+      <header class="notif__cab"><span class="notif__etq">${t(b.etiqueta)}</span><span class="notif__ref" aria-hidden="true"><i></i><i></i></span></header>
+      <div class="notif__lineas" aria-hidden="true"><i></i><i></i><i></i></div>
+      <ul class="notif__partes">${(b.partes || []).map((x) => `<li>${t(x)}</li>`).join('')}</ul>
+      <h1 class="notif__t" id="hero-t${n}">${t(b.titular)}</h1>
+      <div class="notif__lineas notif__lineas--pie" aria-hidden="true"><i></i><i></i></div>
+      <p class="notif__sello"><span>${octogono('notif__oct')}${t(b.sello)}</span></p>
+    </article>
+    <div class="hero-notif__lado">
+      <img class="hero-notif__logo" src="${c.asset('marca/logo-completo.svg')}" alt="" width="240" height="117">
+      <p class="kicker">${t(S.logo.lema)}</p>
+      ${botones()}
+      ${garantias('hero__gar')}
+    </div>
+  </div>
+</section>`,
+  };
+  const portadas = B.map((b, i) => (conSelector || i + 1 === elegido) ? (heroes[b.estilo] || heroes.tachado)(b, i + 1) : '').join('\n');
+  return render(c, {
+    title: INICIO.seo.titulo, description: INICIO.seo.descripcion, banda: false, schema: ORG_SCHEMA, bodyClass: 'es-inicio',
+    // Vista previa: elige el boceto antes de pintar (/?v=2, /?v=3) para que no parpadee.
+    head: conSelector ? `<script>(function(){var v=new URLSearchParams(location.search).get('v');document.documentElement.setAttribute('data-v',v==='2'||v==='3'?v:'${elegido}')})()</script>` : '',
+    body: `
+${selector}
+${portadas}
 
 <section class="sec sec--intro" aria-labelledby="qs-t">
   <div class="wrap intro">
