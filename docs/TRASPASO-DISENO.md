@@ -86,15 +86,16 @@ de cero. Cualquier propuesta debe respetar el apartado 3 y lo que el cliente ya 
 
 ## 5. La portada actual, bloque a bloque
 
-Unas 300 palabras. Orden decidido con el cliente:
+Unas 300 palabras. Orden decidido con el cliente (el mismo que el menú: Inicio · Quiénes somos · Cómo trabajamos ·
+Tu situación · Preguntas frecuentes · Contacto; en la portada el contacto, el cierre granate, va antes de las preguntas):
 
 | # | Bloque | Qué tiene | Captura |
 |---|---|---|---|
 | 1 | Hero | «Asesoría jurídica y financiera», titular «Que gane ~~el banco~~ *tu familia*» (la palabra tachada rota), subtítulo, botones «Analiza tu situación» y teléfono, 3 garantías. A la derecha, una hoja de juzgado de primera instancia (ilustrativa) con «señalándose subasta pública» en subrayador amarillo y un sello STOP de tinta abajo a la derecha que cae al cargar. Texto y hoja centrados como una sola pieza. | `capturas/01-hero.png` |
 | 2 | Nuestro compromiso | Franja centrada con un sello (escudo) y la frase en dos niveles; «No representamos…» en negrita y granate. | `capturas/02-compromiso.png` |
 | 3 | Quiénes somos, en corto | Titular, enlace «Conoce quiénes somos» y las 4 cifras de la red de colaboradores. | `capturas/03-quienes-somos.png` |
-| 4 | Cuéntanos tu caso | 6 botones grandes, uno por caso; al pulsar empieza el cuestionario en la misma portada. Debajo, teléfono y WhatsApp. | `capturas/04-cuentanos-tu-caso.png` |
-| 5 | Cómo trabajamos | 4 pasos; una barra avanza con el scroll y los enciende. | `capturas/05-como-trabajamos.png` |
+| 4 | Cómo trabajamos | 4 pasos; una barra avanza con el scroll y los enciende. | `capturas/04-como-trabajamos.png` |
+| 5 | Cuéntanos tu caso | 6 botones grandes, uno por caso; al pulsar empieza el cuestionario en la misma portada. Debajo, teléfono y WhatsApp. | `capturas/05-cuentanos-tu-caso.png` |
 | 6 | Cierre | Panel granate: «Cada día que pasa, el banco gana terreno.» grande, el resto de la frase más pequeño; cita, WhatsApp y teléfono. | `capturas/06-cierre.png` |
 | 7 | Preguntas frecuentes | Lo último de la portada: título a la izquierda, 5 desplegables a la derecha. | `capturas/07-preguntas.png` |
 | — | Pie (todas las páginas) | Sobrio: logo, qué es la marca y aviso de ocupación; contacto (teléfono, WhatsApp, correo); abajo, titular legal, CIF, domicilio y enlaces legales. | `capturas/08-pie.png` |

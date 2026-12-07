@@ -14,7 +14,7 @@ Prioridad: que el cliente vea YA el diseño completo y bonito con la estructura 
 5. Al terminar cada página, deja una captura en `Documentos\Claude\Web STOP Subastas\capturas\` para revisión.
 
 ## Menú
-Inicio · Tu situación · Cómo trabajamos · Preguntas frecuentes · Quiénes somos · Contacto
+Inicio · Quiénes somos · Cómo trabajamos · Tu situación · Preguntas frecuentes · Contacto (orden pedido por el cliente, 7 dic 2026)
 Botón destacado en el menú: **Pide tu cita gratuita** (lleva a Contacto).
 
 ## 1. Inicio (`/`)
@@ -29,8 +29,8 @@ Rediseño profesional (7 dic 2026): poco texto, un solo eje y cada bloque con un
   regularizar…» y, separada por una raya granate corta, «No representamos…» en negrita y granate.
 - **Quiénes somos en corto**: titular, «Conoce quiénes somos» y las 4 cifras de la red de colaboradores. La carta del
   fundador, con la foto de los dos socios al lado, y las fichas están en la página Quiénes somos.
-- **Cuéntanos tu caso**: 6 botones grandes; al pulsar uno empieza el cuestionario en la misma portada. Teléfono y WhatsApp.
 - **Cómo trabajamos**: los 4 pasos; la barra avanza con el scroll y enciende los pasos del 1 al 4.
+- **Cuéntanos tu caso**: 6 botones grandes; al pulsar uno empieza el cuestionario en la misma portada. Teléfono y WhatsApp.
 - **Cierre**: panel granate con «Cada día que pasa, el banco gana terreno.» y debajo, más pequeño, el resto de la frase;
   cita gratuita, WhatsApp y teléfono.
 - **Preguntas frecuentes** (lo último de la portada): las 5 principales, desplegables, con «Ver todas las preguntas».

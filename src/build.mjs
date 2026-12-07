@@ -222,7 +222,16 @@ ${franjaCompromiso('comp-t')}
   </div>
 </section>
 
-<section class="sec sec--suave" id="tu-caso" aria-labelledby="sit-t">
+<section class="sec sec--suave" aria-labelledby="ct-t">
+  <div class="wrap">
+    <p class="kicker">${t(INICIO.comoTrabajamos.etiqueta)}</p>
+    <h2 id="ct-t">${t(INICIO.comoTrabajamos.titulo)}</h2>
+    <ol class="proceso" data-proceso>${CT.pasos.map((x, i) => `<li><span class="proceso__n">${i + 1}</span><h3>${t(x.titulo)}</h3>${p(x.resumen)}</li>`).join('')}<li class="proceso__barra" aria-hidden="true"><i></i></li></ol>
+    ${enlaceMas(c, '/como-trabajamos/', INICIO.comoTrabajamos.enlace)}
+  </div>
+</section>
+
+<section class="sec" id="tu-caso" aria-labelledby="sit-t">
   <div class="wrap">
     <div class="caso__cab">
       <p class="kicker">${t(TSI.etiqueta)}</p>
@@ -231,15 +240,6 @@ ${franjaCompromiso('comp-t')}
     </div>
     ${cuestionario(c, { portada: true })}
     <p class="caso__mas">${enlaceMas(c, '/tu-situacion/', TSI.enlace)}</p>
-  </div>
-</section>
-
-<section class="sec" aria-labelledby="ct-t">
-  <div class="wrap">
-    <p class="kicker">${t(INICIO.comoTrabajamos.etiqueta)}</p>
-    <h2 id="ct-t">${t(INICIO.comoTrabajamos.titulo)}</h2>
-    <ol class="proceso" data-proceso>${CT.pasos.map((x, i) => `<li><span class="proceso__n">${i + 1}</span><h3>${t(x.titulo)}</h3>${p(x.resumen)}</li>`).join('')}<li class="proceso__barra" aria-hidden="true"><i></i></li></ol>
-    ${enlaceMas(c, '/como-trabajamos/', INICIO.comoTrabajamos.enlace)}
   </div>
 </section>
 

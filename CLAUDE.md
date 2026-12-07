@@ -115,8 +115,9 @@ Si algo de la web contradice este archivo, manda este archivo.
     degradado suave). Oscuro solo en el pie. Sin numeración «01, 02…» ni raya lateral en las cabeceras.
   - Fotos reales del equipo: solo en Quiénes somos (junto a la carta y en las fichas); el hueco está preparado y se
     ponen al final. En la portada no van fotos del equipo.
-  Orden de la portada (7 dic 2026, pedido por el cliente: las preguntas son lo último): hero → Nuestro compromiso →
-  Quiénes somos en corto → Cuéntanos tu caso → Cómo trabajamos → cierre granate → Preguntas.
+  Orden (7 dic 2026, pedido por el cliente). Menú: Inicio · Quiénes somos · Cómo trabajamos · Tu situación · Preguntas
+  frecuentes · Contacto. Portada, en el mismo orden salvo que el contacto (cierre granate) va antes de las preguntas:
+  hero → Nuestro compromiso → Quiénes somos en corto → Cómo trabajamos → Cuéntanos tu caso → cierre granate → Preguntas.
   - Pie (7 dic 2026, el cliente pidió quitar las listas de páginas y de perfiles): sobrio, de despacho. Arriba, logo,
     naturaleza de la marca y aviso de ocupación a la izquierda; contacto a la derecha (teléfono grande, WhatsApp, correo).
     Abajo, una línea con © titular, CIF y domicilio, y los enlaces legales. Sin menú repetido.

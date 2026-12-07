@@ -74,7 +74,8 @@ Nada se inventa:
 
 - **Portada y pie (7 dic 2026)**: titular y hoja centrados como una sola pieza; subrayador amarillo en la hoja y sello
   abajo a la derecha; el cierre granate va antes de las preguntas, que pasan a ser lo último; pie nuevo, sobrio, sin
-  listas de páginas ni de perfiles.
+  listas de páginas ni de perfiles. Orden del menú y de la portada: Quiénes somos → Cómo trabajamos → Tu situación →
+  (portada: cierre) → Preguntas → Contacto.
 
 ## Falta (lo tiene que pasar o confirmar el cliente)
 1. **Fotos** de Óscar y Outman: una de los dos juntos (junto a la carta) y una de cada uno (fichas), todas en Quiénes somos. Es lo último; el hueco está listo.
