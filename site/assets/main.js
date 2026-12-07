@@ -36,7 +36,7 @@ document.documentElement.classList.remove('no-js');
     const palabras = $$('.tachado', rota);
     let actual = 0;
     document.documentElement.classList.add('js-rota');
-    const tachar = (el) => setTimeout(() => el.classList.add('is-tachado'), 380);
+    const tachar = (el) => setTimeout(() => el.classList.add('is-tachado'), 560);
     tachar(palabras[0]);
     if (palabras.length > 1) {
       setInterval(() => {
@@ -49,9 +49,37 @@ document.documentElement.classList.remove('no-js');
     }
   }
 
+  // Hoja del juzgado: la escena (subrayado, sello, golpe) empieza cuando la hoja se ve.
+  // En ordenador, la hoja se inclina un poco hacia el ratón, como un papel sobre la mesa.
+  const hoja = $('.hero__notif');
+  if (hoja) {
+    if ('IntersectionObserver' in window) {
+      const vio = new IntersectionObserver(([e]) => { if (e.isIntersecting) { hoja.classList.add('actua'); vio.disconnect(); } }, { threshold: .65 });
+      vio.observe(hoja);
+    } else hoja.classList.add('actua');
+    const notif = $('[data-notif]', hoja);
+    const hero = hoja.closest('.hero');
+    if (notif && hero && motionOk && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      let raf = 0;
+      hero.addEventListener('pointermove', (e) => {
+        if (raf) return;
+        raf = requestAnimationFrame(() => {
+          raf = 0;
+          const r = notif.getBoundingClientRect();
+          const x = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (innerWidth / 2)));
+          const y = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height / 2)) / (innerHeight / 2)));
+          notif.classList.add('inclina');
+          notif.style.setProperty('--ry', (x * 6).toFixed(2) + 'deg');
+          notif.style.setProperty('--rx', (-y * 4).toFixed(2) + 'deg');
+        });
+      });
+      hero.addEventListener('pointerleave', () => { notif.style.setProperty('--ry', '0deg'); notif.style.setProperty('--rx', '0deg'); });
+    }
+  }
+
   // Aparición suave al hacer scroll (solo lo que aún no está a la vista).
   if (motionOk && 'IntersectionObserver' in window) {
-    const targets = $$('.sec__head, .perfiles > li, .datos > li, .faq-inicio .faq, .intro > div, .linea-tiempo > li, .roles > li, .equipo > li, .bloque, .checks, .cierre, .faq-tema, .socios > li, .carta, .red > div');
+    const targets = $$('.sec__head, .perfiles > li, .datos > li, .faq-inicio .faq, .intro > div, .linea-tiempo > li, .roles > li, .equipo > li, .bloque, .checks, .faq-tema, .socios > li, .carta, .red > div').filter((el) => !el.closest('[data-vis]'));
     const io = new IntersectionObserver((entries) => entries.forEach((e) => {
       if (e.isIntersecting) { e.target.classList.add('rv-in'); io.unobserve(e.target); }
     }), { rootMargin: '0px 0px -8% 0px' });
@@ -62,6 +90,31 @@ document.documentElement.classList.remove('no-js');
       el.classList.add('rv');
       io.observe(el);
     });
+  }
+
+  // Secciones con entrada propia (portada): al verse, la tinta se posa. Lo que ya está a la vista al cargar no se oculta.
+  // Las cifras reales (+15, +25 años) cuentan hasta su valor.
+  const vis = $$('[data-vis]');
+  if (vis.length && motionOk && 'IntersectionObserver' in window) {
+    const contar = (el) => {
+      const m = el.textContent.match(/^(\D*)(\d+)(.*)$/s);
+      if (!m) return;
+      const fin = Number(m[2]); const t0 = performance.now(); const dur = 1100;
+      const paso = (t) => {
+        const k = Math.min(1, (t - t0) / dur); const e = 1 - Math.pow(1 - k, 3);
+        el.textContent = m[1] + Math.round(fin * e) + m[3];
+        if (k < 1) requestAnimationFrame(paso);
+      };
+      requestAnimationFrame(paso);
+    };
+    const mostrar = (el) => {
+      el.classList.add('vis');
+      $$('.cifras strong', el).forEach((n, i) => setTimeout(() => contar(n), 250 + i * 120));
+    };
+    $$('[data-vis] .casos, [data-vis] .cifras ul, [data-vis] .faq').forEach((l) => [...l.children].forEach((h, k) => h.style.setProperty('--k', k)));
+    const vio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { mostrar(e.target); vio.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
+    vis.forEach((el) => { if (el.getBoundingClientRect().top < innerHeight * .88) el.classList.add('vis'); else vio.observe(el); });
+    document.documentElement.classList.add('vis-on');
   }
 
   // Buscador de preguntas frecuentes
@@ -127,26 +180,6 @@ document.documentElement.classList.remove('no-js');
       }
     });
   });
-
-  // Portada: elegir caso. Al pulsar un caso se ven algunas de sus preguntas y el botón para empezar.
-  const caso = $('[data-caso]');
-  if (caso) {
-    const tabs = $$('[data-caso-tab]', caso);
-    const pista = $('[data-caso-pista]', caso);
-    const ver = (id) => {
-      tabs.forEach((b) => b.setAttribute('aria-selected', String(b.dataset.casoTab === id)));
-      $$('[data-caso-panel]', caso).forEach((p) => { p.hidden = p.dataset.casoPanel !== id; });
-      if (pista) pista.hidden = true;
-    };
-    tabs.forEach((b, k) => {
-      b.addEventListener('click', () => ver(b.dataset.casoTab));
-      b.addEventListener('keydown', (e) => {
-        const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
-        if (!d) return;
-        const n = tabs[(k + d + tabs.length) % tabs.length]; n.focus(); ver(n.dataset.casoTab);
-      });
-    });
-  }
 
   // Cómo trabajamos: la barra avanza con el scroll y enciende los pasos 1 → 4 (quieta y completa si se prefiere sin movimiento).
   const proceso = $('[data-proceso]');

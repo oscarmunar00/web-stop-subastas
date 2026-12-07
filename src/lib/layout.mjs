@@ -107,6 +107,7 @@ export function page(c, S, PERFILES, { title, description, body, banda = true, h
 <html lang="es" class="no-js">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.className="js"</script>
 <meta name="viewport" content="width=device-width, initial-scale=1${PREVIEW ? "" : ", viewport-fit=cover"}">
 <title>${esc(fullTitle)}</title>
 ${desc ? `<meta name="description" content="${esc(desc)}">` : ''}

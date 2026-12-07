@@ -132,6 +132,14 @@ Si algo de la web contradice este archivo, manda este archivo.
   - Preguntas: título a la izquierda y desplegables a la derecha.
   - Cierre: panel granate; «Cada día que pasa, el banco gana terreno.» en grande y el resto de la frase más pequeño;
     al lado, cita gratuita, WhatsApp y teléfono.
+- Portada como obra, «papel y tinta» (7 dic 2026, el cliente pidió «una obra de arte» y que vaya fluida): plan en
+  `docs/PLAN-PORTADA-OBRA.md`. Todo lo que se mueve es tinta sobre papel: el titular sube por líneas, la hoja del juzgado
+  se posa sobre otra hoja, pasa el subrayador, cae el sello y el papel acusa el golpe (en el móvil, cuando la hoja se ve);
+  en ordenador la hoja se inclina con el ratón. Cada sección entra al verse (encabezados con máscara, escudo que se
+  estampa, cifras reales que cuentan, pasos que se sellan, casos escalonados, sello en relieve que gira en el panel
+  granate, preguntas que se abren con suavidad), línea de lectura en la cabecera y fundido entre páginas. Reglas: sin
+  librerías, solo transform/opacity/clip-path, todo visible sin JavaScript y quieto con «reducir movimiento»; no empeorar
+  la carga (medido: 1,4 s en móvil lento, 0 saltos; lo nuevo pesa 3,7 kB comprimido).
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la

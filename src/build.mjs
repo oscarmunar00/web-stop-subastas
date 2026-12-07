@@ -52,7 +52,7 @@ const cabSeccion = (etiqueta, titulo, aside = '', id = '') => `<div class="sec__
 
 // Franja «Nuestro compromiso» (portada, Quiénes somos y perfil 6).
 const franjaCompromiso = (id = 'comp-t') => S.compromiso ? `
-<section class="comp" aria-labelledby="${id}">
+<section class="comp" data-vis aria-labelledby="${id}">
   <div class="wrap comp__in">
     <span class="comp__sello" aria-hidden="true">${icon('shield', 26)}</span>
     <h2 class="comp__t" id="${id}">${t(S.compromiso.etiqueta)}</h2>
@@ -128,9 +128,10 @@ const selectorCaso = (c) => {
 // Cierre: un panel granate. La primera frase manda; el resto, más pequeño, y al lado las tres formas de contactar.
 const cierre = (c) => {
   const [frase, ...resto] = INICIO.cierre.texto.split(/(?<=\.)\s+/);
-  return `<section class="cierre" aria-labelledby="cierre-t">
+  return `<section class="cierre" aria-labelledby="cierre-t" data-vis>
   <div class="wrap">
     <div class="cierre__panel">
+      <svg class="cierre__marca" viewBox="0 0 140 140" aria-hidden="true"><path d="M44.5 6h51a6 6 0 0 1 4.24 1.76l32.5 32.5A6 6 0 0 1 134 44.5v51a6 6 0 0 1-1.76 4.24l-32.5 32.5A6 6 0 0 1 95.5 134h-51a6 6 0 0 1-4.24-1.76l-32.5-32.5A6 6 0 0 1 6 95.5v-51a6 6 0 0 1 1.76-4.24l32.5-32.5A6 6 0 0 1 44.5 6z" fill="none" stroke="currentColor" stroke-width="5"/><path d="M47.6 17h44.8l30.6 30.6v44.8L92.4 123H47.6L17 92.4V47.6z" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="70" y="83.5" text-anchor="middle" fill="currentColor" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="38">STOP</text></svg>
       <div>
         <h2 class="cierre__t" id="cierre-t">${t(frase)}</h2>
         ${resto.length ? `<p class="cierre__sub">${t(resto.join(' '))}</p>` : ''}
@@ -157,11 +158,14 @@ add('/', (c) => {
   const rota = (H.tachadoRota || []).filter(Boolean);
   const titularHero = t(H.titular).replace(/<s class="tachado">.*?<\/s>/, (m) => rota.length > 1
     ? `<span class="rota" data-rota>${rota.map((w, i) => `<s class="tachado${i ? '' : ' is-on'}">${esc(w)}</s>`).join('')}</span>`
-    : `<span class="rota">${m}</span>`);
+    : `<span class="rota">${m}</span>`)
+    // Cada línea del titular va en su máscara para la entrada: «Que gane» / palabra tachada / «tu familia».
+    .replace(/^(.*?)\s*(<span class="rota".*?<\/span>)\s*(.*)$/s, (m, a, r, b) =>
+      `<span class="ln" style="--i:0"><span>${a}</span></span><span class="ln" style="--i:1">${r}</span><span class="ln" style="--i:2"><span>${b}</span></span>`);
   // Hoja de juzgado ilustrativa (sin juzgado ni número reales): lo que el visitante tiene en la mano.
   const N = H.notificacion;
   const hoja = N ? `<aside class="hero__notif" aria-hidden="true">
-      <div class="notif"><div class="notif__papel">
+      <div class="notif" data-notif><div class="notif__papel">
         <div class="notif__cab"><span class="notif__sigla">${esc(N.sigla)}</span><p class="notif__org">${t(N.organo)}<span class="notif__doc">${t(N.documento)}</span></p></div>
         <dl class="notif__campos">${(N.campos || []).map(([k, v]) => `<dt>${t(k)}</dt><dd>${t(v)}</dd>`).join('')}</dl>
         <div class="notif__lineas"><i></i><i></i><i></i><i></i></div>
@@ -208,7 +212,7 @@ add('/', (c) => {
 
 ${franjaCompromiso('comp-t')}
 
-<section class="sec qs" aria-labelledby="qs-t">
+<section class="sec qs" aria-labelledby="qs-t" data-vis>
   <div class="wrap qs__grid">
     <div>
       <p class="kicker">${t(QI.etiqueta)}</p>
@@ -222,7 +226,7 @@ ${franjaCompromiso('comp-t')}
   </div>
 </section>
 
-<section class="sec sec--suave" aria-labelledby="ct-t">
+<section class="sec sec--suave" aria-labelledby="ct-t" data-vis>
   <div class="wrap">
     <p class="kicker">${t(INICIO.comoTrabajamos.etiqueta)}</p>
     <h2 id="ct-t">${t(INICIO.comoTrabajamos.titulo)}</h2>
@@ -231,7 +235,7 @@ ${franjaCompromiso('comp-t')}
   </div>
 </section>
 
-<section class="sec" id="tu-caso" aria-labelledby="sit-t">
+<section class="sec" id="tu-caso" aria-labelledby="sit-t" data-vis>
   <div class="wrap">
     <div class="caso__cab">
       <p class="kicker">${t(TSI.etiqueta)}</p>
@@ -245,7 +249,7 @@ ${franjaCompromiso('comp-t')}
 
 ${cierre(c)}
 
-<section class="sec sec--suave" aria-labelledby="faq-t">
+<section class="sec sec--suave" aria-labelledby="faq-t" data-vis>
   <div class="wrap faq-dos">
     <div class="faq-dos__cab">
       <p class="kicker">${t(INICIO.preguntas.etiqueta)}</p>

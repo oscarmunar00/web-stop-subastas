@@ -77,6 +77,12 @@ Nada se inventa:
   listas de páginas ni de perfiles. Orden del menú y de la portada: Quiénes somos → Cómo trabajamos → Tu situación →
   (portada: cierre) → Preguntas → Contacto.
 
+- **Portada como obra, «papel y tinta» (7 dic 2026)**: escena de entrada del hero, entradas por sección, cifras que
+  cuentan, sello en relieve en el cierre, preguntas suaves, línea de lectura, fundido entre páginas. Plan y criterios en
+  `docs/PLAN-PORTADA-OBRA.md`. Medido en móvil lento simulado: 1,4 s hasta verse (igual que antes), 0 saltos, +3,7 kB.
+  Comprobado: sin JavaScript y con «reducir movimiento» se ve todo; 0 errores; sin desbordes de 320 a 1920 px
+  (de paso se arregló la cabecera a 320 px).
+
 ## Falta (lo tiene que pasar o confirmar el cliente)
 1. **Fotos** de Óscar y Outman: una de los dos juntos (junto a la carta) y una de cada uno (fichas), todas en Quiénes somos. Es lo último; el hueco está listo.
 2. **Páginas de perfil**: la nota de que la información es orientativa y el titular de la tarjeta que invita al cuestionario
