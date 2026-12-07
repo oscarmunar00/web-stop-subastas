@@ -478,13 +478,13 @@ html.js-rota .hero__t .rota > .tachado.is-tachado::after { --tachar: 1; }
 .notif__req { margin: 0 0 14px; font: .84rem/1.6 var(--mono); }
 .notif__req strong { background: linear-gradient(transparent 52%, rgba(131, 22, 25, .2) 52%); }
 .notif__pie { display: flex; justify-content: space-between; align-items: flex-end; padding-top: 6px; }
-.notif__pie span:first-child { width: 58px; height: 58px; border-radius: 50%; border: 1.5px dashed var(--gris-3); }
+.notif__pie span:first-child { width: 58px; height: 58px; }
 .notif__pie span:last-child { width: 42%; height: 1.5px; background: var(--gris-4); margin-bottom: 12px; }
 /* Sello STOP de tinta sobre la hoja: semitransparente y con grano, como un sello de goma real */
-.notif__sello { position: absolute; right: 9%; bottom: 13%; width: 40%; max-width: 150px; color: var(--granate); opacity: .78; mix-blend-mode: multiply; transform: rotate(-14deg); pointer-events: none; }
+.notif__sello { position: absolute; left: 7%; bottom: 5%; width: 36%; max-width: 138px; color: var(--granate); opacity: .9; mix-blend-mode: multiply; transform: rotate(-9deg); pointer-events: none; }
 @media (prefers-reduced-motion: no-preference) {
   .notif__sello { animation: sellar .5s cubic-bezier(.3, 1.4, .5, 1) .9s both; }
-  @keyframes sellar { 0% { opacity: 0; transform: rotate(-14deg) scale(1.7); } 60% { opacity: .85; } 100% { opacity: .78; transform: rotate(-14deg) scale(1); } }
+  @keyframes sellar { 0% { opacity: 0; transform: rotate(-9deg) scale(1.35); } 70% { opacity: .94; transform: rotate(-9deg) scale(.98); } 100% { opacity: .9; transform: rotate(-9deg) scale(1); } }
 }
 @media (min-width: 1000px) {
   .hero { padding: 64px 0 96px; }

@@ -60,7 +60,7 @@ Nada se inventa:
 - **Revisión del cliente al rediseño (7 dic 2026)**: vuelve la hoja de juzgado a la portada y sin fotos del equipo allí;
   «No representamos…» en negrita y granate; Quiénes somos en la portada queda en titular + cifras; la carta del fundador
   va en Quiénes somos con el hueco de la foto de los dos socios al lado.
-- **Sello STOP sobre la hoja del juzgado (7 dic 2026)**: tinta granate semitransparente con grano, cae al cargar.
+- **Sello STOP sobre la hoja del juzgado (7 dic 2026)**: rehecho tras la revisión del cliente: nítido y bien entintado (octógono con doble borde), granate algo transparente, abajo a la izquierda junto a la firma; cae al cargar.
 - **Nuestro compromiso (7 dic 2026)**: «quieren» → «necesitan» y fuera «y residentes»; nuevo diseño de la franja (sello, frase en dos niveles).
 - **Archivo suelto para el cliente** (`npm run sueltos` → carpeta `sueltos/`, no se sube): «STOP Subastas - portada.html»,
   un solo HTML con todo dentro que se abre con doble clic aunque no se descomprima nada (abrir el `index.html` desde

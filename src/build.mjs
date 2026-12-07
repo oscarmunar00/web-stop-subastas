@@ -168,18 +168,21 @@ add('/', (c) => {
         <p class="notif__req">${t(N.requerimiento)}</p>
         <div class="notif__lineas"><i></i><i></i><i></i></div>
         <div class="notif__pie"><span></span><span></span></div>
-        ${N.sello ? `<svg class="notif__sello" viewBox="0 0 120 120" aria-hidden="true">
-          <defs><filter id="tinta-sello" x="-5%" y="-5%" width="110%" height="110%">
-            <feTurbulence type="fractalNoise" baseFrequency=".11" numOctaves="4" seed="11" result="grano"/>
-            <feColorMatrix in="grano" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -5 3.3" result="motas"/>
-            <feComposite in="SourceGraphic" in2="motas" operator="in" result="tinta"/>
-            <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="ondas"/>
-            <feDisplacementMap in="tinta" in2="ondas" scale="3"/>
-          </filter></defs>
+        ${N.sello ? `<svg class="notif__sello" viewBox="0 0 140 140" aria-hidden="true">
+          <defs>
+            <filter id="tinta-sello" x="-4%" y="-4%" width="108%" height="108%">
+              <feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="5" result="poro"/>
+              <feColorMatrix in="poro" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -.55 1.2" result="presion"/>
+              <feComposite in="SourceGraphic" in2="presion" operator="in" result="tinta"/>
+              <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" seed="2" result="borde"/>
+              <feDisplacementMap in="tinta" in2="borde" scale=".9"/>
+            </filter>
+            <linearGradient id="presion-sello" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="currentColor" stop-opacity="1"/><stop offset="1" stop-color="currentColor" stop-opacity=".84"/></linearGradient>
+          </defs>
           <g filter="url(#tinta-sello)">
-            <path d="M35.1 4h49.8L116 35.1v49.8L84.9 116H35.1L4 84.9V35.1z" fill="none" stroke="currentColor" stroke-width="7"/>
-            <path d="M38.4 13h43.2L107 38.4v43.2L81.6 107H38.4L13 81.6V38.4z" fill="none" stroke="currentColor" stroke-width="2.2"/>
-            <text x="60" y="72" text-anchor="middle" fill="currentColor" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="34" letter-spacing="1" stroke="currentColor" stroke-width=".8">${esc(plano(N.sello))}</text>
+            <path d="M44.5 6h51a6 6 0 0 1 4.24 1.76l32.5 32.5A6 6 0 0 1 134 44.5v51a6 6 0 0 1-1.76 4.24l-32.5 32.5A6 6 0 0 1 95.5 134h-51a6 6 0 0 1-4.24-1.76l-32.5-32.5A6 6 0 0 1 6 95.5v-51a6 6 0 0 1 1.76-4.24l32.5-32.5A6 6 0 0 1 44.5 6z" fill="none" stroke="url(#presion-sello)" stroke-width="8"/>
+            <path d="M47.6 17h44.8l30.6 30.6v44.8L92.4 123H47.6L17 92.4V47.6z" fill="none" stroke="url(#presion-sello)" stroke-width="2.2" stroke-linejoin="round"/>
+            <text x="70" y="83.5" text-anchor="middle" fill="url(#presion-sello)" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="38" letter-spacing=".5" stroke="url(#presion-sello)" stroke-width=".9">${esc(plano(N.sello))}</text>
           </g>
         </svg>` : ''}
       </div></div>

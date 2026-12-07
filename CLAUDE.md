@@ -97,8 +97,9 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Portada (6 dic 2026): titular "Que gane ~~el banco~~ tu familia" (el banco tachado, "tu familia" en granate cursiva),
   subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti." Al lado, la hoja de juzgado de primera
   instancia (cédula de notificación y requerimiento ilustrativa, sin juzgado ni número reales) con un sello STOP de tinta
-  encima: granate semitransparente, girado y con el grano de un sello de goma real (no con la intensidad del logo), que
-  cae sobre el papel al cargar la página (7 dic 2026). Debajo del hero,
+  encima: granate algo transparente pero nítido y bien entintado, como un sello de goma recién puesto (octógono con doble
+  borde y STOP; no con la intensidad del logo), algo girado abajo a la izquierda, junto a la firma, y cae sobre el papel
+  al cargar la página (7 dic 2026; el cliente rechazó la primera versión con grano por parecer vieja y sin tinta). Debajo del hero,
   «Nuestro compromiso». El cliente no quiere fotos del equipo en la portada (7 dic 2026). Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
 - Textos de la portada: entregados por el cliente el 6 dic 2026 y aplicados literales en `contenido/inicio.json`.
   Los textos que entrega el cliente se ponen tal cual, sin cambiar palabras.
