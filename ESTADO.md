@@ -83,6 +83,13 @@ Nada se inventa:
   Comprobado: sin JavaScript y con «reducir movimiento» se ve todo; 0 errores; sin desbordes de 320 a 1920 px
   (de paso se arregló la cabecera a 320 px).
 
+- **Web nueva «De la sombra a la luz» (7 dic 2026)**: hoja de estilos escrita desde cero para todas las páginas,
+  cabecera y pie nuevos, portada con escenas ligadas al scroll (sello que se abre a la luz, pasos en horizontal,
+  cierre que se enciende palabra a palabra). Criterios en CLAUDE.md y `docs/PLAN-PORTADA-OBRA.md`. Comprobado:
+  0 errores, 0 enlaces rotos, sin desbordes de 320 a 1920 px, sin JavaScript y con «reducir movimiento» se ve todo,
+  el cuestionario de la portada funciona. Móvil lento simulado: 1,7–1,8 s hasta verse, 0 saltos.
+  La versión anterior («papel y tinta») sigue en el historial (commit e0f7355).
+
 ## Falta (lo tiene que pasar o confirmar el cliente)
 1. **Fotos** de Óscar y Outman: una de los dos juntos (junto a la carta) y una de cada uno (fichas), todas en Quiénes somos. Es lo último; el hueco está listo.
 2. **Páginas de perfil**: la nota de que la información es orientativa y el titular de la tarjeta que invita al cuestionario

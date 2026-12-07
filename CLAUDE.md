@@ -106,7 +106,7 @@ Si algo de la web contradice este archivo, manda este archivo.
   Los textos que entrega el cliente se ponen tal cual, sin cambiar palabras.
 - Los 4 pasos de "Cómo trabajamos": Cita gratuita · Análisis y propuesta · Valoras las opciones · Negociamos hasta resolverlo
   (6 dic 2026: el cliente pidió que los títulos se entiendan solos; los títulos 3 y 4 son propuesta de Claude, por revisar).
-- Rediseño profesional (7 dic 2026). El cliente dijo que la portada tenía demasiado texto y no le gustaba cómo se veía, y
+- Rediseño profesional (7 dic 2026; su parte visual la sustituye la «web nueva» de más abajo). El cliente dijo que la portada tenía demasiado texto y no le gustaba cómo se veía, y
   pidió expresamente que Claude decida el diseño como lo haría un profesional, sin seguir al pie de la letra sus
   indicaciones de diseño (el contenido y las reglas de negocio sí mandan). Criterios, para toda la web:
   - Poco texto en la portada (unas 300 palabras): cada bloque con una sola tarea; lo largo vive en su página.
@@ -140,6 +140,25 @@ Si algo de la web contradice este archivo, manda este archivo.
   granate, preguntas que se abren con suavidad), línea de lectura en la cabecera y fundido entre páginas. Reglas: sin
   librerías, solo transform/opacity/clip-path, todo visible sin JavaScript y quieto con «reducir movimiento»; no empeorar
   la carga (medido: 1,4 s en móvil lento, 0 saltos; lo nuevo pesa 3,7 kB comprimido).
+- **Web nueva «De la sombra a la luz» (7 dic 2026)**. El cliente pidió «una revisión de 0»: coger la web como base
+  mínima y crear una nueva, «una pedazo de obra de arte digital», muy superior, aunque no se parezca a la anterior.
+  Plan y criterios en `docs/PLAN-PORTADA-OBRA.md`. Sustituye a los criterios visuales del rediseño anterior (fondos
+  claros alternos, «oscuro solo en el pie», panel de cierre redondeado); el contenido, el orden y las reglas de negocio
+  no cambian. La idea: la web arranca en grafito (el miedo del visitante) y se abre al blanco del papel (nosotros);
+  el granate es la tinta.
+  - Cabecera siempre sobre grafito (logo en versión clara: casa blanca, octógono granate, letras blancas); transparente
+    sobre el hero y sólida al bajar; menú de móvil a pantalla completa.
+  - Portada: hero en grafito a pantalla completa (titular enorme; «tu familia» en blanco cursiva con tinta granate
+    debajo; la hoja del juzgado bajo un foco) → un gran sello STOP cae y, al bajar, se abre como una ventana octogonal a
+    la luz con «Nuestro compromiso» → Quiénes somos con una frase grande y las cifras reales enormes → Cómo trabajamos
+    con los 4 pasos en horizontal en ordenador (la sección se queda fija) y en vertical en el móvil → «Cuéntanos tu
+    caso» como índice de 6 filas grandes que se entintan de granate (el cuestionario sigue empezando ahí) → cierre a
+    sangre en granate con la frase que se enciende palabra a palabra → preguntas.
+  - Páginas interiores: cabecera en grafito con titular grande y el octógono de marca de agua; contenido en blanco;
+    banda granate a sangre antes del pie. Pie en grafito con el teléfono enorme.
+  - Sin numeración «01, 02…» en tarjetas ni bloques (sí los números 1–4 de los pasos).
+  - Reglas técnicas: sin librerías, solo transform/opacity/clip-path; sin JavaScript o con «reducir movimiento» todo se
+    ve quieto y completo. Medido: 1,7–1,8 s hasta verse en móvil lento simulado, 0 saltos.
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la

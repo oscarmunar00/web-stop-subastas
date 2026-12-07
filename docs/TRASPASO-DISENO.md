@@ -86,21 +86,20 @@ de cero. Cualquier propuesta debe respetar el apartado 3 y lo que el cliente ya 
 
 ## 5. La portada actual, bloque a bloque
 
-Unas 300 palabras. Orden decidido con el cliente (el mismo que el menú: Inicio · Quiénes somos · Cómo trabajamos ·
-Tu situación · Preguntas frecuentes · Contacto; en la portada el contacto, el cierre granate, va antes de las preguntas):
+Web nueva «De la sombra a la luz» (7 dic 2026): empieza en grafito y se abre al blanco; el granate es la tinta. Criterios
+y medidas en `docs/PLAN-PORTADA-OBRA.md`. Orden decidido con el cliente (el mismo que el menú: Inicio · Quiénes somos ·
+Cómo trabajamos · Tu situación · Preguntas frecuentes · Contacto; en la portada el cierre granate va antes de las preguntas):
 
 | # | Bloque | Qué tiene | Captura |
 |---|---|---|---|
-| 1 | Hero | «Asesoría jurídica y financiera», titular «Que gane ~~el banco~~ *tu familia*» (la palabra tachada rota), subtítulo, botones «Analiza tu situación» y teléfono, 3 garantías. A la derecha, una hoja de juzgado de primera instancia (ilustrativa) con «señalándose subasta pública» en subrayador amarillo y un sello STOP de tinta abajo a la derecha que cae al cargar. Texto y hoja centrados como una sola pieza. | `capturas/01-hero.png` |
-| 2 | Nuestro compromiso | Franja centrada con un sello (escudo) y la frase en dos niveles; «No representamos…» en negrita y granate. | `capturas/02-compromiso.png` |
-| 3 | Quiénes somos, en corto | Titular, enlace «Conoce quiénes somos» y las 4 cifras de la red de colaboradores. | `capturas/03-quienes-somos.png` |
-| 4 | Cómo trabajamos | 4 pasos; una barra avanza con el scroll y los enciende. | `capturas/04-como-trabajamos.png` |
-| 5 | Cuéntanos tu caso | 6 botones grandes, uno por caso; al pulsar empieza el cuestionario en la misma portada. Debajo, teléfono y WhatsApp. | `capturas/05-cuentanos-tu-caso.png` |
-| 6 | Cierre | Panel granate: «Cada día que pasa, el banco gana terreno.» grande, el resto de la frase más pequeño; cita, WhatsApp y teléfono. | `capturas/06-cierre.png` |
-| 7 | Preguntas frecuentes | Lo último de la portada: título a la izquierda, 5 desplegables a la derecha. | `capturas/07-preguntas.png` |
-| — | Pie (todas las páginas) | Sobrio: logo, qué es la marca y aviso de ocupación; contacto (teléfono, WhatsApp, correo); abajo, titular legal, CIF, domicilio y enlaces legales. | `capturas/08-pie.png` |
-
----
+| 1 | Hero | En grafito, a pantalla completa. «Asesoría jurídica y financiera», titular enorme «Que gane ~~el banco~~ *tu familia*» (la palabra tachada rota; «tu familia» en blanco cursiva con tinta granate debajo), subtítulo, «Analiza tu situación» y teléfono, 3 garantías. A la derecha, bajo un foco, la hoja de juzgado (ilustrativa) con el subrayador amarillo y el sello STOP que cae. | `capturas/01-hero.png` |
+| 2 | Nuestro compromiso | Al bajar, un gran sello STOP cae sobre el grafito, crece y se abre como una ventana octogonal al blanco, donde aparece la frase del compromiso. | `capturas/02-compromiso.png` |
+| 3 | Quiénes somos, en corto | Una frase grande, «Conoce quiénes somos» y las 4 cifras reales en tamaño enorme. | `capturas/03-quienes-somos.png` |
+| 4 | Cómo trabajamos | En ordenador la sección se queda fija y los 4 pasos pasan en horizontal; en el móvil, en vertical. | `capturas/04-como-trabajamos.png` |
+| 5 | Cuéntanos tu caso | Índice de 6 filas grandes que se entintan de granate; al pulsar empieza el cuestionario en la misma portada. Debajo, teléfono y WhatsApp. | `capturas/05-cuentanos-tu-caso.png` |
+| 6 | Cierre | A sangre en granate: «Cada día que pasa, el banco gana terreno.» se enciende palabra a palabra; cita, WhatsApp y teléfono. | `capturas/06-cierre.png` |
+| 7 | Preguntas frecuentes | Título a la izquierda (fijo al bajar), 5 desplegables a la derecha. | `capturas/07-preguntas.png` |
+| — | Pie (todas las páginas) | En grafito: el teléfono enorme; logo, qué es la marca y aviso de ocupación; WhatsApp, correo y cita; abajo, titular legal, CIF, domicilio y enlaces legales. | `capturas/08-pie.png` |
 
 ## 6. Lo que ya decidió el cliente (no volver a plantearlo sin motivo)
 

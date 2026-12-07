@@ -58,7 +58,7 @@ document.documentElement.classList.remove('no-js');
       vio.observe(hoja);
     } else hoja.classList.add('actua');
     const notif = $('[data-notif]', hoja);
-    const hero = hoja.closest('.hero');
+    const hero = hoja.closest('.h');
     if (notif && hero && motionOk && matchMedia('(hover: hover) and (pointer: fine)').matches) {
       let raf = 0;
       hero.addEventListener('pointermove', (e) => {
@@ -79,7 +79,7 @@ document.documentElement.classList.remove('no-js');
 
   // Aparición suave al hacer scroll (solo lo que aún no está a la vista).
   if (motionOk && 'IntersectionObserver' in window) {
-    const targets = $$('.sec__head, .perfiles > li, .datos > li, .faq-inicio .faq, .intro > div, .linea-tiempo > li, .roles > li, .equipo > li, .bloque, .checks, .faq-tema, .socios > li, .carta, .red > div').filter((el) => !el.closest('[data-vis]'));
+    const targets = $$('.sec__head, .perfiles > li, .linea-tiempo > li, .roles > li, .equipo > li, .bloque, .checks, .faq-tema, .carta, .red > div, .red__datos > li, .faq-mas').filter((el) => !el.closest('[data-vis]'));
     const io = new IntersectionObserver((entries) => entries.forEach((e) => {
       if (e.isIntersecting) { e.target.classList.add('rv-in'); io.unobserve(e.target); }
     }), { rootMargin: '0px 0px -8% 0px' });
@@ -109,9 +109,9 @@ document.documentElement.classList.remove('no-js');
     };
     const mostrar = (el) => {
       el.classList.add('vis');
-      $$('.cifras strong', el).forEach((n, i) => setTimeout(() => contar(n), 250 + i * 120));
+      $$('.hechos strong', el).forEach((n, i) => setTimeout(() => contar(n), 250 + i * 120));
     };
-    $$('[data-vis] .casos, [data-vis] .cifras ul, [data-vis] .faq').forEach((l) => [...l.children].forEach((h, k) => h.style.setProperty('--k', k)));
+    $$('[data-vis] .casos, [data-vis] .hechos ul, [data-vis] .faq').forEach((l) => [...l.children].forEach((h, k) => h.style.setProperty('--k', k)));
     const vio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { mostrar(e.target); vio.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
     vis.forEach((el) => { if (el.getBoundingClientRect().top < innerHeight * .88) el.classList.add('vis'); else vio.observe(el); });
     document.documentElement.classList.add('vis-on');
@@ -181,20 +181,73 @@ document.documentElement.classList.remove('no-js');
     });
   });
 
-  // Cómo trabajamos: la barra avanza con el scroll y enciende los pasos 1 → 4 (quieta y completa si se prefiere sin movimiento).
-  const proceso = $('[data-proceso]');
-  if (proceso) {
-    const items = $$('li:not(.proceso__barra)', proceso);
-    const barra = $('.proceso__barra', proceso);
-    const pintar = () => {
-      const r = proceso.getBoundingClientRect();
-      const av = motionOk ? Math.min(1, Math.max(0, (innerHeight * .8 - r.top) / (r.height + innerHeight * .2))) : 1;
-      barra.style.setProperty('--avance', av.toFixed(3));
-      items.forEach((li, i) => li.classList.toggle('is-on', av >= i / items.length + .02 || av === 1));
+  // Escenas de la portada ligadas al scroll (sin librerías; solo variables CSS que mueven transform, opacity y clip-path).
+  // 1. Sello → ventana: el sello STOP cae sobre el grafito y, al bajar, se abre como un octógono a la luz.
+  // 2. Pasos: en ordenador la sección se queda fija y los cuatro pasos pasan en horizontal.
+  // 3. Cierre: la frase se enciende palabra a palabra.
+  // Con «reducir movimiento» no se activa nada y todo se ve quieto (html sin .esc-on).
+  const escStop = $('[data-escena="stop"]');
+  const escPasos = $('[data-escena="pasos"]');
+  const escCierre = $('[data-escena="cierre"]');
+  if ((escStop || escPasos || escCierre) && motionOk) {
+    document.documentElement.classList.add('esc-on');
+    const lim = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+    const ancho = matchMedia('(min-width: 1000px) and (min-height: 560px)');
+    const pista = escPasos && $('.pasos__pista', escPasos);
+    const pasosLi = escPasos ? $$('.paso', escPasos) : [];
+    const pals = escCierre ? $$('.pal', escCierre) : [];
+    if (escCierre) $('.cierre__t', escCierre).style.setProperty('--n', pals.length);
+    let recorrido = 0; let s0 = 200; let tick = 0;
+    const medir = () => {
+      const W = innerWidth; const H = innerHeight;
+      if (escStop) { s0 = Math.round(lim(W * .26, 150, 250)); escStop.style.setProperty('--s0', s0 + 'px'); }
+      if (escPasos) {
+        const horiz = ancho.matches;
+        escPasos.classList.toggle('horiz', horiz);
+        pista.style.transform = '';
+        recorrido = horiz ? Math.max(0, pista.scrollWidth - W) : 0;
+        escPasos.style.height = horiz ? (H + recorrido) + 'px' : '';
+      }
     };
-    pintar();
-    addEventListener('scroll', pintar, { passive: true });
-    addEventListener('resize', pintar);
+    const pintar = () => {
+      tick = 0;
+      const W = innerWidth; const H = innerHeight;
+      if (escStop) {
+        const r = escStop.getBoundingClientRect();
+        if (r.top < H * .6) escStop.classList.add('cae');
+        if (r.bottom > 0 && r.top < H) {
+          const p = lim(-r.top / (r.height - H));
+          const a0 = s0 * 64 / 140;                                        // el octógono del sello, en px
+          const aMax = Math.max(W / 2, H / 2, (W + H) / 2 / 1.4142) + 6;   // lo justo para cubrir la pantalla
+          const e = lim((p - .08) / .6);
+          const w0 = a0 * .82;                                             // la ventana nace dentro del sello
+          const a = e <= 0 ? 0 : w0 + (aMax - w0) * e * e;
+          escStop.style.setProperty('--r', (e >= 1 ? aMax + 60 : a).toFixed(1) + 'px');
+          escStop.style.setProperty('--ss', (e <= 0 ? 1 : a / w0).toFixed(3));
+          escStop.style.setProperty('--so', lim(1 - e * 2.4).toFixed(3));
+          escStop.style.setProperty('--to', lim((p - .52) / .24).toFixed(3));
+        }
+      }
+      if (escPasos) {
+        const r = escPasos.getBoundingClientRect();
+        if (r.bottom > 0 && r.top < H) {
+          let p;
+          if (recorrido) { p = lim(-r.top / (r.height - H)); pista.style.transform = `translate3d(${(-p * recorrido).toFixed(1)}px,0,0)`; }
+          else p = lim((H * .7 - r.top) / r.height);
+          escPasos.style.setProperty('--p', p.toFixed(3));
+          pasosLi.forEach((li) => { const b = li.getBoundingClientRect(); li.classList.toggle('is-on', recorrido ? b.left < W * .66 : b.top < H * .62); });
+        }
+      }
+      if (escCierre) {
+        const r = escCierre.getBoundingClientRect();
+        if (r.bottom > 0 && r.top < H) escCierre.style.setProperty('--p', lim((H * .92 - r.top) / (H * .62)).toFixed(3));
+      }
+    };
+    const pedir = () => { if (!tick) tick = requestAnimationFrame(pintar); };
+    medir(); pintar();
+    addEventListener('scroll', pedir, { passive: true });
+    addEventListener('resize', () => { medir(); pintar(); });
+    if (document.fonts) document.fonts.ready.then(() => { medir(); pintar(); });
   }
 
   // Cuestionario de «Tu situación»: elegir caso → preguntas (una por pantalla) → resultado → datos de contacto.

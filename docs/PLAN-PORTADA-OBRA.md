@@ -1,4 +1,55 @@
-# Plan · La portada como obra (7 dic 2026)
+# Plan · La web nueva, «De la sombra a la luz» (7 dic 2026)
+
+Encargo del cliente: «una revisión de 0… coger esta web como base mínima y hacer una pedazo de obra de arte digital…
+una nueva web que puede que ni siquiera se parezca a la actual». Sustituye a la versión «papel y tinta» (más abajo,
+como historial).
+
+## La idea
+
+El visitante llega con miedo: una carta del juzgado, una subasta, alguien que llama a la puerta. La web empieza ahí,
+en **grafito**, y se abre a la **luz del papel blanco**, que somos nosotros. El **granate** es la tinta: tacha «el
+banco», subraya «tu familia», sella STOP. Tipografía enorme, de editorial; muy poco texto por pantalla.
+
+## La portada, escena a escena
+
+1. **Hero en grafito, a pantalla completa.** «Que gane ~~el banco~~ *tu familia*»: el titular sube por líneas, la raya
+   tacha la palabra que rota y la tinta granate se posa bajo «tu familia». A la derecha, la hoja del juzgado bajo un foco:
+   se posa, pasa el subrayador amarillo y cae el sello.
+2. **El sello que abre la luz.** Al bajar, un gran sello STOP cae sobre el grafito; al seguir bajando crece, se vuelve
+   ventana octogonal y deja ver el blanco: «Nuestro compromiso».
+3. **Quiénes somos.** Una sola frase grande y las cifras reales enormes (+15, +25 años, Universidad de Alicante, toda España).
+4. **Cómo trabajamos.** En ordenador la sección se queda fija y los cuatro pasos pasan en horizontal; cada número se
+   rellena de tinta al llegar. En el móvil, en vertical.
+5. **Cuéntanos tu caso.** Un índice de seis filas grandes; al pasar por encima, la fila se entinta de granate. Al pulsar,
+   el cuestionario empieza ahí mismo.
+6. **Cierre a sangre en granate.** «Cada día que pasa, el banco gana terreno.» se enciende palabra a palabra al bajar.
+7. **Preguntas** y **pie** en grafito con el teléfono enorme.
+
+Páginas interiores: cabecera en grafito con el titular grande y el octógono como marca de agua; contenido en blanco;
+banda granate antes del pie.
+
+## Código
+
+- Sin librerías. Las escenas son variables CSS que mueve un único `requestAnimationFrame` al hacer scroll; solo se
+  anima transform, opacity y clip-path.
+- Sin JavaScript o con «reducir movimiento»: todo quieto, visible y en su sitio (el sello no aparece y el compromiso es
+  una franja blanca normal).
+
+## Resultado medido (7 dic 2026, móvil medio simulado: CPU 4 veces más lenta, 4G)
+
+| | Antes («papel y tinta») | Web nueva |
+|---|---|---|
+| Hasta verse | 1,39–1,50 s | 1,72–1,80 s |
+| Saltos de diseño (CLS) | 0 | 0 |
+| CSS + JS + HTML de la portada, comprimidos | 33,1 kB | 33,8 kB |
+
+El titular es ahora el elemento principal y usa la cursiva, que se precarga en la portada. 0 errores, sin desbordes de
+320 a 1920 px, cuestionario comprobado.
+
+---
+
+# Historial · Versión anterior «papel y tinta»
+
 
 Encargo del cliente: «una obra de arte, no una página web al uso», y que vaya fluida en cualquier móvil.
 

@@ -19,19 +19,19 @@ Botón destacado en el menú: **Pide tu cita gratuita** (lleva a Contacto).
 
 ## 1. Inicio (`/`)
 Objetivo: impactar en 5 segundos, dar confianza y llevar al visitante a contar su caso, escribir por WhatsApp o pedir cita.
-Rediseño profesional (7 dic 2026): poco texto, un solo eje y cada bloque con una sola tarea.
-- **Hero**: «Que gane ~~el banco~~ tu familia» (la palabra tachada rota: el banco → el fondo buitre → el inversor),
+Web nueva «De la sombra a la luz» (7 dic 2026): empieza en grafito y se abre al blanco; poco texto y cada bloque con una sola tarea.
+- **Hero** (en grafito, a pantalla completa): «Que gane ~~el banco~~ tu familia» (la palabra tachada rota: el banco → el fondo buitre → el inversor),
   «Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.», botones «Analiza tu situación» (baja al
   cuestionario) y el teléfono, y las tres garantías. A la derecha, la hoja de juzgado de primera instancia
   (cédula de notificación y requerimiento) con un sello STOP de tinta encima, nítido y bien entintado, como un sello de goma recién puesto.
   Sin fotos del equipo en la portada.
-- **Nuestro compromiso**: franja centrada con un sello granate (escudo); «Ayudamos a familias que necesitan
+- **Nuestro compromiso**: un gran sello STOP cae y, al bajar, se abre como una ventana a la luz; dentro, con el escudo granate, «Ayudamos a familias que necesitan
   regularizar…» y, separada por una raya granate corta, «No representamos…» en negrita y granate.
 - **Quiénes somos en corto**: titular, «Conoce quiénes somos» y las 4 cifras de la red de colaboradores. La carta del
   fundador, con la foto de los dos socios al lado, y las fichas están en la página Quiénes somos.
-- **Cómo trabajamos**: los 4 pasos; la barra avanza con el scroll y enciende los pasos del 1 al 4.
-- **Cuéntanos tu caso**: 6 botones grandes; al pulsar uno empieza el cuestionario en la misma portada. Teléfono y WhatsApp.
-- **Cierre**: panel granate con «Cada día que pasa, el banco gana terreno.» y debajo, más pequeño, el resto de la frase;
+- **Cómo trabajamos**: los 4 pasos; en ordenador pasan en horizontal mientras la sección se queda fija; en el móvil, en vertical.
+- **Cuéntanos tu caso**: índice de 6 filas grandes que se entintan de granate; al pulsar uno empieza el cuestionario en la misma portada. Teléfono y WhatsApp.
+- **Cierre**: a sangre en granate; «Cada día que pasa, el banco gana terreno.» se enciende palabra a palabra, y debajo, más pequeño, el resto de la frase;
   cita gratuita, WhatsApp y teléfono.
 - **Preguntas frecuentes** (lo último de la portada): las 5 principales, desplegables, con «Ver todas las preguntas».
 - En todas las páginas: teléfono en la cabecera y en la barra del móvil, y botón flotante de WhatsApp.
