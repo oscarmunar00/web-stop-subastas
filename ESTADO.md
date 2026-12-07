@@ -57,6 +57,12 @@ Nada se inventa:
   dentro del zip sin descomprimir lo enseña sin diseño).
 - Formularios con script PHP propio (`enviar.php`), con antispam: campo trampa, tiempo mínimo y límite por IP.
 
+- **Traspaso del diseño (7 dic 2026)**: al cliente la portada final le parece que tiene demasiado texto y no le convence
+  cómo se ve. Pide un documento para retomar el diseño con otra persona, otra IA u otra sesión:
+  `docs/TRASPASO-DISENO.md` (contexto, reglas, historial de decisiones, diagnóstico sincero y propuesta de dirección).
+  Las capturas, el PDF y el zip se generan aparte (no se suben). **El siguiente paso es rehacer la dirección de diseño de
+  la portada, empezando por ese documento.**
+
 ## Falta (lo tiene que pasar o confirmar el cliente)
 1. **Fotos** de Óscar y Outman (Quiénes somos).
 2. **Páginas de perfil**: la nota de que la información es orientativa y el titular de la tarjeta que invita al cuestionario
