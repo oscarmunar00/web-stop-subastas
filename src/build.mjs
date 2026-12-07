@@ -148,27 +148,27 @@ const cierre = (c) => {
 // hero → compromiso → quiénes somos (en corto) → tu caso → cómo trabajamos → preguntas → cierre.
 add('/', (c) => {
   const H = INICIO.hero;
-  const F = H.foto || {};
   const principales = FAQ.temas.flatMap((x) => x.preguntas).filter((q) => q.principal).slice(0, 5);
   const TSI = INICIO.tuSituacion;
   const QI = INICIO.quienesSomos;
-  const P = QS.porQue;
-  const fichas = QS.equipo.fichas;
   // Titular: la palabra tachada rota (el banco → el fondo buitre → el inversor). Todas ocupan la misma celda,
   // así el ancho es el de la más larga y «tu familia» no se mueve.
   const rota = (H.tachadoRota || []).filter(Boolean);
   const titularHero = t(H.titular).replace(/<s class="tachado">.*?<\/s>/, (m) => rota.length > 1
     ? `<span class="rota" data-rota>${rota.map((w, i) => `<s class="tachado${i ? '' : ' is-on'}">${esc(w)}</s>`).join('')}</span>`
     : `<span class="rota">${m}</span>`);
-  // Foto de los socios. Mientras no esté, un hueco limpio con sus iniciales y la marca PENDIENTE.
-  const foto = `<figure class="hero__foto">
-      ${F.src ? `<img src="${esc(c.asset(F.src))}" alt="${esc(plano(F.alt || ''))}" width="800" height="1000">`
-    : `<div class="hero__hueco" role="img" aria-label="${esc(plano(F.alt || ''))}">${fichas.map((f) => `<span class="hero__ini" aria-hidden="true">${esc(iniciales(f.nombre))}</span>`).join('')}<span class="hero__pend">${t(F.pendiente || 'PENDIENTE: foto')}</span></div>`}
-      ${F.pie ? `<figcaption class="hero__pie"><strong>${t(F.pie)}</strong><span>${t(F.cargo || '')}</span></figcaption>` : ''}
-    </figure>`;
-  const avatarOscar = fichas[0] && fichas[0].foto
-    ? `<img class="cita__ini" src="${esc(fichas[0].foto)}" alt="" width="48" height="48">`
-    : `<span class="cita__ini" aria-hidden="true">${esc(iniciales((fichas[0] || {}).nombre || ''))}</span>`;
+  // Hoja de juzgado ilustrativa (sin juzgado ni número reales): lo que el visitante tiene en la mano.
+  const N = H.notificacion;
+  const hoja = N ? `<aside class="hero__notif" aria-hidden="true">
+      <div class="notif"><div class="notif__papel">
+        <div class="notif__cab"><span class="notif__sigla">${esc(N.sigla)}</span><p class="notif__org">${t(N.organo)}<span class="notif__doc">${t(N.documento)}</span></p></div>
+        <dl class="notif__campos">${(N.campos || []).map(([k, v]) => `<dt>${t(k)}</dt><dd>${t(v)}</dd>`).join('')}</dl>
+        <div class="notif__lineas"><i></i><i></i><i></i><i></i></div>
+        <p class="notif__req">${t(N.requerimiento)}</p>
+        <div class="notif__lineas"><i></i><i></i><i></i></div>
+        <div class="notif__pie"><span></span><span></span></div>
+      </div></div>
+    </aside>` : '';
   return render(c, {
     title: INICIO.seo.titulo, description: INICIO.seo.descripcion, banda: false, schema: ORG_SCHEMA, bodyClass: 'es-inicio',
     body: `
@@ -184,25 +184,18 @@ add('/', (c) => {
       </div>
       ${garantias('hero__gar')}
     </div>
-    ${foto}
+    ${hoja}
   </div>
 </section>
 
 ${franjaCompromiso('comp-t')}
 
 <section class="sec qs" aria-labelledby="qs-t">
-  <div class="wrap">
-    <div class="qs__grid">
-      <div>
-        <p class="kicker">${t(QI.etiqueta)}</p>
-        <h2 id="qs-t">${t(QI.titulo)}</h2>
-        <div class="qs__lead">${p(QI.texto)}</div>
-        ${enlaceMas(c, '/quienes-somos/', QI.enlace)}
-      </div>
-      ${QI.cita ? `<figure class="cita">
-        <blockquote><p>${t(QI.cita)}</p></blockquote>
-        <figcaption>${avatarOscar}<span>${t(P.firma.replace(/^[—–-]\s*/, ''))}</span></figcaption>
-      </figure>` : ''}
+  <div class="wrap qs__grid">
+    <div>
+      <p class="kicker">${t(QI.etiqueta)}</p>
+      <h2 id="qs-t">${t(QI.titulo)}</h2>
+      ${enlaceMas(c, '/quienes-somos/', QI.enlace)}
     </div>
     <div class="cifras">
       <h3 class="cifras__t">${t(QS.red.titulo)}</h3>
@@ -396,13 +389,23 @@ add('/preguntas-frecuentes/', (c) => render(c, {
 
 /* ───────────────────────── 5. Quiénes somos ───────────────────────── */
 const iniciales = (n) => (esPendiente(n) ? '' : plano(n).split(/\s+/).slice(0, 2).map((w) => w[0]).join(''));
+// Foto de Óscar y Outman. Mientras no esté, un hueco limpio con sus iniciales y la marca PENDIENTE.
+const fotoSocios = (c, F = {}) => `<figure class="foto-socios">
+    ${F.src ? `<img src="${esc(c.asset(F.src))}" alt="${esc(plano(F.alt || ''))}" width="800" height="1000" loading="lazy">`
+    : `<div class="foto-socios__hueco" role="img" aria-label="${esc(plano(F.alt || ''))}">${QS.equipo.fichas.map((f) => `<span class="foto-socios__ini" aria-hidden="true">${esc(iniciales(f.nombre))}</span>`).join('')}<span class="foto-socios__pend">${t(F.pendiente || 'PENDIENTE: foto')}</span></div>`}
+    ${F.pie ? `<figcaption class="foto-socios__pie"><strong>${t(F.pie)}</strong><span>${t(F.cargo || '')}</span></figcaption>` : ''}
+  </figure>`;
 add('/quienes-somos/', (c) => render(c, {
   title: QS.seo.titulo, description: QS.seo.descripcion,
   body: phero(c, { etiqueta: QS.etiqueta, titulo: QS.titulo, entradilla: QS.entradilla, migas: [['Quiénes somos', '/quienes-somos/']] }) + `
 <section class="sec sec--top0" aria-labelledby="pq-t">
-  <div class="wrap intro">
-    <div><h2 id="pq-t">${t(QS.porQue.titulo)}</h2></div>
-    <div class="intro__body">${p(QS.porQue.texto)}${QS.porQue.firma ? `<p class="firma">${t(QS.porQue.firma)}</p>` : ''}</div>
+  <div class="wrap carta">
+    ${fotoSocios(c, QS.porQue.foto)}
+    <div class="carta__txt">
+      <h2 id="pq-t">${t(QS.porQue.titulo)}</h2>
+      ${p(QS.porQue.texto)}
+      ${QS.porQue.firma ? `<p class="firma">${t(QS.porQue.firma)}</p>` : ''}
+    </div>
   </div>
 </section>
 <section class="sec sec--suave" aria-labelledby="eq-t">

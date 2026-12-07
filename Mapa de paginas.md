@@ -22,10 +22,11 @@ Objetivo: impactar en 5 segundos, dar confianza y llevar al visitante a contar s
 Rediseño profesional (7 dic 2026): poco texto, un solo eje y cada bloque con una sola tarea.
 - **Hero**: «Que gane ~~el banco~~ tu familia» (la palabra tachada rota: el banco → el fondo buitre → el inversor),
   «Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.», botones «Analiza tu situación» (baja al
-  cuestionario) y el teléfono, y las tres garantías. A la derecha, la foto de Óscar y Outman con su nombre (PENDIENTE).
-- **Nuestro compromiso**: franja estrecha con la frase completa, centrada.
-- **Quiénes somos en corto**: titular, presentación, una frase de la carta de Óscar como cita y las 4 cifras de la red de
-  colaboradores. Enlace a Quiénes somos (allí, la carta entera y las fichas).
+  cuestionario) y el teléfono, y las tres garantías. A la derecha, la hoja de juzgado de primera instancia
+  (cédula de notificación y requerimiento). Sin fotos del equipo en la portada.
+- **Nuestro compromiso**: franja estrecha con la frase completa, centrada; «No representamos…» en negrita y granate.
+- **Quiénes somos en corto**: titular, «Conoce quiénes somos» y las 4 cifras de la red de colaboradores. La carta del
+  fundador, con la foto de los dos socios al lado, y las fichas están en la página Quiénes somos.
 - **Cuéntanos tu caso**: 6 botones grandes; al pulsar uno empieza el cuestionario en la misma portada. Teléfono y WhatsApp.
 - **Cómo trabajamos**: los 4 pasos; la barra avanza con el scroll y enciende los pasos del 1 al 4.
 - **Preguntas frecuentes**: las 5 principales, desplegables, con «Ver todas las preguntas».

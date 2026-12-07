@@ -10,7 +10,15 @@
   "porQue": {
     "titulo": "Por qué existe STOP Subastas",
     "texto": "Entré en este sector por la otra puerta: la de los inversores. Me propusieron trabajar para quienes compran deudas y viviendas de familias en apuros, y vi cómo funcionaba por dentro: personas que no conocen sus derechos, acuerdos injustos presentados como la única salida y prisa para que firmen cuanto antes.\n\nDije que no. Una casa no es un activo más: es lo que te permite dormir tranquilo, criar a tus hijos, estudiar, trabajar… respirar sin una piedra en el pecho. No iba a ganar dinero aprovechándome de que alguien está asustado y no sabe lo que tiene.\n\nAsí que hice lo contrario. Fundé STOP Subastas, y hoy lo hago junto a Outman Amal, para poner al servicio de las familias todo lo que sabemos de cómo piensan y negocian los fondos. Es el camino largo, pero es el único que encaja con nuestros valores.",
-    "firma": "— Óscar Munar Gisbert, fundador"
+    "firma": "— Óscar Munar Gisbert, fundador",
+    "foto": {
+      "_ayuda": "Foto de Óscar y Outman junto a la carta. Cuando esté, guarda la foto en src/assets/fotos/ y pon su nombre en 'src' (por ejemplo fotos/socios.jpg). Mientras 'src' esté vacío se ve un hueco marcado como PENDIENTE. 'pie' y 'cargo': PROPUESTA de Claude (7 dic 2026).",
+      "src": "",
+      "alt": "Óscar Munar Gisbert y Outman Amal, socios directores de STOP Subastas",
+      "pendiente": "PENDIENTE: foto de Óscar y Outman juntos",
+      "pie": "Óscar Munar Gisbert y Outman Amal",
+      "cargo": "Socios directores"
+    }
   },
   "equipo": {
     "titulo": "El equipo",

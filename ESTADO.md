@@ -56,7 +56,10 @@ Nada se inventa:
   ~300 palabras (antes ~720) y de 5.000 px de alto en ordenador (antes 6.900): hero con foto de los socios (hueco
   PENDIENTE), Quiénes somos en corto con una cita de Óscar y las cifras, 6 botones grandes que empiezan el cuestionario,
   preguntas en dos columnas y cierre en panel granate. Páginas interiores con el mismo lenguaje: cabecera blanca, sin
-  «01, 02…», cierre en panel y oscuro solo en el pie. Fuera la cédula del juzgado. Detalle en CLAUDE.md.
+  «01, 02…», cierre en panel y oscuro solo en el pie. Detalle en CLAUDE.md.
+- **Revisión del cliente al rediseño (7 dic 2026)**: vuelve la hoja de juzgado a la portada y sin fotos del equipo allí;
+  «No representamos…» en negrita y granate; Quiénes somos en la portada queda en titular + cifras; la carta del fundador
+  va en Quiénes somos con el hueco de la foto de los dos socios al lado.
 - **Archivo suelto para el cliente** (`npm run sueltos` → carpeta `sueltos/`, no se sube): «STOP Subastas - portada.html»,
   un solo HTML con todo dentro que se abre con doble clic aunque no se descomprima nada (abrir el `index.html` desde
   dentro del zip sin descomprimir lo enseña sin diseño).
@@ -68,7 +71,7 @@ Nada se inventa:
   Las capturas, el PDF y el zip se generan aparte (no se suben). Hecho el mismo día (ver «Rediseño profesional»).
 
 ## Falta (lo tiene que pasar o confirmar el cliente)
-1. **Fotos** de Óscar y Outman: una de los dos juntos (portada) y una de cada uno (Quiénes somos). Es lo último; el hueco está listo.
+1. **Fotos** de Óscar y Outman: una de los dos juntos (junto a la carta) y una de cada uno (fichas), todas en Quiénes somos. Es lo último; el hueco está listo.
 2. **Páginas de perfil**: la nota de que la información es orientativa y el titular de la tarjeta que invita al cuestionario
    (no venían en el borrador 1).
 3. **Descripciones para Google de las 6 páginas de perfil**: no venían; de momento se usa su entradilla.

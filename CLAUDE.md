@@ -42,8 +42,8 @@ Si algo de la web contradice este archivo, manda este archivo.
 - No poner precios ni honorarios en la web (de momento).
 
 ## Mensajes obligatorios
-- Aviso de ocupación (6 dic 2026): ya no es discreto. Va en la franja «Nuestro compromiso» (frase centrada y grande entre
-  dos líneas finas, 7 dic 2026) justo bajo el hero, y se repite en Quiénes somos y en el perfil 6. El cliente quiere la frase completa (probó
+- Aviso de ocupación (6 dic 2026): ya no es discreto. Va en la franja «Nuestro compromiso» (frase centrada; la segunda frase,
+  «No representamos…», en negrita y granate para que se distinga, 7 dic 2026) justo bajo el hero, y se repite en Quiénes somos y en el perfil 6. El cliente quiere la frase completa (probó
   a dejar solo la segunda y no le gustó): «Ayudamos a familias y residentes que quieren regularizar su situación
   frente a bancos, fondos e inversores. No representamos a quien ocupa ilegalmente la vivienda de un particular.»
   No confundir con plataformas tipo "Stop Desahucios".
@@ -65,8 +65,8 @@ Si algo de la web contradice este archivo, manda este archivo.
   - Cada página es un archivo/ruta propia con un solo objetivo. Nada de secciones con anclas (#) en una sola página.
   - La portada hace de recibidor y reparte al visitante hacia la página que le toca. **Cambio pedido por el cliente
     (6 dic 2026, revisión de la portada)**: la portada ya no es corta. Lleva el cuestionario dentro (se abre en la misma
-    página) y un Quiénes somos en corto (una frase de la carta del fundador y las cifras de la red de colaboradores; la
-    carta entera vive en Quiénes somos, rediseño del 7 dic 2026). Cada bloque sigue enlazando a su página. El botón «Analiza tu situación» del hero baja al cuestionario (#tu-caso).
+    página) y un Quiénes somos en corto (solo el titular y las cifras de la red de colaboradores; la carta del fundador
+    y la foto de los socios viven en Quiénes somos, 7 dic 2026). Cada bloque sigue enlazando a su página. El botón «Analiza tu situación» del hero baja al cuestionario (#tu-caso).
   - Menú de navegación real con las páginas; cada página interior tiene contenido propio y suficiente.
   - Antes de diseñar nada, presenta el mapa de páginas (ruta, para quién, objetivo, contenido) y espera aprobación.
 - Mapa de páginas (cerrado el 6 dic 2026; detalle en `Mapa de paginas.md`):
@@ -95,8 +95,9 @@ Si algo de la web contradice este archivo, manda este archivo.
 
 ## Decisiones ya tomadas (no volver a plantearlas salvo que el cliente lo pida)
 - Portada (6 dic 2026): titular "Que gane ~~el banco~~ tu familia" (el banco tachado, "tu familia" en granate cursiva),
-  subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti." Al lado, la foto de Óscar y Outman
-  (hueco PENDIENTE hasta que lleguen las fotos). Debajo del hero, «Nuestro compromiso». Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
+  subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti." Al lado, la hoja de juzgado de primera
+  instancia (cédula de notificación y requerimiento ilustrativa, sin juzgado ni número reales). Debajo del hero,
+  «Nuestro compromiso». El cliente no quiere fotos del equipo en la portada (7 dic 2026). Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
 - Textos de la portada: entregados por el cliente el 6 dic 2026 y aplicados literales en `contenido/inicio.json`.
   Los textos que entrega el cliente se ponen tal cual, sin cambiar palabras.
 - Los 4 pasos de "Cómo trabajamos": Cita gratuita · Análisis y propuesta · Valoras las opciones · Negociamos hasta resolverlo
@@ -108,14 +109,14 @@ Si algo de la web contradice este archivo, manda este archivo.
   - Un solo eje: contenido alineado a la izquierda; centrado solo en «Nuestro compromiso».
   - Fondos blanco y gris muy claro alternos; el granate para subrayar y para el panel de cierre (redondeado, con un
     degradado suave). Oscuro solo en el pie. Sin numeración «01, 02…» ni raya lateral en las cabeceras.
-  - Fotos reales del equipo: el hueco ya está preparado (portada y Quiénes somos); se ponen al final.
+  - Fotos reales del equipo: solo en Quiénes somos (junto a la carta y en las fichas); el hueco está preparado y se
+    ponen al final. En la portada no van fotos del equipo.
   Orden de la portada: hero → Nuestro compromiso → Quiénes somos en corto → Cuéntanos tu caso → Cómo trabajamos →
   Preguntas → cierre.
   - Hero: titular (con el tachado que rota y la raya centrada en la palabra), subtítulo, «Analiza tu situación» y el
-    teléfono como segundo botón, garantías; a la derecha (debajo en móvil) la foto de los socios con su nombre. La cédula
-    del juzgado se ha quitado.
-  - Quiénes somos en corto: titular, el párrafo de presentación, una frase literal de la carta de Óscar como cita y las
-    4 cifras de la red de colaboradores en una fila.
+    teléfono como segundo botón, garantías; a la derecha (debajo en móvil) la hoja de juzgado de primera instancia.
+  - Quiénes somos en corto: solo el titular, «Conoce quiénes somos» y las 4 cifras de la red de colaboradores. Nada de
+    carta ni párrafos: eso está en la página Quiénes somos, con la foto de los dos socios al lado de la carta.
   - Cuéntanos tu caso: 6 botones grandes con el nombre completo de cada caso; al pulsar uno empieza el cuestionario en la
     misma portada (sin paso intermedio). Debajo, «¿Prefieres hablar con nosotros?» con teléfono y WhatsApp.
   - Cómo trabajamos: la barra avanza con el scroll y enciende los pasos 1 → 4.

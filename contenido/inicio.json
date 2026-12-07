@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Textos de la portada (/). En el titular, ~~ ~~ tacha una palabra y * * la destaca en granate. 'tachadoRota': las palabras tachadas que van rotando en el titular (la primera es la del titular y la única que se ve si el visitante tiene desactivadas las animaciones). 'titularLectores': lo que lee un lector de pantalla.",
+  "_ayuda": "Textos de la portada (/). En el titular, ~~ ~~ tacha una palabra y * * la destaca en granate. 'tachadoRota': las palabras tachadas que van rotando en el titular (la primera es la del titular y la única que se ve si el visitante tiene desactivadas las animaciones). 'titularLectores': lo que lee un lector de pantalla. 'notificacion': la hoja de juzgado de la derecha.",
   "seo": {
     "titulo": "STOP Subastas · Que gane tu familia",
     "descripcion": "Expertos en defender a familias frente a bancos y fondos buitre. Hipoteca impagada, subasta o vivienda ya adjudicada: estudio gratuito y respuesta en menos de 24 h."
@@ -13,24 +13,35 @@
     ],
     "titularLectores": "Que gane tu familia, no el banco",
     "subtitulo": "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.",
-    "foto": {
-      "_ayuda": "Foto de la portada, a la derecha del titular (debajo en móvil). Cuando esté, guarda la foto en src/assets/fotos/ y pon su nombre en 'src' (por ejemplo fotos/socios.jpg). Mientras 'src' esté vacío se ve un hueco marcado como PENDIENTE. 'pie' y 'cargo': PROPUESTA de Claude (7 dic 2026).",
-      "src": "",
-      "alt": "Óscar Munar Gisbert y Outman Amal, socios directores de STOP Subastas",
-      "pendiente": "PENDIENTE: foto de Óscar y Outman juntos",
-      "pie": "Óscar Munar Gisbert y Outman Amal",
-      "cargo": "Socios directores"
-    },
-    "llamar": "Llámanos"
+    "llamar": "Llámanos",
+    "notificacion": {
+      "_ayuda": "Hoja de juzgado ilustrativa a la derecha del titular (sin juzgado ni número reales). ** ** subraya en el papel.",
+      "sigla": "JPI",
+      "organo": "Juzgado de Primera Instancia",
+      "documento": "Cédula de notificación y requerimiento",
+      "campos": [
+        [
+          "Procedimiento",
+          "Ejecución hipotecaria"
+        ],
+        [
+          "Ejecutante",
+          "Fondo de inversión, S.à r.l."
+        ],
+        [
+          "Ejecutado",
+          "D./D.ª ________"
+        ]
+      ],
+      "requerimiento": "Se le requiere de pago, **señalándose subasta pública** del inmueble para el día ___ de ________."
+    }
   },
   "quienesSomos": {
     "etiqueta": "Quiénes somos",
     "titulo": "Expertos en defender a familias frente a los fondos buitre.",
     "texto": "Somos una asesoría jurídica y financiera especializada en ayudar a familias que no pueden pagar su hipoteca y a cualquier persona que viva en una vivienda embargada, en subasta o ya en manos del banco. Estudiamos tu caso, diseñamos la estrategia que mejor protege a tu familia y negociamos para defender lo que más os importa.",
     "enlace": "Conoce quiénes somos",
-    "equipoTitulo": "Quién está detrás",
-    "cita": "Una casa no es un activo más: es lo que te permite dormir tranquilo, criar a tus hijos, estudiar, trabajar… respirar sin una piedra en el pecho.",
-    "_ayuda": "'cita': frase literal de la carta de Óscar («Por qué existe STOP Subastas»), que va entera en Quiénes somos."
+    "equipoTitulo": "Quién está detrás"
   },
   "tuSituacion": {
     "etiqueta": "Tu situación",
