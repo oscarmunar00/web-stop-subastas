@@ -51,7 +51,10 @@ Nada se inventa:
 - **Propuesta B** de portada, completamente distinta, en `/propuesta-b/` (solo en la vista previa), para que el cliente
   compare y elija.
 - **Comparar A y B**: `comparar.html` (solo en la vista previa) enseña las dos portadas una al lado de la otra, en tamaño
-  ordenador o móvil, y bajan a la vez. Funciona en la vista previa y abriendo el zip en Chrome.
+  ordenador o móvil, y bajan a la vez.
+- **Archivos sueltos para el cliente** (`npm run sueltos` → carpeta `sueltos/`, no se sube): «comparar A y B», «diseño A» y
+  «diseño B», cada uno en un solo HTML con todo dentro. Se abren con doble clic aunque no se descomprima nada. Es la forma
+  de enviárselos: abrir el `index.html` desde dentro del zip sin descomprimir lo enseña sin diseño.
 - Formularios con script PHP propio (`enviar.php`), con antispam: campo trampa, tiempo mínimo y límite por IP.
 
 ## Falta (lo tiene que pasar o confirmar el cliente)
