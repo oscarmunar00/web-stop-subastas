@@ -19,20 +19,18 @@ Botón destacado en el menú: **Pide tu cita gratuita** (lleva a Contacto).
 
 ## 1. Inicio (`/`)
 Objetivo: impactar en 5 segundos, dar confianza y llevar al visitante a contar su caso, escribir por WhatsApp o pedir cita.
-Diseño final (7 dic 2026), elegido por el cliente mezclando los diseños A y B. Orden por sentido: primero para qué existe
-STOP Subastas; después se valora el caso y se explica el proceso.
-- **Hero**: «Que gane ~~el banco~~ tu familia» (la palabra tachada rota: el banco → el fondo buitre → el inversor) y
-  «Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.». Botones: «Analiza tu situación» (baja
-  al cuestionario) y «Pide tu cita gratuita», y las tres garantías. A la derecha, pequeña, la cédula del juzgado (solo el
-  papel; no sale en móvil).
-- **Nuestro compromiso**: la frase completa, centrada y grande entre dos líneas finas.
-- **Quiénes somos**: titular y texto; Óscar y Outman en tarjetas centradas con su descripción; carta «Por qué existe
-  STOP Subastas» con firma; red de colaboradores («Cuando hay que ir al juzgado, no vas solo.» y 4 datos). Enlace.
-- **Cuéntanos tu caso**: una fila con los 6 casos; al pulsar uno, 3 de sus preguntas, «Empezar» y WhatsApp o teléfono.
-  El cuestionario completo se abre en la misma portada.
+Rediseño profesional (7 dic 2026): poco texto, un solo eje y cada bloque con una sola tarea.
+- **Hero**: «Que gane ~~el banco~~ tu familia» (la palabra tachada rota: el banco → el fondo buitre → el inversor),
+  «Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.», botones «Analiza tu situación» (baja al
+  cuestionario) y el teléfono, y las tres garantías. A la derecha, la foto de Óscar y Outman con su nombre (PENDIENTE).
+- **Nuestro compromiso**: franja estrecha con la frase completa, centrada.
+- **Quiénes somos en corto**: titular, presentación, una frase de la carta de Óscar como cita y las 4 cifras de la red de
+  colaboradores. Enlace a Quiénes somos (allí, la carta entera y las fichas).
+- **Cuéntanos tu caso**: 6 botones grandes; al pulsar uno empieza el cuestionario en la misma portada. Teléfono y WhatsApp.
 - **Cómo trabajamos**: los 4 pasos; la barra avanza con el scroll y enciende los pasos del 1 al 4.
-- **Cierre**: banda granate con «Cada día que pasa, el banco gana terreno…» entera; debajo, «Pide tu cita gratuita» y WhatsApp.
-- **Preguntas frecuentes**: las 5 principales, centradas, y «Ver todas las preguntas».
+- **Preguntas frecuentes**: las 5 principales, desplegables, con «Ver todas las preguntas».
+- **Cierre**: panel granate con «Cada día que pasa, el banco gana terreno.» y debajo, más pequeño, el resto de la frase;
+  cita gratuita, WhatsApp y teléfono.
 - En todas las páginas: teléfono en la cabecera y en la barra del móvil, y botón flotante de WhatsApp.
 
 ## 2. Tu situación (`/tu-situacion/`)

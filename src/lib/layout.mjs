@@ -59,13 +59,13 @@ function header(c, S) {
 export function bandaCita(c, S) {
   return `
 <section class="banda" aria-labelledby="banda-t">
-  <div class="wrap banda__in">
+  <div class="wrap"><div class="banda__in">
     <div>
       <h2 class="banda__t" id="banda-t">${t(S.botonCita)}</h2>
       <ul class="garantias garantias--claro">${S.garantias.map((g) => `<li>${icon('check', 18)} ${t(g)}</li>`).join('')}</ul>
     </div>
     <a class="btn btn--blanco btn--lg" href="${c.u('/contacto/')}">${t(S.botonCita)} ${icon('arrow', 18)}</a>
-  </div>
+  </div></div>
 </section>`;
 }
 

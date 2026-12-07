@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Textos de la portada (/). En el titular, ~~ ~~ tacha una palabra y * * la destaca en granate. 'notificacion' es el papel que acompaña al titular (a la derecha en ordenador, debajo de los botones en móvil). 'tachadoRota': las palabras tachadas que van rotando en el titular (la primera es la del titular y la única que se ve si el visitante tiene desactivadas las animaciones). 'titularLectores': lo que lee un lector de pantalla.",
+  "_ayuda": "Textos de la portada (/). En el titular, ~~ ~~ tacha una palabra y * * la destaca en granate. 'tachadoRota': las palabras tachadas que van rotando en el titular (la primera es la del titular y la única que se ve si el visitante tiene desactivadas las animaciones). 'titularLectores': lo que lee un lector de pantalla.",
   "seo": {
     "titulo": "STOP Subastas · Que gane tu familia",
     "descripcion": "Expertos en defender a familias frente a bancos y fondos buitre. Hipoteca impagada, subasta o vivienda ya adjudicada: estudio gratuito y respuesta en menos de 24 h."
@@ -13,59 +13,32 @@
     ],
     "titularLectores": "Que gane tu familia, no el banco",
     "subtitulo": "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.",
-    "notificacion": {
-      "_ayuda": "Visual de la portada: una cédula ilustrativa (sin juzgado ni número reales). Dentro del papel: la lista de 'partes' y el sello 'stop'. Fuera del papel, debajo: 'texto' y 'sello', con animación.",
-      "sigla": "JPI",
-      "organo": "Juzgado de Primera Instancia",
-      "documento": "Cédula de notificación y requerimiento",
-      "campos": [
-        [
-          "Procedimiento",
-          "Ejecución hipotecaria"
-        ],
-        [
-          "Ejecutante",
-          "Fondo de inversión, S.à r.l."
-        ],
-        [
-          "Ejecutado",
-          "D./D.ª ________"
-        ]
-      ],
-      "requerimiento": "Se le requiere de pago, **señalándose subasta pública** del inmueble para el día ___ de ________.",
-      "partes": [
-        "Fondos buitre, inversores oportunistas, empresas de desocupación."
-      ],
-      "texto": "Ellos ya tienen a sus expertos.",
-      "sello": "Ahora tú también tienes a *STOP Subastas*.",
-      "stop": "STOP"
-    }
+    "foto": {
+      "_ayuda": "Foto de la portada, a la derecha del titular (debajo en móvil). Cuando esté, guarda la foto en src/assets/fotos/ y pon su nombre en 'src' (por ejemplo fotos/socios.jpg). Mientras 'src' esté vacío se ve un hueco marcado como PENDIENTE. 'pie' y 'cargo': PROPUESTA de Claude (7 dic 2026).",
+      "src": "",
+      "alt": "Óscar Munar Gisbert y Outman Amal, socios directores de STOP Subastas",
+      "pendiente": "PENDIENTE: foto de Óscar y Outman juntos",
+      "pie": "Óscar Munar Gisbert y Outman Amal",
+      "cargo": "Socios directores"
+    },
+    "llamar": "Llámanos"
   },
   "quienesSomos": {
     "etiqueta": "Quiénes somos",
     "titulo": "Expertos en defender a familias frente a los fondos buitre.",
     "texto": "Somos una asesoría jurídica y financiera especializada en ayudar a familias que no pueden pagar su hipoteca y a cualquier persona que viva en una vivienda embargada, en subasta o ya en manos del banco. Estudiamos tu caso, diseñamos la estrategia que mejor protege a tu familia y negociamos para defender lo que más os importa.",
     "enlace": "Conoce quiénes somos",
-    "equipoTitulo": "Quién está detrás"
+    "equipoTitulo": "Quién está detrás",
+    "cita": "Una casa no es un activo más: es lo que te permite dormir tranquilo, criar a tus hijos, estudiar, trabajar… respirar sin una piedra en el pecho.",
+    "_ayuda": "'cita': frase literal de la carta de Óscar («Por qué existe STOP Subastas»), que va entera en Quiénes somos."
   },
   "tuSituacion": {
     "etiqueta": "Tu situación",
     "titulo": "Cuéntanos tu caso.",
-    "_ayuda": "Bloque «Cuéntanos tu caso» de la portada: una fila con los 6 casos; al pulsar uno se ven algunas de sus preguntas y el botón para empezar, y el cuestionario se abre aquí mismo. 'cortos', 'ejemplos', 'empezar' y 'hablar': PROPUESTA de Claude (6 dic 2026), pendiente de revisar con Óscar.",
-    "formulario": "Rellena tu formulario",
+    "_ayuda": "Bloque «Cuéntanos tu caso» de la portada: los 6 casos; al pulsar uno empieza el cuestionario aquí mismo. 'entrada' y 'hablar': PROPUESTA de Claude (7 dic 2026), pendiente de revisar con Óscar.",
     "enlace": "Ver la página de cada situación",
-    "cortos": {
-      "propietario": "Propietario",
-      "ex-propietario": "Ex propietario",
-      "avalista": "Avalista",
-      "familiar-del-propietario": "Familiar que vive en la casa",
-      "inquilino": "Inquilino",
-      "vivo-sin-contrato": "Vivo sin contrato"
-    },
-    "pista": "Pulsa tu caso y te enseñamos qué te vamos a preguntar.",
-    "ejemplos": "Te preguntaremos, entre otras cosas:",
-    "empezar": "Empezar: {n} preguntas",
-    "hablar": "¿Prefieres hablar con nosotros?"
+    "hablar": "¿Prefieres hablar con nosotros?",
+    "entrada": "Elige tu caso y responde unas preguntas sencillas. Al terminar verás qué te está pasando y qué salidas tienes."
   },
   "comoTrabajamos": {
     "etiqueta": "Cómo trabajamos",

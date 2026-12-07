@@ -65,8 +65,8 @@ Si algo de la web contradice este archivo, manda este archivo.
   - Cada página es un archivo/ruta propia con un solo objetivo. Nada de secciones con anclas (#) en una sola página.
   - La portada hace de recibidor y reparte al visitante hacia la página que le toca. **Cambio pedido por el cliente
     (6 dic 2026, revisión de la portada)**: la portada ya no es corta. Lleva el cuestionario dentro (se abre en la misma
-    página), Quiénes somos completo con la carta del fundador y la red de colaboradores como en Quiénes somos. Cada bloque
-    sigue enlazando a su página. El botón «Analiza tu situación» del hero baja al cuestionario (#tu-caso).
+    página) y un Quiénes somos en corto (una frase de la carta del fundador y las cifras de la red de colaboradores; la
+    carta entera vive en Quiénes somos, rediseño del 7 dic 2026). Cada bloque sigue enlazando a su página. El botón «Analiza tu situación» del hero baja al cuestionario (#tu-caso).
   - Menú de navegación real con las páginas; cada página interior tiene contenido propio y suficiente.
   - Antes de diseñar nada, presenta el mapa de páginas (ruta, para quién, objetivo, contenido) y espera aprobación.
 - Mapa de páginas (cerrado el 6 dic 2026; detalle en `Mapa de paginas.md`):
@@ -95,38 +95,38 @@ Si algo de la web contradice este archivo, manda este archivo.
 
 ## Decisiones ya tomadas (no volver a plantearlas salvo que el cliente lo pida)
 - Portada (6 dic 2026): titular "Que gane ~~el banco~~ tu familia" (el banco tachado, "tu familia" en granate cursiva),
-  subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti." Al lado, más pequeña y en
-  segundo plano, una cédula de notificación ilustrativa (sin juzgado ni número reales). Debajo del hero, «Nuestro compromiso». Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
+  subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti." Al lado, la foto de Óscar y Outman
+  (hueco PENDIENTE hasta que lleguen las fotos). Debajo del hero, «Nuestro compromiso». Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
 - Textos de la portada: entregados por el cliente el 6 dic 2026 y aplicados literales en `contenido/inicio.json`.
   Los textos que entrega el cliente se ponen tal cual, sin cambiar palabras.
 - Los 4 pasos de "Cómo trabajamos": Cita gratuita · Análisis y propuesta · Valoras las opciones · Negociamos hasta resolverlo
   (6 dic 2026: el cliente pidió que los títulos se entiendan solos; los títulos 3 y 4 son propuesta de Claude, por revisar).
-- Diseño final de la portada (7 dic 2026): el cliente comparó dos diseños (A y B) y eligió por partes. Ya no hay propuesta B.
-  Orden: hero → Nuestro compromiso → Quiénes somos (socios, «Por qué existe STOP Subastas», red de colaboradores) →
-  Cuéntanos tu caso (cuestionario) → Cómo trabajamos → cierre «Cada día que pasa, el banco gana terreno…» → Preguntas.
-  Criterio del cliente: primero se conoce para qué existe STOP Subastas; después se valora el caso y se explica el proceso.
-  - Hero (del A): primero el titular, los botones y las garantías; el conjunto centrado. La línea que tacha va centrada
-    en la palabra (empieza algo por debajo de la mitad de las letras y acaba algo por encima).
-  - Cédula del hero: solo el papel de juzgado (cabecera, campos, renglones grises y requerimiento), más pequeño y a la
-    derecha; en móvil no sale. Quitados (7 dic 2026) la lista «Fondos buitre…», el octógono STOP y «Ellos ya tienen a sus
-    expertos / Ahora tú también…».
-  - Nuestro compromiso y Quiénes somos (del B): sin numeración «01», titulares grandes; Óscar y Outman en tarjetas
-    centradas con su descripción; carta «Por qué existe» y red de colaboradores como en el B. Profesional y elegante
-    (nada de notas, pósits ni cinta).
-  - Cuéntanos tu caso (del A). Cómo trabajamos (del B): la barra avanza con el scroll, sin numeración antes del titular.
-  - Cierre (del B): banda granate a todo el ancho, antes de las preguntas. Preguntas (del A): centradas, sin el recuadro
-    «¿No encuentras tu pregunta?», con «Ver todas las preguntas» debajo.
-- Diseño homogéneo (6 dic 2026): sin cortes bruscos de color entre secciones; fondos blanco y gris muy claro, el granate
-  para subrayar. Oscuro solo en el pie y el cierre granate de la portada.
-- Cuéntanos tu caso (6 dic 2026): poco texto. Una fila con los 6 casos (nombre corto); al pulsar uno se ven 3 de sus
-  preguntas, «Empezar» y la opción de hablar por WhatsApp o teléfono. El cuestionario se abre en la misma portada.
-- Cierre: la frase entera con el mismo tamaño y peso; debajo, el botón «Pide tu cita gratuita» y WhatsApp.
+- Rediseño profesional (7 dic 2026). El cliente dijo que la portada tenía demasiado texto y no le gustaba cómo se veía, y
+  pidió expresamente que Claude decida el diseño como lo haría un profesional, sin seguir al pie de la letra sus
+  indicaciones de diseño (el contenido y las reglas de negocio sí mandan). Criterios, para toda la web:
+  - Poco texto en la portada (unas 300 palabras): cada bloque con una sola tarea; lo largo vive en su página.
+  - Un solo eje: contenido alineado a la izquierda; centrado solo en «Nuestro compromiso».
+  - Fondos blanco y gris muy claro alternos; el granate para subrayar y para el panel de cierre (redondeado, con un
+    degradado suave). Oscuro solo en el pie. Sin numeración «01, 02…» ni raya lateral en las cabeceras.
+  - Fotos reales del equipo: el hueco ya está preparado (portada y Quiénes somos); se ponen al final.
+  Orden de la portada: hero → Nuestro compromiso → Quiénes somos en corto → Cuéntanos tu caso → Cómo trabajamos →
+  Preguntas → cierre.
+  - Hero: titular (con el tachado que rota y la raya centrada en la palabra), subtítulo, «Analiza tu situación» y el
+    teléfono como segundo botón, garantías; a la derecha (debajo en móvil) la foto de los socios con su nombre. La cédula
+    del juzgado se ha quitado.
+  - Quiénes somos en corto: titular, el párrafo de presentación, una frase literal de la carta de Óscar como cita y las
+    4 cifras de la red de colaboradores en una fila.
+  - Cuéntanos tu caso: 6 botones grandes con el nombre completo de cada caso; al pulsar uno empieza el cuestionario en la
+    misma portada (sin paso intermedio). Debajo, «¿Prefieres hablar con nosotros?» con teléfono y WhatsApp.
+  - Cómo trabajamos: la barra avanza con el scroll y enciende los pasos 1 → 4.
+  - Preguntas: título a la izquierda y desplegables a la derecha.
+  - Cierre: panel granate; «Cada día que pasa, el banco gana terreno.» en grande y el resto de la frase más pequeño;
+    al lado, cita gratuita, WhatsApp y teléfono.
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la
   barra inferior del móvil («Llámanos») y en el pie.
-- Tipografía: serif (Source Serif) para títulos y frases destacadas; Arial para el texto, etiquetas y botones; letra de
-  máquina solo dentro del papel de la cédula.
+- Tipografía: serif (Source Serif) para títulos y frases destacadas; Arial para el texto, etiquetas y botones.
 - Formularios: script PHP propio (`enviar.php`); nada de Web3Forms ni servicios externos.
 - Estado del trabajo, lo que falta y cómo se trabaja: `ESTADO.md` (mantenerlo al día en cada entrega).
 

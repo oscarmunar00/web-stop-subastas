@@ -115,57 +115,64 @@ const contactoDirecto = (cls = '') => `<div class="directo${cls ? ' ' + cls : ''
   <a class="btn btn--linea" href="${esc(E.telefonoEnlace)}">${icon('phone', 18)} ${t(S.llamarBoton)} · ${t(E.telefono)}</a>
 </div>`;
 
-// Selector de caso de la portada: una fila con los 6 casos; al pulsar uno se ven algunas preguntas y el botón de empezar.
+// Selector de caso de la portada: los 6 casos como botones grandes; al pulsar uno empieza el cuestionario aquí mismo.
 const selectorCaso = (c) => {
   const TSI = INICIO.tuSituacion;
-  return `<div class="caso" data-caso>
-    <div class="caso__tabs" role="tablist" aria-label="${esc(plano(TS.elegir.titulo))}">${PERFILES.map((x) => `
-      <button type="button" class="caso__tab" role="tab" id="tab-${x.id}" aria-selected="false" aria-controls="caso-${x.id}" data-caso-tab="${x.id}">${icon(ICONO_PERFIL[x.id], 20)}<span>${t((TSI.cortos || {})[x.id] || x.titulo)}</span></button>`).join('')}
-    </div>
-    <p class="caso__pista" data-caso-pista>${icon('arrow', 16)} ${t(TSI.pista)}</p>
-    ${PERFILES.map((x) => {
-      const qs = preguntasPerfil(x.id);
-      return `<div class="caso__panel" id="caso-${x.id}" role="tabpanel" aria-labelledby="tab-${x.id}" data-caso-panel="${x.id}" hidden>
-        <div class="caso__ej">
-          <p class="caso__titulo">${t(x.titulo)}</p>
-          <p class="caso__ej-t">${t(TSI.ejemplos)}</p>
-          <ol>${qs.slice(0, 3).map((q) => `<li>${t(q.texto)}</li>`).join('')}</ol>
-        </div>
-        <div class="caso__accion">
-          <a class="btn btn--granate btn--lg" href="${c.u(`/tu-situacion/?perfil=${x.id}`)}" data-elegir="${x.id}">${t(TSI.empezar.replace('{n}', qs.length))} ${icon('arrow', 18)}</a>
-          <p class="caso__hablar">${t(TSI.hablar)}</p>
-          ${contactoDirecto('directo--sm')}
-        </div>
-      </div>`;
-    }).join('')}
-  </div>`;
+  return `<ul class="casos">${PERFILES.map((x) => `
+      <li><a class="caso-btn" href="${c.u(`/tu-situacion/?perfil=${x.id}`)}" data-elegir="${x.id}"><span class="caso-btn__ico">${icon(ICONO_PERFIL[x.id], 22)}</span><span class="caso-btn__t">${t(x.titulo)}</span>${icon('arrow', 18)}</a></li>`).join('')}
+    </ul>
+    <p class="casos__hablar"><span>${t(TSI.hablar)}</span><a href="${esc(E.telefonoEnlace)}">${icon('phone', 16)} ${t(E.telefono)}</a><a href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 16)} ${t(S.whatsappBoton)}</a></p>`;
 };
 
-// Cierre: la frase entera en grande, sobre granate y a todo el ancho; debajo, la cita gratuita y WhatsApp.
-const cierre = (c) => `<section class="cierre" aria-labelledby="cierre-t">
+// Cierre: un panel granate. La primera frase manda; el resto, más pequeño, y al lado las tres formas de contactar.
+const cierre = (c) => {
+  const [frase, ...resto] = INICIO.cierre.texto.split(/(?<=\.)\s+/);
+  return `<section class="cierre" aria-labelledby="cierre-t">
   <div class="wrap">
-    <h2 class="cierre__frase" id="cierre-t">${t(INICIO.cierre.texto)}</h2>
-    <div class="cierre__btns"><a class="btn btn--blanco btn--lg" href="${c.u('/contacto/')}">${t(INICIO.cierre.titulo)} ${icon('arrow', 18)}</a><a class="btn btn--linea-claro btn--lg" href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 20)} ${t(S.whatsappBoton)}</a></div>
-    ${garantias('garantias--claro')}
+    <div class="cierre__panel">
+      <div>
+        <h2 class="cierre__t" id="cierre-t">${t(frase)}</h2>
+        ${resto.length ? `<p class="cierre__sub">${t(resto.join(' '))}</p>` : ''}
+      </div>
+      <div class="cierre__acc">
+        <a class="btn btn--blanco btn--lg" href="${c.u('/contacto/')}">${t(INICIO.cierre.titulo)} ${icon('arrow', 18)}</a>
+        <a class="btn btn--linea-claro btn--lg" href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 20)} ${t(S.whatsappBoton)}</a>
+        <a class="cierre__tel" href="${esc(E.telefonoEnlace)}">${icon('phone', 18)} ${t(E.telefono)}</a>
+      </div>
+    </div>
   </div>
 </section>`;
+};
 
-// Portada final (7 dic 2026): elegida por el cliente mezclando la A y la B.
+// Portada (rediseño 7 dic 2026): poco texto, un solo eje a la izquierda y cada bloque con una sola tarea.
+// hero → compromiso → quiénes somos (en corto) → tu caso → cómo trabajamos → preguntas → cierre.
 add('/', (c) => {
   const H = INICIO.hero;
+  const F = H.foto || {};
   const principales = FAQ.temas.flatMap((x) => x.preguntas).filter((q) => q.principal).slice(0, 5);
-  const N = H.notificacion;
   const TSI = INICIO.tuSituacion;
   const QI = INICIO.quienesSomos;
   const P = QS.porQue;
+  const fichas = QS.equipo.fichas;
   // Titular: la palabra tachada rota (el banco → el fondo buitre → el inversor). Todas ocupan la misma celda,
   // así el ancho es el de la más larga y «tu familia» no se mueve.
   const rota = (H.tachadoRota || []).filter(Boolean);
   const titularHero = t(H.titular).replace(/<s class="tachado">.*?<\/s>/, (m) => rota.length > 1
     ? `<span class="rota" data-rota>${rota.map((w, i) => `<s class="tachado${i ? '' : ' is-on'}">${esc(w)}</s>`).join('')}</span>`
     : `<span class="rota">${m}</span>`);
-  // Lo primero es el titular con los botones. La cédula del juzgado va a la derecha, más pequeña y en segundo plano.
-  const hero = `<section class="hero" aria-labelledby="hero-t">
+  // Foto de los socios. Mientras no esté, un hueco limpio con sus iniciales y la marca PENDIENTE.
+  const foto = `<figure class="hero__foto">
+      ${F.src ? `<img src="${esc(c.asset(F.src))}" alt="${esc(plano(F.alt || ''))}" width="800" height="1000">`
+    : `<div class="hero__hueco" role="img" aria-label="${esc(plano(F.alt || ''))}">${fichas.map((f) => `<span class="hero__ini" aria-hidden="true">${esc(iniciales(f.nombre))}</span>`).join('')}<span class="hero__pend">${t(F.pendiente || 'PENDIENTE: foto')}</span></div>`}
+      ${F.pie ? `<figcaption class="hero__pie"><strong>${t(F.pie)}</strong><span>${t(F.cargo || '')}</span></figcaption>` : ''}
+    </figure>`;
+  const avatarOscar = fichas[0] && fichas[0].foto
+    ? `<img class="cita__ini" src="${esc(fichas[0].foto)}" alt="" width="48" height="48">`
+    : `<span class="cita__ini" aria-hidden="true">${esc(iniciales((fichas[0] || {}).nombre || ''))}</span>`;
+  return render(c, {
+    title: INICIO.seo.titulo, description: INICIO.seo.descripcion, banda: false, schema: ORG_SCHEMA, bodyClass: 'es-inicio',
+    body: `
+<section class="hero" aria-labelledby="hero-t">
   <div class="wrap hero__in">
     <div class="hero__txt">
       <p class="kicker">${t(S.logo.lema)}</p>
@@ -173,86 +180,70 @@ add('/', (c) => {
       ${H.subtitulo ? `<p class="hero__sub">${t(H.subtitulo)}</p>` : ''}
       <div class="hero__btns">
         <a class="btn btn--granate btn--lg" href="#tu-caso">${t(S.botonDiagnostico)} ${icon('arrow', 18)}</a>
-        <a class="btn btn--linea btn--lg" href="${c.u('/contacto/')}">${t(S.botonCita)}</a>
+        <a class="btn btn--linea btn--lg" href="${esc(E.telefonoEnlace)}" aria-label="${esc(plano(H.llamar || 'Llámanos'))} al ${esc(E.telefono)}">${icon('phone', 18)} ${t(E.telefono)}</a>
       </div>
       ${garantias('hero__gar')}
     </div>
-    ${N ? `<aside class="hero__notif" aria-hidden="true">
-      <div class="notif"><div class="notif__papel">
-        <div class="notif__cab"><span class="notif__sigla">${esc(N.sigla)}</span><p class="notif__org">${t(N.organo)}<span class="notif__doc">${t(N.documento)}</span></p></div>
-        <dl class="notif__campos">${(N.campos || []).map(([k, v]) => `<dt>${t(k)}</dt><dd>${t(v)}</dd>`).join('')}</dl>
-        <div class="notif__lineas"><i></i><i></i><i></i></div>
-        <p class="notif__req">${t(N.requerimiento)}</p>
-        <div class="notif__lineas notif__lineas--fin"><i></i><i></i></div>
-      </div></div>
-    </aside>` : ''}
-  </div>
-</section>`;
-  return render(c, {
-    title: INICIO.seo.titulo, description: INICIO.seo.descripcion, banda: false, schema: ORG_SCHEMA, bodyClass: 'es-inicio',
-    body: `
-${hero}
-
-<section class="comp" aria-labelledby="comp-t">
-  <div class="wrap comp__in">
-    <h2 class="comp__t" id="comp-t">${icon('shield', 22)} ${t(S.compromiso.etiqueta)}</h2>
-    <p class="comp__txt">${t(S.compromiso.texto)}</p>
+    ${foto}
   </div>
 </section>
+
+${franjaCompromiso('comp-t')}
 
 <section class="sec qs" aria-labelledby="qs-t">
   <div class="wrap">
-    <p class="kicker">${t(QI.etiqueta)}</p>
-    <h2 class="titular-sec" id="qs-t">${t(QI.titulo)}</h2>
-    <div class="qs__lead">${p(QI.texto)}</div>
-    <ul class="socios">${QS.equipo.fichas.map((f) => `<li class="socio">
-      ${f.foto ? `<img class="socio__foto" src="${esc(f.foto)}" alt="" width="96" height="96" loading="lazy">` : `<span class="socio__foto socio__foto--ini" aria-hidden="true">${esc(iniciales(f.nombre))}</span>`}
-      <h3 class="socio__n">${t(f.nombre)}</h3>
-      <p class="socio__cargo">${t(f.cargo)}</p>
-      ${p(f.texto, 'socio__txt')}
-    </li>`).join('')}</ul>
-    <article class="carta" aria-labelledby="pq-t">
-      <h3 class="carta__t" id="pq-t">${t(P.titulo)}</h3>
-      <div class="carta__txt">${p(P.texto)}</div>
-      ${P.firma ? `<p class="carta__firma">${t(P.firma)}</p>` : ''}
-    </article>
-    <div class="red">
-      <div><h3 class="red__t">${t(QS.red.titulo)}</h3>${p(QS.red.texto)}</div>
-      <ul class="red__datos">${QS.red.datos.map((d) => `<li><strong>${t(d.cifra)}</strong><span>${t(d.texto)}</span></li>`).join('')}</ul>
+    <div class="qs__grid">
+      <div>
+        <p class="kicker">${t(QI.etiqueta)}</p>
+        <h2 id="qs-t">${t(QI.titulo)}</h2>
+        <div class="qs__lead">${p(QI.texto)}</div>
+        ${enlaceMas(c, '/quienes-somos/', QI.enlace)}
+      </div>
+      ${QI.cita ? `<figure class="cita">
+        <blockquote><p>${t(QI.cita)}</p></blockquote>
+        <figcaption>${avatarOscar}<span>${t(P.firma.replace(/^[—–-]\s*/, ''))}</span></figcaption>
+      </figure>` : ''}
     </div>
-    <p class="centro">${enlaceMas(c, '/quienes-somos/', QI.enlace)}</p>
+    <div class="cifras">
+      <h3 class="cifras__t">${t(QS.red.titulo)}</h3>
+      <ul>${QS.red.datos.map((d) => `<li><strong>${t(d.cifra)}</strong><span>${t(d.texto)}</span></li>`).join('')}</ul>
+    </div>
   </div>
 </section>
 
-<section class="sec sec--suave sec--caso" id="tu-caso" aria-labelledby="sit-t">
+<section class="sec sec--suave" id="tu-caso" aria-labelledby="sit-t">
   <div class="wrap">
-    <div class="sec__head sec__head--split">
-      <div><p class="kicker">${t(TSI.etiqueta)}</p><h2 id="sit-t">${t(TSI.titulo)}${TSI.formulario ? ` <span class="sello-form">${icon('letter', 16)} ${t(TSI.formulario)}</span>` : ''}</h2></div>
-      ${enlaceMas(c, '/tu-situacion/', TSI.enlace)}
+    <div class="caso__cab">
+      <p class="kicker">${t(TSI.etiqueta)}</p>
+      <h2 id="sit-t">${t(TSI.titulo)}</h2>
+      ${TSI.entrada ? `<p>${t(TSI.entrada)}</p>` : ''}
     </div>
     ${cuestionario(c, { portada: true })}
+    <p class="caso__mas">${enlaceMas(c, '/tu-situacion/', TSI.enlace)}</p>
   </div>
 </section>
 
 <section class="sec" aria-labelledby="ct-t">
   <div class="wrap">
     <p class="kicker">${t(INICIO.comoTrabajamos.etiqueta)}</p>
-    <h2 class="titular-sec" id="ct-t">${t(INICIO.comoTrabajamos.titulo)}</h2>
+    <h2 id="ct-t">${t(INICIO.comoTrabajamos.titulo)}</h2>
     <ol class="proceso" data-proceso>${CT.pasos.map((x, i) => `<li><span class="proceso__n">${i + 1}</span><h3>${t(x.titulo)}</h3>${p(x.resumen)}</li>`).join('')}<li class="proceso__barra" aria-hidden="true"><i></i></li></ol>
-    <p>${enlaceMas(c, '/como-trabajamos/', INICIO.comoTrabajamos.enlace)}</p>
+    ${enlaceMas(c, '/como-trabajamos/', INICIO.comoTrabajamos.enlace)}
   </div>
 </section>
 
-${cierre(c)}
-
-<section class="sec" aria-labelledby="faq-t">
-  <div class="wrap faq-centro">
-    <p class="kicker">${t(INICIO.preguntas.etiqueta)}</p>
-    <h2 class="titular-sec" id="faq-t">${t(INICIO.preguntas.titulo)}</h2>
+<section class="sec sec--suave" aria-labelledby="faq-t">
+  <div class="wrap faq-dos">
+    <div class="faq-dos__cab">
+      <p class="kicker">${t(INICIO.preguntas.etiqueta)}</p>
+      <h2 id="faq-t">${t(INICIO.preguntas.titulo)}</h2>
+      ${enlaceMas(c, '/preguntas-frecuentes/', INICIO.preguntas.enlace)}
+    </div>
     <div class="faq">${principales.map((q, i) => faqItem(q, i)).join('')}</div>
-    <p class="centro">${enlaceMas(c, '/preguntas-frecuentes/', INICIO.preguntas.enlace)}</p>
   </div>
-</section>`,
+</section>
+
+${cierre(c)}`,
   });
 });
 
@@ -311,6 +302,7 @@ function cuestionario(c, { portada = false } = {}) {
           <h3 class="resultado__cita-t">${t(TS.cierre.titulo)}</h3>
           ${garantias()}
           ${formulario(c, 'form-diag', { titulo: false, diag: true })}
+          <div class="resultado__directo"><p>${t(INICIO.tuSituacion.hablar)}</p>${contactoDirecto('directo--sm')}</div>
         </div>
         <div class="diag__nav"><button type="button" class="link-btn" data-diag-reset>${icon('refresh', 18)} ${t(R.repetir)}</button><a class="mas" data-diag-pagina href="${c.u('/tu-situacion/')}">${t(R.leerPagina)} ${icon('arrow', 18)}</a></div>
       </div>

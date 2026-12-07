@@ -189,7 +189,7 @@ document.documentElement.classList.remove('no-js');
     };
     const scrollArriba = () => {
       const top = diag.getBoundingClientRect().top + window.scrollY - (header ? header.offsetHeight : 0) - 16;
-      if (window.scrollY > top) window.scrollTo({ top, behavior: motionOk ? 'smooth' : 'auto' });
+      if (Math.abs(window.scrollY - top) > 40) window.scrollTo({ top, behavior: motionOk ? 'smooth' : 'auto' });
     };
     const elegir = () => { perfil = null; mostrar('elegir', 1, 8); };
     const siguiente = () => { const P = D.perfiles[perfil]; if (i + 1 < P.preguntas.length) { i++; pregunta(); } else resultado(); };

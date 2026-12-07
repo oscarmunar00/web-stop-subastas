@@ -52,6 +52,11 @@ Nada se inventa:
   hero del A con el título centrado y la cédula pequeña y sin lista ni sello; compromiso, Quiénes somos, Cómo trabajamos
   y cierre del B; caso y preguntas del A (preguntas centradas, sin recuadro de ayuda); cierre antes de las preguntas;
   teléfono visible en toda la web; línea del tachado centrada. La propuesta B y la página de comparar se han quitado.
+- **Rediseño profesional (7 dic 2026)**: el cliente pidió que Claude decida el diseño como un profesional. Portada de
+  ~300 palabras (antes ~720) y de 5.000 px de alto en ordenador (antes 6.900): hero con foto de los socios (hueco
+  PENDIENTE), Quiénes somos en corto con una cita de Óscar y las cifras, 6 botones grandes que empiezan el cuestionario,
+  preguntas en dos columnas y cierre en panel granate. Páginas interiores con el mismo lenguaje: cabecera blanca, sin
+  «01, 02…», cierre en panel y oscuro solo en el pie. Fuera la cédula del juzgado. Detalle en CLAUDE.md.
 - **Archivo suelto para el cliente** (`npm run sueltos` → carpeta `sueltos/`, no se sube): «STOP Subastas - portada.html»,
   un solo HTML con todo dentro que se abre con doble clic aunque no se descomprima nada (abrir el `index.html` desde
   dentro del zip sin descomprimir lo enseña sin diseño).
@@ -60,11 +65,10 @@ Nada se inventa:
 - **Traspaso del diseño (7 dic 2026)**: al cliente la portada final le parece que tiene demasiado texto y no le convence
   cómo se ve. Pide un documento para retomar el diseño con otra persona, otra IA u otra sesión:
   `docs/TRASPASO-DISENO.md` (contexto, reglas, historial de decisiones, diagnóstico sincero y propuesta de dirección).
-  Las capturas, el PDF y el zip se generan aparte (no se suben). **El siguiente paso es rehacer la dirección de diseño de
-  la portada, empezando por ese documento.**
+  Las capturas, el PDF y el zip se generan aparte (no se suben). Hecho el mismo día (ver «Rediseño profesional»).
 
 ## Falta (lo tiene que pasar o confirmar el cliente)
-1. **Fotos** de Óscar y Outman (Quiénes somos).
+1. **Fotos** de Óscar y Outman: una de los dos juntos (portada) y una de cada uno (Quiénes somos). Es lo último; el hueco está listo.
 2. **Páginas de perfil**: la nota de que la información es orientativa y el titular de la tarjeta que invita al cuestionario
    (no venían en el borrador 1).
 3. **Descripciones para Google de las 6 páginas de perfil**: no venían; de momento se usa su entradilla.

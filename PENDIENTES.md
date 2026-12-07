@@ -2,6 +2,9 @@
 
 Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena en los archivos de contenido/.
 
+## /
+- foto de Óscar y Outman juntos
+
 ## /tu-situacion/propietario/
 - nota breve de que la información es orientativa y cada caso se estudia por separado
 - titular que invita a hacer el diagnóstico
