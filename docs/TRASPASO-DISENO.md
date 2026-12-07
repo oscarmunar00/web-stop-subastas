@@ -60,7 +60,7 @@ Quien retome esto debe **proponer un diseño completo y razonado**, no pedirle a
    - Titular: «Que gane ~~el banco~~ tu familia». La palabra tachada rota entre «el banco», «el fondo buitre» y
      «el inversor».
    - Llamada a la acción: **cita / estudio gratuito**.
-   - «Nuestro compromiso», visible justo debajo de la portada, con la frase completa: «Ayudamos a familias y residentes
+   - «Nuestro compromiso», visible justo debajo de la portada, con la frase completa: «Ayudamos a familias
      que necesitan regularizar su situación frente a bancos, fondos e inversores. No representamos a quien ocupa
      ilegalmente la vivienda de un particular.»
 6. **Web multipágina, no una landing**: cada página tiene un objetivo. La portada reparte hacia las demás.
