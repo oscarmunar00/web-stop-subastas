@@ -263,7 +263,7 @@ ${franjaCompromiso('comp-t', { portada: true })}
 </section>
 
 ${cierre(c)}
-${process.env.PREVIEW === '1' ? `<a class="cambia-diseno" href="${c.u('/propuesta-b/')}">Ver la propuesta B →</a>` : ''}`,
+${process.env.PREVIEW === '1' ? `<div class="cambia-diseno"><a href="${c.u('/propuesta-b/')}">Ver la propuesta B →</a><a href="./comparar.html">Comparar A y B</a></div>` : ''}`,
   });
 });
 
@@ -364,7 +364,7 @@ if (process.env.PREVIEW === '1') add('/propuesta-b/', (c) => {
   </div>
 </section>
 
-<a class="cambia-diseno" href="${c.u('/')}">← Volver al diseño A</a>
+<div class="cambia-diseno"><a href="${c.u('/')}">← Volver al diseño A</a><a href="../comparar.html">Comparar A y B</a></div>
 <section class="b-cierre" aria-labelledby="b-cierre-t">
   <div class="wrap">
     <h2 class="b-cierre__t" id="b-cierre-t">${t(INICIO.cierre.texto)}</h2>
@@ -606,6 +606,8 @@ writeFileSync(join(OUT, '404.html'), notFound);
 cpSync(join(ROOT, 'src/assets'), join(OUT, 'assets'), { recursive: true });
 // La propuesta B de portada solo va en la vista previa.
 if (process.env.PREVIEW !== '1') for (const f of ['b.css', 'b.js']) rmSync(join(OUT, 'assets', f), { force: true });
+// Vista previa: página para ver las dos portadas una al lado de la otra.
+else cpSync(join(ROOT, 'src/comparar.html'), join(OUT, 'comparar.html'));
 
 // Script de envío de los formularios (PHP propio en Hostinger), con los datos de contenido/.
 {

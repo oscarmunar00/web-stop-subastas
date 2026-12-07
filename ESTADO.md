@@ -50,6 +50,8 @@ Nada se inventa:
   - WhatsApp directo en todas las páginas.
 - **Propuesta B** de portada, completamente distinta, en `/propuesta-b/` (solo en la vista previa), para que el cliente
   compare y elija.
+- **Comparar A y B**: `comparar.html` (solo en la vista previa) enseña las dos portadas una al lado de la otra, en tamaño
+  ordenador o móvil, y bajan a la vez. Funciona en la vista previa y abriendo el zip en Chrome.
 - Formularios con script PHP propio (`enviar.php`), con antispam: campo trampa, tiempo mínimo y límite por IP.
 
 ## Falta (lo tiene que pasar o confirmar el cliente)

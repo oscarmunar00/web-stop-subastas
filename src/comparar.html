@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparar portadas · STOP Subastas</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { display: flex; flex-direction: column; font: 15px/1.4 Arial, sans-serif; color: #333; background: #e9e9eb; }
+  .barra { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 10px 16px; background: #fff; border-bottom: 1px solid #d6d6d9; }
+  .barra strong { font: 600 1.05rem Georgia, serif; color: #831619; margin-right: 6px; }
+  .grupo { display: inline-flex; border: 1.5px solid #333; border-radius: 999px; overflow: hidden; }
+  .grupo button { border: 0; background: #fff; padding: 7px 14px; font: 700 .85rem Arial, sans-serif; color: #333; cursor: pointer; }
+  .grupo button[aria-pressed="true"] { background: #333; color: #fff; }
+  label { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: .85rem; cursor: pointer; }
+  .ayuda { font-size: .8rem; color: #666; margin-left: auto; }
+  .paneles { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 12px; min-height: 0; }
+  .panel { display: flex; flex-direction: column; min-height: 0; background: #fff; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.08); overflow: hidden; }
+  .panel__cab { display: flex; justify-content: space-between; align-items: center; padding: 8px 14px; border-bottom: 1px solid #e4e4e6; font-weight: 700; }
+  .panel__cab span { font: 600 1rem Georgia, serif; }
+  .panel__cab a { font-size: .8rem; color: #831619; }
+  .marco { position: relative; flex: 1; overflow: hidden; display: flex; justify-content: center; background: #f4f4f5; }
+  iframe { flex: none; border: 0; background: #fff; transform-origin: top center; }
+  .movil iframe { width: 390px; height: 100%; margin-top: 0; box-shadow: 0 0 0 1px #d6d6d9; }
+  @media (max-width: 900px) { .paneles { grid-template-columns: 1fr; } .panel { min-height: 70vh; } }
+</style>
+</head>
+<body>
+<div class="barra">
+  <strong>Comparar portadas</strong>
+  <div class="grupo" role="group" aria-label="Tamaño">
+    <button type="button" data-modo="ordenador" aria-pressed="true">Como en ordenador</button>
+    <button type="button" data-modo="movil" aria-pressed="false">Como en móvil</button>
+  </div>
+  <label><input type="checkbox" id="sinc" checked> Bajar las dos a la vez</label>
+  <span class="ayuda">Baja con la rueda del ratón dentro de cualquiera de las dos.</span>
+</div>
+<div class="paneles">
+  <section class="panel"><div class="panel__cab"><span>Diseño A</span><a href="index.html" target="_blank">Abrir solo esta</a></div><div class="marco"><iframe id="A" src="index.html" title="Diseño A"></iframe></div></section>
+  <section class="panel"><div class="panel__cab"><span>Diseño B</span><a href="propuesta-b/index.html" target="_blank">Abrir solo esta</a></div><div class="marco"><iframe id="B" src="propuesta-b/index.html" title="Diseño B"></iframe></div></section>
+</div>
+<script>
+  // En «ordenador» cada portada se pinta a 1440 px de ancho y se reduce para que quepa en su mitad de pantalla.
+  const marcos = [...document.querySelectorAll('.marco')];
+  const frames = { A: document.getElementById('A'), B: document.getElementById('B') };
+  let modo = 'ordenador';
+  const ajustar = () => marcos.forEach((m) => {
+    const f = m.querySelector('iframe');
+    m.classList.toggle('movil', modo === 'movil');
+    if (modo === 'ordenador') {
+      const ancho = 1440, esc = Math.min(1, m.clientWidth / ancho);
+      f.style.width = ancho + 'px'; f.style.height = (m.clientHeight / esc) + 'px'; f.style.transform = `scale(${esc})`;
+    } else { f.style.width = '390px'; f.style.height = '100%'; f.style.transform = 'none'; }
+  });
+  document.querySelectorAll('[data-modo]').forEach((b) => b.addEventListener('click', () => {
+    modo = b.dataset.modo;
+    document.querySelectorAll('[data-modo]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    ajustar();
+  }));
+  addEventListener('resize', ajustar); ajustar();
+  // Bajar las dos a la vez: cada portada avisa de cuánto ha bajado (en proporción) y la otra la sigue.
+  let ultimo = 0;
+  addEventListener('message', (e) => {
+    const d = e.data || {};
+    if (d.tipo !== 'stop-scroll' || !document.getElementById('sinc').checked) return;
+    const desde = e.source === frames.A.contentWindow ? 'A' : e.source === frames.B.contentWindow ? 'B' : null;
+    if (!desde || Date.now() - ultimo < 60 && d.eco) return;
+    const otro = frames[desde === 'A' ? 'B' : 'A'];
+    ultimo = Date.now();
+    otro.contentWindow.postMessage({ tipo: 'stop-ir', r: d.r }, '*');
+  });
+</script>
+</body>
+</html>

@@ -141,6 +141,11 @@ ${body}
 ${banda ? bandaCita(c, S) : ''}
 ${footer(c, S, PERFILES)}
 <script src="${c.asset('main.js')}" defer></script>
+${PREVIEW ? `<script>/* Solo vista previa: página «Comparar portadas» (bajar las dos a la vez) */
+if (window.parent !== window) { let remoto = 0; const max = () => Math.max(1, document.documentElement.scrollHeight - innerHeight);
+  addEventListener('scroll', () => { if (Date.now() - remoto > 200) parent.postMessage({ tipo: 'stop-scroll', r: scrollY / max() }, '*'); }, { passive: true });
+  addEventListener('message', (e) => { if (e.data && e.data.tipo === 'stop-ir') { remoto = Date.now(); scrollTo(0, e.data.r * max()); } });
+  document.querySelectorAll('.cambia-diseno').forEach((a) => a.remove()); }</script>` : ''}
 </body>
 </html>
 `;

@@ -694,3 +694,8 @@ html.js-sello .is-puesto .notif__ahora em { --subraya: 100%; transition: --subra
 .sec--red .datos strong { color: var(--granate); }
 .sec--red .datos span { color: var(--gris-6); }
 .footer a.footer__wa, .footer a.footer__wa:hover { color: var(--tinta); text-decoration: none; }
+
+/* Solo vista previa: botones para cambiar entre la portada A, la propuesta B y la comparación */
+.cambia-diseno { position: fixed; left: 14px; bottom: calc(84px + env(safe-area-inset-bottom)); z-index: 55; display: flex; flex-direction: column; gap: 6px; }
+.cambia-diseno a { padding: 9px 15px; border-radius: 999px; background: #fff; border: 1.5px solid var(--tinta); color: var(--tinta); font: 700 .82rem/1 var(--sans); text-decoration: none; box-shadow: var(--sombra-h); }
+@media (min-width: 900px) { .cambia-diseno { bottom: 24px; left: 24px; } }
