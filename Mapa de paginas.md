@@ -31,9 +31,9 @@ Rediseño profesional (7 dic 2026): poco texto, un solo eje y cada bloque con un
   fundador, con la foto de los dos socios al lado, y las fichas están en la página Quiénes somos.
 - **Cuéntanos tu caso**: 6 botones grandes; al pulsar uno empieza el cuestionario en la misma portada. Teléfono y WhatsApp.
 - **Cómo trabajamos**: los 4 pasos; la barra avanza con el scroll y enciende los pasos del 1 al 4.
-- **Preguntas frecuentes**: las 5 principales, desplegables, con «Ver todas las preguntas».
 - **Cierre**: panel granate con «Cada día que pasa, el banco gana terreno.» y debajo, más pequeño, el resto de la frase;
   cita gratuita, WhatsApp y teléfono.
+- **Preguntas frecuentes** (lo último de la portada): las 5 principales, desplegables, con «Ver todas las preguntas».
 - En todas las páginas: teléfono en la cabecera y en la barra del móvil, y botón flotante de WhatsApp.
 
 ## 2. Tu situación (`/tu-situacion/`)
@@ -91,5 +91,7 @@ Al pie de cada formulario: primera capa de privacidad (guía AEPD), casilla de p
 opcional, para recibir información comercial.
 
 ## Pie (todas las páginas)
-Titular AyM Amana Abogados S.L., enlaces a aviso legal, privacidad y cookies, contacto. Legales: texto aprobado de
+Sobrio (7 dic 2026): logo, naturaleza de la marca y aviso de ocupación; contacto (teléfono, WhatsApp, correo); abajo,
+© AyM Amana Abogados S.L., CIF y domicilio, y enlaces a aviso legal, privacidad y cookies. Sin listas de páginas ni de
+perfiles (el menú ya está arriba). Legales: texto aprobado de
 `docs/textos-cliente/Textos legales - stopsubastas.md` (6 dic 2026), en `contenido/legal/`. No tocar sin permiso.

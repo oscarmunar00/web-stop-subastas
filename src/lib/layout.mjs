@@ -71,38 +71,27 @@ export function bandaCita(c, S) {
 
 function footer(c, S, PERFILES) {
   const E = S.empresa;
-  const tel = E.telefonoEnlace ? `<a href="${esc(E.telefonoEnlace)}">${t(E.telefono)}</a>` : t(E.telefono);
   return `
 <footer class="footer">
-  <div class="wrap footer__grid">
+  <div class="wrap footer__top">
     <div class="footer__brand">
       ${logo(c, S, { claro: true })}
       <p class="footer__nat">${t(S.pie.naturaleza)}</p>
+      <p class="aviso-ocupacion">${icon('info', 15)} ${t(S.avisoOcupacion)}</p>
     </div>
-    <nav aria-label="Páginas">
-      <h2 class="footer__h">Páginas</h2>
-      <ul>${S.menu.map((n) => `<li><a href="${c.u(n.enlace)}">${esc(n.texto)}</a></li>`).join('')}</ul>
-    </nav>
-    <nav aria-label="Situaciones">
-      <h2 class="footer__h">Tu situación</h2>
-      <ul>${PERFILES.map((x) => `<li><a href="${c.u(`/tu-situacion/${x.id}/`)}">${t(x.titulo)}</a></li>`).join('')}</ul>
-    </nav>
-    <div>
-      <h2 class="footer__h">Contacto</h2>
+    <div class="footer__contacto">
+      <p class="footer__h">${t(S.pie.contactoTitulo || 'Contacto')}</p>
+      <a class="footer__tel" href="${esc(E.telefonoEnlace)}">${icon('phone', 20)} ${t(E.telefono)}</a>
       <ul class="footer__contact">
+        ${E.whatsappEnlace ? `<li>${icon('whatsapp', 16)} <a href="${esc(E.whatsappEnlace)}" rel="noopener">${t(S.whatsappBoton || 'WhatsApp')}</a></li>` : ''}
         <li>${icon('mail', 16)} <a href="mailto:${esc(E.correo)}">${esc(E.correo)}</a></li>
-        <li>${icon('phone', 16)} ${tel}</li>
       </ul>
-      ${E.whatsappEnlace ? `<a class="btn btn--wa btn--sm footer__wa" href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 18)} ${t(S.whatsappBoton || 'WhatsApp')}</a>` : ''}
-      <address class="footer__addr">${esc(E.titular)}<br>CIF ${esc(E.cif)}<br>${esc(E.domicilio)}</address>
     </div>
   </div>
   <div class="wrap footer__bottom">
-    <p class="aviso-ocupacion">${icon('info', 15)} ${t(S.avisoOcupacion)}</p>
+    <p class="footer__titular">© ${new Date().getFullYear()} ${esc(E.titular)} · CIF ${esc(E.cif)} · ${esc(E.domicilio)}</p>
     <ul class="footer__legal">
       ${S.pie.legales.map((l) => `<li><a href="${c.u(l.enlace)}">${esc(l.texto)}</a></li>`).join('')}
-      <li><a href="${c.u('/contacto/')}">Contacto</a></li>
-      <li>© ${new Date().getFullYear()} ${esc(E.titular)}</li>
     </ul>
   </div>
 </footer>

@@ -243,6 +243,8 @@ ${franjaCompromiso('comp-t')}
   </div>
 </section>
 
+${cierre(c)}
+
 <section class="sec sec--suave" aria-labelledby="faq-t">
   <div class="wrap faq-dos">
     <div class="faq-dos__cab">
@@ -253,8 +255,7 @@ ${franjaCompromiso('comp-t')}
     <div class="faq">${principales.map((q, i) => faqItem(q, i)).join('')}</div>
   </div>
 </section>
-
-${cierre(c)}`,
+`,
   });
 });
 

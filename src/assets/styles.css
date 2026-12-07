@@ -403,25 +403,28 @@ html.js-rota .hero__t .rota > .tachado.is-tachado::after { --tachar: 1; }
 @media (min-width: 640px) { .kv div { grid-template-columns: 200px 1fr; gap: 20px; } }
 
 /* ── Pie ── */
-.footer { background: var(--tinta); color: rgba(255,255,255,.78); padding: 56px 0 104px; font-size: .93rem; }
-.footer__grid { display: grid; gap: 36px; }
-.footer__nat { margin: 20px 0 0; max-width: 40ch; color: rgba(255,255,255,.6); font-size: .88rem; }
-.footer__h { font: 700 .74rem var(--sans); letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.5); margin-bottom: 14px; }
-.footer ul li { margin-bottom: 9px; }
+/* Pie: sobrio, como el de un despacho. Marca y contacto arriba; abajo, titular legal y enlaces legales. */
+.footer { background: var(--tinta); color: rgba(255,255,255,.72); padding: 48px 0 104px; font-size: .93rem; }
+.footer__top { display: grid; gap: 36px; }
+.footer__nat { margin: 20px 0 14px; max-width: 52ch; color: rgba(255,255,255,.62); font-size: .88rem; line-height: 1.6; }
+.footer .aviso-ocupacion { max-width: 52ch; font-size: .82rem; color: rgba(255,255,255,.5); }
+.footer__h { font: 700 .74rem var(--sans); letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.5); margin: 0 0 12px; }
 .footer a { color: #fff; text-decoration: none; }
 .footer a:hover { text-decoration: underline; color: #fff; }
-.footer__contact li { display: flex; align-items: center; gap: 10px; }
+.footer__tel { display: inline-flex; align-items: center; gap: 12px; font: 600 1.6rem/1.2 var(--serif); margin-bottom: 14px; }
+.footer__tel .ico { opacity: .7; }
+.footer__contact li { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
 .footer__contact .ico { flex: none; opacity: .6; }
-.footer__contact .pend { font-size: .82rem; }
-.footer__addr { font-style: normal; margin-top: 16px; color: rgba(255,255,255,.55); font-size: .85rem; line-height: 1.55; }
-.footer__bottom { margin-top: 44px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.12); display: grid; gap: 18px; }
-.footer__legal { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: .85rem; color: rgba(255,255,255,.5); }
+.footer__bottom::before { content: ''; grid-column: 1 / -1; height: 1px; margin-bottom: 10px; background: rgba(255,255,255,.12); }
+.footer__bottom { margin-top: 40px; display: grid; gap: 12px; font-size: .82rem; color: rgba(255,255,255,.5); }
+.footer__titular { margin: 0; }
+.footer__legal { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 0; }
 .footer__legal li { margin: 0; }
-@media (min-width: 720px) { .footer__grid { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 1000px) {
-  .footer { padding: 80px 0 40px; }
-  .footer__grid { grid-template-columns: 1.6fr 1fr 1fr 1.4fr; gap: 48px; }
-  .footer__bottom { grid-template-columns: 1fr auto; align-items: center; }
+.footer__legal a { color: rgba(255,255,255,.78); }
+@media (min-width: 900px) {
+  .footer { padding: 64px 0 36px; }
+  .footer__top { grid-template-columns: minmax(0, 1fr) auto; gap: 64px; align-items: start; }
+  .footer__bottom { grid-template-columns: 1fr auto; align-items: center; gap: 24px; }
 }
 
 /* Barra fija de cita en móvil */
@@ -603,7 +606,9 @@ html.js-rota .hero__t .rota > .tachado.is-tachado::after { --tachar: 1; }
 .cierre__acc { display: grid; gap: 12px; }
 .cierre__tel { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 6px; color: #fff; font-weight: 700; text-decoration: none; }
 .cierre__tel:hover { color: #fff; text-decoration: underline; }
-@media (min-width: 900px) { .cierre { padding: 104px 0; } .cierre__panel { grid-template-columns: 1.5fr 1fr; align-items: center; gap: 64px; padding: 64px; } }
+/* Tras una sección blanca, el panel no necesita más aire arriba (la sección ya lo da) */
+.sec:not(.sec--suave) + .cierre { padding-top: 0; }
+@media (min-width: 900px) { .cierre { padding: 104px 0; } .sec:not(.sec--suave) + .cierre { padding-top: 0; } .cierre__panel { grid-template-columns: 1.5fr 1fr; align-items: center; gap: 64px; padding: 64px; } }
 
 /* Red de colaboradores (página Quiénes somos) */
 .red { display: grid; gap: 26px 64px; margin-bottom: 44px; }

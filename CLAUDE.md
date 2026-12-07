@@ -115,8 +115,11 @@ Si algo de la web contradice este archivo, manda este archivo.
     degradado suave). Oscuro solo en el pie. Sin numeración «01, 02…» ni raya lateral en las cabeceras.
   - Fotos reales del equipo: solo en Quiénes somos (junto a la carta y en las fichas); el hueco está preparado y se
     ponen al final. En la portada no van fotos del equipo.
-  Orden de la portada: hero → Nuestro compromiso → Quiénes somos en corto → Cuéntanos tu caso → Cómo trabajamos →
-  Preguntas → cierre.
+  Orden de la portada (7 dic 2026, pedido por el cliente: las preguntas son lo último): hero → Nuestro compromiso →
+  Quiénes somos en corto → Cuéntanos tu caso → Cómo trabajamos → cierre granate → Preguntas.
+  - Pie (7 dic 2026, el cliente pidió quitar las listas de páginas y de perfiles): sobrio, de despacho. Arriba, logo,
+    naturaleza de la marca y aviso de ocupación a la izquierda; contacto a la derecha (teléfono grande, WhatsApp, correo).
+    Abajo, una línea con © titular, CIF y domicilio, y los enlaces legales. Sin menú repetido.
   - Hero: titular y hoja forman una sola pieza centrada en la pantalla (7 dic 2026, pedido por el cliente; el texto
     sigue alineado a la izquierda y «Asesoría jurídica y financiera» se queda encima del titular). Titular (con el tachado que rota y la raya centrada en la palabra), subtítulo, «Analiza tu situación» y el
     teléfono como segundo botón, garantías; a la derecha (debajo en móvil) la hoja de juzgado de primera instancia.
