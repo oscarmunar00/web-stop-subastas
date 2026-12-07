@@ -54,7 +54,8 @@ const cabSeccion = (etiqueta, titulo, aside = '', id = '') => `<div class="sec__
 const franjaCompromiso = (id = 'comp-t') => S.compromiso ? `
 <section class="comp" aria-labelledby="${id}">
   <div class="wrap comp__in">
-    <h2 class="comp__t" id="${id}">${icon('shield', 22)} ${t(S.compromiso.etiqueta)}</h2>
+    <span class="comp__sello" aria-hidden="true">${icon('shield', 26)}</span>
+    <h2 class="comp__t" id="${id}">${t(S.compromiso.etiqueta)}</h2>
     <p class="comp__txt">${t(S.compromiso.texto)}</p>
   </div>
 </section>` : '';

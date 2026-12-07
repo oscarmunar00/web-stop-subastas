@@ -503,13 +503,16 @@ html.js-rota .hero__t .rota > .tachado.is-tachado::after { --tachar: 1; }
 .barra-movil .btn { min-height: 50px; }
 .barra-movil__tel { padding: 12px 16px; }
 
-/* Nuestro compromiso: franja estrecha, la frase completa centrada (portada, Quiénes somos y perfil 6) */
-.comp { padding: 40px 0; background: var(--suave); }
-.comp__in { max-width: calc(860px + var(--pad) * 2); text-align: center; }
-.comp__t { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 12px; font: 700 .78rem/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--granate); }
-.comp__txt { margin: 0; font: 500 clamp(1.15rem, 1rem + .6vw, 1.5rem)/1.5 var(--serif); color: var(--tinta); text-wrap: balance; }
-.comp__txt em { display: block; margin-top: 10px; font-style: normal; font-weight: 700; color: var(--granate); }
-@media (min-width: 900px) { .comp { padding: 56px 0; } }
+/* Nuestro compromiso (portada, Quiénes somos y perfil 6): un sello y la frase en dos niveles.
+   Primero a quién ayudamos; debajo, separado por una raya granate corta, a quién no representamos (negrita y granate). */
+.comp { padding: 48px 0 52px; background: var(--suave); border-top: 1px solid var(--gris-2); border-bottom: 1px solid var(--gris-2); }
+.comp__in { max-width: calc(820px + var(--pad) * 2); text-align: center; }
+.comp__sello { display: inline-grid; place-items: center; width: 54px; height: 54px; margin-bottom: 14px; border-radius: 50%; background: var(--granate); color: #fff; box-shadow: 0 0 0 6px var(--granate-50); }
+.comp__t { margin: 0 0 16px; font: 700 .78rem/1.2 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--granate); }
+.comp__txt { margin: 0; font: 400 clamp(1.2rem, 1.02rem + .75vw, 1.6rem)/1.5 var(--serif); color: var(--tinta); text-wrap: balance; }
+.comp__txt em { display: block; margin-top: 22px; font: normal 700 clamp(1.2rem, 1.02rem + .75vw, 1.6rem)/1.4 var(--serif); color: var(--granate); }
+.comp__txt em::before { content: ''; display: block; width: 44px; height: 2px; margin: 0 auto 22px; background: var(--granate); border-radius: 2px; }
+@media (min-width: 900px) { .comp { padding: 64px 0 68px; } }
 
 /* Quiénes somos, en corto: el titular y el enlace; al lado, las cifras de la red de colaboradores */
 .qs__grid { display: grid; gap: 36px; align-items: center; }

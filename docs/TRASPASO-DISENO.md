@@ -61,7 +61,7 @@ Quien retome esto debe **proponer un diseño completo y razonado**, no pedirle a
      «el inversor».
    - Llamada a la acción: **cita / estudio gratuito**.
    - «Nuestro compromiso», visible justo debajo de la portada, con la frase completa: «Ayudamos a familias y residentes
-     que quieren regularizar su situación frente a bancos, fondos e inversores. No representamos a quien ocupa
+     que necesitan regularizar su situación frente a bancos, fondos e inversores. No representamos a quien ocupa
      ilegalmente la vivienda de un particular.»
 6. **Web multipágina, no una landing**: cada página tiene un objetivo. La portada reparte hacia las demás.
 7. **Páginas legales** (aviso legal, privacidad, cookies): texto aprobado, **no tocar** sin permiso del cliente.

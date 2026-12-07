@@ -42,9 +42,9 @@ Si algo de la web contradice este archivo, manda este archivo.
 - No poner precios ni honorarios en la web (de momento).
 
 ## Mensajes obligatorios
-- Aviso de ocupación (6 dic 2026): ya no es discreto. Va en la franja «Nuestro compromiso» (frase centrada; la segunda frase,
-  «No representamos…», en negrita y granate para que se distinga, 7 dic 2026) justo bajo el hero, y se repite en Quiénes somos y en el perfil 6. El cliente quiere la frase completa (probó
-  a dejar solo la segunda y no le gustó): «Ayudamos a familias y residentes que quieren regularizar su situación
+- Aviso de ocupación (6 dic 2026): ya no es discreto. Va en la franja «Nuestro compromiso» (7 dic 2026: sello granate con un
+  escudo, la primera frase en serif y, separada por una raya granate corta, «No representamos…» en negrita y granate) justo bajo el hero, y se repite en Quiénes somos y en el perfil 6. El cliente quiere la frase completa (probó
+  a dejar solo la segunda y no le gustó; el 7 dic 2026 cambió «quieren» por «necesitan»): «Ayudamos a familias y residentes que necesitan regularizar su situación
   frente a bancos, fondos e inversores. No representamos a quien ocupa ilegalmente la vivienda de un particular.»
   No confundir con plataformas tipo "Stop Desahucios".
 - Tono: combativo y claro, del lado de quien vive en la vivienda. El cliente decide usar expresiones como "fondos buitre"
