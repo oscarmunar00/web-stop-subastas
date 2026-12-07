@@ -15,7 +15,7 @@
     "subtitulo": "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.",
     "llamar": "Llámanos",
     "notificacion": {
-      "_ayuda": "Hoja de juzgado ilustrativa a la derecha del titular (sin juzgado ni número reales). ** ** subraya en el papel.",
+      "_ayuda": "Hoja de juzgado ilustrativa a la derecha del titular (sin juzgado ni número reales). ** ** subraya en el papel. 'sello': el texto del sello de tinta que cae sobre la hoja.",
       "sigla": "JPI",
       "organo": "Juzgado de Primera Instancia",
       "documento": "Cédula de notificación y requerimiento",
@@ -33,7 +33,8 @@
           "D./D.ª ________"
         ]
       ],
-      "requerimiento": "Se le requiere de pago, **señalándose subasta pública** del inmueble para el día ___ de ________."
+      "requerimiento": "Se le requiere de pago, **señalándose subasta pública** del inmueble para el día ___ de ________.",
+      "sello": "STOP"
     }
   },
   "quienesSomos": {

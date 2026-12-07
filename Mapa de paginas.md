@@ -23,7 +23,8 @@ Rediseño profesional (7 dic 2026): poco texto, un solo eje y cada bloque con un
 - **Hero**: «Que gane ~~el banco~~ tu familia» (la palabra tachada rota: el banco → el fondo buitre → el inversor),
   «Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.», botones «Analiza tu situación» (baja al
   cuestionario) y el teléfono, y las tres garantías. A la derecha, la hoja de juzgado de primera instancia
-  (cédula de notificación y requerimiento). Sin fotos del equipo en la portada.
+  (cédula de notificación y requerimiento) con un sello STOP de tinta encima, como un sello de goma real.
+  Sin fotos del equipo en la portada.
 - **Nuestro compromiso**: franja centrada con un sello granate (escudo); «Ayudamos a familias que necesitan
   regularizar…» y, separada por una raya granate corta, «No representamos…» en negrita y granate.
 - **Quiénes somos en corto**: titular, «Conoce quiénes somos» y las 4 cifras de la red de colaboradores. La carta del

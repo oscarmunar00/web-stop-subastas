@@ -168,6 +168,20 @@ add('/', (c) => {
         <p class="notif__req">${t(N.requerimiento)}</p>
         <div class="notif__lineas"><i></i><i></i><i></i></div>
         <div class="notif__pie"><span></span><span></span></div>
+        ${N.sello ? `<svg class="notif__sello" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><filter id="tinta-sello" x="-5%" y="-5%" width="110%" height="110%">
+            <feTurbulence type="fractalNoise" baseFrequency=".11" numOctaves="4" seed="11" result="grano"/>
+            <feColorMatrix in="grano" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -5 3.3" result="motas"/>
+            <feComposite in="SourceGraphic" in2="motas" operator="in" result="tinta"/>
+            <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="ondas"/>
+            <feDisplacementMap in="tinta" in2="ondas" scale="3"/>
+          </filter></defs>
+          <g filter="url(#tinta-sello)">
+            <path d="M35.1 4h49.8L116 35.1v49.8L84.9 116H35.1L4 84.9V35.1z" fill="none" stroke="currentColor" stroke-width="7"/>
+            <path d="M38.4 13h43.2L107 38.4v43.2L81.6 107H38.4L13 81.6V38.4z" fill="none" stroke="currentColor" stroke-width="2.2"/>
+            <text x="60" y="72" text-anchor="middle" fill="currentColor" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="34" letter-spacing="1" stroke="currentColor" stroke-width=".8">${esc(plano(N.sello))}</text>
+          </g>
+        </svg>` : ''}
       </div></div>
     </aside>` : '';
   return render(c, {

@@ -96,7 +96,9 @@ Si algo de la web contradice este archivo, manda este archivo.
 ## Decisiones ya tomadas (no volver a plantearlas salvo que el cliente lo pida)
 - Portada (6 dic 2026): titular "Que gane ~~el banco~~ tu familia" (el banco tachado, "tu familia" en granate cursiva),
   subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti." Al lado, la hoja de juzgado de primera
-  instancia (cédula de notificación y requerimiento ilustrativa, sin juzgado ni número reales). Debajo del hero,
+  instancia (cédula de notificación y requerimiento ilustrativa, sin juzgado ni número reales) con un sello STOP de tinta
+  encima: granate semitransparente, girado y con el grano de un sello de goma real (no con la intensidad del logo), que
+  cae sobre el papel al cargar la página (7 dic 2026). Debajo del hero,
   «Nuestro compromiso». El cliente no quiere fotos del equipo en la portada (7 dic 2026). Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
 - Textos de la portada: entregados por el cliente el 6 dic 2026 y aplicados literales en `contenido/inicio.json`.
   Los textos que entrega el cliente se ponen tal cual, sin cambiar palabras.
