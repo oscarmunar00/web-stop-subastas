@@ -117,7 +117,8 @@ Si algo de la web contradice este archivo, manda este archivo.
     ponen al final. En la portada no van fotos del equipo.
   Orden de la portada: hero → Nuestro compromiso → Quiénes somos en corto → Cuéntanos tu caso → Cómo trabajamos →
   Preguntas → cierre.
-  - Hero: titular (con el tachado que rota y la raya centrada en la palabra), subtítulo, «Analiza tu situación» y el
+  - Hero: titular y hoja forman una sola pieza centrada en la pantalla (7 dic 2026, pedido por el cliente; el texto
+    sigue alineado a la izquierda y «Asesoría jurídica y financiera» se queda encima del titular). Titular (con el tachado que rota y la raya centrada en la palabra), subtítulo, «Analiza tu situación» y el
     teléfono como segundo botón, garantías; a la derecha (debajo en móvil) la hoja de juzgado de primera instancia.
   - Quiénes somos en corto: solo el titular, «Conoce quiénes somos» y las 4 cifras de la red de colaboradores. Nada de
     carta ni párrafos: eso está en la página Quiénes somos, con la foto de los dos socios al lado de la carta.

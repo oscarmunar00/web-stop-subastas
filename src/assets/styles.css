@@ -488,7 +488,8 @@ html.js-rota .hero__t .rota > .tachado.is-tachado::after { --tachar: 1; }
 }
 @media (min-width: 1000px) {
   .hero { padding: 64px 0 96px; }
-  .hero__in { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: clamp(48px, 6vw, 96px); }
+  /* Titular y hoja juntos, como una sola pieza centrada en la pantalla (el texto sigue alineado a la izquierda) */
+  .hero__in { grid-template-columns: minmax(0, 600px) minmax(0, 400px); justify-content: center; gap: clamp(48px, 5.5vw, 88px); }
   .hero__notif { max-width: 400px; justify-self: end; }
 }
 
