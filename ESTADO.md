@@ -31,7 +31,7 @@ Nada se inventa:
   Cómo trabajamos, Tu situación y sus 6 perfiles, Preguntas frecuentes y Contacto. Los originales están en `docs/textos-cliente/`.
 - Portada:
   - titular «Que gane ~~el banco~~ tu familia», con la palabra tachada rotando entre el banco, el fondo buitre y el inversor;
-  - cédula con sello de STOP;
+  - cédula del juzgado pequeña, en segundo plano;
   - franja «Nuestro compromiso», que se repite en Quiénes somos y en el perfil 6.
 - Cuestionario «Tu situación» completo:
   - 6 perfiles, bloques comunes, una pregunta por pantalla, «No lo sé» en todas;
@@ -48,13 +48,13 @@ Nada se inventa:
   - «Cuéntanos tu caso» con mucho menos texto;
   - pasos animados, preguntas con ayuda directa, cierre con la frase entera;
   - WhatsApp directo en todas las páginas.
-- **Propuesta B** de portada, completamente distinta, en `/propuesta-b/` (solo en la vista previa), para que el cliente
-  compare y elija.
-- **Comparar A y B**: `comparar.html` (solo en la vista previa) enseña las dos portadas una al lado de la otra, en tamaño
-  ordenador o móvil, y bajan a la vez.
-- **Archivos sueltos para el cliente** (`npm run sueltos` → carpeta `sueltos/`, no se sube): «comparar A y B», «diseño A» y
-  «diseño B», cada uno en un solo HTML con todo dentro. Se abren con doble clic aunque no se descomprima nada. Es la forma
-  de enviárselos: abrir el `index.html` desde dentro del zip sin descomprimir lo enseña sin diseño.
+- **Diseño final de la portada (7 dic 2026)**, elegido por el cliente mezclando A y B (detalle en CLAUDE.md y el mapa):
+  hero del A con el título centrado y la cédula pequeña y sin lista ni sello; compromiso, Quiénes somos, Cómo trabajamos
+  y cierre del B; caso y preguntas del A (preguntas centradas, sin recuadro de ayuda); cierre antes de las preguntas;
+  teléfono visible en toda la web; línea del tachado centrada. La propuesta B y la página de comparar se han quitado.
+- **Archivo suelto para el cliente** (`npm run sueltos` → carpeta `sueltos/`, no se sube): «STOP Subastas - portada.html»,
+  un solo HTML con todo dentro que se abre con doble clic aunque no se descomprima nada (abrir el `index.html` desde
+  dentro del zip sin descomprimir lo enseña sin diseño).
 - Formularios con script PHP propio (`enviar.php`), con antispam: campo trampa, tiempo mínimo y límite por IP.
 
 ## Falta (lo tiene que pasar o confirmar el cliente)
@@ -74,7 +74,7 @@ Nada se inventa:
    - «Escríbenos por WhatsApp» y «Llámanos»;
    - «Quién está detrás»;
    - los títulos de los pasos 3 y 4 («Valoras las opciones», «Negociamos hasta resolverlo»).
-7. **Elegir entre la portada A y la propuesta B** (o quedarse con partes de cada una).
+7. **Descripción más larga de Óscar y Outman** y, si se quiere, una foto de los dos juntos (ahora se usa el texto de sus fichas).
 8. **Revisión final de Óscar** de toda la web montada.
 
 ## Antes de publicar en Hostinger (lo comprueba el cliente)

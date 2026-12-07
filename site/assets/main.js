@@ -26,7 +26,7 @@ document.documentElement.classList.remove('no-js');
     const set = (open) => { btn.setAttribute('aria-expanded', String(open)); btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú'); menu.hidden = !open; };
     btn.addEventListener('click', () => set(menu.hidden));
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { set(false); btn.focus(); } });
-    window.matchMedia('(min-width: 1140px)').addEventListener('change', (m) => m.matches && set(false));
+    window.matchMedia('(min-width: 1280px)').addEventListener('change', (m) => m.matches && set(false));
   }
 
   // Titular: la palabra tachada rota (el banco → el fondo buitre → el inversor) y la raya se dibuja en cada cambio.
@@ -49,16 +49,9 @@ document.documentElement.classList.remove('no-js');
     }
   }
 
-  // Portada: cae el sello STOP en la cédula y, debajo, entra «Ellos ya tienen a sus expertos. Ahora tú también…».
-  const cedula = $('.hero__notif');
-  if (cedula && motionOk) {
-    document.documentElement.classList.add('js-sello');
-    setTimeout(() => cedula.classList.add('is-puesto'), 600);
-  }
-
   // Aparición suave al hacer scroll (solo lo que aún no está a la vista).
   if (motionOk && 'IntersectionObserver' in window) {
-    const targets = $$('.sec__head, .perfiles > li, .datos > li, .faq-inicio .faq, .intro > div, .linea-tiempo > li, .roles > li, .equipo > li, .bloque, .checks, .cierre, .faq-tema, .socios > li, .porque, .red > div');
+    const targets = $$('.sec__head, .perfiles > li, .datos > li, .faq-inicio .faq, .intro > div, .linea-tiempo > li, .roles > li, .equipo > li, .bloque, .checks, .cierre, .faq-tema, .socios > li, .carta, .red > div');
     const io = new IntersectionObserver((entries) => entries.forEach((e) => {
       if (e.isIntersecting) { e.target.classList.add('rv-in'); io.unobserve(e.target); }
     }), { rootMargin: '0px 0px -8% 0px' });
@@ -155,12 +148,20 @@ document.documentElement.classList.remove('no-js');
     });
   }
 
-  // Cómo trabajamos: la línea se va dibujando del paso 1 al 4 cuando aparece en pantalla.
-  const pasos = $('[data-pasos]');
-  if (pasos && motionOk && 'IntersectionObserver' in window) {
-    pasos.classList.add('js-pasos');
-    const io2 = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { pasos.classList.add('is-on'); io2.disconnect(); } }), { threshold: .35 });
-    io2.observe(pasos);
+  // Cómo trabajamos: la barra avanza con el scroll y enciende los pasos 1 → 4 (quieta y completa si se prefiere sin movimiento).
+  const proceso = $('[data-proceso]');
+  if (proceso) {
+    const items = $$('li:not(.proceso__barra)', proceso);
+    const barra = $('.proceso__barra', proceso);
+    const pintar = () => {
+      const r = proceso.getBoundingClientRect();
+      const av = motionOk ? Math.min(1, Math.max(0, (innerHeight * .8 - r.top) / (r.height + innerHeight * .2))) : 1;
+      barra.style.setProperty('--avance', av.toFixed(3));
+      items.forEach((li, i) => li.classList.toggle('is-on', av >= i / items.length + .02 || av === 1));
+    };
+    pintar();
+    addEventListener('scroll', pintar, { passive: true });
+    addEventListener('resize', pintar);
   }
 
   // Cuestionario de «Tu situación»: elegir caso → preguntas (una por pantalla) → resultado → datos de contacto.

@@ -19,29 +19,21 @@ Botón destacado en el menú: **Pide tu cita gratuita** (lleva a Contacto).
 
 ## 1. Inicio (`/`)
 Objetivo: impactar en 5 segundos, dar confianza y llevar al visitante a contar su caso, escribir por WhatsApp o pedir cita.
-Revisión de Óscar (6 dic 2026). Orden por sentido: primero para qué existe STOP Subastas; después se valora el caso y se
-explica el proceso.
+Diseño final (7 dic 2026), elegido por el cliente mezclando los diseños A y B. Orden por sentido: primero para qué existe
+STOP Subastas; después se valora el caso y se explica el proceso.
 - **Hero**: «Que gane ~~el banco~~ tu familia» (la palabra tachada rota: el banco → el fondo buitre → el inversor) y
   «Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.». Botones: «Analiza tu situación» (baja
-  al cuestionario) y «Pide tu cita gratuita». Al lado, la cédula del juzgado: el sello octogonal STOP cae justo encima de
-  «Fondos buitre, inversores oportunistas, empresas de desocupación.». Fuera del papel, con animación: «Ellos ya tienen a
-  sus expertos. Ahora tú también tienes a STOP Subastas.»
-- **Nuestro compromiso**: tarjeta blanca montada sobre el borde del hero, con la frase completa en grande.
-- **Quiénes somos**: titular y texto; los dos socios directores; «Por qué existe STOP Subastas» con la firma y los tres
-  párrafos con el mismo estilo. Enlace a Quiénes somos.
-- **Red de colaboradores**: «Cuando hay que ir al juzgado, no vas solo.» y 4 datos, sobre fondo claro.
+  al cuestionario) y «Pide tu cita gratuita», y las tres garantías. A la derecha, pequeña, la cédula del juzgado (solo el
+  papel; no sale en móvil).
+- **Nuestro compromiso**: la frase completa, centrada y grande entre dos líneas finas.
+- **Quiénes somos**: titular y texto; Óscar y Outman en tarjetas centradas con su descripción; carta «Por qué existe
+  STOP Subastas» con firma; red de colaboradores («Cuando hay que ir al juzgado, no vas solo.» y 4 datos). Enlace.
 - **Cuéntanos tu caso**: una fila con los 6 casos; al pulsar uno, 3 de sus preguntas, «Empezar» y WhatsApp o teléfono.
   El cuestionario completo se abre en la misma portada.
-- **Cómo trabajamos**: los 4 pasos; la línea se dibuja del 1 al 4.
-- **Preguntas frecuentes**: las 5 principales y, al lado, «¿No encuentras tu pregunta?» con WhatsApp y teléfono.
-- **Cierre**: panel granate con la frase entera; debajo, «Pide tu cita gratuita» y WhatsApp.
-- En todas las páginas: botón flotante de WhatsApp.
-
-### Propuesta B (`/propuesta-b/`, solo en la vista previa)
-Mismos textos, otro diseño: editorial sobre papel claro, todo centrado en la portada, secciones numeradas 01-04 con un
-índice lateral, la lista «Fondos buitre, inversores oportunistas, empresas de desocupación» que se tacha sola antes de
-«Ahora tú también tienes a STOP Subastas», casos en lista vertical con las preguntas al lado, proceso que avanza con el
-scroll y preguntas en pestañas (pregunta a la izquierda, respuesta a la derecha).
+- **Cómo trabajamos**: los 4 pasos; la barra avanza con el scroll y enciende los pasos del 1 al 4.
+- **Cierre**: banda granate con «Cada día que pasa, el banco gana terreno…» entera; debajo, «Pide tu cita gratuita» y WhatsApp.
+- **Preguntas frecuentes**: las 5 principales, centradas, y «Ver todas las preguntas».
+- En todas las páginas: teléfono en la cabecera y en la barra del móvil, y botón flotante de WhatsApp.
 
 ## 2. Tu situación (`/tu-situacion/`)
 Objetivo: portal de ayuda. El visitante entiende su situación y sus salidas ANTES de llamar.

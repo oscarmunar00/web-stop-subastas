@@ -51,13 +51,11 @@ const datosConfianza = (lista, cls = '') => `<ul class="datos${cls ? ' ' + cls :
 const cabSeccion = (etiqueta, titulo, aside = '', id = '') => `<div class="sec__head${aside ? ' sec__head--split' : ''}"><div>${etiqueta ? `<p class="kicker">${t(etiqueta)}</p>` : ''}<h2${id ? ` id="${id}"` : ''}>${t(titulo)}</h2></div>${aside}</div>`;
 
 // Franja «Nuestro compromiso» (portada, Quiénes somos y perfil 6).
-const franjaCompromiso = (id = 'comp-t', { portada = false } = {}) => S.compromiso ? `
-<section class="compromiso${portada ? ' compromiso--portada' : ''}" aria-labelledby="${id}">
-  <div class="wrap">
-    <div class="compromiso__in">
-      <h2 class="compromiso__t" id="${id}"><span class="compromiso__ico">${icon('shield', 24)}</span>${t(S.compromiso.etiqueta)}</h2>
-      <p class="compromiso__txt">${t(S.compromiso.texto)}</p>
-    </div>
+const franjaCompromiso = (id = 'comp-t') => S.compromiso ? `
+<section class="comp" aria-labelledby="${id}">
+  <div class="wrap comp__in">
+    <h2 class="comp__t" id="${id}">${icon('shield', 22)} ${t(S.compromiso.etiqueta)}</h2>
+    <p class="comp__txt">${t(S.compromiso.texto)}</p>
   </div>
 </section>` : '';
 
@@ -69,7 +67,6 @@ const tarjetasPerfil = (c, { hrefDe = (x) => `/tu-situacion/${x.id}/`, cls = '',
     <span class="perfil__go">${icon('arrow', 20)}</span>
   </a></li>`).join('')}</ul>`;
 
-const pasosLinea = (c) => `<ol class="pasos-linea" data-pasos>${CT.pasos.map((x, i) => `<li style="--i:${i}"><span class="pasos-linea__n">${i + 1}</span><h3>${t(x.titulo)}</h3>${p(x.resumen)}</li>`).join('')}</ol>`;
 
 const faqItem = (q, i, idp) => `<details class="faq__item" data-faq-item>
   <summary><span class="faq__q">${t(q.pregunta)}</span><span class="faq__ico" aria-hidden="true"></span></summary>
@@ -144,17 +141,16 @@ const selectorCaso = (c) => {
   </div>`;
 };
 
-// Cierre de la portada: la frase entera, con el mismo peso, y debajo los botones.
-const cierre = (c) => `<section class="sec cierre-sec" aria-labelledby="cierre-t">
+// Cierre: la frase entera en grande, sobre granate y a todo el ancho; debajo, la cita gratuita y WhatsApp.
+const cierre = (c) => `<section class="cierre" aria-labelledby="cierre-t">
   <div class="wrap">
-    <div class="cierre">
-      <h2 class="cierre__frase" id="cierre-t">${t(INICIO.cierre.texto)}</h2>
-      <div class="cierre__btns"><a class="btn btn--blanco btn--lg" href="${c.u('/contacto/')}">${t(INICIO.cierre.titulo)} ${icon('arrow', 18)}</a><a class="btn btn--linea-claro btn--lg" href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 20)} ${t(S.whatsappBoton)}</a></div>
-      ${garantias('garantias--claro')}
-    </div>
+    <h2 class="cierre__frase" id="cierre-t">${t(INICIO.cierre.texto)}</h2>
+    <div class="cierre__btns"><a class="btn btn--blanco btn--lg" href="${c.u('/contacto/')}">${t(INICIO.cierre.titulo)} ${icon('arrow', 18)}</a><a class="btn btn--linea-claro btn--lg" href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 20)} ${t(S.whatsappBoton)}</a></div>
+    ${garantias('garantias--claro')}
   </div>
 </section>`;
 
+// Portada final (7 dic 2026): elegida por el cliente mezclando la A y la B.
 add('/', (c) => {
   const H = INICIO.hero;
   const principales = FAQ.temas.flatMap((x) => x.preguntas).filter((q) => q.principal).slice(0, 5);
@@ -168,9 +164,7 @@ add('/', (c) => {
   const titularHero = t(H.titular).replace(/<s class="tachado">.*?<\/s>/, (m) => rota.length > 1
     ? `<span class="rota" data-rota>${rota.map((w, i) => `<s class="tachado${i ? '' : ' is-on'}">${esc(w)}</s>`).join('')}</span>`
     : `<span class="rota">${m}</span>`);
-  // La cédula del juzgado. El sello STOP cae justo encima de quién va a por ti (fondos, inversores, empresas de
-  // desocupación). Fuera del papel: «Ellos ya tienen a sus expertos. Ahora tú también tienes a STOP Subastas».
-  const sello = `<svg class="notif__oct" viewBox="0 0 100 100" aria-hidden="true"><path class="o1" d="M29.3 0h41.4L100 29.3v41.4L70.7 100H29.3L0 70.7V29.3z"/><path class="o2" d="M31.4 6h37.2L94 31.4v37.2L68.6 94H31.4L6 68.6V31.4z"/><text x="50" y="59" text-anchor="middle">${esc(plano(N.stop || 'STOP'))}</text></svg>`;
+  // Lo primero es el titular con los botones. La cédula del juzgado va a la derecha, más pequeña y en segundo plano.
   const hero = `<section class="hero" aria-labelledby="hero-t">
   <div class="wrap hero__in">
     <div class="hero__txt">
@@ -181,61 +175,56 @@ add('/', (c) => {
         <a class="btn btn--granate btn--lg" href="#tu-caso">${t(S.botonDiagnostico)} ${icon('arrow', 18)}</a>
         <a class="btn btn--linea btn--lg" href="${c.u('/contacto/')}">${t(S.botonCita)}</a>
       </div>
+      ${garantias('hero__gar')}
     </div>
-    ${N ? `<aside class="hero__notif" aria-label="${esc(plano(N.documento))}">
+    ${N ? `<aside class="hero__notif" aria-hidden="true">
       <div class="notif"><div class="notif__papel">
-        <div class="notif__cab"><span class="notif__sigla" aria-hidden="true">${esc(N.sigla)}</span><p class="notif__org">${t(N.organo)}<span class="notif__doc">${t(N.documento)}</span></p></div>
+        <div class="notif__cab"><span class="notif__sigla">${esc(N.sigla)}</span><p class="notif__org">${t(N.organo)}<span class="notif__doc">${t(N.documento)}</span></p></div>
         <dl class="notif__campos">${(N.campos || []).map(([k, v]) => `<dt>${t(k)}</dt><dd>${t(v)}</dd>`).join('')}</dl>
-        <div class="notif__lineas" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="notif__lineas"><i></i><i></i><i></i></div>
         <p class="notif__req">${t(N.requerimiento)}</p>
-        <div class="notif__fin">
-          <p class="notif__stop">${sello}<span class="visually-hidden">${t(N.stop || 'STOP')}</span></p>
-          <ul class="notif__partes">${(N.partes || []).map((x) => `<li>${t(x)}</li>`).join('')}</ul>
-        </div>
+        <div class="notif__lineas notif__lineas--fin"><i></i><i></i></div>
       </div></div>
-      <div class="notif__pie">
-        <p class="notif__t">${t(N.texto)}</p>
-        <p class="notif__ahora">${t(N.sello)}</p>
-      </div>
     </aside>` : ''}
-    ${garantias('hero__gar')}
   </div>
 </section>`;
   return render(c, {
     title: INICIO.seo.titulo, description: INICIO.seo.descripcion, banda: false, schema: ORG_SCHEMA, bodyClass: 'es-inicio',
     body: `
 ${hero}
-${franjaCompromiso('comp-t', { portada: true })}
 
-<section class="sec" aria-labelledby="qs-t">
+<section class="comp" aria-labelledby="comp-t">
+  <div class="wrap comp__in">
+    <h2 class="comp__t" id="comp-t">${icon('shield', 22)} ${t(S.compromiso.etiqueta)}</h2>
+    <p class="comp__txt">${t(S.compromiso.texto)}</p>
+  </div>
+</section>
+
+<section class="sec qs" aria-labelledby="qs-t">
   <div class="wrap">
-    <div class="qs-cab">
-      <div><p class="kicker">${t(QI.etiqueta)}</p><h2 id="qs-t">${t(QI.titulo)}</h2></div>
-      <div class="qs-cab__txt">${p(QI.texto)}</div>
-    </div>
-    <ul class="socios" aria-label="${esc(plano(QI.equipoTitulo))}">${QS.equipo.fichas.map((f) => `<li class="socio">
-      ${f.foto ? `<img class="socio__foto" src="${esc(f.foto)}" alt="" width="72" height="72" loading="lazy">` : `<span class="socio__foto socio__foto--ini" aria-hidden="true">${esc(iniciales(f.nombre))}</span>`}
-      <div><h3 class="socio__n">${t(f.nombre)}</h3><p class="socio__cargo">${t(f.cargo)}</p>${p(f.texto, 'socio__txt')}</div>
+    <p class="kicker">${t(QI.etiqueta)}</p>
+    <h2 class="titular-sec" id="qs-t">${t(QI.titulo)}</h2>
+    <div class="qs__lead">${p(QI.texto)}</div>
+    <ul class="socios">${QS.equipo.fichas.map((f) => `<li class="socio">
+      ${f.foto ? `<img class="socio__foto" src="${esc(f.foto)}" alt="" width="96" height="96" loading="lazy">` : `<span class="socio__foto socio__foto--ini" aria-hidden="true">${esc(iniciales(f.nombre))}</span>`}
+      <h3 class="socio__n">${t(f.nombre)}</h3>
+      <p class="socio__cargo">${t(f.cargo)}</p>
+      ${p(f.texto, 'socio__txt')}
     </li>`).join('')}</ul>
-    <article class="porque" aria-labelledby="pq-t">
-      <header class="porque__cab">
-        <h3 class="porque__t" id="pq-t">${t(P.titulo)}</h3>
-        ${P.firma ? `<p class="porque__firma"><span class="socio__foto socio__foto--ini" aria-hidden="true">${esc(iniciales(QS.equipo.fichas[0].nombre))}</span><span>${t(P.firma.replace(/^—\s*/, ''))}</span></p>` : ''}
-      </header>
-      <div class="porque__txt">${p(P.texto)}</div>
+    <article class="carta" aria-labelledby="pq-t">
+      <h3 class="carta__t" id="pq-t">${t(P.titulo)}</h3>
+      <div class="carta__txt">${p(P.texto)}</div>
+      ${P.firma ? `<p class="carta__firma">${t(P.firma)}</p>` : ''}
     </article>
-    <p class="qs-mas">${enlaceMas(c, '/quienes-somos/', QI.enlace)}</p>
+    <div class="red">
+      <div><h3 class="red__t">${t(QS.red.titulo)}</h3>${p(QS.red.texto)}</div>
+      <ul class="red__datos">${QS.red.datos.map((d) => `<li><strong>${t(d.cifra)}</strong><span>${t(d.texto)}</span></li>`).join('')}</ul>
+    </div>
+    <p class="centro">${enlaceMas(c, '/quienes-somos/', QI.enlace)}</p>
   </div>
 </section>
 
-<section class="sec sec--suave sec--red" aria-labelledby="red-t">
-  <div class="wrap red">
-    <div><h2 id="red-t">${t(QS.red.titulo)}</h2>${p(QS.red.texto)}</div>
-    ${datosConfianza(QS.red.datos, 'datos--red')}
-  </div>
-</section>
-
-<section class="sec sec--caso" id="tu-caso" aria-labelledby="sit-t">
+<section class="sec sec--suave sec--caso" id="tu-caso" aria-labelledby="sit-t">
   <div class="wrap">
     <div class="sec__head sec__head--split">
       <div><p class="kicker">${t(TSI.etiqueta)}</p><h2 id="sit-t">${t(TSI.titulo)}${TSI.formulario ? ` <span class="sello-form">${icon('letter', 16)} ${t(TSI.formulario)}</span>` : ''}</h2></div>
@@ -245,131 +234,23 @@ ${franjaCompromiso('comp-t', { portada: true })}
   </div>
 </section>
 
-<section class="sec sec--suave" aria-labelledby="ct-t">
+<section class="sec" aria-labelledby="ct-t">
   <div class="wrap">
-    ${cabSeccion(INICIO.comoTrabajamos.etiqueta, INICIO.comoTrabajamos.titulo, enlaceMas(c, '/como-trabajamos/', INICIO.comoTrabajamos.enlace), 'ct-t')}
-    ${pasosLinea(c)}
-  </div>
-</section>
-
-<section class="sec" aria-labelledby="faq-t">
-  <div class="wrap faq-inicio">
-    <div>
-      ${cabSeccion(INICIO.preguntas.etiqueta, INICIO.preguntas.titulo, '', 'faq-t')}${enlaceMas(c, '/preguntas-frecuentes/', INICIO.preguntas.enlace)}
-      <div class="faq-ayuda"><p class="faq-ayuda__t">${t(FAQ.noEncuentras.titulo)}</p>${p(FAQ.noEncuentras.texto)}${contactoDirecto('directo--sm')}</div>
-    </div>
-    <div class="faq">${principales.map((q, i) => faqItem(q, i)).join('')}</div>
-  </div>
-</section>
-
-${cierre(c)}
-${process.env.PREVIEW === '1' ? `<div class="cambia-diseno"><a href="${c.u('/propuesta-b/')}">Ver la propuesta B →</a><a href="./comparar.html">Comparar A y B</a></div>` : ''}`,
-  });
-});
-
-/* ───────────────────────── Propuesta B de portada (solo en la vista previa) ─────────────────────────
-   Mismos textos que la portada; otro diseño: editorial, sobre papel claro, con índice lateral y animaciones. */
-if (process.env.PREVIEW === '1') add('/propuesta-b/', (c) => {
-  const H = INICIO.hero;
-  const N = H.notificacion;
-  const TSI = INICIO.tuSituacion;
-  const QI = INICIO.quienesSomos;
-  const P = QS.porQue;
-  const principales = FAQ.temas.flatMap((x) => x.preguntas).filter((q) => q.principal).slice(0, 5);
-  const rota = (H.tachadoRota || []).filter(Boolean);
-  const titularHero = t(H.titular).replace(/<s class="tachado">.*?<\/s>/, () => `<span class="rota" data-rota>${rota.map((w, i) => `<s class="tachado${i ? '' : ' is-on'}">${esc(w)}</s>`).join('')}</span>`);
-  const partes = plano((N.partes || [])[0] || '').replace(/\.$/, '').split(/,\s*/);
-  const secciones = [['b-qs', QI.etiqueta], ['b-caso', TSI.etiqueta], ['b-proceso', INICIO.comoTrabajamos.etiqueta], ['b-faq', INICIO.preguntas.etiqueta]];
-  const num = (i) => `<span class="b-num">0${i + 1}</span>`;
-  return render(c, {
-    title: INICIO.seo.titulo + ' · Propuesta B', description: INICIO.seo.descripcion, banda: false, bodyClass: 'es-inicio diseno-b',
-    head: `<link rel="stylesheet" href="${c.asset('b.css')}"><script src="${c.asset('b.js')}" defer></script>`,
-    body: `
-<nav class="b-indice" aria-label="Secciones de la portada">${secciones.map(([id, n], i) => `<a href="#${id}" data-b-ind="${id}"><span>0${i + 1}</span><em>${t(n)}</em></a>`).join('')}</nav>
-
-<section class="b-hero" aria-labelledby="b-hero-t">
-  <div class="wrap b-hero__in">
-    <p class="b-hero__k">${t(S.logo.lema)}</p>
-    <h1 class="hero__t b-hero__t" id="b-hero-t"><span class="visually-hidden">${t(H.titularLectores)}</span><span aria-hidden="true">${titularHero}</span></h1>
-    <p class="b-hero__sub">${t(H.subtitulo)}</p>
-    <div class="b-frente" data-b-frente>
-      <ul class="b-frente__lista" aria-label="${esc(plano(N.partes[0]))}">${partes.map((x, i) => `<li style="--i:${i}"><s>${esc(x)}</s></li>`).join('')}</ul>
-      <p class="b-frente__ellos">${t(N.texto)}</p>
-      <p class="b-frente__tu"><svg class="b-oct" viewBox="0 0 100 100" aria-hidden="true"><path d="M29.3 0h41.4L100 29.3v41.4L70.7 100H29.3L0 70.7V29.3z"/><path class="l" d="M31.4 6h37.2L94 31.4v37.2L68.6 94H31.4L6 68.6V31.4z"/><text x="50" y="59" text-anchor="middle">STOP</text></svg><span>${t(N.sello)}</span></p>
-    </div>
-    <div class="b-hero__btns">
-      <a class="btn btn--granate btn--lg" href="#b-caso">${t(S.botonDiagnostico)} ${icon('arrow', 18)}</a>
-      <a class="btn btn--wa btn--lg" href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 20)} ${t(S.whatsappBoton)}</a>
-    </div>
-    ${garantias('b-hero__gar')}
-  </div>
-</section>
-
-<section class="b-comp" aria-labelledby="b-comp-t">
-  <div class="wrap b-comp__in">
-    <h2 class="b-comp__t" id="b-comp-t">${icon('shield', 22)} ${t(S.compromiso.etiqueta)}</h2>
-    <p class="b-comp__txt">${t(S.compromiso.texto)}</p>
-  </div>
-</section>
-
-<section class="b-sec" id="b-qs" aria-labelledby="b-qs-t">
-  <div class="wrap">
-    <header class="b-cab">${num(0)}<p class="b-cab__k">${t(QI.etiqueta)}</p></header>
-    <h2 class="b-grande" id="b-qs-t">${t(QI.titulo)}</h2>
-    <div class="b-qs">
-      <div class="b-qs__txt">${p(QI.texto)}</div>
-      <ul class="b-socios">${QS.equipo.fichas.map((f) => `<li><span class="b-socios__ini" aria-hidden="true">${esc(iniciales(f.nombre))}</span><div><strong>${t(f.nombre)}</strong><span>${t(f.cargo)}</span></div></li>`).join('')}</ul>
-    </div>
-    <article class="b-carta" aria-labelledby="b-pq-t">
-      <h3 class="b-carta__t" id="b-pq-t">${t(P.titulo)}</h3>
-      <div class="b-carta__txt">${p(P.texto)}</div>
-      <p class="b-carta__firma">${t(P.firma)}</p>
-    </article>
-    <div class="b-red">
-      <div><h3 class="b-red__t">${t(QS.red.titulo)}</h3>${p(QS.red.texto)}</div>
-      <ul class="b-red__datos">${QS.red.datos.map((d) => `<li><strong>${t(d.cifra)}</strong><span>${t(d.texto)}</span></li>`).join('')}</ul>
-    </div>
-    <p>${enlaceMas(c, '/quienes-somos/', QI.enlace)}</p>
-  </div>
-</section>
-
-<section class="b-sec b-sec--papel" id="b-caso" aria-labelledby="b-caso-t">
-  <div class="wrap">
-    <header class="b-cab">${num(1)}<p class="b-cab__k">${t(TSI.etiqueta)}</p></header>
-    <h2 class="b-grande" id="b-caso-t">${t(TSI.titulo)}</h2>
-    ${cuestionario(c, { portada: true })}
-  </div>
-</section>
-
-<section class="b-sec" id="b-proceso" aria-labelledby="b-proceso-t">
-  <div class="wrap">
-    <header class="b-cab">${num(2)}<p class="b-cab__k">${t(INICIO.comoTrabajamos.etiqueta)}</p></header>
-    <h2 class="b-grande" id="b-proceso-t">${t(INICIO.comoTrabajamos.titulo)}</h2>
-    <ol class="b-pasos" data-b-pasos>${CT.pasos.map((x, i) => `<li style="--i:${i}"><span class="b-pasos__n">${i + 1}</span><h3>${t(x.titulo)}</h3>${p(x.resumen)}</li>`).join('')}<li class="b-pasos__barra" aria-hidden="true"><i></i></li></ol>
+    <p class="kicker">${t(INICIO.comoTrabajamos.etiqueta)}</p>
+    <h2 class="titular-sec" id="ct-t">${t(INICIO.comoTrabajamos.titulo)}</h2>
+    <ol class="proceso" data-proceso>${CT.pasos.map((x, i) => `<li><span class="proceso__n">${i + 1}</span><h3>${t(x.titulo)}</h3>${p(x.resumen)}</li>`).join('')}<li class="proceso__barra" aria-hidden="true"><i></i></li></ol>
     <p>${enlaceMas(c, '/como-trabajamos/', INICIO.comoTrabajamos.enlace)}</p>
   </div>
 </section>
 
-<section class="b-sec b-sec--papel" id="b-faq" aria-labelledby="b-faq-t">
-  <div class="wrap">
-    <header class="b-cab">${num(3)}<p class="b-cab__k">${t(INICIO.preguntas.etiqueta)}</p></header>
-    <h2 class="b-grande" id="b-faq-t">${t(INICIO.preguntas.titulo)}</h2>
-    <div class="b-faq" data-b-faq>
-      <ul class="b-faq__lista" role="tablist" aria-label="${esc(plano(INICIO.preguntas.etiqueta))}">${principales.map((q, i) => `<li><button type="button" role="tab" id="bq-${i}" aria-controls="br-${i}" aria-selected="${i === 0}" data-b-q="${i}"><span>0${i + 1}</span>${t(q.pregunta)}</button></li>`).join('')}</ul>
-      <div class="b-faq__resp">${principales.map((q, i) => `<div role="tabpanel" id="br-${i}" aria-labelledby="bq-${i}" data-b-r="${i}"${i ? ' hidden' : ''}><p class="b-faq__q">${t(q.pregunta)}</p>${p(q.respuesta)}</div>`).join('')}
-        <div class="b-faq__mas"><p>${t(FAQ.noEncuentras.titulo)}</p>${contactoDirecto('directo--sm')}</div>
-      </div>
-    </div>
-    <p>${enlaceMas(c, '/preguntas-frecuentes/', INICIO.preguntas.enlace)}</p>
-  </div>
-</section>
+${cierre(c)}
 
-<div class="cambia-diseno"><a href="${c.u('/')}">← Volver al diseño A</a><a href="../comparar.html">Comparar A y B</a></div>
-<section class="b-cierre" aria-labelledby="b-cierre-t">
-  <div class="wrap">
-    <h2 class="b-cierre__t" id="b-cierre-t">${t(INICIO.cierre.texto)}</h2>
-    <div class="b-cierre__btns"><a class="btn btn--blanco btn--lg" href="${c.u('/contacto/')}">${t(INICIO.cierre.titulo)} ${icon('arrow', 18)}</a><a class="btn btn--linea-claro btn--lg" href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 20)} ${t(S.whatsappBoton)}</a></div>
-    ${garantias('garantias--claro')}
+<section class="sec" aria-labelledby="faq-t">
+  <div class="wrap faq-centro">
+    <p class="kicker">${t(INICIO.preguntas.etiqueta)}</p>
+    <h2 class="titular-sec" id="faq-t">${t(INICIO.preguntas.titulo)}</h2>
+    <div class="faq">${principales.map((q, i) => faqItem(q, i)).join('')}</div>
+    <p class="centro">${enlaceMas(c, '/preguntas-frecuentes/', INICIO.preguntas.enlace)}</p>
   </div>
 </section>`,
   });
@@ -541,10 +422,10 @@ add('/quienes-somos/', (c) => render(c, {
     </li>`).join('')}</ul>
   </div>
 </section>
-<section class="sec sec--suave sec--red" aria-labelledby="red-t">
+<section class="sec" aria-labelledby="red-t">
   <div class="wrap red">
-    <div><h2 id="red-t">${t(QS.red.titulo)}</h2>${p(QS.red.texto)}</div>
-    ${datosConfianza(QS.red.datos, 'datos--red')}
+    <div><h2 class="red__t" id="red-t">${t(QS.red.titulo)}</h2>${p(QS.red.texto)}</div>
+    <ul class="red__datos">${QS.red.datos.map((d) => `<li><strong>${t(d.cifra)}</strong><span>${t(d.texto)}</span></li>`).join('')}</ul>
   </div>
 </section>
 ${franjaCompromiso('comp-qs')}`,
@@ -604,10 +485,6 @@ setPagina('/404.html');
 const notFound = pages.find((x) => x.path === '/404/').render({ path: '/404/', u: (h) => h, asset: (f) => '/assets/' + f });
 writeFileSync(join(OUT, '404.html'), notFound);
 cpSync(join(ROOT, 'src/assets'), join(OUT, 'assets'), { recursive: true });
-// La propuesta B de portada solo va en la vista previa.
-if (process.env.PREVIEW !== '1') for (const f of ['b.css', 'b.js']) rmSync(join(OUT, 'assets', f), { force: true });
-// Vista previa: página para ver las dos portadas una al lado de la otra.
-else cpSync(join(ROOT, 'src/comparar.html'), join(OUT, 'comparar.html'));
 
 // Script de envío de los formularios (PHP propio en Hostinger), con los datos de contenido/.
 {
@@ -628,7 +505,7 @@ if (process.env.PREVIEW === '1') {
   writeFileSync(css, readFileSync(css, 'utf8').replace(/url\('fonts\/([^']+)'\)/g, (_, f) => `url(data:font/woff2;base64,${readFileSync(join(ROOT, 'src/assets/fonts', f)).toString('base64')})`));
 }
 
-const urls = pages.filter((x) => x.path !== '/404/' && !x.path.startsWith('/propuesta')).map((x) => `  <url><loc>${E.dominio}${x.path}</loc></url>`).join('\n');
+const urls = pages.filter((x) => x.path !== '/404/').map((x) => `  <url><loc>${E.dominio}${x.path}</loc></url>`).join('\n');
 writeFileSync(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
 writeFileSync(join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${E.dominio}/sitemap.xml\n`);
 writeFileSync(join(OUT, '.htaccess'), `# Hostinger (Apache)

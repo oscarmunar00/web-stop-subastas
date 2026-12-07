@@ -40,6 +40,7 @@ function header(c, S) {
     ${logo(c, S)}
     <nav class="nav" aria-label="Principal"><ul>${links}</ul></nav>
     <div class="header__cta">
+      <a class="header__tel" href="${esc(S.empresa.telefonoEnlace)}" aria-label="Llámanos al ${esc(S.empresa.telefono)}">${icon('phone', 18)}<span>${esc(S.empresa.telefono)}</span></a>
       ${btnCita(c, S, 'btn--sm header__btn')}
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú"><span></span><span></span><span></span></button>
     </div>
@@ -106,7 +107,7 @@ function footer(c, S, PERFILES) {
   </div>
 </footer>
 ${E.whatsappEnlace ? `<a class="wa-flota" href="${esc(E.whatsappEnlace)}" rel="noopener" aria-label="${esc(plano(S.whatsappBoton || 'WhatsApp'))}">${icon('whatsapp', 26)}<span>${t(S.whatsappCorto || 'WhatsApp')}</span></a>` : ''}
-<div class="barra-movil"><a class="btn btn--granate btn--block" href="${c.u('/contacto/')}">${t(S.botonCita)} ${icon('arrow', 18)}</a></div>`;
+<div class="barra-movil"><a class="btn btn--linea barra-movil__tel" href="${esc(E.telefonoEnlace)}" aria-label="Llámanos al ${esc(E.telefono)}">${icon('phone', 18)} ${t(S.llamarBoton || 'Llamar')}</a><a class="btn btn--granate" href="${c.u('/contacto/')}">${t(S.botonCita)} ${icon('arrow', 18)}</a></div>`;
 }
 
 export function page(c, S, PERFILES, { title, description, body, banda = true, head = '', bodyClass = '', schema = null }) {
@@ -141,11 +142,6 @@ ${body}
 ${banda ? bandaCita(c, S) : ''}
 ${footer(c, S, PERFILES)}
 <script src="${c.asset('main.js')}" defer></script>
-${PREVIEW ? `<script>/* Solo vista previa: página «Comparar portadas» (bajar las dos a la vez) */
-if (window.parent !== window) { let remoto = 0; const max = () => Math.max(1, document.documentElement.scrollHeight - innerHeight);
-  addEventListener('scroll', () => { if (Date.now() - remoto > 200) parent.postMessage({ tipo: 'stop-scroll', r: scrollY / max() }, '*'); }, { passive: true });
-  addEventListener('message', (e) => { if (e.data && e.data.tipo === 'stop-ir') { remoto = Date.now(); scrollTo(0, e.data.r * max()); } });
-  document.querySelectorAll('.cambia-diseno').forEach((a) => a.remove()); }</script>` : ''}
 </body>
 </html>
 `;

@@ -42,8 +42,8 @@ Si algo de la web contradice este archivo, manda este archivo.
 - No poner precios ni honorarios en la web (de momento).
 
 ## Mensajes obligatorios
-- Aviso de ocupación (6 dic 2026): ya no es discreto. Va en una tarjeta «Nuestro compromiso» bien visible justo bajo el
-  hero (montada sobre su borde), y se repite en Quiénes somos y en el perfil 6. El cliente quiere la frase completa (probó
+- Aviso de ocupación (6 dic 2026): ya no es discreto. Va en la franja «Nuestro compromiso» (frase centrada y grande entre
+  dos líneas finas, 7 dic 2026) justo bajo el hero, y se repite en Quiénes somos y en el perfil 6. El cliente quiere la frase completa (probó
   a dejar solo la segunda y no le gustó): «Ayudamos a familias y residentes que quieren regularizar su situación
   frente a bancos, fondos e inversores. No representamos a quien ocupa ilegalmente la vivienda de un particular.»
   No confundir con plataformas tipo "Stop Desahucios".
@@ -95,31 +95,36 @@ Si algo de la web contradice este archivo, manda este archivo.
 
 ## Decisiones ya tomadas (no volver a plantearlas salvo que el cliente lo pida)
 - Portada (6 dic 2026): titular "Que gane ~~el banco~~ tu familia" (el banco tachado, "tu familia" en granate cursiva),
-  subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti." Al lado, una cédula de
-  notificación ilustrativa (sin juzgado ni número reales) con el sello de STOP "Ahora tú también". Debajo del hero, el aviso
-  «No representamos a quien ocupa ilegalmente la vivienda de un particular.» en grande. Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
+  subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti." Al lado, más pequeña y en
+  segundo plano, una cédula de notificación ilustrativa (sin juzgado ni número reales). Debajo del hero, «Nuestro compromiso». Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
 - Textos de la portada: entregados por el cliente el 6 dic 2026 y aplicados literales en `contenido/inicio.json`.
   Los textos que entrega el cliente se ponen tal cual, sin cambiar palabras.
 - Los 4 pasos de "Cómo trabajamos": Cita gratuita · Análisis y propuesta · Valoras las opciones · Negociamos hasta resolverlo
   (6 dic 2026: el cliente pidió que los títulos se entiendan solos; los títulos 3 y 4 son propuesta de Claude, por revisar).
-- Orden de la portada (6 dic 2026): hero → Nuestro compromiso → Quiénes somos (socios y «Por qué existe STOP Subastas»)
-  → red de colaboradores → Cuéntanos tu caso (cuestionario) → Cómo trabajamos → Preguntas → cierre. Criterio del
-  cliente: primero se conoce para qué existe STOP Subastas; después se valora el caso y se explica el proceso.
-- Cédula del hero (6 dic 2026): papel de juzgado (con sus renglones grises), el sello octogonal STOP justo encima de
-  «Fondos buitre, inversores oportunistas, empresas de desocupación.» y, fuera del papel, «Ellos ya tienen a sus
-  expertos. Ahora tú también tienes a STOP Subastas.», con animación.
-- «Por qué existe STOP Subastas»: profesional y elegante (nada de notas, pósits ni cinta). Los tres párrafos con el mismo
-  estilo: el texto no tiene cortes.
+- Diseño final de la portada (7 dic 2026): el cliente comparó dos diseños (A y B) y eligió por partes. Ya no hay propuesta B.
+  Orden: hero → Nuestro compromiso → Quiénes somos (socios, «Por qué existe STOP Subastas», red de colaboradores) →
+  Cuéntanos tu caso (cuestionario) → Cómo trabajamos → cierre «Cada día que pasa, el banco gana terreno…» → Preguntas.
+  Criterio del cliente: primero se conoce para qué existe STOP Subastas; después se valora el caso y se explica el proceso.
+  - Hero (del A): primero el titular, los botones y las garantías; el conjunto centrado. La línea que tacha va centrada
+    en la palabra (empieza algo por debajo de la mitad de las letras y acaba algo por encima).
+  - Cédula del hero: solo el papel de juzgado (cabecera, campos, renglones grises y requerimiento), más pequeño y a la
+    derecha; en móvil no sale. Quitados (7 dic 2026) la lista «Fondos buitre…», el octógono STOP y «Ellos ya tienen a sus
+    expertos / Ahora tú también…».
+  - Nuestro compromiso y Quiénes somos (del B): sin numeración «01», titulares grandes; Óscar y Outman en tarjetas
+    centradas con su descripción; carta «Por qué existe» y red de colaboradores como en el B. Profesional y elegante
+    (nada de notas, pósits ni cinta).
+  - Cuéntanos tu caso (del A). Cómo trabajamos (del B): la barra avanza con el scroll, sin numeración antes del titular.
+  - Cierre (del B): banda granate a todo el ancho, antes de las preguntas. Preguntas (del A): centradas, sin el recuadro
+    «¿No encuentras tu pregunta?», con «Ver todas las preguntas» debajo.
 - Diseño homogéneo (6 dic 2026): sin cortes bruscos de color entre secciones; fondos blanco y gris muy claro, el granate
-  para subrayar. Oscuro solo en el pie; el cierre granate va como panel redondeado.
+  para subrayar. Oscuro solo en el pie y el cierre granate de la portada.
 - Cuéntanos tu caso (6 dic 2026): poco texto. Una fila con los 6 casos (nombre corto); al pulsar uno se ven 3 de sus
   preguntas, «Empezar» y la opción de hablar por WhatsApp o teléfono. El cuestionario se abre en la misma portada.
-- Cómo trabajamos en portada: la línea se dibuja del paso 1 al 4 cuando aparece en pantalla.
 - Cierre: la frase entera con el mismo tamaño y peso; debajo, el botón «Pide tu cita gratuita» y WhatsApp.
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
-- Propuesta B de portada (6 dic 2026): diseño completamente distinto con los mismos textos, en `/propuesta-b/`. Solo
-  existe en la vista previa (no va a `site/` ni al sitemap) hasta que el cliente elija.
+- Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la
+  barra inferior del móvil («Llámanos») y en el pie.
 - Tipografía: serif (Source Serif) para títulos y frases destacadas; Arial para el texto, etiquetas y botones; letra de
   máquina solo dentro del papel de la cédula.
 - Formularios: script PHP propio (`enviar.php`); nada de Web3Forms ni servicios externos.
