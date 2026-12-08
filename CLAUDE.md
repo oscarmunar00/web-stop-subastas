@@ -203,8 +203,18 @@ Si algo de la web contradice este archivo, manda este archivo.
   `fotos/despacho-1..3`); en la web real van en `contacto.json` → ubicacion.fotos[i].src. Textos: PROPUESTA.
   Mapa de Google (segunda petición del 8 dic: «quiero que se vea el mapa»): va al lado del texto. La Política de cookies
   dice que la web no usa cookies de terceros sin pedir permiso, así que el mapa se carga al pulsar «Ver el mapa» (con un
-  aviso de una línea) y se recuerda durante la visita. Para que salga directamente habría que cambiar la Política de
-  cookies, y eso necesita el permiso del cliente.
+  aviso de una línea) y se recuerda durante la visita. Tercera petición del 8 dic: el cliente quiere «el típico mapita
+  de Google Maps que te sale directamente». Ya sale directo en la vista previa en Chrome (PREVIEW=1, los HTML sueltos);
+  en la web de Hostinger sale directo cuando `contacto.json` → ubicacion.mapaDirecto sea true, y eso exige cambiar antes
+  la Política de cookies (pendiente del permiso del cliente). En el artefacto no se puede ver ningún mapa (no deja
+  cargar otras webs): se muestra un aviso.
+- **Quiénes somos rehecha (8 dic 2026, pedido por el cliente)**: cabecera con titular a la izquierda y foto del
+  despacho a la derecha (`quienes-somos.json` → cabecera.src; desde la vista previa, documento `fotos/qs-cabecera`);
+  «Por qué existe STOP Subastas» como nota del fundador (hoja blanca, capitular, la frase «Una casa no es un activo
+  más.» en grande y firma), con la foto de los dos socios al lado; texto sin dos puntos (al cliente no le gustan en sus
+  redacciones). Equipo de 4 personas: Óscar, Outman y 2 fichas PENDIENTES (nombre, cargo, texto y foto); fotos de
+  ficha en equipo.fichas[i].foto o desde la vista previa (`fotos/equipo-1..4`). Después, la red de abogados, Dónde
+  estamos (con mapa) y Nuestro compromiso.
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la

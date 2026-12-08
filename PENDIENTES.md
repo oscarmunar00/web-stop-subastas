@@ -30,10 +30,13 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 - titular que invita a hacer el diagnóstico
 
 ## /quienes-somos/
+- foto del despacho
 - foto de Óscar y Outman juntos
 - foto
+- nombre
+- cargo
+- dos o tres líneas sobre su formación y lo que hace por el cliente
 - foto del despacho (principal)
-- foto del despacho
 
 ## /contacto/
 - foto del despacho (principal)

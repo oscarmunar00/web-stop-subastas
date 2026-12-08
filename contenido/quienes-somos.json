@@ -7,10 +7,18 @@
   "etiqueta": "Quiénes somos",
   "titulo": "Expertos en defenderte frente a quien abusa de ti.",
   "entradilla": "Somos una asesoría jurídica y financiera especializada en viviendas con hipotecas impagadas o que ya pertenecen a un banco o un fondo buitre. Te defendemos frente a bancos, fondos buitre, inversores y empresas de desocupación que intimidan en lugar de mediar.",
+  "cabecera": {
+    "_ayuda": "Foto de la cabecera de Quiénes somos (8 dic 2026, pedido por el cliente): una foto del despacho a la derecha del titular. Guárdala en src/assets/fotos/ y pon su nombre en 'src'. Mientras esté vacío se ve un hueco PENDIENTE. Se puede subir desde la vista previa. 'pie', 'boton' y 'enlaceEquipo': PROPUESTA de Claude.",
+    "src": "",
+    "alt": "Despacho de STOP Subastas en El Campello (Alicante)",
+    "pendiente": "PENDIENTE: foto del despacho",
+    "pie": "Nuestra oficina en El Campello (Alicante)",
+    "enlaceEquipo": "Conoce al equipo"
+  },
   "porQue": {
     "titulo": "Por qué existe STOP Subastas",
-    "texto": "Entré en este sector por la otra puerta: la de los inversores. Me propusieron trabajar para quienes compran deudas y viviendas de familias en apuros, y vi cómo funcionaba por dentro: personas que no conocen sus derechos, acuerdos injustos presentados como la única salida y prisa para que firmen cuanto antes.\n\nDije que no. Una casa no es un activo más: es lo que te permite dormir tranquilo, criar a tus hijos, estudiar, trabajar… respirar sin una piedra en el pecho. No iba a ganar dinero aprovechándome de que alguien está asustado y no sabe lo que tiene.\n\nAsí que hice lo contrario. Fundé STOP Subastas, y hoy lo hago junto a Outman Amal, para poner al servicio de las familias todo lo que sabemos de cómo piensan y negocian los fondos. Es el camino largo, pero es el único que encaja con nuestros valores.",
-    "firma": "— Óscar Munar Gisbert, fundador",
+    "texto": "Entré en este sector por la otra puerta, la de los inversores. Me propusieron trabajar para quienes compran deudas y viviendas de familias en apuros, y desde dentro vi cómo funcionaba. Vi a personas que no conocían sus derechos, acuerdos injustos que se presentaban como la única salida y mucha prisa para que firmaran cuanto antes.\n\nDije que no. Una casa no es un activo más. Es el lugar donde descansas, donde crías a tus hijos, donde estudias y trabajas, el sitio en el que puedes respirar sin una piedra en el pecho. No iba a ganar dinero aprovechándome del miedo de alguien que no sabe lo que tiene.\n\nPor eso hice lo contrario. Fundé STOP Subastas, que hoy dirijo junto a Outman Amal, para poner al servicio de las familias todo lo que sabemos sobre cómo piensan y negocian los bancos y los fondos. Es el camino largo, pero es el único que encaja con nuestros valores.",
+    "firma": "Óscar Munar Gisbert",
     "foto": {
       "_ayuda": "Foto de Óscar y Outman junto a la carta. Cuando esté, guarda la foto en src/assets/fotos/ y pon su nombre en 'src' (por ejemplo fotos/socios.jpg). Mientras 'src' esté vacío se ve un hueco marcado como PENDIENTE. 'pie' y 'cargo': PROPUESTA de Claude (7 dic 2026).",
       "src": "",
@@ -18,10 +26,16 @@
       "pendiente": "PENDIENTE: foto de Óscar y Outman juntos",
       "pie": "Óscar Munar Gisbert y Outman Amal",
       "cargo": "Socios directores"
-    }
+    },
+    "_ayuda": "Nota del fundador (8 dic 2026). El cliente pidió una redacción más profesional y sin dos puntos; el texto es PROPUESTA de Claude a partir del suyo, sin añadir hechos. 'destacado' es la frase que se ve en grande dentro de la nota. Los párrafos se separan con una línea en blanco (\\n\\n).",
+    "etiqueta": "Nota del fundador",
+    "destacado": "Una casa no es un activo más.",
+    "firmaCargo": "Fundador y socio director de STOP Subastas"
   },
   "equipo": {
+    "_ayuda": "Equipo: somos 4 personas (8 dic 2026). Fichas 3 y 4 pendientes de nombre, cargo, texto y foto. 'entradilla': PROPUESTA de Claude. Fotos de cada ficha: guárdalas en src/assets/fotos/ y pon su nombre en 'foto' (por ejemplo fotos/oscar.jpg); se pueden subir desde la vista previa.",
     "titulo": "El equipo",
+    "entradilla": "Somos cuatro personas y trabajamos solo para quien vive en la vivienda.",
     "fichas": [
       {
         "nombre": "Óscar Munar Gisbert",
@@ -33,6 +47,18 @@
         "nombre": "Outman Amal",
         "cargo": "Socio director · Experto inmobiliario y analista",
         "texto": "Graduado en Derecho y con amplia experiencia en el sector inmobiliario. Valora cada vivienda y estructura cada operación para que nuestro cliente obtenga el mayor beneficio posible.",
+        "foto": ""
+      },
+      {
+        "nombre": "PENDIENTE: nombre",
+        "cargo": "PENDIENTE: cargo",
+        "texto": "PENDIENTE: dos o tres líneas sobre su formación y lo que hace por el cliente",
+        "foto": ""
+      },
+      {
+        "nombre": "PENDIENTE: nombre",
+        "cargo": "PENDIENTE: cargo",
+        "texto": "PENDIENTE: dos o tres líneas sobre su formación y lo que hace por el cliente",
         "foto": ""
       }
     ]

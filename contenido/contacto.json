@@ -67,8 +67,10 @@
     "comoLlegar": "Cómo llegar",
     "mapa": "https://www.google.com/maps/search/?api=1&query=Carrer+de+Sant+Bartomeu+35%2C+03560+El+Campello%2C+Alicante",
     "mapaEmbed": "https://www.google.com/maps?q=Carrer+de+Sant+Bartomeu+35,+03560+El+Campello,+Alicante,+Espa%C3%B1a&z=16&output=embed",
+    "mapaDirecto": false,
     "verMapa": "Ver el mapa",
     "avisoMapa": "El mapa lo muestra Google Maps: al abrirlo, Google puede usar cookies.",
+    "avisoVistaPrevia": "Aquí se verá el mapa de Google. La vista previa no deja mostrar mapas de otras webs; ábrelo en Chrome para verlo.",
     "etiquetaMapa": "STOP Subastas",
     "fotos": [
       {

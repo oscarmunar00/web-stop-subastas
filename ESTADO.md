@@ -26,6 +26,9 @@ Nada se inventa:
 - No se abre ningún PR ni se publica en Hostinger sin que el cliente lo pida.
 
 ## Hecho
+- **8 dic 2026 — Quiénes somos rehecha**: foto del despacho en la cabecera, nota del fundador, equipo de 4 (2 fichas
+  PENDIENTES) y mapa de Google directo en la vista previa en Chrome. Fotos nuevas que se pueden subir desde la vista
+  previa: cabecera, 4 del equipo. HTML suelto: `sueltos/STOP Subastas - quienes somos.html`.
 - **8 dic 2026 — Revisión de Quiénes somos con el cliente (en curso)**: titular «Expertos en defenderte frente a quien
   abusa de ti.» (del cliente); la entradilla nombra a bancos, fondos buitre, inversores y empresas de desocupación
   (segunda frase PROPUESTA).

@@ -141,17 +141,17 @@ ${footer(c, S, PERFILES)}
 }
 
 // Cabecera de página interior.
-export function phero(c, { etiqueta = '', titulo, entradilla = '', migas = [], extra = '', cls = '' }) {
+export function phero(c, { etiqueta = '', titulo, entradilla = '', migas = [], extra = '', cls = '', aside = '' }) {
   const crumbs = migas.length
     ? `<nav class="migas" aria-label="Estás en"><ol><li><a href="${c.u('/')}">Inicio</a></li>${migas.map(([tx, h], i) => (i === migas.length - 1 ? `<li aria-current="page">${t(tx)}</li>` : `<li><a href="${c.u(h)}">${t(tx)}</a></li>`)).join('')}</ol></nav>`
     : '';
   return `<section class="phero${cls ? ' ' + cls : ''}">
-  <div class="wrap phero__in">
+  <div class="wrap phero__in${aside ? ' phero__in--aside' : ''}">${aside ? '<div class="phero__col">' : ''}
     ${crumbs}
     ${etiqueta ? `<p class="kicker">${t(etiqueta)}</p>` : ''}
     <h1 class="phero__t">${t(titulo)}</h1>
     ${entradilla ? `<div class="lead">${p(entradilla)}</div>` : ''}
-    ${extra}
+    ${extra}${aside ? `</div>${aside}` : ''}
   </div>
 </section>`;
 }

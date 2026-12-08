@@ -182,7 +182,7 @@
       };
       if (assets) {
         const caja = document.createElement('div'); caja.className = 'ed-foto';
-        const etq = cual.startsWith('despacho') ? 'Subir foto del despacho' : 'Subir foto de los socios';
+        const etq = fig.dataset.etq || 'Subir foto de los socios';
         caja.innerHTML = '<label>📷 <span>' + etq + '</span><input type="file" accept="image/jpeg,image/png,image/webp"></label>';
         fig.appendChild(caja);
         if (!$('img', fig)) fig.classList.add('ed-vacia');

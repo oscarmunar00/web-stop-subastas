@@ -806,3 +806,54 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .mapa.is-cargado .mapa__fondo, .mapa.is-cargado .mapa__marca { display: none; }
 @media (min-width: 700px) { .ubic__fotos { grid-template-columns: repeat(3, 1fr); gap: 16px; } .foto-desp:first-child { grid-column: auto; } }
 @media (min-width: 900px) { .ubic__grid { grid-template-columns: 5fr 7fr; gap: 72px; } .mapa { aspect-ratio: 4 / 3; } }
+
+/* ── Quiénes somos (8 dic 2026): cabecera con foto del despacho, nota del fundador y equipo de 4 ── */
+.phero__in--aside { display: grid; gap: 32px; align-items: center; }
+.phero--qs .hero__btns { align-items: flex-start; }
+.phero--qs .link-btn { color: var(--tinta); min-height: 48px; }
+.phero--qs .link-btn .ico { transform: rotate(90deg); color: var(--granate); }
+.foto-cab { position: relative; margin: 0; border-radius: 24px; overflow: hidden; aspect-ratio: 4 / 3; background: var(--gris-1); box-shadow: 0 34px 64px -38px rgba(0, 0, 0, .5); }
+.foto-cab img { width: 100%; height: 100% !important; object-fit: cover; display: block; }
+.foto-cab__pie { position: absolute; left: 16px; bottom: 16px; display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 12px; background: rgba(255, 255, 255, .95); box-shadow: var(--sombra); font-size: .88rem; font-weight: 700; color: var(--tinta); }
+.foto-cab__pie .ico { color: var(--granate); flex: none; }
+.foto-cab .ed-foto { inset: 16px 16px auto auto; }
+@media (min-width: 900px) {
+  .phero__in--aside { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(48px, 6vw, 96px); }
+  .phero__in--aside .migas { grid-column: 1 / -1; }
+  .foto-cab { aspect-ratio: 4 / 4.4; }
+}
+/* Nota del fundador: una hoja con la cita en grande y la firma */
+.nota { position: relative; background: #fff; border: 1px solid var(--gris-2); border-radius: 22px; padding: 34px 24px 30px; box-shadow: 0 30px 60px -44px rgba(0, 0, 0, .45); }
+.nota::before { content: '\201C'; position: absolute; top: -6px; right: 22px; font: 700 7.5rem/1 var(--serif); color: var(--granate); opacity: .12; pointer-events: none; }
+.nota h2 { font-size: clamp(1.7rem, 1.3rem + 1.6vw, 2.5rem); margin-bottom: 24px; max-width: 18ch; }
+.nota__txt p { color: var(--gris-7); font-size: 1.06rem; line-height: 1.75; margin-bottom: 1.1em; }
+.nota__txt > p:first-child::first-letter { float: left; font: 600 3.6em/.8 var(--serif); color: var(--granate); margin: .08em .1em 0 0; }
+.nota__cita { margin: 28px 0 30px; padding: 4px 0 4px 22px; border-left: 3px solid var(--granate); }
+.nota__cita p { margin: 0 !important; font: italic 500 clamp(1.45rem, 1.15rem + 1.3vw, 2.1rem)/1.25 var(--serif) !important; color: var(--tinta) !important; }
+.nota__firma { display: grid; gap: 4px; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--gris-2); }
+.nota__nombre { font: italic 600 1.5rem/1.2 var(--serif); color: var(--granate); }
+.nota__cargo { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gris-6); }
+@media (min-width: 900px) { .nota { padding: 56px 60px 48px; } .nota-sec .carta { grid-template-columns: 4fr 7fr; gap: 56px; } }
+/* Equipo de cuatro */
+.sec__sub { color: var(--gris-7); font-size: 1.08rem; max-width: 52ch; margin: 10px 0 0; }
+.equipo--4 .ficha__foto { aspect-ratio: 4 / 5; margin: 0; overflow: hidden; }
+.equipo--4 .ficha__foto img { height: 100% !important; display: block; }
+.ficha__hueco { position: absolute; inset: 0; display: grid; place-items: center; }
+.equipo--4 .ficha__txt { padding: 20px 20px 24px; }
+.equipo--4 .ficha__txt h3 { font-size: 1.35rem; }
+.equipo--4 .ficha__cargo { font-size: .74rem; }
+.equipo--4 .ficha__txt > p:last-child { font-size: .95rem; }
+.ficha__foto .ed-foto { inset: auto 10px 10px auto; } .ficha__foto .ed-foto label { padding: 9px 12px; font-size: 13px; }
+@media (min-width: 600px) { .equipo--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .equipo--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; } }
+@media (max-width: 599px) {
+  .equipo--4 { gap: 14px; }
+  .equipo--4 .ficha { grid-template-columns: 38% minmax(0, 1fr); grid-template-rows: auto; }
+  .equipo--4 .ficha__foto { aspect-ratio: auto; min-height: 100%; }
+  .equipo--4 .ficha__ini { font-size: 2.2rem; }
+  .equipo--4 .ficha__pend { left: 8px; bottom: 8px; font-size: .7rem; }
+  .equipo--4 .ficha__txt { padding: 16px 16px 18px; }
+  .equipo--4 .ficha__txt h3 { font-size: 1.15rem; }
+  .equipo--4 .ficha__cargo { font-size: .66rem; margin-bottom: 8px; }
+  .equipo--4 .ficha__txt > p:last-child { font-size: .88rem; line-height: 1.5; }
+}

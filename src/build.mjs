@@ -53,13 +53,15 @@ const cabSeccion = (etiqueta, titulo, aside = '', id = '') => `<div class="sec__
 // Franja «Nuestro compromiso» (portada, Quiénes somos y perfil 6).
 // «Dónde estamos»: dirección, enlace a Google Maps (solo enlace, sin mapa incrustado: no carga nada de terceros) y
 // fotos del despacho. Va en Contacto y en Quiénes somos.
-const ubicacion = (c, id = 'ubic-t') => {
+const EDITOR = process.env.EDITOR === '1', PREVIEW = process.env.PREVIEW === '1';
+const ubicacion = (c, id = 'ubic-t', cls = 'sec--suave') => {
   const U = CO.ubicacion; if (!U) return '';
-  const foto = (F, i) => `<figure class="foto-desp" data-foto="despacho-${i + 1}">${F.src
+  const directo = !EDITOR && (PREVIEW || U.mapaDirecto === true);
+  const foto = (F, i) => `<figure class="foto-desp" data-foto="despacho-${i + 1}" data-etq="Subir foto del despacho">${F.src
     ? `<img src="${esc(c.asset(F.src))}" alt="${esc(plano(F.alt || ''))}" loading="lazy" width="1200" height="900">`
     : `<div class="foto-desp__hueco" data-hueco role="img" aria-label="${esc(plano(F.alt || ''))}">${icon('pin', 28)}<span>${t(F.pendiente || 'PENDIENTE: foto')}</span></div>`}</figure>`;
   return `
-<section class="sec sec--suave ubic" aria-labelledby="${id}">
+<section class="sec ${cls} ubic" aria-labelledby="${id}">
   <div class="wrap ubic__grid">
     <div class="ubic__txt">
       <p class="kicker">${t(U.etiqueta)}</p>
@@ -71,16 +73,16 @@ const ubicacion = (c, id = 'ubic-t') => {
         ${btnCita(c, S)}
       </div>
     </div>
-    <div class="mapa" data-mapa="${esc(U.mapaEmbed)}" data-titulo="${esc('Mapa: ' + E.domicilio)}">
+    ${directo ? `<div class="mapa is-cargado"><iframe src="${esc(U.mapaEmbed)}" title="${esc('Mapa: ' + E.domicilio)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>` : `<div class="mapa"${EDITOR ? '' : ` data-mapa="${esc(U.mapaEmbed)}" data-titulo="${esc('Mapa: ' + E.domicilio)}"`}>
       <div class="mapa__fondo" aria-hidden="true"></div>
       <div class="mapa__marca">
         <span class="mapa__pin" aria-hidden="true">${icon('pin', 30)}</span>
         <p class="mapa__etq"><strong>${t(U.etiquetaMapa)}</strong><span>${esc(E.domicilio)}</span></p>
-        <button type="button" class="btn btn--sm btn--granate mapa__ver">${t(U.verMapa)}</button>
-        <p class="mapa__aviso">${t(U.avisoMapa)}</p>
+        ${EDITOR ? `<p class="mapa__aviso">${t(U.avisoVistaPrevia || '')}</p>` : `<button type="button" class="btn btn--sm btn--granate mapa__ver">${t(U.verMapa)}</button>
+        <p class="mapa__aviso">${t(U.avisoMapa)}</p>`}
       </div>
       <noscript><a class="mapa__enlace" href="${esc(U.mapa)}" target="_blank" rel="noopener">${t(U.comoLlegar)}</a></noscript>
-    </div>
+    </div>`}
   </div>
   <div class="wrap ubic__fotos">${U.fotos.map(foto).join('')}</div>
 </section>`;
@@ -450,40 +452,62 @@ const iniciales = (n) => (esPendiente(n) ? '' : plano(n).split(/\s+/).slice(0, 2
 // Foto de Óscar y Outman. Mientras no esté, un hueco limpio con sus iniciales y la marca PENDIENTE.
 function fotoSocios(c, F = {}, cual = 'socios') { return `<figure class="foto-socios foto-socios--${cual}" data-foto="${cual}">
     ${F.src ? `<img src="${esc(c.asset(F.src))}" alt="${esc(plano(F.alt || ''))}" width="800" height="1000" loading="lazy">`
-    : `<div class="foto-socios__hueco" role="img" aria-label="${esc(plano(F.alt || ''))}">${QS.equipo.fichas.map((f) => `<span class="foto-socios__ini" aria-hidden="true">${esc(iniciales(f.nombre))}</span>`).join('')}<span class="foto-socios__pend">${t(F.pendiente || 'PENDIENTE: foto')}</span></div>`}
+    : `<div class="foto-socios__hueco" role="img" aria-label="${esc(plano(F.alt || ''))}">${QS.equipo.fichas.slice(0, 2).map((f) => `<span class="foto-socios__ini" aria-hidden="true">${esc(iniciales(f.nombre))}</span>`).join('')}<span class="foto-socios__pend">${t(F.pendiente || 'PENDIENTE: foto')}</span></div>`}
     ${F.pie ? `<figcaption class="foto-socios__pie"><strong>${t(F.pie)}</strong><span>${t(F.cargo || '')}</span></figcaption>` : ''}
   </figure>`; }
-add('/quienes-somos/', (c) => render(c, {
-  title: QS.seo.titulo, description: QS.seo.descripcion,
-  body: phero(c, { etiqueta: QS.etiqueta, titulo: QS.titulo, entradilla: QS.entradilla, migas: [['Quiénes somos', '/quienes-somos/']] }) + `
-<section class="sec sec--top0" aria-labelledby="pq-t">
-  <div class="wrap carta">
-    ${fotoSocios(c, QS.porQue.foto)}
-    <div class="carta__txt">
-      <h2 id="pq-t">${t(QS.porQue.titulo)}</h2>
-      ${p(QS.porQue.texto)}
-      ${QS.porQue.firma ? `<p class="firma">${t(QS.porQue.firma)}</p>` : ''}
-    </div>
-  </div>
-</section>
-<section class="sec sec--suave" aria-labelledby="eq-t">
-  <div class="wrap">
-    ${cabSeccion('', QS.equipo.titulo, '', 'eq-t')}
-    <ul class="equipo">${QS.equipo.fichas.map((f) => `<li class="ficha">
-      <div class="ficha__foto">${f.foto ? `<img src="${esc(f.foto)}" alt="${esc(plano(f.nombre))}" loading="lazy" width="480" height="560">` : `<span class="ficha__ini" aria-hidden="true">${esc(iniciales(f.nombre)) || icon('user', 48)}</span><span class="ficha__pend">${t('PENDIENTE: foto')}</span>`}</div>
+add('/quienes-somos/', (c) => {
+  const CB = QS.cabecera || {}, PQ = QS.porQue, EQ = QS.equipo;
+  const fotoCab = `<figure class="foto-cab" data-foto="qs-cabecera" data-etq="Subir foto del despacho">${CB.src
+    ? `<img src="${esc(c.asset(CB.src))}" alt="${esc(plano(CB.alt || ''))}" width="1200" height="960">`
+    : `<div class="foto-desp__hueco" data-hueco role="img" aria-label="${esc(plano(CB.alt || ''))}">${icon('pin', 34)}<span>${t(CB.pendiente || 'PENDIENTE: foto')}</span></div>`}
+    ${CB.pie ? `<figcaption class="foto-cab__pie">${icon('pin', 18)} <span>${t(CB.pie)}</span></figcaption>` : ''}</figure>`;
+  const parrafos = String(PQ.texto || '').split(/\n\s*\n/);
+  // La frase destacada sale en grande en su sitio dentro de la nota (no se repite en el párrafo)
+  const cita = `<blockquote class="nota__cita"><p>${t(PQ.destacado || '')}</p></blockquote>`;
+  const nota = parrafos.map((x) => {
+    const k = PQ.destacado ? x.indexOf(PQ.destacado) : -1;
+    if (k < 0) return `<p>${t(x)}</p>`;
+    const antes = x.slice(0, k).trim(), despues = x.slice(k + PQ.destacado.length).trim();
+    return `${antes ? `<p>${t(antes)}</p>` : ''}${cita}${despues ? `<p>${t(despues)}</p>` : ''}`;
+  }).join('');
+  const ficha = (f, i) => `<li class="ficha">
+      <figure class="ficha__foto" data-foto="equipo-${i + 1}" data-etq="Subir foto">${f.foto
+        ? `<img src="${esc(c.asset(f.foto))}" alt="${esc(plano(f.nombre))}" loading="lazy" width="600" height="750">`
+        : `<div class="ficha__hueco" data-hueco role="img" aria-label="${esc(esPendiente(f.nombre) ? 'Foto pendiente' : plano(f.nombre))}"><span class="ficha__ini" aria-hidden="true">${esc(iniciales(f.nombre)) || icon('user', 44)}</span><span class="ficha__pend">${t('PENDIENTE: foto')}</span></div>`}</figure>
       <div class="ficha__txt"><h3>${t(f.nombre)}</h3><p class="ficha__cargo">${t(f.cargo)}</p>${p(f.texto)}</div>
-    </li>`).join('')}</ul>
+    </li>`;
+  return render(c, {
+  title: QS.seo.titulo, description: QS.seo.descripcion,
+  body: phero(c, { cls: 'phero--qs', etiqueta: QS.etiqueta, titulo: QS.titulo, entradilla: QS.entradilla, migas: [['Quiénes somos', '/quienes-somos/']],
+    extra: `<div class="hero__btns">${btnCita(c, S)}<a class="link-btn" href="#equipo">${t(CB.enlaceEquipo || 'Conoce al equipo')} ${icon('arrow', 18)}</a></div>`,
+    aside: fotoCab }) + `
+<section class="sec sec--suave nota-sec" aria-labelledby="pq-t">
+  <div class="wrap carta">
+    ${fotoSocios(c, PQ.foto)}
+    <article class="nota">
+      <p class="kicker">${t(PQ.etiqueta || 'Nota del fundador')}</p>
+      <h2 id="pq-t">${t(PQ.titulo)}</h2>
+      <div class="nota__txt">${nota}</div>
+      <footer class="nota__firma"><span class="nota__nombre">${t(PQ.firma)}</span>${PQ.firmaCargo ? `<span class="nota__cargo">${t(PQ.firmaCargo)}</span>` : ''}</footer>
+    </article>
   </div>
 </section>
-<section class="sec" aria-labelledby="red-t">
+<section class="sec" id="equipo" aria-labelledby="eq-t">
+  <div class="wrap">
+    <div class="sec__head"><div><h2 id="eq-t">${t(EQ.titulo)}</h2>${EQ.entradilla ? `<p class="sec__sub">${t(EQ.entradilla)}</p>` : ''}</div></div>
+    <ul class="equipo equipo--4">${EQ.fichas.map(ficha).join('')}</ul>
+  </div>
+</section>
+<section class="sec sec--suave" aria-labelledby="red-t">
   <div class="wrap red">
     <div><h2 class="red__t" id="red-t">${t(QS.red.titulo)}</h2>${p(QS.red.texto)}</div>
     <ul class="red__datos">${QS.red.datos.map((d) => `<li><strong>${t(d.cifra)}</strong><span>${t(d.texto)}</span></li>`).join('')}</ul>
   </div>
 </section>
-${ubicacion(c)}
+${ubicacion(c, 'ubic-t', '')}
 ${franjaCompromiso('comp-qs')}`,
-}));
+  });
+});
 
 /* ───────────────────────── 6. Contacto ───────────────────────── */
 add('/contacto/', (c) => {
