@@ -38,10 +38,10 @@
     }
   },
   "quienesSomos": {
-    "etiqueta": "Quiénes somos",
-    "titulo": "Expertos en defender a familias frente a los fondos buitre.",
+    "etiqueta": "Sobre nosotros",
+    "titulo": "Expertos en defenderte frente a los fondos buitre.",
     "texto": "Somos una asesoría jurídica y financiera especializada en ayudar a familias que no pueden pagar su hipoteca y a cualquier persona que viva en una vivienda embargada, en subasta o ya en manos del banco. Estudiamos tu caso, diseñamos la estrategia que mejor protege a tu familia y negociamos para defender lo que más os importa.",
-    "enlace": "Conoce quiénes somos",
+    "enlace": "Conoce más sobre nosotros",
     "equipoTitulo": "Quién está detrás",
     "foto": {
       "_ayuda": "Foto de Óscar y Outman en la portada, junto a «Quiénes somos». Guarda la foto en src/assets/fotos/ y pon su nombre en 'src' (por ejemplo fotos/socios-portada.jpg). Si 'src' está vacío se usa la misma foto que en la página Quiénes somos; si tampoco hay, se ve el hueco marcado como PENDIENTE.",
@@ -54,7 +54,7 @@
     "_ayuda": "Bloque «Cuéntanos tu caso» de la portada: los 6 casos; al pulsar uno empieza el cuestionario aquí mismo. 'entrada' y 'hablar': PROPUESTA de Claude (7 dic 2026), pendiente de revisar con Óscar.",
     "enlace": "Ver la página de cada situación",
     "hablar": "¿Prefieres hablar con nosotros?",
-    "entrada": "Elige tu caso y responde unas preguntas sencillas. Al terminar verás qué te está pasando y qué salidas tienes."
+    "entrada": "Si no tienes claro qué opciones tienes disponibles, responde unas preguntas sencillas. Al terminar verás qué te está pasando y qué salidas tienes."
   },
   "comoTrabajamos": {
     "etiqueta": "Cómo trabajamos",
@@ -68,6 +68,6 @@
   },
   "cierre": {
     "titulo": "Pide tu cita gratuita",
-    "texto": "Cada día que pasa, el banco gana terreno. Cuéntanos tu caso hoy: es gratis y te llamamos en menos de 24 horas."
+    "texto": "Cada día que pasa, el banco gana terreno. Cuéntanos tu caso hoy. Es gratis y te llamamos en menos de 24 horas."
   }
 }
