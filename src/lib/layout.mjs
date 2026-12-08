@@ -39,20 +39,21 @@ function header(c, S) {
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="header" id="header">
   <div class="wrap header__in">
+    <div class="header__menu">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú"><span class="menu-btn__ico"><span></span><span></span><span></span></span><span class="menu-btn__tx">Menú</span></button>
+      <div class="menu-movil" id="menu-movil" hidden>
+        <nav aria-label="Principal">
+          <ul>${links}</ul>
+          ${btnCita(c, S, 'btn--block')}
+          <p class="menu-movil__note">${S.garantias.map(esc).join(' · ')}</p>
+        </nav>
+      </div>
+    </div>
     ${logo(c, S)}
-    <nav class="nav" aria-label="Principal"><ul>${links}</ul></nav>
     <div class="header__cta">
       <a class="header__tel" href="${esc(S.empresa.telefonoEnlace)}" aria-label="Llámanos al ${esc(S.empresa.telefono)}">${icon('phone', 18)}<span>${esc(S.empresa.telefono)}</span></a>
       ${btnCita(c, S, 'btn--sm header__btn')}
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú"><span></span><span></span><span></span></button>
     </div>
-  </div>
-  <div class="menu-movil" id="menu-movil" hidden>
-    <nav class="wrap" aria-label="Principal (móvil)">
-      <ul>${links}</ul>
-      ${btnCita(c, S, 'btn--block btn--lg')}
-      <p class="menu-movil__note">${S.garantias.map(esc).join(' · ')}</p>
-    </nav>
   </div>
 </header>`;
 }

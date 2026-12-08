@@ -115,7 +115,7 @@ Si algo de la web contradice este archivo, manda este archivo.
     degradado suave). Oscuro solo en el pie. Sin numeración «01, 02…» ni raya lateral en las cabeceras.
   - Fotos reales del equipo: solo en Quiénes somos (junto a la carta y en las fichas); el hueco está preparado y se
     ponen al final. En la portada no van fotos del equipo.
-  Orden (7 dic 2026, pedido por el cliente). Menú: Inicio · Quiénes somos · Cómo trabajamos · Tu situación · Preguntas
+  Orden (7 dic 2026, pedido por el cliente). Menú (desplegable desde el 8 dic): Inicio · Quiénes somos · Cómo trabajamos · Tu situación · Preguntas
   frecuentes · Contacto. Portada, en el mismo orden salvo que el contacto (cierre granate) va antes de las preguntas:
   hero → Nuestro compromiso → Quiénes somos en corto → Cómo trabajamos → Cuéntanos tu caso → cierre granate → Preguntas.
   - Pie (7 dic 2026, el cliente pidió quitar las listas de páginas y de perfiles): sobrio, de despacho. Arriba, logo,
@@ -177,6 +177,10 @@ Si algo de la web contradice este archivo, manda este archivo.
   (respetando las marcas ** ~~ * que el editor no muestra; las páginas legales no se tocan sin permiso), guardar la
   foto en `src/assets/fotos/` y ponerla en `quienes-somos.json` → porQue.foto.src, compilar, comprobar, publicar la
   vista previa con `npm run artefacto` y marcar cada cambio como «aplicado» (o borrarlo).
+- **Cabecera y encuadre de la portada (8 dic 2026, pedido por el cliente)**. Sin pestañas en la barra superior: botón
+  «Menú» arriba a la izquierda que despliega todas las páginas (y la cita gratuita); logo en el centro; teléfono y
+  «Pide tu cita gratuita» a la derecha. En ordenador el hero (titular + hoja) cabe entero en la primera pantalla y queda
+  centrado en vertical y horizontal; el titular y la hoja se ajustan también al alto de la ventana.
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la

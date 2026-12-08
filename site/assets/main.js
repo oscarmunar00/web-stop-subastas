@@ -75,14 +75,15 @@ document.documentElement.classList.remove('no-js');
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // Menú móvil
+  // Menú desplegable (arriba a la izquierda, en todas las pantallas)
   const btn = $('.menu-btn');
   const menu = $('#menu-movil');
   if (btn && menu) {
     const set = (open) => { btn.setAttribute('aria-expanded', String(open)); btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú'); menu.hidden = !open; };
     btn.addEventListener('click', () => set(menu.hidden));
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { set(false); btn.focus(); } });
-    window.matchMedia('(min-width: 1280px)').addEventListener('change', (m) => m.matches && set(false));
+    document.addEventListener('click', (e) => { if (!menu.hidden && !menu.contains(e.target) && !btn.contains(e.target)) set(false); });
+    menu.addEventListener('click', (e) => { if (e.target.closest('a')) set(false); });
   }
 
   // Titular: la palabra tachada rota (el banco → el fondo buitre → el inversor) y la raya se dibuja en cada cambio.

@@ -26,6 +26,9 @@ Nada se inventa:
 - No se abre ningún PR ni se publica en Hostinger sin que el cliente lo pida.
 
 ## Hecho
+- **8 dic 2026 — Menú desplegable y portada centrada**: la barra superior ya no muestra las pestañas; botón «Menú»
+  arriba a la izquierda con todas las páginas, logo centrado, teléfono y cita a la derecha. La portada cabe entera y
+  centrada en la primera pantalla del ordenador (probado en 1280×585, 1366×657, 1440×800 y 1920×960).
 - Estructura multipágina completa (16 páginas), menú, pie, logo vectorizado y colores de marca.
 - **Textos del cliente aplicados literalmente** (borrador 1, 6 dic 2026), en todas las páginas: portada, Quiénes somos,
   Cómo trabajamos, Tu situación y sus 6 perfiles, Preguntas frecuentes y Contacto. Los originales están en `docs/textos-cliente/`.
