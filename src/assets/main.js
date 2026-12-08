@@ -86,8 +86,8 @@ document.documentElement.classList.remove('no-js');
     menu.addEventListener('click', (e) => { if (e.target.closest('a')) set(false); });
   }
 
-  // Hoja del juzgado en el móvil y tabletas: está pequeñita detrás del titular. Al tocarla se amplía en el centro de la
-  // pantalla; al tocar otra vez (o deslizar) vuelve a su sitio. En ordenador no hace nada.
+  // Hoja del juzgado: al tocarla (móvil) o hacer clic (ordenador) se amplía en el centro de la pantalla; al tocar otra
+  // vez, deslizar o pulsar Esc vuelve a su sitio. En el móvil está pequeñita detrás del titular; en ordenador, al lado.
   const hojaBox = $('.hero__notif');
   const hojaIn = hojaBox && hojaBox.parentElement;
   if (hojaBox && hojaIn) {
@@ -99,8 +99,12 @@ document.documentElement.classList.remove('no-js');
     velo.setAttribute('aria-hidden', 'true');
     hojaIn.appendChild(velo);
     // Anima del rectángulo «de» a la posición actual (técnica FLIP: solo transform)
+    const hoja = $('.notif', hojaBox) || hojaBox;
+    const hueco = document.createElement('div');
+    hueco.setAttribute('aria-hidden', 'true');
     const anima = (de) => {
-      const a = hojaBox.getBoundingClientRect();
+      hojaBox.style.transform = '';
+      const a = hoja.getBoundingClientRect();
       hojaBox.style.transition = 'none';
       hojaBox.style.transformOrigin = '0 0';
       hojaBox.style.transform = `translate(${de.left - a.left}px, ${de.top - a.top}px) scale(${de.width / a.width}, ${de.height / a.height})`;
@@ -109,29 +113,37 @@ document.documentElement.classList.remove('no-js');
       hojaBox.style.transform = '';
     };
     const abrir = () => {
-      const de = hojaBox.getBoundingClientRect();
-      const z0 = parseFloat(getComputedStyle($('.notif', hojaBox)).zoom) || 1;
+      const de = hoja.getBoundingClientRect();
+      const z0 = parseFloat(getComputedStyle(hoja).zoom) || 1;
       const ancho = hojaBox.offsetWidth / z0, alto = hojaBox.offsetHeight / z0;
-      const zg = Math.min((window.innerWidth - 32) / ancho, (window.innerHeight - 48) / alto, 1.15);
+      const tope = movil.matches ? 1.15 : Math.max(1, 680 / ancho);
+      const zg = Math.min((window.innerWidth - 32) / ancho, (window.innerHeight - 48) / alto, tope);
       hojaBox.style.setProperty('--zg', zg.toFixed(3));
+      const w = ancho * zg, h = alto * zg;
+      // En ordenador la hoja ocupa su columna: se deja un hueco del mismo tamaño para que el titular no se mueva
+      if (!movil.matches) {
+        hueco.style.width = hojaBox.offsetWidth + 'px'; hueco.style.height = hojaBox.offsetHeight + 'px';
+        hojaBox.before(hueco);
+        hoja.style.width = ancho + 'px'; hojaBox.style.width = 'auto';
+      }
       hojaBox.classList.add('is-grande');
       raiz.classList.add('hoja-grande');
-      hojaBox.style.left = Math.round((window.innerWidth - hojaBox.offsetWidth) / 2) + 'px';
-      hojaBox.style.top = Math.round(Math.max(16, (window.innerHeight - hojaBox.offsetHeight) / 2)) + 'px';
+      hojaBox.style.left = Math.round((window.innerWidth - w) / 2) + 'px';
+      hojaBox.style.top = Math.round(Math.max(16, (window.innerHeight - h) / 2)) + 'px';
       anima(de);
       abierta = true;
     };
     const cerrar = () => {
       if (!abierta) return;
-      const de = hojaBox.getBoundingClientRect();
+      const de = hoja.getBoundingClientRect();
       hojaBox.classList.remove('is-grande');
       raiz.classList.remove('hoja-grande');
       hojaBox.style.left = ''; hojaBox.style.top = '';
+      hueco.remove(); hoja.style.width = ''; hojaBox.style.width = '';
       anima(de);
       abierta = false;
     };
     hojaIn.addEventListener('click', (e) => {
-      if (!movil.matches) return;
       if (abierta) { e.preventDefault(); cerrar(); return; }
       if (e.target.closest('a, button, input, label, [contenteditable]')) return;
       const r = hojaBox.getBoundingClientRect();

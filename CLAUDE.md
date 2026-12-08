@@ -195,7 +195,8 @@ Si algo de la web contradice este archivo, manda este archivo.
   alrededor (el cliente rechazó convertirla en una sección). Por debajo de 1000 px se ve como una miniatura de la misma
   hoja del ordenador (misma maqueta, reducida), pequeñita a la derecha del titular y por detrás de él, como fondo,
   ladeada (segunda petición del 8 dic). Al tocarla se amplía en el centro de la pantalla sobre un velo gris y al tocar
-  otra vez (o deslizar) vuelve a su sitio (tercera petición: «no quiero que se modifique nada más»).
+  otra vez (o deslizar) vuelve a su sitio (tercera petición: «no quiero que se modifique nada más»). Desde la cuarta
+  petición del 8 dic, también en ordenador: clic en la hoja la amplía en el centro (unos 700 px) y clic o Esc la devuelve.
 - **Dónde estamos (8 dic 2026, pedido por el cliente)**: en Contacto y en Quiénes somos, sección con la dirección
   de la oficina (domicilio de sitio.json), enlace «Cómo llegar» a Google Maps (solo enlace, sin mapa incrustado, para no
   meter cookies de terceros) y 3 huecos de fotos del despacho que el cliente sube desde la vista previa (documentos
