@@ -43,11 +43,11 @@
     "datos": [
       {
         "cifra": "+15",
-        "texto": "despachos colaboradores"
+        "texto": "despachos de abogados colaboradores"
       },
       {
         "cifra": "+25 años",
-        "texto": "de ejercicio de los abogados colaboradores"
+        "texto": "de ejercicio de nuestros abogados senior"
       },
       {
         "cifra": "Universidad de Alicante",
@@ -55,7 +55,7 @@
       },
       {
         "cifra": "Toda España",
-        "texto": "atendemos en toda España"
+        "texto": "atendemos casos en toda España"
       }
     ]
   }
