@@ -62,7 +62,7 @@
   .foto-socios.ed-con-foto { aspect-ratio: auto !important; }
   .foto-socios.ed-con-foto img { height: auto; }
   .foto-socios.ed-con-foto .foto-socios__pie { position: static; margin: 0; border-radius: 0; box-shadow: none; }
-  .foto-socios.ed-con-foto .ed-foto { inset: 14px 14px auto auto; }
+  .foto-socios.ed-con-foto .ed-foto, .foto-socios--portada .ed-foto { inset: 14px 14px auto auto; }
   `;
   document.head.appendChild(css);
 
@@ -165,20 +165,20 @@
     } catch (x) { /* sin cambios guardados */ }
     pintarEstado();
 
-    // 5. Foto de los socios (Quiénes somos)
-    const fig = $('.foto-socios');
-    if (fig) {
-      const fotoDoc = db.doc('fotos/socios');
+    // 5. Foto de los socios: en Quiénes somos (fotos/socios) y en la portada (fotos/portada; si no hay, usa la de socios)
+    const assets = await claude.use('assets');
+    for (const fig of document.querySelectorAll('.foto-socios[data-foto]')) {
+      const cual = fig.dataset.foto;
+      const fotoDoc = db.doc('fotos/' + cual);
       const mostrar = (url) => {
         if (!url || !url.startsWith('/_blob/')) return;
         let img = $('img', fig);
         if (!img) { img = document.createElement('img'); fig.insertBefore(img, fig.firstChild); }
-        img.src = url; img.alt = (($('.foto-socios__hueco', fig) || {}).getAttribute || (() => ''))('aria-label') || 'Los socios de STOP Subastas';
+        img.src = url; const hueco = $('.foto-socios__hueco', fig); img.alt = (hueco && hueco.getAttribute('aria-label')) || img.alt || 'Los socios de STOP Subastas';
         img.removeAttribute('width'); img.removeAttribute('height');
         const h = $('.foto-socios__hueco', fig); if (h) h.remove();
         fig.classList.add('ed-con-foto'); fig.classList.remove('ed-vacia');
       };
-      const assets = await claude.use('assets');
       if (assets) {
         const caja = document.createElement('div'); caja.className = 'ed-foto';
         caja.innerHTML = '<label>📷 <span>Subir foto de los socios</span><input type="file" accept="image/jpeg,image/png,image/webp"></label>';
@@ -196,7 +196,10 @@
           input.value = '';
         });
       }
-      try { const s = await fotoDoc.get(); if (s.exists) { mostrar(s.data().url); const t = $('.ed-foto span', fig); if (t) t.textContent = 'Cambiar foto'; } } catch (x) { /* sin foto */ }
+      try {
+        let s = await fotoDoc.get();
+        if (!s.exists && cual !== 'socios') s = await db.doc('fotos/socios').get();
+        if (s.exists) { mostrar(s.data().url); const t = $('.ed-foto span', fig); if (t) t.textContent = 'Cambiar foto'; } } catch (x) { /* sin foto */ }
     }
   })();
 })();

@@ -101,7 +101,7 @@ Si algo de la web contradice este archivo, manda este archivo.
   borde y STOP; no con la intensidad del logo), algo girado abajo a la derecha del todo, sobre la firma, y cae sobre el papel
   al cargar la página (7 dic 2026; el cliente rechazó la primera versión con grano por parecer vieja y sin tinta). En la hoja, «señalándose subasta pública» va con subrayador
   amarillo bien centrado en la línea (pedido por el cliente; es la única excepción a los colores de marca). Debajo del hero,
-  «Nuestro compromiso». El cliente no quiere fotos del equipo en la portada (7 dic 2026). Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
+  «Nuestro compromiso». El 7 dic el cliente no quería fotos del equipo en la portada; el 8 dic pidió la foto de los dos socios en «Quiénes somos en corto». Descartados los bocetos "Te están acosando" y "Notificación" como portada completa.
 - Textos de la portada: entregados por el cliente el 6 dic 2026 y aplicados literales en `contenido/inicio.json`.
   Los textos que entrega el cliente se ponen tal cual, sin cambiar palabras.
 - Los 4 pasos de "Cómo trabajamos": Cita gratuita · Análisis y propuesta · Valoras las opciones · Negociamos hasta resolverlo
@@ -181,6 +181,11 @@ Si algo de la web contradice este archivo, manda este archivo.
   «Menú» arriba a la izquierda que despliega todas las páginas (y la cita gratuita); logo en el centro; teléfono y
   «Pide tu cita gratuita» a la derecha. En ordenador el hero (titular + hoja) cabe entero en la primera pantalla y queda
   centrado en vertical y horizontal; el titular y la hoja se ajustan también al alto de la ventana.
+- **Quiénes somos en corto con foto (8 dic 2026, pedido por el cliente)**: en la portada, la foto de Óscar y Outman a
+  la izquierda (formato apaisado, con sus nombres y «Socios directores» encima) y a la derecha titular, «Cuando hay que
+  ir al juzgado, no vas solo.», las 4 cifras reales y «Conoce quiénes somos». La foto se sube desde la vista previa
+  (documento `fotos/portada`; si no hay, se usa `fotos/socios`) y en la web real va en `inicio.json` →
+  quienesSomos.foto.src (vacío = la misma foto que en Quiénes somos).
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la

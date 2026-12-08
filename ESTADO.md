@@ -26,6 +26,8 @@ Nada se inventa:
 - No se abre ningún PR ni se publica en Hostinger sin que el cliente lo pida.
 
 ## Hecho
+- **8 dic 2026 — Foto de los socios en la portada**: «Quiénes somos» de la portada rehecho con la foto a la
+  izquierda y titular + cifras a la derecha. Se puede subir la foto desde la vista previa (botón «📷 Subir foto de los socios»).
 - **8 dic 2026 — Menú desplegable y portada centrada**: la barra superior ya no muestra las pestañas; botón «Menú»
   arriba a la izquierda con todas las páginas, logo centrado, teléfono y cita a la derecha. La portada cabe entera y
   centrada en la primera pantalla del ordenador (probado en 1280×585, 1366×657, 1440×800 y 1920×960).

@@ -215,14 +215,13 @@ ${franjaCompromiso('comp-t')}
 
 <section class="sec qs" aria-labelledby="qs-t">
   <div class="wrap qs__grid">
-    <div>
+    ${fotoSocios(c, { ...QS.porQue.foto, src: (QI.foto && QI.foto.src) || QS.porQue.foto.src }, 'portada')}
+    <div class="qs__txt">
       <p class="kicker">${t(QI.etiqueta)}</p>
       <h2 id="qs-t">${t(QI.titulo)}</h2>
+      <p class="qs__red">${t(QS.red.titulo)}</p>
+      <ul class="qs__cifras">${QS.red.datos.map((d) => `<li><strong>${t(d.cifra)}</strong><span>${t(d.texto)}</span></li>`).join('')}</ul>
       ${enlaceMas(c, '/quienes-somos/', QI.enlace)}
-    </div>
-    <div class="cifras">
-      <h3 class="cifras__t">${t(QS.red.titulo)}</h3>
-      <ul>${QS.red.datos.map((d) => `<li><strong>${t(d.cifra)}</strong><span>${t(d.texto)}</span></li>`).join('')}</ul>
     </div>
   </div>
 </section>
@@ -414,11 +413,11 @@ add('/preguntas-frecuentes/', (c) => render(c, {
 /* ───────────────────────── 5. Quiénes somos ───────────────────────── */
 const iniciales = (n) => (esPendiente(n) ? '' : plano(n).split(/\s+/).slice(0, 2).map((w) => w[0]).join(''));
 // Foto de Óscar y Outman. Mientras no esté, un hueco limpio con sus iniciales y la marca PENDIENTE.
-const fotoSocios = (c, F = {}) => `<figure class="foto-socios">
+function fotoSocios(c, F = {}, cual = 'socios') { return `<figure class="foto-socios foto-socios--${cual}" data-foto="${cual}">
     ${F.src ? `<img src="${esc(c.asset(F.src))}" alt="${esc(plano(F.alt || ''))}" width="800" height="1000" loading="lazy">`
     : `<div class="foto-socios__hueco" role="img" aria-label="${esc(plano(F.alt || ''))}">${QS.equipo.fichas.map((f) => `<span class="foto-socios__ini" aria-hidden="true">${esc(iniciales(f.nombre))}</span>`).join('')}<span class="foto-socios__pend">${t(F.pendiente || 'PENDIENTE: foto')}</span></div>`}
     ${F.pie ? `<figcaption class="foto-socios__pie"><strong>${t(F.pie)}</strong><span>${t(F.cargo || '')}</span></figcaption>` : ''}
-  </figure>`;
+  </figure>`; }
 add('/quienes-somos/', (c) => render(c, {
   title: QS.seo.titulo, description: QS.seo.descripcion,
   body: phero(c, { etiqueta: QS.etiqueta, titulo: QS.titulo, entradilla: QS.entradilla, migas: [['Quiénes somos', '/quienes-somos/']] }) + `

@@ -535,15 +535,22 @@ html.js-rota .hero__t .rota > .tachado.is-tachado::after { --tachar: 1; }
 .comp__txt em::before { content: ''; display: block; width: 44px; height: 2px; margin: 0 auto 22px; background: var(--granate); border-radius: 2px; }
 @media (min-width: 900px) { .comp { padding: 64px 0 68px; } }
 
-/* Quiénes somos, en corto: el titular y el enlace; al lado, las cifras de la red de colaboradores */
-.qs__grid { display: grid; gap: 36px; align-items: center; }
-.qs__grid h2 { max-width: 16ch; margin-bottom: 20px; }
-.cifras { padding: 28px 24px; border-radius: 24px; background: var(--suave); }
-.cifras__t { font-size: 1.3rem; margin: 0 0 22px; }
-.cifras ul { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 20px; }
-.cifras strong { display: block; margin-bottom: 6px; font: 600 clamp(1.3rem, 1.1rem + .7vw, 1.7rem)/1.15 var(--serif); color: var(--granate); }
-.cifras span { display: block; font-size: .9rem; line-height: 1.45; color: var(--gris-6); }
-@media (min-width: 900px) { .qs__grid { grid-template-columns: 5fr 6fr; gap: 80px; } .cifras { padding: 40px 44px; } .cifras ul { gap: 32px 36px; } }
+/* Quiénes somos en corto (portada, 8 dic 2026): foto de los socios a la izquierda y, a la derecha, titular, la red de
+   colaboradores en cuatro cifras y el enlace a la página. */
+.qs__grid { display: grid; gap: 32px; align-items: center; }
+.qs__txt h2 { max-width: 16ch; margin-bottom: 18px; }
+.qs__red { margin: 0 0 18px; font: 600 1.15rem/1.35 var(--serif); color: var(--gris-7); }
+.qs__cifras { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; margin: 0 0 28px; }
+.qs__cifras li { padding: 16px 0; border-top: 1px solid var(--gris-2); }
+.qs__cifras strong { display: block; margin-bottom: 4px; font: 600 clamp(1.25rem, 1.05rem + .6vw, 1.6rem)/1.15 var(--serif); color: var(--granate); }
+.qs__cifras span { display: block; font-size: .88rem; line-height: 1.45; color: var(--gris-6); }
+.foto-socios--portada, .foto-socios--portada.ed-con-foto, .foto-socios--portada:has(img) { aspect-ratio: 4 / 3 !important; box-shadow: 0 30px 60px -34px rgba(0, 0, 0, .45); }
+.foto-socios--portada img, .foto-socios--portada.ed-con-foto img { height: 100% !important; object-fit: cover; }
+.qs .foto-socios--portada .foto-socios__pie, .qs .foto-socios--portada.ed-con-foto .foto-socios__pie, .qs .foto-socios--portada:has(img) .foto-socios__pie { position: absolute; left: 16px; right: auto; bottom: 16px; margin: 0; max-width: calc(100% - 32px); padding: 12px 18px; border-radius: 14px; box-shadow: var(--sombra); }
+@media (min-width: 900px) {
+  .qs__grid { grid-template-columns: 7fr 5fr; gap: 72px; }
+  .foto-socios--portada { aspect-ratio: 5 / 4 !important; }
+}
 
 /* Página Quiénes somos: la carta del fundador con la foto de los dos socios al lado */
 .carta { display: grid; gap: 36px; align-items: start; }
@@ -733,3 +740,8 @@ html.intro-on .hero *, html.intro-on .hero *::after { animation-play-state: paus
 .foto-socios:has(img) img { height: auto; }
 .foto-socios:has(img) .foto-socios__pie { position: static; margin: 0; border-radius: 0; box-shadow: none; }
 @media (min-width: 900px) { .foto-socios:has(img) { aspect-ratio: auto; } }
+@media (max-width: 639px) {
+  .qs .foto-socios--portada .foto-socios__pie { left: 10px; bottom: 10px; padding: 8px 12px; border-radius: 10px; }
+  .qs .foto-socios--portada .foto-socios__pie strong { font-size: .92rem; }
+  .qs .foto-socios--portada .foto-socios__pie span { font-size: .64rem; }
+}
