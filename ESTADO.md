@@ -26,7 +26,6 @@ Nada se inventa:
 - No se abre ningún PR ni se publica en Hostinger sin que el cliente lo pida.
 
 ## Hecho
-- **8 dic 2026 — Hoja del juzgado con sentido en el móvil**: recuadro con pregunta y salida (textos PROPUESTA, por revisar).
 - **8 dic 2026 — Menú arriba a la derecha y titular más grande y centrado** (pedido por el cliente).
 - **8 dic 2026 — Primeros cambios de texto del cliente desde la vista previa aplicados** (14, todos de la portada;
   los que son textos comunes —garantías, pasos de Cómo trabajamos, pie— cambian en toda la web).
