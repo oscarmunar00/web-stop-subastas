@@ -193,7 +193,8 @@ Si algo de la web contradice este archivo, manda este archivo.
 - **Hoja del juzgado en el móvil (8 dic 2026, pedido por el cliente)**: es solo decoración, sin pregunta ni texto
   alrededor (el cliente rechazó convertirla en una sección). Por debajo de 1000 px se ve como una miniatura de la misma
   hoja del ordenador (misma maqueta, reducida), pequeñita a la derecha del titular y por detrás de él, como fondo,
-  ladeada (segunda petición del 8 dic).
+  ladeada (segunda petición del 8 dic). Al tocarla se amplía en el centro de la pantalla sobre un velo gris y al tocar
+  otra vez (o deslizar) vuelve a su sitio (tercera petición: «no quiero que se modifique nada más»).
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la

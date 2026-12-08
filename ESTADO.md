@@ -26,6 +26,7 @@ Nada se inventa:
 - No se abre ningún PR ni se publica en Hostinger sin que el cliente lo pida.
 
 ## Hecho
+- **8 dic 2026 — En el móvil, la hoja del juzgado se amplía al tocarla** y vuelve a su sitio al tocar otra vez.
 - **8 dic 2026 — «Estudio gratuito» sustituido por «Primera cita gratuita»** en toda la web (garantías, Cómo trabajamos,
   Contacto, preguntas frecuentes, cierre y descripciones para Google), pedido por el cliente. Páginas legales sin tocar.
 - **8 dic 2026 — Hoja del juzgado en el móvil, solo decoración**: miniatura ladeada de la hoja de ordenador.

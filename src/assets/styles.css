@@ -764,3 +764,14 @@ html.intro-on .hero *, html.intro-on .hero *::after { animation-play-state: paus
   .hero__notif { top: 20px; right: 0; }
   .hero__notif .notif { zoom: .62; transform: rotate(5deg); }
 }
+/* Al tocar la hoja en el móvil se amplía en el centro, sobre un velo; al tocar otra vez vuelve a su sitio */
+.hoja-velo { display: none; }
+@media (max-width: 999px) {
+  .hero__notif .notif { transition: transform .45s cubic-bezier(.2, .8, .2, 1); }
+  .hero__notif.is-grande { position: fixed; right: auto; z-index: 10; }
+  .hero__notif.is-grande .notif { zoom: var(--zg, 1); transform: rotate(-1.5deg); }
+  html.hoja-grande .hero__in { z-index: 200; }
+  .hoja-velo { display: block; position: fixed; inset: 0; z-index: 5; background: rgba(38, 38, 38, .6); opacity: 0; pointer-events: none; transition: opacity .35s ease; }
+  html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
+}
+@media (max-width: 999px) and (prefers-reduced-motion: reduce) { .hero__notif .notif, .hoja-velo { transition: none; } }

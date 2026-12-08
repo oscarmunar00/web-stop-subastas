@@ -86,6 +86,62 @@ document.documentElement.classList.remove('no-js');
     menu.addEventListener('click', (e) => { if (e.target.closest('a')) set(false); });
   }
 
+  // Hoja del juzgado en el móvil y tabletas: está pequeñita detrás del titular. Al tocarla se amplía en el centro de la
+  // pantalla; al tocar otra vez (o deslizar) vuelve a su sitio. En ordenador no hace nada.
+  const hojaBox = $('.hero__notif');
+  const hojaIn = hojaBox && hojaBox.parentElement;
+  if (hojaBox && hojaIn) {
+    const movil = window.matchMedia('(max-width: 999px)');
+    const raiz = document.documentElement;
+    let abierta = false;
+    const velo = document.createElement('div');
+    velo.className = 'hoja-velo';
+    velo.setAttribute('aria-hidden', 'true');
+    hojaIn.appendChild(velo);
+    // Anima del rectángulo «de» a la posición actual (técnica FLIP: solo transform)
+    const anima = (de) => {
+      const a = hojaBox.getBoundingClientRect();
+      hojaBox.style.transition = 'none';
+      hojaBox.style.transformOrigin = '0 0';
+      hojaBox.style.transform = `translate(${de.left - a.left}px, ${de.top - a.top}px) scale(${de.width / a.width}, ${de.height / a.height})`;
+      hojaBox.getBoundingClientRect();
+      hojaBox.style.transition = motionOk ? 'transform .45s cubic-bezier(.2, .8, .2, 1)' : 'none';
+      hojaBox.style.transform = '';
+    };
+    const abrir = () => {
+      const de = hojaBox.getBoundingClientRect();
+      const z0 = parseFloat(getComputedStyle($('.notif', hojaBox)).zoom) || 1;
+      const ancho = hojaBox.offsetWidth / z0, alto = hojaBox.offsetHeight / z0;
+      const zg = Math.min((window.innerWidth - 32) / ancho, (window.innerHeight - 48) / alto, 1.15);
+      hojaBox.style.setProperty('--zg', zg.toFixed(3));
+      hojaBox.classList.add('is-grande');
+      raiz.classList.add('hoja-grande');
+      hojaBox.style.left = Math.round((window.innerWidth - hojaBox.offsetWidth) / 2) + 'px';
+      hojaBox.style.top = Math.round(Math.max(16, (window.innerHeight - hojaBox.offsetHeight) / 2)) + 'px';
+      anima(de);
+      abierta = true;
+    };
+    const cerrar = () => {
+      if (!abierta) return;
+      const de = hojaBox.getBoundingClientRect();
+      hojaBox.classList.remove('is-grande');
+      raiz.classList.remove('hoja-grande');
+      hojaBox.style.left = ''; hojaBox.style.top = '';
+      anima(de);
+      abierta = false;
+    };
+    hojaIn.addEventListener('click', (e) => {
+      if (!movil.matches) return;
+      if (abierta) { e.preventDefault(); cerrar(); return; }
+      if (e.target.closest('a, button, input, label, [contenteditable]')) return;
+      const r = hojaBox.getBoundingClientRect();
+      if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) abrir();
+    });
+    window.addEventListener('scroll', cerrar, { passive: true });
+    window.addEventListener('resize', cerrar);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') cerrar(); });
+  }
+
   // Titular: la palabra tachada rota (el banco → el fondo buitre → el inversor) y la raya se dibuja en cada cambio.
   // Con «reducir movimiento» se queda fija en la primera, ya tachada.
   const rota = $('[data-rota]');
