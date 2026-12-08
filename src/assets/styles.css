@@ -716,3 +716,9 @@ html.intro-on .intro { --r: 0px; display: block; position: fixed; inset: 0; z-in
 @keyframes intro-baja { from { transform: translateY(-18px); } to { transform: translateY(56px); } }
 /* Mientras está la apertura, la portada espera: el sello de la hoja del juzgado cae justo después */
 html.intro-on .hero *, html.intro-on .hero *::after { animation-play-state: paused !important; }
+
+/* Foto de los socios en el despacho (8 dic 2026): cuando está, se ve entera (suele ser apaisada) y el pie va debajo */
+.foto-socios:has(img) { aspect-ratio: auto; }
+.foto-socios:has(img) img { height: auto; }
+.foto-socios:has(img) .foto-socios__pie { position: static; margin: 0; border-radius: 0; box-shadow: none; }
+@media (min-width: 900px) { .foto-socios:has(img) { aspect-ratio: auto; } }

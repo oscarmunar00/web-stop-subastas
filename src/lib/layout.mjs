@@ -7,6 +7,8 @@ import { icon } from './icons.mjs';
 // servidor estático (o subcarpeta) sin configuración.
 // Con PREVIEW=1 los enlaces apuntan a index.html (para abrir la web sin servidor).
 const PREVIEW = process.env.PREVIEW === '1';
+// Con EDITOR=1 (solo la vista previa del artefacto de Claude) se añade el modo edición de textos y fotos.
+const EDITOR = process.env.EDITOR === '1';
 export function ctx(path) {
   const depth = path.split('/').filter(Boolean).length;
   const prefix = depth === 0 ? './' : '../'.repeat(depth);
@@ -130,7 +132,8 @@ ${body}
 </main>
 ${banda ? bandaCita(c, S) : ''}
 ${footer(c, S, PERFILES)}
-<script src="${c.asset('main.js')}" defer></script>
+<script src="${c.asset('main.js')}" defer></script>${EDITOR ? `
+<script src="${c.asset('editor.js')}" defer></script>` : ''}
 </body>
 </html>
 `;

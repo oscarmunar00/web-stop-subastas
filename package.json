@@ -7,6 +7,7 @@
     "check": "node src/build.mjs && node src/comprobar-enlaces.mjs site",
     "start": "node src/build.mjs && npx --yes serve site",
     "capturas": "node src/build.mjs && node src/capturas.mjs",
-    "sueltos": "PREVIEW=1 node src/build.mjs && mkdir -p sueltos && python3 -I src/sueltos.py site-preview sueltos"
+    "sueltos": "PREVIEW=1 node src/build.mjs && mkdir -p sueltos && python3 -I src/sueltos.py site-preview sueltos",
+    "artefacto": "EDITOR=1 PREVIEW=1 node src/build.mjs"
   }
 }

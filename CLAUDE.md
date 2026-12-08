@@ -167,6 +167,16 @@ Si algo de la web contradice este archivo, manda este archivo.
   ventana octogonal que deja ver la portada, que no se mueve mientras tanto; después el sello de la hoja del juzgado
   cae sobre el papel. Un gesto corto basta: pasado un poco, se abre sola. No aparece si se prefiere sin movimiento,
   si se entra a un punto concreto de la portada (#…) ni sin JavaScript. Solo en la portada.
+- **Modo edición en la vista previa (8 dic 2026, pedido por el cliente)**. En el artefacto de vista previa
+  (slug ac04f9ee-327a-4215-8822-ccd20cf79004) hay un botón «Editar textos»: el cliente cambia cualquier texto en la
+  propia página y se guarda solo en la base de datos del artefacto (colección `cambios`: pagina, original, nuevo,
+  estado «pendiente»). En Quiénes somos puede subir la foto de los socios en el despacho (documento `fotos/socios`,
+  con el id del archivo subido). El modo edición solo existe en la vista previa: se genera con `npm run artefacto`
+  (EDITOR=1 PREVIEW=1, añade `assets/editor.js`); nunca va en la web de Hostinger. Cuando el cliente diga «aplica mis
+  cambios»: leer `cambios` y `fotos` con las herramientas del artefacto, pasar cada texto a `contenido/*.json`
+  (respetando las marcas ** ~~ * que el editor no muestra; las páginas legales no se tocan sin permiso), guardar la
+  foto en `src/assets/fotos/` y ponerla en `quienes-somos.json` → porQue.foto.src, compilar, comprobar, publicar la
+  vista previa con `npm run artefacto` y marcar cada cambio como «aplicado» (o borrarlo).
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la

@@ -504,6 +504,7 @@ setPagina('/404.html');
 const notFound = pages.find((x) => x.path === '/404/').render({ path: '/404/', u: (h) => h, asset: (f) => '/assets/' + f });
 writeFileSync(join(OUT, '404.html'), notFound);
 cpSync(join(ROOT, 'src/assets'), join(OUT, 'assets'), { recursive: true });
+if (process.env.EDITOR === '1') cpSync(join(ROOT, 'src/editor/editor.js'), join(OUT, 'assets/editor.js'));
 
 // Script de envío de los formularios (PHP propio en Hostinger), con los datos de contenido/.
 {

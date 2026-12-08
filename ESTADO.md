@@ -95,6 +95,11 @@ Nada se inventa:
   ventana al deslizar). Las versiones «papel y tinta» y «web nueva» quedan en el historial. Comprobado en ordenador
   (rueda) y móvil (dedo): 0 errores, 0 enlaces rotos; sin apertura con «reducir movimiento» o al entrar por un ancla.
 
+- **8 dic 2026: modo edición en la vista previa.** Botón «Editar textos» para cambiar textos en la propia página y
+  botón para subir la foto de los socios en Quiénes somos. Los cambios quedan guardados en el artefacto hasta que el
+  cliente pide «aplica mis cambios»; entonces Claude los pasa a `contenido/` y a la web (detalle en CLAUDE.md).
+  La foto real, cuando está, se ve entera (sin recorte) con el pie debajo.
+
 ## Falta (lo tiene que pasar o confirmar el cliente)
 1. **Fotos** de Óscar y Outman: una de los dos juntos (junto a la carta) y una de cada uno (fichas), todas en Quiénes somos. Es lo último; el hueco está listo.
 2. **Páginas de perfil**: la nota de que la información es orientativa y el titular de la tarjeta que invita al cuestionario
