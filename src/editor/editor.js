@@ -37,6 +37,12 @@
   .ed-barra button { font: 700 14px/1 Arial, sans-serif; border: 0; border-radius: 10px; padding: 11px 14px; cursor: pointer; background: #fff; color: #262626; }
   .ed-barra button.ed-on { background: #831619; color: #fff; }
   .ed-barra .ed-estado { padding: 0 6px; color: rgba(255,255,255,.8); font-weight: 400; }
+  .ed-barra .ed-estado:empty { display: none; }
+  .ed-barra { padding: 6px; gap: 6px; }
+  .ed-barra button { padding: 9px 12px; }
+  @media (max-width: 899px) { .ed-barra .ed-pista { display: none; } .ed-barra { max-width: calc(100vw - 110px); } }
+  .ed-lista .ed-cerrar { position: absolute; top: 10px; right: 10px; margin: 0; border: 0; font-size: 18px; line-height: 1; padding: 4px 8px; }
+  .ed-lista { position: fixed; }
   .ed-barra .ed-estado b { color: #fff; }
   @media (max-width: 899px) { .ed-barra { bottom: calc(80px + env(safe-area-inset-bottom)); } .ed-lista { bottom: 142px !important; } }
   .ed-lista { position: fixed; left: 14px; bottom: 76px; z-index: 200; width: min(460px, calc(100vw - 28px)); max-height: 60vh; overflow: auto; padding: 16px; border-radius: 16px; background: #fff; color: #262626; font: 14px/1.45 Arial, sans-serif; box-shadow: 0 20px 50px -14px rgba(0,0,0,.45); border: 1px solid #e4e4e6; }
@@ -80,13 +86,15 @@
     let lista = null;
     const pintarEstado = () => {
       const n = Object.keys(mios).length;
-      estado.innerHTML = modo ? 'Pulsa un texto para cambiarlo. Se guarda solo.' : (n ? `<b>${n}</b> cambio${n > 1 ? 's' : ''} en esta página, sin aplicar a la web` : '');
+      estado.innerHTML = modo ? '<span class="ed-pista">Pulsa un texto para cambiarlo. Se guarda solo.</span>' : '';
+      ver.textContent = n ? `Ver cambios (${n})` : 'Ver cambios';
       ver.hidden = !n;
-      if (lista) pintarLista();
+      if (lista) { if (n) pintarLista(); else cerrarLista(); }
     };
     const pintarLista = () => {
       const items = Object.entries(mios);
-      lista.innerHTML = '<h4>Tus cambios en esta página</h4><p>Cuando termines, dile a Claude «aplica mis cambios» y los pasará a la web.</p><ul></ul>';
+      lista.innerHTML = '<button type="button" class="ed-cerrar" aria-label="Cerrar">✕</button><h4>Tus cambios en esta página</h4><p>Cuando termines, dile a Claude «aplica mis cambios» y los pasará a la web.</p><ul></ul>';
+      $('.ed-cerrar', lista).addEventListener('click', cerrarLista);
       const ul = $('ul', lista);
       if (!items.length) ul.innerHTML = '<li>Sin cambios.</li>';
       items.forEach(([id, c]) => {
@@ -104,8 +112,11 @@
         ul.appendChild(li);
       });
     };
+    function cerrarLista() { if (lista) { lista.remove(); lista = null; } }
+    document.addEventListener('click', (e) => { if (lista && e.target.isConnected && !lista.contains(e.target) && !barra.contains(e.target)) cerrarLista(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') cerrarLista(); });
     ver.addEventListener('click', () => {
-      if (lista) { lista.remove(); lista = null; return; }
+      if (lista) { cerrarLista(); return; }
       lista = document.createElement('div'); lista.className = 'ed-lista'; document.body.appendChild(lista); pintarLista();
     });
 
