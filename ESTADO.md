@@ -26,6 +26,9 @@ Nada se inventa:
 - No se abre ningún PR ni se publica en Hostinger sin que el cliente lo pida.
 
 ## Hecho
+- **8 dic 2026 — Revisión de Quiénes somos con el cliente (en curso)**: titular «Expertos en defenderte frente a quien
+  abusa de ti.» (del cliente); la entradilla nombra a bancos, fondos buitre, inversores y empresas de desocupación
+  (segunda frase PROPUESTA).
 - **8 dic 2026 — La hoja del juzgado también se amplía en el ordenador** al hacer clic (y vuelve con otro clic o Esc).
 - **8 dic 2026 — Mapa de Google en «Dónde estamos»** (Contacto y Quiénes somos): se carga al pulsar «Ver el mapa»,
   para cumplir la Política de cookies. HTML suelto de Contacto: `sueltos/STOP Subastas - contacto.html`.
