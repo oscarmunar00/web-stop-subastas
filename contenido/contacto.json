@@ -60,12 +60,16 @@
     "texto": "Carrer de Sant Bartomeu, 35, local 57, 03560 El Campello (Alicante). Con cita previa."
   },
   "ubicacion": {
-    "_ayuda": "Sección «Dónde estamos» (Contacto y Quiénes somos). Textos PROPUESTA de Claude (8 dic 2026). La dirección sale de sitio.json → empresa.domicilio. Fotos del despacho: guárdalas en src/assets/fotos/ y pon el nombre en 'src' (por ejemplo fotos/despacho-1.jpg); mientras 'src' esté vacío se ve un hueco PENDIENTE. Se pueden subir desde la vista previa.",
+    "_ayuda": "Sección «Dónde estamos» (Contacto y Quiénes somos). Textos PROPUESTA de Claude (8 dic 2026). La dirección sale de sitio.json → empresa.domicilio. Fotos del despacho: guárdalas en src/assets/fotos/ y pon el nombre en 'src' (por ejemplo fotos/despacho-1.jpg); mientras 'src' esté vacío se ve un hueco PENDIENTE. Se pueden subir desde la vista previa. Mapa: 'mapaEmbed' es el mapa de Google que se ve en la página; se carga al pulsar 'Ver el mapa', porque la Política de cookies dice que la web no usa cookies de terceros sin pedir permiso.",
     "etiqueta": "Dónde estamos",
     "titulo": "Nuestra oficina, en El Campello (Alicante).",
     "texto": "Atendemos con cita online en toda España y de forma presencial en Alicante. Si prefieres hablar en persona, ven a vernos con cita previa.",
     "comoLlegar": "Cómo llegar",
     "mapa": "https://www.google.com/maps/search/?api=1&query=Carrer+de+Sant+Bartomeu+35%2C+03560+El+Campello%2C+Alicante",
+    "mapaEmbed": "https://www.google.com/maps?q=Carrer+de+Sant+Bartomeu+35,+03560+El+Campello,+Alicante,+Espa%C3%B1a&z=16&output=embed",
+    "verMapa": "Ver el mapa",
+    "avisoMapa": "El mapa lo muestra Google Maps: al abrirlo, Google puede usar cookies.",
+    "etiquetaMapa": "STOP Subastas",
     "fotos": [
       {
         "src": "",

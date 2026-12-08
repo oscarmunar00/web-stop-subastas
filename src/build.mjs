@@ -55,7 +55,7 @@ const cabSeccion = (etiqueta, titulo, aside = '', id = '') => `<div class="sec__
 // fotos del despacho. Va en Contacto y en Quiénes somos.
 const ubicacion = (c, id = 'ubic-t') => {
   const U = CO.ubicacion; if (!U) return '';
-  const foto = (F, i) => `<figure class="foto-desp${i === 0 ? ' foto-desp--grande' : ''}" data-foto="despacho-${i + 1}">${F.src
+  const foto = (F, i) => `<figure class="foto-desp" data-foto="despacho-${i + 1}">${F.src
     ? `<img src="${esc(c.asset(F.src))}" alt="${esc(plano(F.alt || ''))}" loading="lazy" width="1200" height="900">`
     : `<div class="foto-desp__hueco" data-hueco role="img" aria-label="${esc(plano(F.alt || ''))}">${icon('pin', 28)}<span>${t(F.pendiente || 'PENDIENTE: foto')}</span></div>`}</figure>`;
   return `
@@ -71,8 +71,18 @@ const ubicacion = (c, id = 'ubic-t') => {
         ${btnCita(c, S)}
       </div>
     </div>
-    <div class="ubic__fotos">${U.fotos.map(foto).join('')}</div>
+    <div class="mapa" data-mapa="${esc(U.mapaEmbed)}" data-titulo="${esc('Mapa: ' + E.domicilio)}">
+      <div class="mapa__fondo" aria-hidden="true"></div>
+      <div class="mapa__marca">
+        <span class="mapa__pin" aria-hidden="true">${icon('pin', 30)}</span>
+        <p class="mapa__etq"><strong>${t(U.etiquetaMapa)}</strong><span>${esc(E.domicilio)}</span></p>
+        <button type="button" class="btn btn--sm btn--granate mapa__ver">${t(U.verMapa)}</button>
+        <p class="mapa__aviso">${t(U.avisoMapa)}</p>
+      </div>
+      <noscript><a class="mapa__enlace" href="${esc(U.mapa)}" target="_blank" rel="noopener">${t(U.comoLlegar)}</a></noscript>
+    </div>
   </div>
+  <div class="wrap ubic__fotos">${U.fotos.map(foto).join('')}</div>
 </section>`;
 };
 

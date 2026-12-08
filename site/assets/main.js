@@ -449,4 +449,21 @@ document.documentElement.classList.remove('no-js');
     const pre = new URLSearchParams(location.search).get('perfil');
     if (pre && D.perfiles[pre]) empezar(pre); else elegir();
   }
+
+  // Mapa de «Dónde estamos»: Google Maps se carga solo cuando el visitante pulsa «Ver el mapa» (sin cookies de
+  // terceros antes de pedir permiso). Durante la visita se recuerda y el mapa sale directamente en las demás páginas.
+  const mapas = $$('[data-mapa]');
+  const cargarMapa = (m) => {
+    if (m.classList.contains('is-cargado')) return;
+    const f = document.createElement('iframe');
+    f.src = m.dataset.mapa; f.title = m.dataset.titulo || 'Mapa'; f.loading = 'lazy';
+    f.referrerPolicy = 'no-referrer-when-downgrade'; f.allowFullscreen = true;
+    m.appendChild(f); m.classList.add('is-cargado');
+  };
+  let mapaVisto = false; try { mapaVisto = sessionStorage.getItem('mapa') === '1'; } catch (e) {}
+  mapas.forEach((m) => {
+    if (mapaVisto) cargarMapa(m);
+    const b = $('.mapa__ver', m);
+    if (b) b.addEventListener('click', () => { cargarMapa(m); try { sessionStorage.setItem('mapa', '1'); } catch (e) {} });
+  });
 })();

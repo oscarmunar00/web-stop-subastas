@@ -200,6 +200,10 @@ Si algo de la web contradice este archivo, manda este archivo.
   de la oficina (domicilio de sitio.json), enlace «Cómo llegar» a Google Maps (solo enlace, sin mapa incrustado, para no
   meter cookies de terceros) y 3 huecos de fotos del despacho que el cliente sube desde la vista previa (documentos
   `fotos/despacho-1..3`); en la web real van en `contacto.json` → ubicacion.fotos[i].src. Textos: PROPUESTA.
+  Mapa de Google (segunda petición del 8 dic: «quiero que se vea el mapa»): va al lado del texto. La Política de cookies
+  dice que la web no usa cookies de terceros sin pedir permiso, así que el mapa se carga al pulsar «Ver el mapa» (con un
+  aviso de una línea) y se recuerda durante la visita. Para que salga directamente habría que cambiar la Política de
+  cookies, y eso necesita el permiso del cliente.
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la

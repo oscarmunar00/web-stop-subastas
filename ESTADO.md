@@ -26,6 +26,8 @@ Nada se inventa:
 - No se abre ningún PR ni se publica en Hostinger sin que el cliente lo pida.
 
 ## Hecho
+- **8 dic 2026 — Mapa de Google en «Dónde estamos»** (Contacto y Quiénes somos): se carga al pulsar «Ver el mapa»,
+  para cumplir la Política de cookies. HTML suelto de Contacto: `sueltos/STOP Subastas - contacto.html`.
 - **8 dic 2026 — «Dónde estamos»** en Contacto y en Quiénes somos: dirección, enlace «Cómo llegar» (Google Maps) y 3
   huecos para fotos del despacho que el cliente sube desde la vista previa. Textos PROPUESTA.
 - **8 dic 2026 — «Toda España» aclarado**: «con cita online en toda España y de forma presencial en Alicante» (cifras de
