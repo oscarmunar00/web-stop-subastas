@@ -750,3 +750,16 @@ html.intro-on .hero *, html.intro-on .hero *::after { animation-play-state: paus
 }
 /* La palabra tachada más larga («el fondo buitre») nunca se sale de su columna */
 @media (min-width: 1000px) { .hero__t .rota { font-size: min(1em, calc(min(660px, 46vw) / 6.7)); } }
+
+/* Hoja del juzgado en el móvil y tabletas (8 dic 2026): solo decoración, más pequeña y ladeada a la derecha, como un
+   papel que se ha quedado sobre la mesa; no compite con el titular ni parece una sección. */
+@media (max-width: 999px) {
+  .hero__in { gap: 28px; }
+  /* La hoja conserva su maqueta de ordenador (380 px) y se reduce entera, como una miniatura del mismo papel */
+  .hero__notif { width: auto; max-width: none; justify-self: end; margin-right: -4px; }
+  .hero__notif .notif { width: 380px; zoom: .66; transform: rotate(4deg); }
+}
+@media (min-width: 600px) and (max-width: 999px) {
+  .hero__notif { justify-self: center; margin-right: 0; }
+  .hero__notif .notif { zoom: .8; }
+}
