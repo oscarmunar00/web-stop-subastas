@@ -160,8 +160,9 @@ add('/', (c) => {
     : `<span class="rota">${m}</span>`);
   // Hoja de juzgado ilustrativa (sin juzgado ni número reales): lo que el visitante tiene en la mano.
   const N = H.notificacion;
-  const hoja = N ? `<aside class="hero__notif" aria-hidden="true">
-      <div class="notif"><div class="notif__papel">
+  const hoja = N ? `<aside class="hero__notif"${N.pregunta ? ' aria-label="' + esc(plano(N.pregunta)) + '"' : ' aria-hidden="true"'}>
+      ${N.pregunta ? `<p class="hero__notif-q">${t(N.pregunta)}</p>` : ''}
+      <div class="notif" aria-hidden="true"><div class="notif__papel">
         <div class="notif__cab"><span class="notif__sigla">${esc(N.sigla)}</span><p class="notif__org">${t(N.organo)}<span class="notif__doc">${t(N.documento)}</span></p></div>
         <dl class="notif__campos">${(N.campos || []).map(([k, v]) => `<dt>${t(k)}</dt><dd>${t(v)}</dd>`).join('')}</dl>
         <div class="notif__lineas"><i></i><i></i><i></i><i></i></div>
@@ -186,6 +187,7 @@ add('/', (c) => {
           </g>
         </svg>` : ''}
       </div></div>
+      ${N.respuesta ? `<p class="hero__notif-a">${t(N.respuesta)} <a class="mas" href="#tu-caso">${t(S.botonDiagnostico)} ${icon('arrow', 16)}</a></p>` : ''}
     </aside>` : '';
   return render(c, {
     title: INICIO.seo.titulo, description: INICIO.seo.descripcion, banda: false, schema: ORG_SCHEMA, bodyClass: 'es-inicio',

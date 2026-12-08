@@ -34,7 +34,10 @@
         ]
       ],
       "requerimiento": "Se le requiere de pago, **señalándose subasta pública** del inmueble para el día ___ de ________.",
-      "sello": "STOP"
+      "sello": "STOP",
+      "_ayudaMovil": "Solo en el móvil (y tabletas): la hoja va dentro de un recuadro con una pregunta encima y una respuesta debajo, para que se entienda qué es. PROPUESTA de Claude (8 dic 2026), por revisar.",
+      "pregunta": "¿Te ha llegado una notificación como esta?",
+      "respuesta": "Que no te paralice. Te explicamos qué significa y qué puedes hacer, sin coste."
     }
   },
   "quienesSomos": {
