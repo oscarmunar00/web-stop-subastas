@@ -26,6 +26,7 @@ Nada se inventa:
 - No se abre ningún PR ni se publica en Hostinger sin que el cliente lo pida.
 
 ## Hecho
+- **8 dic 2026 — Menú arriba a la derecha y titular más grande y centrado** (pedido por el cliente).
 - **8 dic 2026 — Primeros cambios de texto del cliente desde la vista previa aplicados** (14, todos de la portada;
   los que son textos comunes —garantías, pasos de Cómo trabajamos, pie— cambian en toda la web).
 - **8 dic 2026 — Foto de los socios en la portada**: «Quiénes somos» de la portada rehecho con la foto a la

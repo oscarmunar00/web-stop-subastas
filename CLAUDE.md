@@ -178,8 +178,10 @@ Si algo de la web contradice este archivo, manda este archivo.
   foto en `src/assets/fotos/` y ponerla en `quienes-somos.json` → porQue.foto.src, compilar, comprobar, publicar la
   vista previa con `npm run artefacto` y marcar cada cambio como «aplicado» (o borrarlo).
 - **Cabecera y encuadre de la portada (8 dic 2026, pedido por el cliente)**. Sin pestañas en la barra superior: botón
-  «Menú» arriba a la izquierda que despliega todas las páginas (y la cita gratuita); logo en el centro; teléfono y
-  «Pide tu cita gratuita» a la derecha. En ordenador el hero (titular + hoja) cabe entero en la primera pantalla y queda
+  «Menú» que despliega todas las páginas (y la cita gratuita). Desde la segunda petición del 8 dic: logo a la izquierda
+  y, arriba a la derecha, teléfono, «Pide tu cita gratuita» y «Menú» (el desplegable se abre hacia la derecha). El
+  titular «Que gane tu familia» algo más grande; la columna del texto mide lo que el titular, para que titular y hoja
+  queden como una pieza centrada. En ordenador el hero (titular + hoja) cabe entero en la primera pantalla y queda
   centrado en vertical y horizontal; el titular y la hoja se ajustan también al alto de la ventana.
 - **Quiénes somos en corto con foto (8 dic 2026, pedido por el cliente)**: en la portada, la foto de Óscar y Outman a
   la izquierda (formato apaisado, con sus nombres y «Socios directores» encima) y a la derecha titular, «Cuando hay que
