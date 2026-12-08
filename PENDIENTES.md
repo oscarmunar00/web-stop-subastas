@@ -32,3 +32,9 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 ## /quienes-somos/
 - foto de Óscar y Outman juntos
 - foto
+- foto del despacho (principal)
+- foto del despacho
+
+## /contacto/
+- foto del despacho (principal)
+- foto del despacho

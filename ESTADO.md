@@ -1,6 +1,6 @@
 # Estado del proyecto — web de STOP Subastas
 
-Última actualización: 6 dic 2026. Se actualiza en cada entrega. Antes, lee `CLAUDE.md` y `Mapa de paginas.md`.
+Última actualización: 8 dic 2026. Se actualiza en cada entrega. Antes, lee `CLAUDE.md` y `Mapa de paginas.md`.
 
 ## Dónde está todo guardado
 - **Código y textos**: repositorio `oscarmunar00/web-stop-subastas`, rama `claude/magical-cray-jznwva`. Todo está subido
@@ -26,6 +26,10 @@ Nada se inventa:
 - No se abre ningún PR ni se publica en Hostinger sin que el cliente lo pida.
 
 ## Hecho
+- **8 dic 2026 — «Dónde estamos»** en Contacto y en Quiénes somos: dirección, enlace «Cómo llegar» (Google Maps) y 3
+  huecos para fotos del despacho que el cliente sube desde la vista previa. Textos PROPUESTA.
+- **8 dic 2026 — «Toda España» aclarado**: «con cita online en toda España y de forma presencial en Alicante» (cifras de
+  Quiénes somos, Dónde estamos y la pregunta «¿Atendéis fuera de Alicante?»).
 - **8 dic 2026 — En el móvil, la hoja del juzgado se amplía al tocarla** y vuelve a su sitio al tocar otra vez.
 - **8 dic 2026 — «Estudio gratuito» sustituido por «Primera cita gratuita»** en toda la web (garantías, Cómo trabajamos,
   Contacto, preguntas frecuentes, cierre y descripciones para Google), pedido por el cliente. Páginas legales sin tocar.

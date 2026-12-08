@@ -56,13 +56,14 @@
   html.ed-modo [data-ed]:focus { outline: 2.5px solid #831619; background: #fff8f8; }
   [data-ed].ed-cambiado { box-shadow: inset 0 -3px 0 rgba(131,22,25,.35); }
   .ed-foto { position: absolute; inset: auto 14px 14px auto; z-index: 5; display: none; }
-  html.ed-modo .ed-foto, .foto-socios.ed-vacia .ed-foto { display: block; }
+  html.ed-modo .ed-foto, [data-foto].ed-vacia .ed-foto { display: block; }
   .ed-foto label { display: inline-flex; align-items: center; gap: 8px; padding: 12px 16px; border-radius: 12px; background: #831619; color: #fff; font: 700 14px Arial, sans-serif; cursor: pointer; box-shadow: 0 10px 24px -10px rgba(0,0,0,.5); }
   .ed-foto input { position: absolute; width: 1px; height: 1px; opacity: 0; }
   .foto-socios.ed-con-foto { aspect-ratio: auto !important; }
   .foto-socios.ed-con-foto img { height: auto; }
   .foto-socios.ed-con-foto .foto-socios__pie { position: static; margin: 0; border-radius: 0; box-shadow: none; }
   .foto-socios.ed-con-foto .ed-foto, .foto-socios--portada .ed-foto { inset: 14px 14px auto auto; }
+  .foto-desp .ed-foto { inset: auto 10px 10px auto; } .foto-desp .ed-foto label { padding: 9px 12px; font-size: 13px; }
   `;
   document.head.appendChild(css);
 
@@ -167,21 +168,22 @@
 
     // 5. Foto de los socios: en Quiénes somos (fotos/socios) y en la portada (fotos/portada; si no hay, usa la de socios)
     const assets = await claude.use('assets');
-    for (const fig of document.querySelectorAll('.foto-socios[data-foto]')) {
+    for (const fig of document.querySelectorAll('[data-foto]')) {
       const cual = fig.dataset.foto;
       const fotoDoc = db.doc('fotos/' + cual);
       const mostrar = (url) => {
         if (!url || !url.startsWith('/_blob/')) return;
         let img = $('img', fig);
         if (!img) { img = document.createElement('img'); fig.insertBefore(img, fig.firstChild); }
-        img.src = url; const hueco = $('.foto-socios__hueco', fig); img.alt = (hueco && hueco.getAttribute('aria-label')) || img.alt || 'Los socios de STOP Subastas';
+        img.src = url; const hueco = $('.foto-socios__hueco, [data-hueco]', fig); img.alt = (hueco && hueco.getAttribute('aria-label')) || img.alt || 'Los socios de STOP Subastas';
         img.removeAttribute('width'); img.removeAttribute('height');
-        const h = $('.foto-socios__hueco', fig); if (h) h.remove();
+        const h = $('.foto-socios__hueco, [data-hueco]', fig); if (h) h.remove();
         fig.classList.add('ed-con-foto'); fig.classList.remove('ed-vacia');
       };
       if (assets) {
         const caja = document.createElement('div'); caja.className = 'ed-foto';
-        caja.innerHTML = '<label>📷 <span>Subir foto de los socios</span><input type="file" accept="image/jpeg,image/png,image/webp"></label>';
+        const etq = cual.startsWith('despacho') ? 'Subir foto del despacho' : 'Subir foto de los socios';
+        caja.innerHTML = '<label>📷 <span>' + etq + '</span><input type="file" accept="image/jpeg,image/png,image/webp"></label>';
         fig.appendChild(caja);
         if (!$('img', fig)) fig.classList.add('ed-vacia');
         const input = $('input', caja); const txt = $('span', caja);
@@ -198,7 +200,7 @@
       }
       try {
         let s = await fotoDoc.get();
-        if (!s.exists && cual !== 'socios') s = await db.doc('fotos/socios').get();
+        if (!s.exists && cual === 'portada') s = await db.doc('fotos/socios').get();
         if (s.exists) { mostrar(s.data().url); const t = $('.ed-foto span', fig); if (t) t.textContent = 'Cambiar foto'; } } catch (x) { /* sin foto */ }
     }
   })();

@@ -31,7 +31,8 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Más de 15 despachos colaboradores (no 50).
 - Abogados colaboradores con más de 25 años de ejercicio (sin explicar el reparto económico).
 - Colabora con abogados que son profesores de la Universidad de Alicante.
-- Atiende en toda España.
+- Atiende en toda España: con cita online en toda España y de forma presencial en Alicante (8 dic 2026, palabras del
+  cliente).
 - Contacta en menos de 24 h.
 - **Primera cita gratuita** (8 dic 2026: el cliente ya no ofrece «estudio del caso gratuito»; no quiere comprometerse a
   revisar gratis toda la documentación de un caso. Lo gratis es solo la primera cita. No volver a escribir «estudio
@@ -195,6 +196,10 @@ Si algo de la web contradice este archivo, manda este archivo.
   hoja del ordenador (misma maqueta, reducida), pequeñita a la derecha del titular y por detrás de él, como fondo,
   ladeada (segunda petición del 8 dic). Al tocarla se amplía en el centro de la pantalla sobre un velo gris y al tocar
   otra vez (o deslizar) vuelve a su sitio (tercera petición: «no quiero que se modifique nada más»).
+- **Dónde estamos (8 dic 2026, pedido por el cliente)**: en Contacto y en Quiénes somos, sección con la dirección
+  de la oficina (domicilio de sitio.json), enlace «Cómo llegar» a Google Maps (solo enlace, sin mapa incrustado, para no
+  meter cookies de terceros) y 3 huecos de fotos del despacho que el cliente sube desde la vista previa (documentos
+  `fotos/despacho-1..3`); en la web real van en `contacto.json` → ubicacion.fotos[i].src. Textos: PROPUESTA.
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la

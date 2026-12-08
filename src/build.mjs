@@ -51,6 +51,31 @@ const datosConfianza = (lista, cls = '') => `<ul class="datos${cls ? ' ' + cls :
 const cabSeccion = (etiqueta, titulo, aside = '', id = '') => `<div class="sec__head${aside ? ' sec__head--split' : ''}"><div>${etiqueta ? `<p class="kicker">${t(etiqueta)}</p>` : ''}<h2${id ? ` id="${id}"` : ''}>${t(titulo)}</h2></div>${aside}</div>`;
 
 // Franja «Nuestro compromiso» (portada, Quiénes somos y perfil 6).
+// «Dónde estamos»: dirección, enlace a Google Maps (solo enlace, sin mapa incrustado: no carga nada de terceros) y
+// fotos del despacho. Va en Contacto y en Quiénes somos.
+const ubicacion = (c, id = 'ubic-t') => {
+  const U = CO.ubicacion; if (!U) return '';
+  const foto = (F, i) => `<figure class="foto-desp${i === 0 ? ' foto-desp--grande' : ''}" data-foto="despacho-${i + 1}">${F.src
+    ? `<img src="${esc(c.asset(F.src))}" alt="${esc(plano(F.alt || ''))}" loading="lazy" width="1200" height="900">`
+    : `<div class="foto-desp__hueco" data-hueco role="img" aria-label="${esc(plano(F.alt || ''))}">${icon('pin', 28)}<span>${t(F.pendiente || 'PENDIENTE: foto')}</span></div>`}</figure>`;
+  return `
+<section class="sec sec--suave ubic" aria-labelledby="${id}">
+  <div class="wrap ubic__grid">
+    <div class="ubic__txt">
+      <p class="kicker">${t(U.etiqueta)}</p>
+      <h2 id="${id}">${t(U.titulo)}</h2>
+      ${p(U.texto)}
+      <p class="ubic__dir">${icon('pin', 22)} <span>${esc(E.domicilio)}</span></p>
+      <div class="ubic__btns">
+        <a class="btn btn--linea" href="${esc(U.mapa)}" target="_blank" rel="noopener">${t(U.comoLlegar)} ${icon('arrow', 18)}</a>
+        ${btnCita(c, S)}
+      </div>
+    </div>
+    <div class="ubic__fotos">${U.fotos.map(foto).join('')}</div>
+  </div>
+</section>`;
+};
+
 const franjaCompromiso = (id = 'comp-t') => S.compromiso ? `
 <section class="comp" aria-labelledby="${id}">
   <div class="wrap comp__in">
@@ -446,6 +471,7 @@ add('/quienes-somos/', (c) => render(c, {
     <ul class="red__datos">${QS.red.datos.map((d) => `<li><strong>${t(d.cifra)}</strong><span>${t(d.texto)}</span></li>`).join('')}</ul>
   </div>
 </section>
+${ubicacion(c)}
 ${franjaCompromiso('comp-qs')}`,
 }));
 
@@ -467,11 +493,11 @@ add('/contacto/', (c) => {
         ${canal('mail', K.correo, E.correo, `mailto:${E.correo}`)}
       </ul>
     </div>
-    ${CO.oficina ? `<div class="aside__card"><h2>${t(CO.oficina.titulo)}</h2><p class="oficina">${icon('pin', 20)} <span>${t(CO.oficina.texto)}</span></p></div>` : ''}
     <div class="aside__card aside__card--cita">${garantias('garantias--claro')}</div>
     <address class="aside__addr">${esc(E.titular)} · CIF ${esc(E.cif)}<br>${esc(E.domicilio)}</address>
   </aside>
-</div>`,
+</div>
+${ubicacion(c)}`,
   });
 });
 
