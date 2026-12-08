@@ -33,7 +33,9 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Colabora con abogados que son profesores de la Universidad de Alicante.
 - Atiende en toda España.
 - Contacta en menos de 24 h.
-- Estudio / valoración del caso gratuito.
+- **Primera cita gratuita** (8 dic 2026: el cliente ya no ofrece «estudio del caso gratuito»; no quiere comprometerse a
+  revisar gratis toda la documentación de un caso. Lo gratis es solo la primera cita. No volver a escribir «estudio
+  gratuito» ni «valoración gratuita»).
 
 ## Prohibido inventar
 - Nada de cifras, años de experiencia, número de casos, testimonios, reseñas o casos de éxito que no estén en la lista
@@ -51,7 +53,7 @@ Si algo de la web contradice este archivo, manda este archivo.
   y hablar del acoso que sufren sus clientes.
 - Titular de referencia: «Que gane ~~el banco~~ tu familia». La palabra tachada rota entre «el banco», «el fondo buitre»
   y «el inversor».
-- Llamada a la acción: **cita / estudio gratuito**. No explicar honorarios ni forma de cobro en la web.
+- Llamada a la acción: **primera cita gratuita**. No explicar honorarios ni forma de cobro en la web.
 - NO hay página de "Comprueba que somos nosotros" (descartada).
 
 ## Cliente objetivo (el visitante)
@@ -208,7 +210,7 @@ Si algo de la web contradice este archivo, manda este archivo.
 
 ## Método de dirección (consejos de Alex Hormozi)
 - El copy y el marketing los dirige Claude siguiendo a Hormozi: oferta clara, cliente bien seleccionado, reducir riesgo
-  percibido (estudio gratis, contacto <24 h), prueba solo con datos reales.
+  percibido (primera cita gratis, contacto <24 h), prueba solo con datos reales.
 - Cada decisión de diseño o texto se justifica por lo que necesita el visitante, no por estética.
 
 ## Páginas legales

@@ -26,6 +26,8 @@ Nada se inventa:
 - No se abre ningún PR ni se publica en Hostinger sin que el cliente lo pida.
 
 ## Hecho
+- **8 dic 2026 — «Estudio gratuito» sustituido por «Primera cita gratuita»** en toda la web (garantías, Cómo trabajamos,
+  Contacto, preguntas frecuentes, cierre y descripciones para Google), pedido por el cliente. Páginas legales sin tocar.
 - **8 dic 2026 — Hoja del juzgado en el móvil, solo decoración**: miniatura ladeada de la hoja de ordenador.
 - **8 dic 2026 — Menú arriba a la derecha y titular más grande y centrado** (pedido por el cliente).
 - **8 dic 2026 — Primeros cambios de texto del cliente desde la vista previa aplicados** (14, todos de la portada;

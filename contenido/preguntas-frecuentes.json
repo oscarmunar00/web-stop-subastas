@@ -18,8 +18,8 @@
       "titulo": "Sobre nosotros",
       "preguntas": [
         {
-          "pregunta": "¿Cuánto cuesta el estudio de mi caso?",
-          "respuesta": "Nada. La primera cita y el estudio de tu caso son gratuitos y sin compromiso.",
+          "pregunta": "¿Cuánto cuesta la primera cita?",
+          "respuesta": "Nada. La primera cita es gratuita y sin compromiso.",
           "principal": true,
           "video": ""
         },
