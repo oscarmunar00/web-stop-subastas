@@ -90,6 +90,11 @@ Nada se inventa:
   el cuestionario de la portada funciona. Móvil lento simulado: 1,7–1,8 s hasta verse, 0 saltos.
   La versión anterior («papel y tinta») sigue en el historial (commit e0f7355).
 
+- **8 dic 2026: vuelta a la versión del traspaso del 7 dic con la apertura STOP.** El diseño es el de la versión enviada
+  al tercero (commit 02603da); la única novedad es la apertura de la portada (sello STOP en grafito que se abre como
+  ventana al deslizar). Las versiones «papel y tinta» y «web nueva» quedan en el historial. Comprobado en ordenador
+  (rueda) y móvil (dedo): 0 errores, 0 enlaces rotos; sin apertura con «reducir movimiento» o al entrar por un ancla.
+
 ## Falta (lo tiene que pasar o confirmar el cliente)
 1. **Fotos** de Óscar y Outman: una de los dos juntos (junto a la carta) y una de cada uno (fichas), todas en Quiénes somos. Es lo último; el hueco está listo.
 2. **Páginas de perfil**: la nota de que la información es orientativa y el titular de la tarjeta que invita al cuestionario

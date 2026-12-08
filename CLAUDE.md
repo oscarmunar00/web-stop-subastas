@@ -132,7 +132,7 @@ Si algo de la web contradice este archivo, manda este archivo.
   - Preguntas: título a la izquierda y desplegables a la derecha.
   - Cierre: panel granate; «Cada día que pasa, el banco gana terreno.» en grande y el resto de la frase más pequeño;
     al lado, cita gratuita, WhatsApp y teléfono.
-- Portada como obra, «papel y tinta» (7 dic 2026, el cliente pidió «una obra de arte» y que vaya fluida): plan en
+- Portada como obra, «papel y tinta» (DESCARTADA el 8 dic; 7 dic 2026, el cliente pidió «una obra de arte» y que vaya fluida): plan en
   `docs/PLAN-PORTADA-OBRA.md`. Todo lo que se mueve es tinta sobre papel: el titular sube por líneas, la hoja del juzgado
   se posa sobre otra hoja, pasa el subrayador, cae el sello y el papel acusa el golpe (en el móvil, cuando la hoja se ve);
   en ordenador la hoja se inclina con el ratón. Cada sección entra al verse (encabezados con máscara, escudo que se
@@ -140,7 +140,7 @@ Si algo de la web contradice este archivo, manda este archivo.
   granate, preguntas que se abren con suavidad), línea de lectura en la cabecera y fundido entre páginas. Reglas: sin
   librerías, solo transform/opacity/clip-path, todo visible sin JavaScript y quieto con «reducir movimiento»; no empeorar
   la carga (medido: 1,4 s en móvil lento, 0 saltos; lo nuevo pesa 3,7 kB comprimido).
-- **Web nueva «De la sombra a la luz» (7 dic 2026)**. El cliente pidió «una revisión de 0»: coger la web como base
+- **Web nueva «De la sombra a la luz» (7 dic 2026; DESCARTADA el 8 dic, ver la entrada siguiente)**. El cliente pidió «una revisión de 0»: coger la web como base
   mínima y crear una nueva, «una pedazo de obra de arte digital», muy superior, aunque no se parezca a la anterior.
   Plan y criterios en `docs/PLAN-PORTADA-OBRA.md`. Sustituye a los criterios visuales del rediseño anterior (fondos
   claros alternos, «oscuro solo en el pie», panel de cierre redondeado); el contenido, el orden y las reglas de negocio
@@ -159,6 +159,14 @@ Si algo de la web contradice este archivo, manda este archivo.
   - Sin numeración «01, 02…» en tarjetas ni bloques (sí los números 1–4 de los pasos).
   - Reglas técnicas: sin librerías, solo transform/opacity/clip-path; sin JavaScript o con «reducir movimiento» todo se
     ve quieto y completo. Medido: 1,7–1,8 s hasta verse en móvil lento simulado, 0 saltos.
+- **Vuelta a la versión del 7 dic + apertura STOP (8 dic 2026, pedido por el cliente)**. El cliente prefiere el diseño
+  de la versión que se envió en el traspaso del 7 dic (commit 02603da) y pidió quedarse con ese diseño tal cual y
+  añadirle solo el efecto del sello de la «web nueva» como forma de abrir la portada. Se descartan la «web nueva» y
+  «papel y tinta» (siguen en el historial: commits 4b52b42 y e0f7355). La apertura: al entrar en la portada la pantalla
+  está en grafito y cae un gran sello STOP; al deslizar (rueda, dedo o teclado), el sello crece y se abre como una
+  ventana octogonal que deja ver la portada, que no se mueve mientras tanto; después el sello de la hoja del juzgado
+  cae sobre el papel. Un gesto corto basta: pasado un poco, se abre sola. No aparece si se prefiere sin movimiento,
+  si se entra a un punto concreto de la portada (#…) ni sin JavaScript. Solo en la portada.
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la

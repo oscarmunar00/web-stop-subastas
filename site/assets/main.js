@@ -5,6 +5,62 @@ document.documentElement.classList.remove('no-js');
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const motionOk = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Apertura de la portada: el sello STOP tapa la pantalla y, al deslizar (rueda, dedo o teclado), crece y se abre
+  // como una ventana octogonal hasta dejar ver la portada. La página no se mueve mientras tanto.
+  // No se muestra si se prefiere sin movimiento, si se entra a un punto concreto (#…) o si la página ya estaba bajada.
+  const intro = $('[data-intro]');
+  if (intro) {
+    const raiz = document.documentElement;
+    if (!motionOk || location.hash || window.scrollY > 4) intro.remove();
+    else {
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      raiz.classList.add('intro-on');
+      const lim = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+      let objetivo = 0; let p = 0; let raf = 0; let s0 = 200; let y0 = null; let hecho = false;
+      const medir = () => { s0 = Math.round(lim(innerWidth * .28, 150, 260)); intro.style.setProperty('--s0', s0 + 'px'); };
+      const pintar = () => {
+        const W = innerWidth; const H = innerHeight;
+        const a0 = s0 * 64 / 140 * .82;                                 // la ventana nace dentro del sello
+        const aMax = Math.max(W / 2, H / 2, (W + H) / 2 / 1.4142) + 8;   // lo justo para cubrir la pantalla
+        const a = p <= 0 ? 0 : a0 + (aMax - a0) * p * p;
+        intro.style.setProperty('--r', a.toFixed(1) + 'px');
+        intro.style.setProperty('--ss', (p <= 0 ? 1 : a / a0).toFixed(3));
+        intro.style.setProperty('--so', lim(1 - p * 2.4).toFixed(3));
+        intro.style.setProperty('--so-baja', lim(p * 4).toFixed(3));
+      };
+      const fin = () => {
+        if (hecho) return; hecho = true;
+        raiz.classList.remove('intro-on');
+        intro.remove();
+        removeEventListener('wheel', rueda); removeEventListener('touchstart', toca); removeEventListener('touchmove', mueve); removeEventListener('keydown', tecla);
+        window.scrollTo(0, 0);
+      };
+      const bucle = () => {
+        p += (objetivo - p) * .085;
+        if (Math.abs(objetivo - p) < .002) p = objetivo;
+        pintar();
+        if (p >= 1) return fin();
+        raf = p === objetivo ? 0 : requestAnimationFrame(bucle);
+      };
+      // Pasado un poco, la apertura se completa sola (un gesto corto basta)
+      const empuja = (d) => { objetivo = lim(objetivo + d); if (objetivo > .18) objetivo = 1; if (!raf) raf = requestAnimationFrame(bucle); };
+      const rueda = (e) => { e.preventDefault(); const d = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY; empuja(d / (innerHeight * .8)); };
+      const toca = (e) => { y0 = e.touches[0].clientY; };
+      const mueve = (e) => { e.preventDefault(); if (y0 === null) return; const y = e.touches[0].clientY; empuja((y0 - y) / (innerHeight * .5)); y0 = y; };
+      const tecla = (e) => {
+        if (['ArrowDown', 'PageDown', ' ', 'End', 'Enter'].includes(e.key)) { e.preventDefault(); empuja(1); }
+        else if (e.key === 'Tab') fin();
+      };
+      addEventListener('wheel', rueda, { passive: false });
+      addEventListener('touchstart', toca, { passive: true });
+      addEventListener('touchmove', mueve, { passive: false });
+      addEventListener('keydown', tecla);
+      intro.addEventListener('click', () => empuja(1));
+      addEventListener('resize', () => { medir(); pintar(); });
+      medir(); pintar();
+    }
+  }
+
   // Cabecera con línea al hacer scroll + barra de cita en móvil
   const header = $('#header');
   const barra = $('.barra-movil');
@@ -36,7 +92,7 @@ document.documentElement.classList.remove('no-js');
     const palabras = $$('.tachado', rota);
     let actual = 0;
     document.documentElement.classList.add('js-rota');
-    const tachar = (el) => setTimeout(() => el.classList.add('is-tachado'), 560);
+    const tachar = (el) => setTimeout(() => el.classList.add('is-tachado'), 380);
     tachar(palabras[0]);
     if (palabras.length > 1) {
       setInterval(() => {
@@ -49,37 +105,9 @@ document.documentElement.classList.remove('no-js');
     }
   }
 
-  // Hoja del juzgado: la escena (subrayado, sello, golpe) empieza cuando la hoja se ve.
-  // En ordenador, la hoja se inclina un poco hacia el ratón, como un papel sobre la mesa.
-  const hoja = $('.hero__notif');
-  if (hoja) {
-    if ('IntersectionObserver' in window) {
-      const vio = new IntersectionObserver(([e]) => { if (e.isIntersecting) { hoja.classList.add('actua'); vio.disconnect(); } }, { threshold: .65 });
-      vio.observe(hoja);
-    } else hoja.classList.add('actua');
-    const notif = $('[data-notif]', hoja);
-    const hero = hoja.closest('.h');
-    if (notif && hero && motionOk && matchMedia('(hover: hover) and (pointer: fine)').matches) {
-      let raf = 0;
-      hero.addEventListener('pointermove', (e) => {
-        if (raf) return;
-        raf = requestAnimationFrame(() => {
-          raf = 0;
-          const r = notif.getBoundingClientRect();
-          const x = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (innerWidth / 2)));
-          const y = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height / 2)) / (innerHeight / 2)));
-          notif.classList.add('inclina');
-          notif.style.setProperty('--ry', (x * 6).toFixed(2) + 'deg');
-          notif.style.setProperty('--rx', (-y * 4).toFixed(2) + 'deg');
-        });
-      });
-      hero.addEventListener('pointerleave', () => { notif.style.setProperty('--ry', '0deg'); notif.style.setProperty('--rx', '0deg'); });
-    }
-  }
-
   // Aparición suave al hacer scroll (solo lo que aún no está a la vista).
   if (motionOk && 'IntersectionObserver' in window) {
-    const targets = $$('.sec__head, .perfiles > li, .linea-tiempo > li, .roles > li, .equipo > li, .bloque, .checks, .faq-tema, .carta, .red > div, .red__datos > li, .faq-mas').filter((el) => !el.closest('[data-vis]'));
+    const targets = $$('.sec__head, .perfiles > li, .datos > li, .faq-inicio .faq, .intro > div, .linea-tiempo > li, .roles > li, .equipo > li, .bloque, .checks, .cierre, .faq-tema, .socios > li, .carta, .red > div');
     const io = new IntersectionObserver((entries) => entries.forEach((e) => {
       if (e.isIntersecting) { e.target.classList.add('rv-in'); io.unobserve(e.target); }
     }), { rootMargin: '0px 0px -8% 0px' });
@@ -90,31 +118,6 @@ document.documentElement.classList.remove('no-js');
       el.classList.add('rv');
       io.observe(el);
     });
-  }
-
-  // Secciones con entrada propia (portada): al verse, la tinta se posa. Lo que ya está a la vista al cargar no se oculta.
-  // Las cifras reales (+15, +25 años) cuentan hasta su valor.
-  const vis = $$('[data-vis]');
-  if (vis.length && motionOk && 'IntersectionObserver' in window) {
-    const contar = (el) => {
-      const m = el.textContent.match(/^(\D*)(\d+)(.*)$/s);
-      if (!m) return;
-      const fin = Number(m[2]); const t0 = performance.now(); const dur = 1100;
-      const paso = (t) => {
-        const k = Math.min(1, (t - t0) / dur); const e = 1 - Math.pow(1 - k, 3);
-        el.textContent = m[1] + Math.round(fin * e) + m[3];
-        if (k < 1) requestAnimationFrame(paso);
-      };
-      requestAnimationFrame(paso);
-    };
-    const mostrar = (el) => {
-      el.classList.add('vis');
-      $$('.hechos strong', el).forEach((n, i) => setTimeout(() => contar(n), 250 + i * 120));
-    };
-    $$('[data-vis] .casos, [data-vis] .hechos ul, [data-vis] .faq').forEach((l) => [...l.children].forEach((h, k) => h.style.setProperty('--k', k)));
-    const vio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { mostrar(e.target); vio.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
-    vis.forEach((el) => { if (el.getBoundingClientRect().top < innerHeight * .88) el.classList.add('vis'); else vio.observe(el); });
-    document.documentElement.classList.add('vis-on');
   }
 
   // Buscador de preguntas frecuentes
@@ -181,73 +184,40 @@ document.documentElement.classList.remove('no-js');
     });
   });
 
-  // Escenas de la portada ligadas al scroll (sin librerías; solo variables CSS que mueven transform, opacity y clip-path).
-  // 1. Sello → ventana: el sello STOP cae sobre el grafito y, al bajar, se abre como un octógono a la luz.
-  // 2. Pasos: en ordenador la sección se queda fija y los cuatro pasos pasan en horizontal.
-  // 3. Cierre: la frase se enciende palabra a palabra.
-  // Con «reducir movimiento» no se activa nada y todo se ve quieto (html sin .esc-on).
-  const escStop = $('[data-escena="stop"]');
-  const escPasos = $('[data-escena="pasos"]');
-  const escCierre = $('[data-escena="cierre"]');
-  if ((escStop || escPasos || escCierre) && motionOk) {
-    document.documentElement.classList.add('esc-on');
-    const lim = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
-    const ancho = matchMedia('(min-width: 1000px) and (min-height: 560px)');
-    const pista = escPasos && $('.pasos__pista', escPasos);
-    const pasosLi = escPasos ? $$('.paso', escPasos) : [];
-    const pals = escCierre ? $$('.pal', escCierre) : [];
-    if (escCierre) $('.cierre__t', escCierre).style.setProperty('--n', pals.length);
-    let recorrido = 0; let s0 = 200; let tick = 0;
-    const medir = () => {
-      const W = innerWidth; const H = innerHeight;
-      if (escStop) { s0 = Math.round(lim(W * .26, 150, 250)); escStop.style.setProperty('--s0', s0 + 'px'); }
-      if (escPasos) {
-        const horiz = ancho.matches;
-        escPasos.classList.toggle('horiz', horiz);
-        pista.style.transform = '';
-        recorrido = horiz ? Math.max(0, pista.scrollWidth - W) : 0;
-        escPasos.style.height = horiz ? (H + recorrido) + 'px' : '';
-      }
+  // Portada: elegir caso. Al pulsar un caso se ven algunas de sus preguntas y el botón para empezar.
+  const caso = $('[data-caso]');
+  if (caso) {
+    const tabs = $$('[data-caso-tab]', caso);
+    const pista = $('[data-caso-pista]', caso);
+    const ver = (id) => {
+      tabs.forEach((b) => b.setAttribute('aria-selected', String(b.dataset.casoTab === id)));
+      $$('[data-caso-panel]', caso).forEach((p) => { p.hidden = p.dataset.casoPanel !== id; });
+      if (pista) pista.hidden = true;
     };
+    tabs.forEach((b, k) => {
+      b.addEventListener('click', () => ver(b.dataset.casoTab));
+      b.addEventListener('keydown', (e) => {
+        const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+        if (!d) return;
+        const n = tabs[(k + d + tabs.length) % tabs.length]; n.focus(); ver(n.dataset.casoTab);
+      });
+    });
+  }
+
+  // Cómo trabajamos: la barra avanza con el scroll y enciende los pasos 1 → 4 (quieta y completa si se prefiere sin movimiento).
+  const proceso = $('[data-proceso]');
+  if (proceso) {
+    const items = $$('li:not(.proceso__barra)', proceso);
+    const barra = $('.proceso__barra', proceso);
     const pintar = () => {
-      tick = 0;
-      const W = innerWidth; const H = innerHeight;
-      if (escStop) {
-        const r = escStop.getBoundingClientRect();
-        if (r.top < H * .6) escStop.classList.add('cae');
-        if (r.bottom > 0 && r.top < H) {
-          const p = lim(-r.top / (r.height - H));
-          const a0 = s0 * 64 / 140;                                        // el octógono del sello, en px
-          const aMax = Math.max(W / 2, H / 2, (W + H) / 2 / 1.4142) + 6;   // lo justo para cubrir la pantalla
-          const e = lim((p - .08) / .6);
-          const w0 = a0 * .82;                                             // la ventana nace dentro del sello
-          const a = e <= 0 ? 0 : w0 + (aMax - w0) * e * e;
-          escStop.style.setProperty('--r', (e >= 1 ? aMax + 60 : a).toFixed(1) + 'px');
-          escStop.style.setProperty('--ss', (e <= 0 ? 1 : a / w0).toFixed(3));
-          escStop.style.setProperty('--so', lim(1 - e * 2.4).toFixed(3));
-          escStop.style.setProperty('--to', lim((p - .52) / .24).toFixed(3));
-        }
-      }
-      if (escPasos) {
-        const r = escPasos.getBoundingClientRect();
-        if (r.bottom > 0 && r.top < H) {
-          let p;
-          if (recorrido) { p = lim(-r.top / (r.height - H)); pista.style.transform = `translate3d(${(-p * recorrido).toFixed(1)}px,0,0)`; }
-          else p = lim((H * .7 - r.top) / r.height);
-          escPasos.style.setProperty('--p', p.toFixed(3));
-          pasosLi.forEach((li) => { const b = li.getBoundingClientRect(); li.classList.toggle('is-on', recorrido ? b.left < W * .66 : b.top < H * .62); });
-        }
-      }
-      if (escCierre) {
-        const r = escCierre.getBoundingClientRect();
-        if (r.bottom > 0 && r.top < H) escCierre.style.setProperty('--p', lim((H * .92 - r.top) / (H * .62)).toFixed(3));
-      }
+      const r = proceso.getBoundingClientRect();
+      const av = motionOk ? Math.min(1, Math.max(0, (innerHeight * .8 - r.top) / (r.height + innerHeight * .2))) : 1;
+      barra.style.setProperty('--avance', av.toFixed(3));
+      items.forEach((li, i) => li.classList.toggle('is-on', av >= i / items.length + .02 || av === 1));
     };
-    const pedir = () => { if (!tick) tick = requestAnimationFrame(pintar); };
-    medir(); pintar();
-    addEventListener('scroll', pedir, { passive: true });
-    addEventListener('resize', () => { medir(); pintar(); });
-    if (document.fonts) document.fonts.ready.then(() => { medir(); pintar(); });
+    pintar();
+    addEventListener('scroll', pintar, { passive: true });
+    addEventListener('resize', pintar);
   }
 
   // Cuestionario de «Tu situación»: elegir caso → preguntas (una por pantalla) → resultado → datos de contacto.
