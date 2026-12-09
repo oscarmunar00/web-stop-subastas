@@ -22,7 +22,7 @@ Botón destacado en el menú: **Pide tu cita gratuita** (lleva a Contacto).
 Objetivo: impactar en 5 segundos, dar confianza y llevar al visitante a contar su caso, escribir por WhatsApp o pedir cita.
 Web nueva «De la sombra a la luz» (7 dic 2026): empieza en grafito y se abre al blanco; poco texto y cada bloque con una sola tarea.
 - **Hero** (en grafito, a pantalla completa): «Que gane ~~el banco~~ tu familia» (la palabra tachada rota: el banco → el fondo buitre → el inversor),
-  «Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.», botones «Analiza tu situación» (baja al
+  «Mientras los fondos buitre negocian con tu casa, nosotros negociamos para que vuelvas a vivir tranquilo.», botones «Analiza tu situación» (baja al
   cuestionario) y el teléfono, y las tres garantías. A la derecha, la hoja de juzgado de primera instancia
   (cédula de notificación y requerimiento) con un sello STOP de tinta encima, nítido y bien entintado, como un sello de goma recién puesto.
   Sin fotos del equipo en la portada.
