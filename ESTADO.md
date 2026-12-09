@@ -126,6 +126,9 @@ Nada se inventa:
   La foto real, cuando está, se ve entera (sin recorte) con el pie debajo.
 
 ## Falta (lo tiene que pasar o confirmar el cliente)
+0. **Cookies, lo último (9 dic 2026, decisión del cliente)**: la Política de cookies y el aviso de cookies se
+   revisan al final, junto con el formulario y el mapa de Google. Hasta entonces, en la web de Hostinger el mapa se carga
+   al pulsar «Ver el mapa» (`mapaDirecto: false`); en la vista previa en Chrome ya sale directo.
 1. **Fotos** de Óscar y Outman: una de los dos juntos (junto a la carta) y una de cada uno (fichas), todas en Quiénes somos. Es lo último; el hueco está listo.
 2. **Páginas de perfil**: la nota de que la información es orientativa y el titular de la tarjeta que invita al cuestionario
    (no venían en el borrador 1).
