@@ -921,3 +921,6 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
   .guia__etq { font-size: .38rem; } .guia__pt { font-size: .6rem; } .guia__ico .ico { width: 18px; height: 18px; } .guia__marca { font-size: .34rem; }
   .guia__lineas { gap: 4px; } .guia__lineas i { height: 2px; }
 }
+/* Subtítulo de la portada (9 dic 2026): «Vuelve a vivir con total tranquilidad.» en serif, en su propia línea */
+.hero__sub-d { display: block; margin-bottom: .3em; font: 600 1.22em/1.25 var(--serif); color: var(--tinta); letter-spacing: -.005em; }
+@media (min-width: 1000px) { .hero__sub-d { white-space: nowrap; } }

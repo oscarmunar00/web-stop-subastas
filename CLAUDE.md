@@ -99,7 +99,8 @@ Si algo de la web contradice este archivo, manda este archivo.
 
 ## Decisiones ya tomadas (no volver a plantearlas salvo que el cliente lo pida)
 - Portada (6 dic 2026): titular "Que gane ~~el banco~~ tu familia" (el banco tachado, "tu familia" en granate cursiva),
-  subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti." Al lado, la hoja de juzgado de primera
+  subtítulo "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti.", precedido (9 dic 2026, pedido
+  por el cliente) de «Vuelve a vivir con total tranquilidad.» en serif, en su propia línea (inicio.json → hero.subtituloDestacado). Al lado, la hoja de juzgado de primera
   instancia (cédula de notificación y requerimiento ilustrativa, sin juzgado ni número reales) con un sello STOP de tinta
   encima: granate algo transparente pero nítido y bien entintado, como un sello de goma recién puesto (octógono con doble
   borde y STOP; no con la intensidad del logo), algo girado abajo a la derecha del todo, sobre la firma, y cae sobre el papel

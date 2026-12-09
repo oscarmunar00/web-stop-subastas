@@ -238,7 +238,7 @@ add('/', (c) => {
     <div class="hero__txt">
       <p class="kicker">${t(S.logo.lema)}</p>
       <h1 class="hero__t" id="hero-t">${H.titularLectores ? `<span class="visually-hidden">${t(H.titularLectores)}</span>` : ''}<span${H.titularLectores ? ' aria-hidden="true"' : ''}>${titularHero}</span></h1>
-      ${H.subtitulo ? `<p class="hero__sub">${t(H.subtitulo)}</p>` : ''}
+      ${H.subtitulo ? `<p class="hero__sub">${H.subtituloDestacado ? `<span class="hero__sub-d">${t(H.subtituloDestacado)}</span> ` : ''}${t(H.subtitulo)}</p>` : ''}
       <div class="hero__btns">
         <a class="btn btn--granate btn--lg" href="#tu-caso">${t(S.botonDiagnostico)} ${icon('arrow', 18)}</a>
         <a class="btn btn--linea btn--lg" href="${esc(E.telefonoEnlace)}" aria-label="${esc(plano(H.llamar || 'Llámanos'))} al ${esc(E.telefono)}">${icon('phone', 18)} ${t(E.telefono)}</a>

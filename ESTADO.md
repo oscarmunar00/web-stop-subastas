@@ -26,6 +26,7 @@ Nada se inventa:
 - No se abre ningún PR ni se publica en Hostinger sin que el cliente lo pida.
 
 ## Hecho
+- **9 dic 2026 — Portada**: «Vuelve a vivir con total tranquilidad.» delante del subtítulo, en serif y en su propia línea.
 - **9 dic 2026 — Nueva página «Información y guías»** con 6 guías en PDF (una por situación), lista para poner los
   PDF cuando estén; menú actualizado y tarjeta «Guía gratuita» en cada situación. Copia de seguridad completa:
   `sueltos/STOP Subastas - web completa 9 dic.zip`.
