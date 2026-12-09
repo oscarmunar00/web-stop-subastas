@@ -99,7 +99,7 @@ Si algo de la web contradice este archivo, manda este archivo.
 
 ## Decisiones ya tomadas (no volver a plantearlas salvo que el cliente lo pida)
 - Portada (6 dic 2026): titular "Que gane ~~el banco~~ tu familia" (el banco tachado, "tu familia" en granate cursiva),
-  subtítulo (9 dic 2026, elegido por el cliente) "Mientras los fondos buitre negocian con tu casa, nosotros negociamos para
+  subtítulo (9 dic 2026, elegido por el cliente) "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti para
   que vuelvas a vivir tranquilo." (se probó «Vuelve a vivir con total tranquilidad.» como frase aparte y el cliente vio
   demasiado mensaje; queda integrada en el subtítulo. Una sola promesa en el hero: el titular). Al lado, la hoja de juzgado de primera
   instancia (cédula de notificación y requerimiento ilustrativa, sin juzgado ni número reales) con un sello STOP de tinta
