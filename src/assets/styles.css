@@ -529,14 +529,35 @@ html.js-rota .hero__t .rota > .tachado.is-tachado::after { --tachar: 1; }
 
 /* Nuestro compromiso (portada, Quiénes somos y perfil 6): un sello y la frase en dos niveles.
    Primero a quién ayudamos; debajo, separado por una raya granate corta, a quién no representamos (negrita y granate). */
-.comp { padding: 48px 0 52px; background: var(--suave); border-top: 1px solid var(--gris-2); border-bottom: 1px solid var(--gris-2); }
-.comp__in { max-width: calc(820px + var(--pad) * 2); text-align: center; }
-.comp__sello { display: inline-grid; place-items: center; width: 54px; height: 54px; margin-bottom: 14px; border-radius: 50%; background: var(--granate); color: #fff; box-shadow: 0 0 0 6px var(--granate-50); }
-.comp__t { margin: 0 0 16px; font: 700 .78rem/1.2 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--granate); }
+/* «Nuestro compromiso» (9 dic 2026): una declaración firmada. Tarjeta blanca con marco fino granate, sello octogonal
+   de la marca sobre el borde y las dos frases enfrentadas: lo que sí hacemos y lo que no. */
+.comp { padding: 64px 0 56px; background: var(--suave); border-top: 1px solid var(--gris-2); border-bottom: 1px solid var(--gris-2); }
+.comp__in { position: relative; max-width: 940px; margin: 0 auto; padding: 50px 22px 30px; text-align: center; background: #fff; border: 1px solid var(--gris-2); border-radius: 22px; box-shadow: 0 30px 60px -46px rgba(0, 0, 0, .45); }
+.comp__in::before { content: ''; position: absolute; inset: 9px; border: 1px solid rgba(131, 22, 25, .22); border-radius: 15px; pointer-events: none; }
+.comp__sello { position: absolute; top: 0; left: 50%; display: grid; place-items: center; width: 62px; height: 62px; color: #fff; background: var(--granate); clip-path: polygon(29.3% 0, 70.7% 0, 100% 29.3%, 100% 70.7%, 70.7% 100%, 29.3% 100%, 0 70.7%, 0 29.3%); transform: translate(-50%, -50%) rotate(0deg); filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .2)); }
+.comp__sello::before, .comp__sello::after { content: ''; position: absolute; clip-path: inherit; }
+.comp__sello::before { inset: 4px; background: rgba(255, 255, 255, .75); }
+.comp__sello::after { inset: 5.5px; background: var(--granate); }
+.comp__sello svg { position: relative; z-index: 1; }
+.comp__t { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 0 0 26px; font: 700 .78rem/1.2 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--granate); }
+.comp__t::before, .comp__t::after { content: ''; width: 28px; height: 1.5px; background: currentColor; opacity: .5; }
 .comp__txt { margin: 0; font: 400 clamp(1.2rem, 1.02rem + .75vw, 1.6rem)/1.5 var(--serif); color: var(--tinta); text-wrap: balance; }
-.comp__txt em { display: block; margin-top: 22px; font: normal 700 clamp(1.2rem, 1.02rem + .75vw, 1.6rem)/1.4 var(--serif); color: var(--granate); }
-.comp__txt em::before { content: ''; display: block; width: 44px; height: 2px; margin: 0 auto 22px; background: var(--granate); border-radius: 2px; }
-@media (min-width: 900px) { .comp { padding: 64px 0 68px; } }
+.comp__txt em { display: block; margin-top: 18px; font: normal 700 1em/1.4 var(--serif); color: var(--granate); }
+.comp__par { display: grid; text-align: left; }
+.comp__lado { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: start; padding: 20px 6px; }
+.comp__lado + .comp__lado { border-top: 1px solid var(--gris-2); }
+.comp__lado p { margin: 0; font: 400 clamp(1.12rem, 1rem + .55vw, 1.42rem)/1.45 var(--serif); color: var(--tinta); text-wrap: pretty; }
+.comp__lado--no p { font-weight: 700; color: var(--granate); }
+.comp__ico { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; margin-top: 1px; }
+.comp__lado--si .comp__ico { background: var(--granate-50); color: var(--granate); }
+.comp__lado--no .comp__ico { background: var(--granate); color: #fff; }
+@media (min-width: 760px) {
+  .comp__in { padding: 58px 48px 44px; }
+  .comp__par { grid-template-columns: 1fr 1fr; }
+  .comp__lado { padding: 6px 36px 6px 0; }
+  .comp__lado + .comp__lado { border-top: 0; border-left: 1px solid var(--gris-2); padding: 6px 0 6px 36px; }
+}
+@media (min-width: 900px) { .comp { padding: 88px 0 80px; } }
 
 /* Quiénes somos en corto (portada, 8 dic 2026): foto de los socios a la izquierda y, a la derecha, titular, la red de
    colaboradores en cuatro cifras y el enlace a la página. */

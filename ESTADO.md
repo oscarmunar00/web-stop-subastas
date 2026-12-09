@@ -92,6 +92,7 @@ Nada se inventa:
   va en Quiénes somos con el hueco de la foto de los dos socios al lado.
 - **Sello STOP sobre la hoja del juzgado (7 dic 2026)**: rehecho tras la revisión del cliente: nítido y bien entintado (octógono con doble borde), granate algo transparente, abajo a la derecha sobre la firma (pedido por el cliente); cae al cargar. «señalándose subasta pública» va con subrayador amarillo bien centrado en la línea.
 - **Nuestro compromiso (7 dic 2026)**: «quieren» → «necesitan» y fuera «y residentes»; nuevo diseño de la franja (sello, frase en dos niveles).
+- **Nuestro compromiso (9 dic 2026)**: rediseño pedido por el cliente. Tarjeta blanca con marco fino granate, sello octogonal STOP con escudo sobre el borde y las dos frases enfrentadas (visto / equis). Mismo texto literal. Afecta a la portada, Quiénes somos y el perfil 6.
 - **Archivo suelto para el cliente** (`npm run sueltos` → carpeta `sueltos/`, no se sube): «STOP Subastas - portada.html»,
   un solo HTML con todo dentro que se abre con doble clic aunque no se descomprima nada (abrir el `index.html` desde
   dentro del zip sin descomprimir lo enseña sin diseño).

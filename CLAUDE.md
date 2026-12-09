@@ -45,8 +45,9 @@ Si algo de la web contradice este archivo, manda este archivo.
 - No poner precios ni honorarios en la web (de momento).
 
 ## Mensajes obligatorios
-- Aviso de ocupación (6 dic 2026): ya no es discreto. Va en la franja «Nuestro compromiso» (7 dic 2026: sello granate con un
-  escudo, la primera frase en serif y, separada por una raya granate corta, «No representamos…» en negrita y granate) justo bajo el hero, y se repite en Quiénes somos y en el perfil 6. El cliente quiere la frase completa (probó
+- Aviso de ocupación (6 dic 2026): ya no es discreto. Va en la franja «Nuestro compromiso» (9 dic 2026: tarjeta blanca con marco fino
+  granate y un sello octogonal STOP con escudo sobre el borde; las dos frases enfrentadas, «Ayudamos…» con un visto y
+  «No representamos…» en negrita granate con una equis; en columnas en ordenador, una sobre otra en el móvil) justo bajo el hero, y se repite en Quiénes somos y en el perfil 6. El cliente quiere la frase completa (probó
   a dejar solo la segunda y no le gustó; el 7 dic 2026 cambió «quieren» por «necesitan» y quitó «y residentes»): «Ayudamos a familias que necesitan regularizar su situación
   frente a bancos, fondos e inversores. No representamos a quien ocupa ilegalmente la vivienda de un particular.»
   No confundir con plataformas tipo "Stop Desahucios".
@@ -99,8 +100,8 @@ Si algo de la web contradice este archivo, manda este archivo.
 
 ## Decisiones ya tomadas (no volver a plantearlas salvo que el cliente lo pida)
 - Portada (6 dic 2026): titular "Que gane ~~el banco~~ tu familia" (el banco tachado, "tu familia" en granate cursiva),
-  subtítulo (9 dic 2026, elegido por el cliente) "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti para
-  que vuelvas a vivir tranquilo." (se probó «Vuelve a vivir con total tranquilidad.» como frase aparte y el cliente vio
+  subtítulo (9 dic 2026, elegido por el cliente) "Mientras los fondos buitre negocian con tu casa, nosotros negociamos por ti." (acortado
+  por el cliente desde la vista previa el 9 dic; antes terminaba en «para que vuelvas a vivir tranquilo».) (se probó «Vuelve a vivir con total tranquilidad.» como frase aparte y el cliente vio
   demasiado mensaje; queda integrada en el subtítulo. Una sola promesa en el hero: el titular). Al lado, la hoja de juzgado de primera
   instancia (cédula de notificación y requerimiento ilustrativa, sin juzgado ni número reales) con un sello STOP de tinta
   encima: granate algo transparente pero nítido y bien entintado, como un sello de goma recién puesto (octógono con doble

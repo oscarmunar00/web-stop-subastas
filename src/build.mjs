@@ -89,14 +89,27 @@ const ubicacion = (c, id = 'ubic-t', cls = 'sec--suave') => {
 </section>`;
 };
 
-const franjaCompromiso = (id = 'comp-t') => S.compromiso ? `
+const franjaCompromiso = (id = 'comp-t') => {
+  if (!S.compromiso) return '';
+  // La frase entre * * es la de «No representamos…»: se separa para ponerla enfrente de «Ayudamos…» (9 dic 2026)
+  const m = String(S.compromiso.texto).match(/^(.*?)\s*\*(.+)\*\s*$/s);
+  const cuerpo = m
+    ? `<div class="comp__par">
+      <div class="comp__lado comp__lado--si"><span class="comp__ico" aria-hidden="true">${icon('tick', 20)}</span><p>${t(m[1])}</p></div>
+      <div class="comp__lado comp__lado--no"><span class="comp__ico" aria-hidden="true">${icon('x', 20)}</span><p>${t(m[2])}</p></div>
+    </div>`
+    : `<p class="comp__txt">${t(S.compromiso.texto)}</p>`;
+  return `
 <section class="comp" aria-labelledby="${id}">
-  <div class="wrap comp__in">
-    <span class="comp__sello" aria-hidden="true">${icon('shield', 26)}</span>
-    <h2 class="comp__t" id="${id}">${t(S.compromiso.etiqueta)}</h2>
-    <p class="comp__txt">${t(S.compromiso.texto)}</p>
+  <div class="wrap">
+    <div class="comp__in">
+      <span class="comp__sello" aria-hidden="true">${icon('shield', 26)}</span>
+      <h2 class="comp__t" id="${id}">${t(S.compromiso.etiqueta)}</h2>
+      ${cuerpo}
+    </div>
   </div>
-</section>` : '';
+</section>`;
+};
 
 const tarjetasPerfil = (c, { hrefDe = (x) => `/tu-situacion/${x.id}/`, cls = '', excluir = '' } = {}) => `<ul class="perfiles${cls ? ' ' + cls : ''}">${PERFILES.filter((x) => x.id !== excluir).map((x, i) => `
   <li><a class="perfil" href="${c.u(hrefDe(x))}">
