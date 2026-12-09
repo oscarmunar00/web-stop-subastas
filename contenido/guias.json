@@ -1,0 +1,78 @@
+{
+  "_ayuda": "Textos de /informacion-y-guias/ (9 dic 2026, pedido por el cliente). Hay una guía en PDF para cada una de las 6 situaciones de «Cuéntanos tu caso». Títulos, resúmenes y textos: PROPUESTA de Claude, por revisar. Para publicar una guía: guarda el PDF en src/assets/guias/ (por ejemplo guias/propietario.pdf) y pon ese nombre en 'pdf'. Mientras 'pdf' esté vacío, la guía sale como «Próximamente». 'paginas' es opcional (por ejemplo \"12\").",
+  "seo": {
+    "titulo": "Información y guías gratuitas",
+    "descripcion": "Guías gratuitas en PDF para propietarios, ex propietarios, avalistas, familiares, inquilinos y personas que viven sin contrato en una vivienda con hipoteca impagada, en subasta o del banco."
+  },
+  "etiqueta": "Información y guías",
+  "titulo": "Guías gratuitas para entender tu situación.",
+  "entradilla": "Una guía para cada situación, explicada con palabras claras. Descárgala gratis y léela con calma. Si después quieres que estudiemos tu caso, la primera cita es gratuita.",
+  "botonDescargar": "Descargar guía en PDF",
+  "proximamente": "Próximamente",
+  "verSituacion": "Ver tu situación",
+  "etiquetaPortada": "Guía gratuita",
+  "guias": [
+    {
+      "perfil": "propietario",
+      "titulo": "Guía para propietarios con la hipoteca impagada",
+      "resumen": "Qué pasa cuando dejas de pagar la hipoteca, cómo avanza el proceso hasta la subasta y qué opciones tienes en cada momento.",
+      "pdf": "",
+      "paginas": ""
+    },
+    {
+      "perfil": "ex-propietario",
+      "titulo": "Guía para ex propietarios cuya vivienda ya es del banco o de un fondo",
+      "resumen": "Qué significa que la vivienda ya no esté a tu nombre, qué puede hacer el nuevo dueño y qué salidas puede haber todavía.",
+      "pdf": "",
+      "paginas": ""
+    },
+    {
+      "perfil": "avalista",
+      "titulo": "Guía para avalistas",
+      "resumen": "Qué responsabilidad tienes como avalista, qué bienes pueden verse afectados y cómo protegerte cuanto antes.",
+      "pdf": "",
+      "paginas": ""
+    },
+    {
+      "perfil": "familiar-del-propietario",
+      "titulo": "Guía para familiares que viven en la vivienda",
+      "resumen": "Qué ocurre con quienes viven en la casa cuando el propietario no puede pagar y cómo podéis actuar juntos.",
+      "pdf": "",
+      "paginas": ""
+    },
+    {
+      "perfil": "inquilino",
+      "titulo": "Guía para inquilinos de una vivienda en subasta o del banco",
+      "resumen": "Qué pasa con tu contrato de alquiler si la vivienda sale a subasta o cambia de dueño, y qué puedes hacer.",
+      "pdf": "",
+      "paginas": ""
+    },
+    {
+      "perfil": "vivo-sin-contrato",
+      "titulo": "Guía para regularizar tu situación si vives sin contrato",
+      "resumen": "Cómo ponerte en regla con el banco o el fondo propietario de la vivienda y qué pasos dar.",
+      "pdf": "",
+      "paginas": ""
+    }
+  ],
+  "contenido": {
+    "titulo": "Qué encontrarás en cada guía",
+    "puntos": [
+      { "icono": "info", "titulo": "Qué te está pasando", "texto": "Tu situación explicada sin tecnicismos." },
+      { "icono": "clock", "titulo": "Plazos y fases", "texto": "Qué viene después y cuánto tiempo suele haber." },
+      { "icono": "shield", "titulo": "Tus derechos y opciones", "texto": "Las salidas que pueden existir en tu caso." },
+      { "icono": "check", "titulo": "Qué hacer ahora", "texto": "Los primeros pasos y los errores que conviene evitar." }
+    ]
+  },
+  "aviso": "Las guías son información general y orientativa. Cada caso es distinto: para saber qué hacer en el tuyo, pide tu primera cita gratuita.",
+  "ayuda": {
+    "titulo": "¿No sabes cuál es tu guía?",
+    "texto": "Responde unas preguntas sencillas y te diremos qué situación es la tuya y qué opciones tienes.",
+    "boton": "Analiza tu situación"
+  },
+  "enPerfil": {
+    "_ayuda": "Tarjeta que sale en la página de cada situación (Tu situación → perfil) y lleva a su guía.",
+    "etiqueta": "Guía gratuita",
+    "boton": "Ver la guía"
+  }
+}

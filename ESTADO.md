@@ -26,6 +26,9 @@ Nada se inventa:
 - No se abre ningún PR ni se publica en Hostinger sin que el cliente lo pida.
 
 ## Hecho
+- **9 dic 2026 — Nueva página «Información y guías»** con 6 guías en PDF (una por situación), lista para poner los
+  PDF cuando estén; menú actualizado y tarjeta «Guía gratuita» en cada situación. Copia de seguridad completa:
+  `sueltos/STOP Subastas - web completa 9 dic.zip`.
 - **8 dic 2026 — Quiénes somos rehecha**: foto del despacho en la cabecera, nota del fundador, equipo de 4 (2 fichas
   PENDIENTES) y mapa de Google directo en la vista previa en Chrome. Fotos nuevas que se pueden subir desde la vista
   previa: cabecera, 4 del equipo. HTML suelto: `sueltos/STOP Subastas - quienes somos.html`.
@@ -126,6 +129,7 @@ Nada se inventa:
   La foto real, cuando está, se ve entera (sin recorte) con el pie debajo.
 
 ## Falta (lo tiene que pasar o confirmar el cliente)
+0. **Guías en PDF** (6, una por situación) y revisar los títulos y resúmenes de `contenido/guias.json`.
 0. **Cookies, lo último (9 dic 2026, decisión del cliente)**: la Política de cookies y el aviso de cookies se
    revisan al final, junto con el formulario y el mapa de Google. Hasta entonces, en la web de Hostinger el mapa se carga
    al pulsar «Ver el mapa» (`mapaDirecto: false`); en la vista previa en Chrome ya sale directo.

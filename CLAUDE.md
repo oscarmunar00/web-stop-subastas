@@ -92,7 +92,8 @@ Si algo de la web contradice este archivo, manda este archivo.
      contacto@stopsubastas.com con un script PHP propio alojado en Hostinger (`enviar.php`), sin servicios externos.
      Antispam propio: campo trampa oculto y límite de envíos por IP. Al pie de cada formulario, aviso breve de
      privacidad y casilla de aceptación sin marcar.
-- Sin sección de artículos/blog por ahora. Vídeos solo en la web (no redes de momento).
+- Sin blog de artículos por ahora, pero sí la página «Información y guías» (9 dic 2026, ver Decisiones). Vídeos solo en
+  la web (no redes de momento).
 - El cliente quiere poder cambiar él mismo frases pequeñas: los textos deben vivir en archivos de contenido sencillos,
   separados del diseño.
 
@@ -119,7 +120,7 @@ Si algo de la web contradice este archivo, manda este archivo.
   - Fotos reales del equipo: solo en Quiénes somos (junto a la carta y en las fichas); el hueco está preparado y se
     ponen al final. En la portada no van fotos del equipo.
   Orden (7 dic 2026, pedido por el cliente). Menú (desplegable desde el 8 dic): Inicio · Quiénes somos · Cómo trabajamos · Tu situación · Preguntas
-  frecuentes · Contacto. Portada, en el mismo orden salvo que el contacto (cierre granate) va antes de las preguntas:
+  frecuentes · Información y guías (9 dic) · Contacto. Portada, en el mismo orden salvo que el contacto (cierre granate) va antes de las preguntas:
   hero → Nuestro compromiso → Quiénes somos en corto → Cómo trabajamos → Cuéntanos tu caso → cierre granate → Preguntas.
   - Pie (7 dic 2026, el cliente pidió quitar las listas de páginas y de perfiles): sobrio, de despacho. Arriba, logo,
     naturaleza de la marca y aviso de ocupación a la izquierda; contacto a la derecha (teléfono grande, WhatsApp, correo).
@@ -215,6 +216,11 @@ Si algo de la web contradice este archivo, manda este archivo.
   redacciones). Equipo de 4 personas: Óscar, Outman y 2 fichas PENDIENTES (nombre, cargo, texto y foto); fotos de
   ficha en equipo.fichas[i].foto o desde la vista previa (`fotos/equipo-1..4`). Después, la red de abogados, Dónde
   estamos (con mapa) y Nuestro compromiso.
+- **Información y guías (9 dic 2026, pedido por el cliente)**: página `/informacion-y-guias/` en el menú, entre
+  Preguntas frecuentes y Contacto. Una guía en PDF descargable (gratis, sin pedir datos) por cada una de las 6
+  situaciones; los PDF los hace el cliente aparte. Textos en `contenido/guias.json` (PROPUESTA). Para publicar una guía:
+  PDF en `src/assets/guias/` y su nombre en guias[i].pdf; vacío = «Próximamente». Cada página de situación enlaza a su
+  guía. Las guías son información orientativa: conviene que las revise el cliente o un abogado colaborador.
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la

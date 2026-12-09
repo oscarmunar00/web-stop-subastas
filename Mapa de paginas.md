@@ -14,7 +14,8 @@ Prioridad: que el cliente vea YA el diseño completo y bonito con la estructura 
 5. Al terminar cada página, deja una captura en `Documentos\Claude\Web STOP Subastas\capturas\` para revisión.
 
 ## Menú
-Inicio · Quiénes somos · Cómo trabajamos · Tu situación · Preguntas frecuentes · Contacto (orden pedido por el cliente, 7 dic 2026)
+Inicio · Quiénes somos · Cómo trabajamos · Tu situación · Preguntas frecuentes · Información y guías · Contacto (orden pedido
+por el cliente, 7 dic 2026; «Información y guías» añadida el 9 dic 2026)
 Botón destacado en el menú: **Pide tu cita gratuita** (lleva a Contacto).
 
 ## 1. Inicio (`/`)
@@ -79,6 +80,17 @@ Objetivo: confianza y posicionamiento (100% del lado de los afectados).
 - Red de abogados colaboradores, sin nombres ni fotos (datos permitidos en CLAUDE.md).
 - Franja «Nuestro compromiso» sobre la ocupación ilegal.
 Equipo: Óscar Munar Gisbert y Outman Amal, socios directores. Textos entregados (borrador 1); fotos: PENDIENTE.
+
+## 5 bis. Información y guías (`/informacion-y-guias/`) — 9 dic 2026, pedido por el cliente
+Objetivo: regalar información útil (el cliente: «estoy convencido de que luego me llamarán para implementarla»), dar
+confianza y atraer visitas de Google. Contenido:
+- Una guía en PDF descargable, gratis y sin dejar datos, para cada una de las 6 situaciones de «Cuéntanos tu caso».
+  Cada tarjeta tiene portada de documento, situación, título, resumen, botón de descarga («Próximamente» mientras no haya
+  PDF) y enlace a la página de esa situación.
+- «Qué encontrarás en cada guía» (4 puntos), aviso de que es información orientativa y «¿No sabes cuál es tu guía?»
+  con el cuestionario y la cita gratuita.
+- En la página de cada situación, una tarjeta «Guía gratuita» que lleva a su guía.
+Textos: PROPUESTA de Claude en `contenido/guias.json`. PDFs: PENDIENTES (los hace el cliente aparte).
 
 ## 6. Contacto (`/contacto/`)
 Formulario corto (nombre, teléfono, perfil, mensaje opcional, consentimiento de privacidad), teléfono, WhatsApp,

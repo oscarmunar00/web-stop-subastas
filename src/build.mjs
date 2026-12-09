@@ -21,6 +21,7 @@ const DIAG = cargar(ROOT, 'diagnostico.json');
 const CT = cargar(ROOT, 'como-trabajamos.json');
 const FAQ = cargar(ROOT, 'preguntas-frecuentes.json');
 const QS = cargar(ROOT, 'quienes-somos.json');
+const GU = cargar(ROOT, 'guias.json');
 const CO = cargar(ROOT, 'contacto.json');
 const E = S.empresa;
 
@@ -401,6 +402,11 @@ for (const x of PERFILES) {
       ${garantias('garantias--claro')}
       ${btnCita(c, S, 'btn--blanco btn--block')}
     </div>
+    ${guiaDe(x.id) ? `<div class="aside__card aside__card--guia">
+      <p class="kicker">${t(GU.enPerfil.etiqueta)}</p>
+      <h2>${t(guiaDe(x.id).titulo)}</h2>
+      <a class="btn btn--linea btn--block" href="${c.u('/informacion-y-guias/')}#guia-${x.id}">${icon('book', 18)} ${t(GU.enPerfil.boton)}</a>
+    </div>` : ''}
   </aside>
 </div>
 ${x.compromiso ? franjaCompromiso(`comp-${x.id}`) : ''}
@@ -506,6 +512,63 @@ add('/quienes-somos/', (c) => {
 </section>
 ${ubicacion(c, 'ubic-t', '')}
 ${franjaCompromiso('comp-qs')}`,
+  });
+});
+
+/* ───────────────────────── Información y guías (9 dic 2026) ───────────────────────── */
+// Una guía en PDF por cada una de las 6 situaciones. Mientras no haya PDF, la tarjeta sale como «Próximamente».
+function guiaDe(id) { return (GU.guias || []).find((g) => g.perfil === id); }
+const portadaGuia = (x) => `<div class="guia__portada" aria-hidden="true">
+      <div class="guia__hoja">
+        <span class="guia__sello">STOP</span>
+        <span class="guia__etq">${t(GU.etiquetaPortada)}</span>
+        <span class="guia__ico">${icon(ICONO_PERFIL[x.id], 26)}</span>
+        <span class="guia__pt">${t(x.titulo)}</span>
+        <span class="guia__lineas"><i></i><i></i><i></i><i></i></span>
+        <span class="guia__marca">STOP Subastas</span>
+      </div>
+    </div>`;
+add('/informacion-y-guias/', (c) => {
+  const tarjeta = (x) => {
+    const g = guiaDe(x.id); if (!g) return '';
+    const meta = ['PDF', g.paginas ? `${esc(g.paginas)} páginas` : ''].filter(Boolean).join(' · ');
+    return `<li class="guia" id="guia-${x.id}">
+    ${portadaGuia(x)}
+    <div class="guia__txt">
+      <p class="guia__perfil">${icon(ICONO_PERFIL[x.id], 16)} ${t(x.titulo)}</p>
+      <h2 class="guia__t">${t(g.titulo)}</h2>
+      ${p(g.resumen)}
+      <div class="guia__acc">
+        ${g.pdf
+          ? `<a class="btn btn--granate" href="${esc(c.asset(g.pdf))}" download>${icon('file', 18)} ${t(GU.botonDescargar)}</a><span class="guia__meta">${meta}</span>`
+          : `<span class="btn btn--linea guia__pronto" aria-disabled="true">${icon('clock', 18)} ${t(GU.proximamente)}</span><span class="guia__meta">${t('PENDIENTE: PDF de la guía')}</span>`}
+      </div>
+      <a class="mas guia__ver" href="${c.u(`/tu-situacion/${x.id}/`)}">${t(GU.verSituacion)} ${icon('arrow', 18)}</a>
+    </div>
+  </li>`;
+  };
+  return render(c, {
+    title: GU.seo.titulo, description: GU.seo.descripcion,
+    body: phero(c, { etiqueta: GU.etiqueta, titulo: GU.titulo, entradilla: GU.entradilla, migas: [['Información y guías', '/informacion-y-guias/']],
+      aside: `<div class="guias__pila" aria-hidden="true">${['ex-propietario', 'inquilino', 'propietario'].map((id) => PERFILES.find((x) => x.id === id)).filter(Boolean).map(portadaGuia).join('')}</div>` }) + `
+<section class="sec sec--top0" aria-label="${esc(plano(GU.etiqueta))}">
+  <div class="wrap">
+    <ul class="guias">${PERFILES.map(tarjeta).join('')}</ul>
+    <div class="nota-orient guias__aviso">${icon('info', 18)} <div>${p(GU.aviso)}</div></div>
+  </div>
+</section>
+<section class="sec sec--suave" aria-labelledby="gc-t">
+  <div class="wrap">
+    ${cabSeccion('', GU.contenido.titulo, '', 'gc-t')}
+    <ul class="guias__puntos">${GU.contenido.puntos.map((x) => `<li><span class="guias__ico">${icon(x.icono, 22)}</span><h3>${t(x.titulo)}</h3>${p(x.texto)}</li>`).join('')}</ul>
+  </div>
+</section>
+<section class="sec" aria-labelledby="ga-t">
+  <div class="wrap guias__ayuda">
+    <div><h2 id="ga-t">${t(GU.ayuda.titulo)}</h2>${p(GU.ayuda.texto)}</div>
+    <div class="hero__btns"><a class="btn btn--granate" href="${c.u('/tu-situacion/')}">${t(GU.ayuda.boton)} ${icon('arrow', 18)}</a><a class="btn btn--linea" href="${c.u('/contacto/')}">${t(S.botonCita)} ${icon('arrow', 18)}</a></div>
+  </div>
+</section>`,
   });
 });
 

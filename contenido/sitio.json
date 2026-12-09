@@ -40,6 +40,10 @@
       "enlace": "/preguntas-frecuentes/"
     },
     {
+      "texto": "Información y guías",
+      "enlace": "/informacion-y-guias/"
+    },
+    {
       "texto": "Contacto",
       "enlace": "/contacto/"
     }
