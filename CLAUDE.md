@@ -224,6 +224,18 @@ Si algo de la web contradice este archivo, manda este archivo.
   situaciones; los PDF los hace el cliente aparte. Textos en `contenido/guias.json` (PROPUESTA). Para publicar una guía:
   PDF en `src/assets/guias/` y su nombre en guias[i].pdf; vacío = «Próximamente». Cada página de situación enlaza a su
   guía. Las guías son información orientativa: conviene que las revise el cliente o un abogado colaborador.
+- **Versión del amigo diseñador (10 dic 2026, repo público digitaliate/stopsubastas-web, solo HTML compilado)**: pasada
+  de diseño «El expediente» (esquinas rectas, filetes en vez de sombras, octógono de marca) y repaso de copy. El cliente
+  quiere mantener partes del diseño y retocar otras (lista pendiente). Decidido el 15 dic: los textos visibles de la
+  portada que cambió NO se aplican (se queda «Asesoría jurídica y financiera» y los textos del cliente); los títulos de
+  pestaña para Google se revisarán con el SEO. El equipo sigue siendo de 4 (él quitó las 2 fichas pendientes: no).
+- **Inversión social (15 dic 2026)**: NO es una página ni un apartado del menú. Como mucho, una mención breve y
+  transparente dentro de Cómo trabajamos o Quiénes somos que explique que algunas operaciones se financian. Nunca cifras
+  de rentabilidad ni promesas (publicidad de inversiones regulada; que lo revise un abogado colaborador).
+- **Sistema de trabajo (15 dic 2026, palabras del cliente)**: dos salidas principales. O te quedas / recuperas la
+  vivienda porque te negociamos la deuda y puedes pagarla, o te conseguimos el mejor acuerdo para que te vayas con el
+  dinero en el bolsillo. El cliente no quiere explicarlo en la web general: va en el resultado de cada cuestionario y en
+  las guías. El cuestionario se va a rehacer: al cliente no le gusta cómo están separadas las preguntas.
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la
