@@ -470,7 +470,7 @@ add('/preguntas-frecuentes/', (c) => render(c, {
 const iniciales = (n) => (esPendiente(n) ? '' : plano(n).split(/\s+/).slice(0, 2).map((w) => w[0]).join(''));
 // Foto de Óscar y Outman. Mientras no esté, un hueco limpio con sus iniciales y la marca PENDIENTE.
 function fotoSocios(c, F = {}, cual = 'socios') { return `<figure class="foto-socios foto-socios--${cual}" data-foto="${cual}">
-    ${F.src ? `<img src="${esc(c.asset(F.src))}" alt="${esc(plano(F.alt || ''))}" width="800" height="1000" loading="lazy">`
+    ${F.src ? `<img src="${esc(c.asset(F.src))}" alt="${esc(plano(F.alt || ''))}" width="${F.ancho || 1152}" height="${F.alto || 864}" loading="lazy">`
     : `<div class="foto-socios__hueco" role="img" aria-label="${esc(plano(F.alt || ''))}">${QS.equipo.fichas.slice(0, 2).map((f) => `<span class="foto-socios__ini" aria-hidden="true">${esc(iniciales(f.nombre))}</span>`).join('')}<span class="foto-socios__pend">${t(F.pendiente || 'PENDIENTE: foto')}</span></div>`}
     ${F.pie ? `<figcaption class="foto-socios__pie"><strong>${t(F.pie)}</strong><span>${t(F.cargo || '')}</span></figcaption>` : ''}
   </figure>`; }

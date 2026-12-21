@@ -219,6 +219,9 @@ Si algo de la web contradice este archivo, manda este archivo.
   redacciones). Equipo de 4 personas: Óscar, Outman y 2 fichas PENDIENTES (nombre, cargo, texto y foto); fotos de
   ficha en equipo.fichas[i].foto o desde la vista previa (`fotos/equipo-1..4`). Después, la red de abogados, Dónde
   estamos (con mapa) y Nuestro compromiso.
+- **Foto de los socios (21 dic 2026, entregada por el cliente)**: Óscar y Outman delante del logo luminoso, en
+  `src/assets/fotos/socios.webp` (quienes-somos.json → porQue.foto.src). Sale en Quiénes somos y en «Sobre nosotros» de la
+  portada; en la portada el nombre va debajo de la foto, no encima, para no tapar a nadie.
 - **Información y guías (9 dic 2026, pedido por el cliente)**: página `/informacion-y-guias/` en el menú, entre
   Preguntas frecuentes y Contacto. Una guía en PDF descargable (gratis, sin pedir datos) por cada una de las 6
   situaciones; los PDF los hace el cliente aparte. Textos en `contenido/guias.json` (PROPUESTA). Para publicar una guía:

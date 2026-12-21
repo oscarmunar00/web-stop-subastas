@@ -21,7 +21,7 @@
     "firma": "Óscar Munar Gisbert",
     "foto": {
       "_ayuda": "Foto de Óscar y Outman junto a la carta. Cuando esté, guarda la foto en src/assets/fotos/ y pon su nombre en 'src' (por ejemplo fotos/socios.jpg). Mientras 'src' esté vacío se ve un hueco marcado como PENDIENTE. 'pie' y 'cargo': PROPUESTA de Claude (7 dic 2026).",
-      "src": "",
+      "src": "fotos/socios.webp",
       "alt": "Óscar Munar Gisbert y Outman Amal, socios directores de STOP Subastas",
       "pendiente": "PENDIENTE: foto de Óscar y Outman juntos",
       "pie": "Óscar Munar Gisbert y Outman Amal",
