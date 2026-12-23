@@ -57,3 +57,18 @@ En el formulario final, un campo opcional: «Nombre de la entidad que te reclama
 - PENDIENTE: qué indica llevar muchos años sin pagar (¿mejor o peor para el caso?).
 - PENDIENTE: qué cambia que tenga otras deudas.
 - PENDIENTE: si se puede explicar en el resultado lo de «ponerte al día y reactivar la hipoteca», y con qué palabras.
+
+### Respuestas de Óscar a las dudas (23 dic)
+
+- **Debe más de lo que vale y no puede pagar**: no es problema. Defensa con los abogados, demostrar vulnerabilidad,
+  negociar fuerte. Los fondos e inversores ofertan por el valor de realización, no por lo que se debe, así que se
+  consiguen indemnizaciones aunque se deba más. Se le limpia de deuda (Ley de Segunda Oportunidad si hace falta). Si no
+  tiene alternativa habitacional, la normativa le protege: no se puede garantizar que nadie le eche, pero se pelea mucho.
+  Datos que da (NO publicar sin su permiso expreso): a ningún cliente le han echado; un cliente lleva más de 15 años en
+  su vivienda; caso de una clienta con 406.000 € reclamados, propuesta firme de cancelación por 180.000 € con valor de
+  realización de unos 250.000 € (la paga su hijo y ella sigue en casa).
+- **Muchos años sin pagar (p. ej. 10)**: de lo mejor; acreedor desesperado por cobrar y grandes descuentos.
+- **Otras deudas**: hay que valorar la Ley de Segunda Oportunidad y que lo que gane por un lado no lo pierda por otro.
+- **Ponerse al día y reactivar la hipoteca**: no se explica en la web.
+
+### Simulacro completo: ver el chat del 23 dic (pendiente de comentarios de Óscar)
