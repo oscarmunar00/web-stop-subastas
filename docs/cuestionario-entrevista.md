@@ -71,4 +71,46 @@ En el formulario final, un campo opcional: «Nombre de la entidad que te reclama
 - **Otras deudas**: hay que valorar la Ley de Segunda Oportunidad y que lo que gane por un lado no lo pierda por otro.
 - **Ponerse al día y reactivar la hipoteca**: no se explica en la web.
 
-### Simulacro completo: ver el chat del 23 dic (pendiente de comentarios de Óscar)
+### Simulacro 1 del propietario (23 dic, PROPUESTA de Claude, pendiente de comentarios de Óscar)
+
+Preguntas: las 8 de arriba, igual. Campo opcional en el formulario: «Nombre de la entidad que te reclama, si lo sabes».
+
+Qué resultado sale (se mira en este orden):
+1. Último papel = fecha de subasta o ya subastada → A (urgente).
+2. Tres o más «No lo sé» → E.
+3. Debe más de lo que vale y no puede pagar (o no lo sabe) → D.
+4. Puede pagar (solo o con ayuda) y quiere quedarse o no lo sabe → B.
+5. Debe menos o lo mismo y no puede pagar o prefiere salir → C.
+6. Cualquier otro caso → B si quiere quedarse, C si quiere salir.
+7. Si no es vivienda habitual → PENDIENTE (qué cambia).
+
+A. Urgente: «Tu caso tiene fechas encima y no hay tiempo que perder. Aunque la subasta esté señalada, o incluso
+celebrada, todavía se puede negociar y defenderte, pero cada día cuenta. Llámanos hoy y lo vemos en tu primera cita
+gratuita.»
+
+B. Quedarte: «Tu caso apunta a que puedas quedarte en tu casa. Negociamos con el banco o el fondo para que la deuda sea
+asumible y sigas viviendo donde vives. En la primera cita gratuita te explicamos cómo y ponemos los números encima de la
+mesa.»
+
+C. Salir con dinero: «Tu casa vale más de lo que debes, y esa diferencia es dinero tuyo. Si no puedes seguir pagando o
+prefieres salir, negociamos el mejor acuerdo para que te vayas con dinero en el bolsillo, en lugar de que el banco o un
+inversor se quede con lo que es tuyo. Si alguien de tu familia puede ayudarte, también estudiamos que te quedes.»
+
+D. Debe más de lo que vale: «Deber más de lo que vale tu casa no significa que esté todo perdido. Los fondos y los
+inversores no negocian por lo que debes, sino por lo que pueden sacar de verdad por la vivienda, y ahí es donde
+negociamos nosotros. Según tu caso, buscamos que te quedes, que salgas con una compensación o que canceles la deuda, y si
+queda algo pendiente se puede estudiar la Ley de Segunda Oportunidad para que empieces de cero. Si no tienes otra
+vivienda a la que ir, la ley protege a las familias vulnerables, y con los abogados colaboradores lo peleamos a fondo.»
+
+E. Hay que verlo: «Hay cosas de tu caso que no tienes claras, y es normal. Trae los papeles que tengas a la primera cita
+gratuita y te diremos en qué punto estás y qué opciones reales tienes.»
+
+Frases que se añaden debajo según las respuestas:
+- Más de tres años sin pagar → «Que el acreedor lleve tiempo sin cobrar suele jugar a tu favor en la negociación.»
+- Le reclama un fondo → «Los fondos compran deudas con descuento, y eso deja margen para negociar.»
+- Tiene otras deudas → «Como tienes otras deudas, en la cita miramos tu situación completa, también la Ley de Segunda
+  Oportunidad, para que lo que ganes por un lado no lo pierdas por otro.»
+
+Debajo de todo, igual que ahora: «El resultado es una orientación general. Cada caso tiene sus propios detalles, y por eso
+lo estudiamos contigo en una cita gratuita.» (OJO: dice «estudiamos… gratuita»; cambiar a «lo vemos contigo en tu primera
+cita, que es gratuita».)
