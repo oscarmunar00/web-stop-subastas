@@ -950,3 +950,8 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .qs .foto-socios--portada:has(img), .qs .foto-socios--portada.ed-con-foto { aspect-ratio: auto !important; background: #fff; }
 .qs .foto-socios--portada:has(img) img, .qs .foto-socios--portada.ed-con-foto img { height: auto !important; aspect-ratio: 4 / 3; }
 .qs .foto-socios--portada:has(img) .foto-socios__pie, .qs .foto-socios--portada.ed-con-foto .foto-socios__pie { position: static; max-width: none; margin: 0; padding: 14px 18px; border-radius: 0; box-shadow: none; background: #fff; }
+
+/* Dónde estamos con 2 fotos del despacho (1 ene 2027): una al lado de otra en ordenador, una sobre otra en el móvil */
+.ubic__fotos--2 { grid-template-columns: 1fr; }
+.ubic__fotos--2 .foto-desp { aspect-ratio: 3 / 2; grid-column: auto; }
+@media (min-width: 700px) { .ubic__fotos--2 { grid-template-columns: 1fr 1fr; } }
