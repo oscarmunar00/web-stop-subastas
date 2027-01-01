@@ -34,6 +34,7 @@ Nada se inventa:
 - **21 dic 2026 — Foto de los socios**: puesta la foto de Óscar y Outman (src/assets/fotos/socios.webp) en Quiénes somos y en «Sobre nosotros» de la portada; en la portada el nombre va debajo de la foto.
 - **1 ene 2027 — Fotos del despacho**: 3 fotos del cliente, solo en Quiénes somos (cabecera y «Dónde estamos», 2 fotos). En Contacto, «Dónde estamos» ya no lleva huecos de fotos.
 - **1 ene 2027 — Segundo teléfono**: 641 00 23 43 junto al 603 67 80 93 en cabecera, hero, casos, cierre, pie y Contacto. Falta el permiso del cliente para ponerlo en el aviso legal; pendiente saber si también es WhatsApp.
+- **1 ene 2027 — Cifras y pie**: aplicados 3 cambios del cliente desde la vista previa (cifras +15 y Universidad de Alicante, con la cifra en granate como las demás; pregunta «¿Sois un despacho de abogados?»). Quitada del pie la frase de naturaleza de la marca.
 - **8 dic 2026 — Quiénes somos rehecha**: foto del despacho en la cabecera, nota del fundador, equipo de 4 (2 fichas
   PENDIENTES) y mapa de Google directo en la vista previa en Chrome. Fotos nuevas que se pueden subir desde la vista
   previa: cabecera, 4 del equipo. HTML suelto: `sueltos/STOP Subastas - quienes somos.html`.

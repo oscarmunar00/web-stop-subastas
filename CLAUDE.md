@@ -33,6 +33,9 @@ Si algo de la web contradice este archivo, manda este archivo.
 
 ## Datos que SÍ se pueden afirmar (confirmados por el cliente)
 - Más de 15 despachos colaboradores (no 50).
+- Cifras de la red (1 ene 2027, textos del cliente desde la vista previa): «+15 abogados colaboradores especialistas en
+  ejecuciones hipotecarias, subastas BOE y desahucios» y «colaboramos con abogados y docentes de la Universidad de
+  Alicante». La pregunta frecuente es «¿Sois un despacho de abogados?».
 - Abogados colaboradores con más de 25 años de ejercicio (sin explicar el reparto económico).
 - Colabora con abogados que son profesores de la Universidad de Alicante.
 - Atiende en toda España: con cita online en toda España y de forma presencial en Alicante (8 dic 2026, palabras del
@@ -129,8 +132,9 @@ Si algo de la web contradice este archivo, manda este archivo.
   Orden (7 dic 2026, pedido por el cliente). Menú (desplegable desde el 8 dic): Inicio · Quiénes somos · Cómo trabajamos · Tu situación · Preguntas
   frecuentes · Información y guías (9 dic) · Contacto. Portada, en el mismo orden salvo que el contacto (cierre granate) va antes de las preguntas:
   hero → Nuestro compromiso → Quiénes somos en corto → Cómo trabajamos → Cuéntanos tu caso → cierre granate → Preguntas.
-  - Pie (7 dic 2026, el cliente pidió quitar las listas de páginas y de perfiles): sobrio, de despacho. Arriba, logo,
-    naturaleza de la marca y aviso de ocupación a la izquierda; contacto a la derecha (teléfono grande, WhatsApp, correo).
+  - Pie (7 dic 2026, el cliente pidió quitar las listas de páginas y de perfiles): sobrio, de despacho. Arriba, logo
+    y aviso de ocupación a la izquierda (1 ene 2027: el cliente quitó la frase «STOP Subastas es una marca comercial de
+    AyM Amana Abogados… no un despacho de abogados…»; `sitio.json` → pie.naturaleza vacío); contacto a la derecha (teléfono grande, WhatsApp, correo).
     Abajo, una línea con © titular, CIF y domicilio, y los enlaces legales. Sin menú repetido.
   - Hero: titular y hoja forman una sola pieza centrada en la pantalla (7 dic 2026, pedido por el cliente; el texto
     sigue alineado a la izquierda y «Asesoría jurídica y financiera» se queda encima del titular). Titular (con el tachado que rota y la raya centrada en la palabra), subtítulo, «Analiza tu situación» y el

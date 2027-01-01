@@ -967,3 +967,5 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
   .hero .hero__btns > .btn--granate { flex: 1 1 100%; }
   .hero .hero__btns > .btn--linea { flex: 1 1 0; min-width: 0; padding-left: 10px; padding-right: 10px; font-size: .95rem; }
 }
+/* Pie sin la frase de naturaleza de la marca (1 ene 2027): aire entre el logo y el aviso de ocupación */
+.footer__brand .aviso-ocupacion { margin-top: 18px; }

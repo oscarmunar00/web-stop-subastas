@@ -79,7 +79,7 @@ function footer(c, S, PERFILES) {
   <div class="wrap footer__top">
     <div class="footer__brand">
       ${logo(c, S, { claro: true })}
-      <p class="footer__nat">${t(S.pie.naturaleza)}</p>
+      ${S.pie.naturaleza ? `<p class="footer__nat">${t(S.pie.naturaleza)}</p>` : ''}
       <p class="aviso-ocupacion">${icon('info', 15)} ${t(S.avisoOcupacion)}</p>
     </div>
     <div class="footer__contacto">
