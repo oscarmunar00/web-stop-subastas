@@ -33,9 +33,10 @@ Si algo de la web contradice este archivo, manda este archivo.
 
 ## Datos que SÍ se pueden afirmar (confirmados por el cliente)
 - Más de 15 despachos colaboradores (no 50).
-- Cifras de la red (1 ene 2027, textos del cliente desde la vista previa): «+15 abogados colaboradores especialistas en
-  ejecuciones hipotecarias, subastas BOE y desahucios» y «colaboramos con abogados y docentes de la Universidad de
-  Alicante». La pregunta frecuente es «¿Sois un despacho de abogados?».
+- Cifras de la red (1 ene 2027, textos del cliente): en granate «+15 abogados colaboradores» (debajo «especialistas en
+  ejecuciones hipotecarias, subastas BOE y desahucios») y «+25 años de ejercicio» (debajo «de los abogados senior que
+  colaboran con nosotros»); «Universidad de Alicante» (debajo «colaboramos con abogados y docentes de la Universidad de
+  Alicante»). La pregunta frecuente es «¿Sois un despacho de abogados?».
 - Abogados colaboradores con más de 25 años de ejercicio (sin explicar el reparto económico).
 - Colabora con abogados que son profesores de la Universidad de Alicante.
 - Atiende en toda España: con cita online en toda España y de forma presencial en Alicante (8 dic 2026, palabras del
