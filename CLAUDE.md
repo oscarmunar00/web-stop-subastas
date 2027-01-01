@@ -8,6 +8,10 @@ Si algo de la web contradice este archivo, manda este archivo.
 - STOP Subastas es una marca comercial. **Titular de la web: AyM Amana Abogados S.L.** (SL, no SLP), CIF B88655519,
   domicilio social Carrer Sant Bartomeu 35, local 57, 03560 El Campello (Alicante). Correo: contacto@stopsubastas.com.
 - Teléfono y WhatsApp (confirmados por el cliente, 6 dic 2026): 603 67 80 93. Van en la web y en el aviso legal.
+- Segundo teléfono (1 ene 2027, pedido por el cliente): 641 00 23 43 (`sitio.json` → telefono2). Sale junto al 603 en
+  todos los sitios donde aparece el teléfono (cabecera en pantallas anchas, hero, casos, cierre, pie y Contacto). WhatsApp
+  sigue solo en el 603. La barra inferior del móvil («Llamar») y el aviso legal siguen solo con el 603: el aviso legal
+  no se toca sin permiso del cliente.
 - Nunca pongas a Óscar Munar como titular ni datos personales suyos en aviso legal, privacidad o pie.
 - Hosting: Hostinger. Sin WordPress. Web estática. Solo en español.
 

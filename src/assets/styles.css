@@ -955,3 +955,15 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .ubic__fotos--2 { grid-template-columns: 1fr; }
 .ubic__fotos--2 .foto-desp { aspect-ratio: 3 / 2; grid-column: auto; }
 @media (min-width: 700px) { .ubic__fotos--2 { grid-template-columns: 1fr 1fr; } }
+/* Segundo teléfono (1 ene 2027, pedido por el cliente): 641 00 23 43 junto al 603 67 80 93 */
+.header__tel--2 { display: none; }
+.canales li div > a { display: block; }
+.footer__contacto .footer__tel { display: flex; width: fit-content; }
+.footer__tel--2 { margin-top: -6px; }
+@media (min-width: 1380px) { .header__tel--2 { display: inline-flex; padding-left: 0; } .header__tel--2 .ico { display: none; } .header__tel--2::before { content: "·"; color: var(--gris-5, #888); margin-right: 2px; } }
+/* En el móvil, los dos teléfonos del hero van uno al lado del otro para no alargar la primera pantalla */
+@media (max-width: 559px) {
+  .hero .hero__btns { flex-direction: row; flex-wrap: wrap; }
+  .hero .hero__btns > .btn--granate { flex: 1 1 100%; }
+  .hero .hero__btns > .btn--linea { flex: 1 1 0; min-width: 0; padding-left: 10px; padding-right: 10px; font-size: .95rem; }
+}

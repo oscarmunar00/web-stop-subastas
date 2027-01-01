@@ -2,7 +2,7 @@
   "_ayuda": "Textos de /contacto/ y del formulario corto (que también aparece al final del diagnóstico).",
   "seo": {
     "titulo": "Contacto · Pide tu cita gratuita",
-    "descripcion": "Contacta con STOP Subastas: primera cita gratuita y respuesta en menos de 24 h. Teléfono y WhatsApp 603 67 80 93."
+    "descripcion": "Contacta con STOP Subastas: primera cita gratuita y respuesta en menos de 24 h. Teléfono y WhatsApp 603 67 80 93. Teléfono 641 00 23 43."
   },
   "etiqueta": "Contacto",
   "titulo": "Cuéntanos tu caso.",
@@ -28,9 +28,9 @@
     "ok": "Recibido. Te contactamos en menos de 24 h.",
     "consentimientoEnlace": "política de privacidad",
     "enviando": "Enviando…",
-    "errorEnvio": "No hemos podido enviar tu petición. Llámanos o escríbenos por WhatsApp al 603 67 80 93.",
+    "errorEnvio": "No hemos podido enviar tu petición. Llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.",
     "errorDatos": "Revisa los datos marcados y la casilla de privacidad.",
-    "errorLimite": "Ya hemos recibido varias peticiones desde tu conexión. Si es urgente, llámanos o escríbenos por WhatsApp al 603 67 80 93.",
+    "errorLimite": "Ya hemos recibido varias peticiones desde tu conexión. Si es urgente, llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.",
     "municipio": "Municipio",
     "horario": "Mejor horario para llamarte",
     "mensajeDiag": "¿Algo más que debamos saber?",

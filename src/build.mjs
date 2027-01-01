@@ -165,6 +165,7 @@ function formulario(c, id = 'form-cita', { titulo = true, diag = false } = {}) {
 const contactoDirecto = (cls = '') => `<div class="directo${cls ? ' ' + cls : ''}">
   <a class="btn btn--wa" href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 20)} ${t(S.whatsappBoton)}</a>
   <a class="btn btn--linea" href="${esc(E.telefonoEnlace)}">${icon('phone', 18)} ${t(S.llamarBoton)} · ${t(E.telefono)}</a>
+  ${E.telefono2 ? `<a class="btn btn--linea" href="${esc(E.telefono2Enlace)}">${icon('phone', 18)} ${t(S.llamarBoton)} · ${t(E.telefono2)}</a>` : ''}
 </div>`;
 
 // Selector de caso de la portada: los 6 casos como botones grandes; al pulsar uno empieza el cuestionario aquí mismo.
@@ -173,7 +174,7 @@ const selectorCaso = (c) => {
   return `<ul class="casos">${PERFILES.map((x) => `
       <li><a class="caso-btn" href="${c.u(`/tu-situacion/?perfil=${x.id}`)}" data-elegir="${x.id}"><span class="caso-btn__ico">${icon(ICONO_PERFIL[x.id], 22)}</span><span class="caso-btn__t">${t(x.titulo)}</span>${icon('arrow', 18)}</a></li>`).join('')}
     </ul>
-    <p class="casos__hablar"><span>${t(TSI.hablar)}</span><a href="${esc(E.telefonoEnlace)}">${icon('phone', 16)} ${t(E.telefono)}</a><a href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 16)} ${t(S.whatsappBoton)}</a></p>`;
+    <p class="casos__hablar"><span>${t(TSI.hablar)}</span><a href="${esc(E.telefonoEnlace)}">${icon('phone', 16)} ${t(E.telefono)}</a>${E.telefono2 ? `<a href="${esc(E.telefono2Enlace)}">${icon('phone', 16)} ${t(E.telefono2)}</a>` : ''}<a href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 16)} ${t(S.whatsappBoton)}</a></p>`;
 };
 
 // Cierre: un panel granate. La primera frase manda; el resto, más pequeño, y al lado las tres formas de contactar.
@@ -190,6 +191,7 @@ const cierre = (c) => {
         <a class="btn btn--blanco btn--lg" href="${c.u('/contacto/')}">${t(INICIO.cierre.titulo)} ${icon('arrow', 18)}</a>
         <a class="btn btn--linea-claro btn--lg" href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 20)} ${t(S.whatsappBoton)}</a>
         <a class="cierre__tel" href="${esc(E.telefonoEnlace)}">${icon('phone', 18)} ${t(E.telefono)}</a>
+        ${E.telefono2 ? `<a class="cierre__tel" href="${esc(E.telefono2Enlace)}">${icon('phone', 18)} ${t(E.telefono2)}</a>` : ''}
       </div>
     </div>
   </div>
@@ -255,6 +257,7 @@ add('/', (c) => {
       <div class="hero__btns">
         <a class="btn btn--granate btn--lg" href="#tu-caso">${t(S.botonDiagnostico)} ${icon('arrow', 18)}</a>
         <a class="btn btn--linea btn--lg" href="${esc(E.telefonoEnlace)}" aria-label="${esc(plano(H.llamar || 'Llámanos'))} al ${esc(E.telefono)}">${icon('phone', 18)} ${t(E.telefono)}</a>
+        ${E.telefono2 ? `<a class="btn btn--linea btn--lg" href="${esc(E.telefono2Enlace)}" aria-label="${esc(plano(H.llamar || 'Llámanos'))} al ${esc(E.telefono2)}">${icon('phone', 18)} ${t(E.telefono2)}</a>` : ''}
       </div>
       ${garantias('hero__gar')}
     </div>
@@ -588,7 +591,7 @@ add('/informacion-y-guias/', (c) => {
 /* ───────────────────────── 6. Contacto ───────────────────────── */
 add('/contacto/', (c) => {
   const K = CO.canales;
-  const canal = (ico, label, valor, href) => `<li>${icon(ico, 20)}<div><span class="canal__l">${t(label)}</span>${href ? `<a href="${esc(href)}">${t(valor)}</a>` : `<span>${t(valor)}</span>`}</div></li>`;
+  const canal = (ico, label, valor, href, extra) => `<li>${icon(ico, 20)}<div><span class="canal__l">${t(label)}</span>${href ? `<a href="${esc(href)}">${t(valor)}</a>` : `<span>${t(valor)}</span>`}${extra || ''}</div></li>`;
   return render(c, {
     title: CO.seo.titulo, description: CO.seo.descripcion, banda: false,
     body: phero(c, { etiqueta: CO.etiqueta, titulo: CO.titulo, entradilla: CO.entradilla, migas: [['Contacto', '/contacto/']] }) + `
@@ -598,7 +601,7 @@ add('/contacto/', (c) => {
     <div class="aside__card">
       <h2>${t(K.titulo)}</h2>
       <ul class="canales">
-        ${canal('phone', K.telefono, E.telefono, E.telefonoEnlace)}
+        ${canal('phone', K.telefono, E.telefono, E.telefonoEnlace, E.telefono2 ? `<a href="${esc(E.telefono2Enlace)}">${t(E.telefono2)}</a>` : '')}
         ${canal('whatsapp', K.whatsapp, E.whatsapp, E.whatsappEnlace)}
         ${canal('mail', K.correo, E.correo, `mailto:${E.correo}`)}
       </ul>

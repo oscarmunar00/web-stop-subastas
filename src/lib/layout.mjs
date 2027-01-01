@@ -51,7 +51,7 @@ function header(c, S) {
     </div>
     ${logo(c, S)}
     <div class="header__cta">
-      <a class="header__tel" href="${esc(S.empresa.telefonoEnlace)}" aria-label="Llámanos al ${esc(S.empresa.telefono)}">${icon('phone', 18)}<span>${esc(S.empresa.telefono)}</span></a>
+      <a class="header__tel" href="${esc(S.empresa.telefonoEnlace)}" aria-label="Llámanos al ${esc(S.empresa.telefono)}">${icon('phone', 18)}<span>${esc(S.empresa.telefono)}</span></a>${S.empresa.telefono2 ? `<a class="header__tel header__tel--2" href="${esc(S.empresa.telefono2Enlace)}" aria-label="Llámanos al ${esc(S.empresa.telefono2)}">${icon('phone', 18)}<span>${esc(S.empresa.telefono2)}</span></a>` : ''}
       ${btnCita(c, S, 'btn--sm header__btn')}
     </div>
   </div>
@@ -85,6 +85,7 @@ function footer(c, S, PERFILES) {
     <div class="footer__contacto">
       <p class="footer__h">${t(S.pie.contactoTitulo || 'Contacto')}</p>
       <a class="footer__tel" href="${esc(E.telefonoEnlace)}">${icon('phone', 20)} ${t(E.telefono)}</a>
+      ${E.telefono2 ? `<a class="footer__tel footer__tel--2" href="${esc(E.telefono2Enlace)}">${icon('phone', 20)} ${t(E.telefono2)}</a>` : ''}
       <ul class="footer__contact">
         ${E.whatsappEnlace ? `<li>${icon('whatsapp', 16)} <a href="${esc(E.whatsappEnlace)}" rel="noopener">${t(S.whatsappBoton || 'WhatsApp')}</a></li>` : ''}
         <li>${icon('mail', 16)} <a href="mailto:${esc(E.correo)}">${esc(E.correo)}</a></li>
