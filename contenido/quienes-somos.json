@@ -6,7 +6,7 @@
   },
   "etiqueta": "Quiénes somos",
   "titulo": "Expertos en defenderte frente a quien abusa de ti.",
-  "entradilla": "Somos una asesoría jurídica y financiera con amplia experiencia en el sector inmobiliario. Ayudamos a las familias que viven en viviendas con la hipoteca impagada o que ya han sido subastadas para que entiendan su situación y puedan defenderse frente a los abusos de bancos, fondos buitre, inversores y empresas de desocupación. Analizamos tu caso junto a abogados que tienen más de 25 años de ejercicio para encontrar la mejor forma de proteger tu casa, tu familia y tus intereses.",
+  "entradilla": "Somos una asesoría jurídica y financiera con amplia experiencia en el sector inmobiliario. Ayudamos a las familias que viven en viviendas con la hipoteca impagada o que ya han sido subastadas para que entiendan su situación y puedan defenderse frente a los abusos de bancos, fondos buitre, inversores y empresas de desocupación.\n\nAnalizamos tu caso junto a abogados que tienen **más de 25 años de ejercicio** para encontrar la mejor forma de proteger **tu casa, tu familia y tus intereses**.",
   "cabecera": {
     "_ayuda": "Foto de la cabecera de Quiénes somos (8 dic 2026, pedido por el cliente): una foto del despacho a la derecha del titular. Guárdala en src/assets/fotos/ y pon su nombre en 'src'. Mientras esté vacío se ve un hueco PENDIENTE. Se puede subir desde la vista previa. 'pie', 'boton' y 'enlaceEquipo': PROPUESTA de Claude.",
     "src": "fotos/socios.webp",

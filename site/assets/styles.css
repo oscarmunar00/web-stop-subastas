@@ -1033,3 +1033,8 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .phero--qs .foto-cab { overflow: visible; background: none; box-shadow: none; aspect-ratio: auto; border-radius: 0; }
 .phero--qs .foto-cab img { aspect-ratio: 4 / 3; height: auto !important; border-radius: 24px; box-shadow: 0 34px 64px -38px rgba(0, 0, 0, .5); }
 .phero--qs .foto-cab__pie { position: static; display: flex; margin-top: 14px; padding: 0 4px; background: none; box-shadow: none; border-radius: 0; }
+/* Cabecera de Quiénes somos (1 ene 2027): titular en 2-3 líneas en ordenador, texto en dos párrafos con negritas */
+.phero--qs .phero__t { font-size: clamp(2.2rem, 1.2rem + 3.2vw, 3.7rem); max-width: 16ch; }
+.phero--qs .lead p + p { margin-top: 14px; }
+.phero--qs .lead strong { color: var(--tinta); font-weight: 700; }
+@media (min-width: 1000px) { .phero--qs .phero__in--aside { align-items: start; } .phero--qs .foto-cab { margin-top: 56px; } }
