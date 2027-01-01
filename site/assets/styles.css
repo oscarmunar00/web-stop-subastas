@@ -1038,3 +1038,7 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .phero--qs .lead p + p { margin-top: 14px; }
 .phero--qs .lead strong { color: var(--tinta); font-weight: 700; }
 @media (min-width: 1000px) { .phero--qs .phero__in--aside { align-items: start; } .phero--qs .foto-cab { margin-top: 56px; } }
+/* «Nuestra historia» sin foto (1 ene 2027): la hoja sola, centrada; capitular más discreta (unas dos líneas, no tres) */
+.nota-sec .carta--sola .nota { border-radius: 22px; border-top: 1px solid var(--gris-2); }
+.nota__txt > p:first-child::first-letter { font-size: 2.6em; line-height: .78; margin: .1em .08em 0 0; }
+.nota__txt > p:first-child::first-letter { float: none; font-size: 1.9em; line-height: 1; margin: 0 .02em 0 0; vertical-align: baseline; }

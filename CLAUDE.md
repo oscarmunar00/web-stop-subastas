@@ -246,7 +246,9 @@ Si algo de la web contradice este archivo, manda este archivo.
   historia de los dos socios (empezaron los dos igual), en plural, con la etiqueta «Nuestra historia» y firmada por
   «Óscar Munar Gisbert y Outman Amal · Socios fundadores y directores»; en ordenador, la foto de los dos va en vertical
   al lado, sin pie. Segunda versión del mismo día (el cliente: la foto fija al lado «no está integrada»): la foto va
-  a lo ancho como cabecera de la propia hoja y la historia debajo, en una columna centrada. Equipo: solo los dos socios (se quitan las 2 fichas PENDIENTES), con fotos individuales recortadas
+  a lo ancho como cabecera de la propia hoja y la historia debajo, en una columna centrada. Tercera versión (1 ene 2027, el cliente):
+  sin foto, solo la hoja centrada (porQue.conFoto false); la letra inicial ya no ocupa dos líneas, solo algo más grande
+  en la primera. Frase destacada del cliente: «Tu vivienda no es un activo cualquiera.» Equipo: solo los dos socios (se quitan las 2 fichas PENDIENTES), con fotos individuales recortadas
   de la foto de los socios (`fotos/oscar.webp`, `fotos/outman.webp`); el texto del equipo habla de los dos socios
   graduados en Derecho junto a los abogados colaboradores. Esto sustituye al «equipo de 4» de entradas anteriores.
 - **Foto de los socios (21 dic 2026, entregada por el cliente)**: Óscar y Outman delante del logo luminoso, en
@@ -254,7 +256,7 @@ Si algo de la web contradice este archivo, manda este archivo.
   portada; en la portada el nombre va debajo de la foto, no encima, para no tapar a nadie.
 - **Fotos del despacho (1 ene 2027, entregadas por el cliente)**: solo en Quiénes somos. Cabecera: desde la segunda
   petición del 1 ene, la foto de los dos socios bajo el letrero (`fotos/socios.webp`), apaisada y con los nombres debajo;
-  la del despacho con el letrero (`fotos/despacho-cabecera.webp`) pasa a encabezar «Nuestra historia»; en «Dónde estamos» de Quiénes somos, las 3 fotos (la oficina con el logo,
+  la del despacho con el letrero (`fotos/despacho-cabecera.webp`) ya no sale en la cabecera; en «Dónde estamos» de Quiénes somos, las 3 fotos (la oficina con el logo,
   el despacho del letrero y la sala de espera; `contacto.json` → ubicacion.fotos). En Contacto, «Dónde estamos» va sin fotos (solo texto y mapa). La foto de
   los socios sigue en Quiénes somos junto a la nota del fundador y en la portada.
 - **Información y guías (9 dic 2026, pedido por el cliente; 1 ene 2027: los PDF no se suben de momento, las guías salen

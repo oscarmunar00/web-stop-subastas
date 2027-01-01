@@ -530,8 +530,8 @@ add('/quienes-somos/', (c) => {
     extra: `<div class="hero__btns">${btnCita(c, S)}<a class="link-btn" href="#equipo">${t(CB.enlaceEquipo || 'Conoce al equipo')} ${icon('arrow', 18)}</a></div>`,
     aside: fotoCab }) + `
 <section class="sec sec--suave nota-sec" aria-labelledby="pq-t">
-  <div class="wrap carta">
-    ${fotoSocios(c, PQ.foto)}
+  <div class="wrap carta${PQ.conFoto === false ? ' carta--sola' : ''}">
+    ${PQ.conFoto === false ? '' : fotoSocios(c, PQ.foto)}
     <article class="nota">
       <p class="kicker">${t(PQ.etiqueta || 'Nota del fundador')}</p>
       <h2 id="pq-t">${t(PQ.titulo)}</h2>
