@@ -6,7 +6,7 @@
   },
   "etiqueta": "Cómo trabajamos",
   "titulo": "Te ayudamos a encontrar la solución.",
-  "entradilla": "Cuando recibes una notificación del juzgado o la visita de un fondo, gestor o una empresa de desocupación, lo peor es no saber qué viene después, cuáles son tus derechos y cuáles son tus obligaciones. Por eso te explicamos cada paso antes de darlo.",
+  "entradilla": "Cuando recibes una notificación del juzgado o la visita de un fondo de inversión, un gestor o una empresa de desocupación, lo peor es no saber qué viene después, cuáles son tus derechos y cuáles son tus obligaciones. Por eso te explicamos cada paso antes de darlo.",
   "pasos": [
     {
       "titulo": "Cita gratuita",
@@ -34,7 +34,7 @@
     "lista": [
       "Primera cita gratuita y sin compromiso.",
       "Te contactamos en menos de 24 horas.",
-      "Te explicamos cada opción con números antes de que decidas nada.",
+      "Te explicamos cada opción con números reales antes de que tengas que decidir.",
       "Tú decides, nosotros ejecutamos.",
       "Atendemos en toda España."
     ]
@@ -43,15 +43,15 @@
     "titulo": "Quién hace cada cosa",
     "nosotros": {
       "nombre": "Lo que hace STOP Subastas",
-      "texto": "Estudiar tu caso, proponerte soluciones, llevar las negociaciones, preparar la documentación y coordinar a los abogados cuando hace falta. En muchos casos no es necesario contratar a un abogado y a un procurador."
+      "texto": "Estudiar tu caso, proponerte soluciones, llevar las negociaciones, preparar la documentación y coordinar a los abogados cuando hace falta. En muchos casos no es necesario contratar a un abogado y a un procurador para regularizar tu situación."
     },
     "abogados": {
       "nombre": "Despachos de abogados colaboradores",
-      "texto": "Llevan la tramitación judicial cuando el caso lo requiere. Contamos con más de 15 despachos colaboradores, con abogados de más de 25 años de ejercicio."
+      "texto": "Llevan la tramitación judicial cuando el caso lo requiere. Contamos con más de 15 despachos colaboradores, con abogados de más de 25 años de ejercicio y una amplia experiencia en ejecuciones hipotecarias, subastas BOE y desahucios."
     },
     "tu": {
       "nombre": "Lo que haces tú",
-      "texto": "Elegir qué solución se adapta mejor a las necesidades e intereses de tu familia. Nunca se firma nada por ti sin tu aprobación previa."
+      "texto": "Elegir qué solución se adapta mejor a las necesidades e intereses de tu familia. Nosotros te ponemos las opciones encima de la mesa y tú eliges cuál es la que más te conviene."
     }
   }
 }
