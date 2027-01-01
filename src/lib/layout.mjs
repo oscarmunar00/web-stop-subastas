@@ -59,6 +59,10 @@ function header(c, S) {
 }
 
 // Banda de cita gratuita antes del pie (no en portada, contacto ni diagnóstico, que tienen la suya).
+/* Sello de reseñas de Google: enlaza a la ficha (se abre en otra pestaña). Sin enlace en sitio.json, no sale */
+const ESTRELLA = '<svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg>';
+export const resenas = (S, cls = '') => S.resenas && S.resenas.enlace ? `<a class="resenas${cls ? ' ' + cls : ''}" href="${esc(S.resenas.enlace)}" target="_blank" rel="noopener"><span class="resenas__e">${ESTRELLA.repeat(5)}</span><strong>${esc(S.resenas.nota)}</strong><span class="resenas__t">${esc(S.resenas.texto)}</span></a>` : '';
+
 export function bandaCita(c, S) {
   return `
 <section class="banda" aria-labelledby="banda-t">
@@ -90,6 +94,7 @@ function footer(c, S, PERFILES) {
         ${E.whatsappEnlace ? `<li>${icon('whatsapp', 16)} <a href="${esc(E.whatsappEnlace)}" rel="noopener">${t(S.whatsappBoton || 'WhatsApp')}</a></li>` : ''}
         <li>${icon('mail', 16)} <a href="mailto:${esc(E.correo)}">${esc(E.correo)}</a></li>
       </ul>
+      ${resenas(S, 'resenas--claro')}
     </div>
   </div>
   <div class="wrap footer__bottom">

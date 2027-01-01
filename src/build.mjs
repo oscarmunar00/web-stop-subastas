@@ -6,7 +6,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { cargar, esc, t, p, plano, esPendiente, PENDIENTES, setPagina } from './lib/texto.mjs';
-import { ctx, page, phero, btnCita } from './lib/layout.mjs';
+import { ctx, page, phero, btnCita, resenas } from './lib/layout.mjs';
 import { icon } from './lib/icons.mjs';
 import { paginasLegales } from './lib/legal.mjs';
 
@@ -260,6 +260,7 @@ add('/', (c) => {
         ${E.telefono2 ? `<a class="btn btn--linea btn--lg" href="${esc(E.telefono2Enlace)}" aria-label="${esc(plano(H.llamar || 'Llámanos'))} al ${esc(E.telefono2)}">${icon('phone', 18)} ${t(E.telefono2)}</a>` : ''}
       </div>
       ${garantias('hero__gar')}
+      ${resenas(S, 'hero__res')}
     </div>
     ${hoja}
   </div>
@@ -607,6 +608,7 @@ add('/contacto/', (c) => {
       </ul>
     </div>
     <div class="aside__card aside__card--cita">${garantias('garantias--claro')}</div>
+    ${resenas(S, 'aside__res')}
     <address class="aside__addr">${esc(E.titular)} · CIF ${esc(E.cif)}<br>${esc(E.domicilio)}</address>
   </aside>
 </div>

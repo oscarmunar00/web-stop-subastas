@@ -991,3 +991,15 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 
 /* «Lo que haces tú» (Cómo trabajamos): texto claro sobre el fondo oscuro para que se lea bien */
 .rol--tu p { color: rgba(255, 255, 255, .88); }
+
+/* Sello de reseñas de Google (1 ene 2027) */
+.resenas { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 8px 14px; border: 1px solid var(--gris-2); border-radius: 999px; background: #fff; color: var(--tinta); font-size: .92rem; text-decoration: none; transition: border-color .2s; }
+.resenas:hover { border-color: var(--granate); }
+.resenas__e { display: inline-flex; gap: 1px; color: var(--granate); }
+.resenas strong { font-weight: 700; }
+.resenas__t { color: var(--gris-7); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--gris-2); }
+.resenas--claro { background: transparent; border-color: rgba(255,255,255,.25); color: #fff; margin-top: 18px; }
+.resenas--claro .resenas__e { color: #fff; }
+.resenas--claro .resenas__t { color: rgba(255,255,255,.85); text-decoration-color: rgba(255,255,255,.35); }
+.hero__res { margin-top: 18px; }
+.aside__res { margin-top: 16px; }
