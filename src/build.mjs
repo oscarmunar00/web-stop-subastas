@@ -55,11 +55,11 @@ const cabSeccion = (etiqueta, titulo, aside = '', id = '') => `<div class="sec__
 // «Dónde estamos»: dirección, enlace a Google Maps (solo enlace, sin mapa incrustado: no carga nada de terceros) y
 // fotos del despacho. Va en Contacto y en Quiénes somos.
 const EDITOR = process.env.EDITOR === '1', PREVIEW = process.env.PREVIEW === '1';
-const ubicacion = (c, id = 'ubic-t', cls = 'sec--suave') => {
+const ubicacion = (c, id = 'ubic-t', cls = 'sec--suave', conFotos = true) => {
   const U = CO.ubicacion; if (!U) return '';
   const directo = !EDITOR && (PREVIEW || U.mapaDirecto === true);
   const foto = (F, i) => `<figure class="foto-desp" data-foto="despacho-${i + 1}" data-etq="Subir foto del despacho">${F.src
-    ? `<img src="${esc(c.asset(F.src))}" alt="${esc(plano(F.alt || ''))}" loading="lazy" width="1200" height="900">`
+    ? `<img src="${esc(c.asset(F.src))}" alt="${esc(plano(F.alt || ''))}" loading="lazy" width="1600" height="900">`
     : `<div class="foto-desp__hueco" data-hueco role="img" aria-label="${esc(plano(F.alt || ''))}">${icon('pin', 28)}<span>${t(F.pendiente || 'PENDIENTE: foto')}</span></div>`}</figure>`;
   return `
 <section class="sec ${cls} ubic" aria-labelledby="${id}">
@@ -85,7 +85,7 @@ const ubicacion = (c, id = 'ubic-t', cls = 'sec--suave') => {
       <noscript><a class="mapa__enlace" href="${esc(U.mapa)}" target="_blank" rel="noopener">${t(U.comoLlegar)}</a></noscript>
     </div>`}
   </div>
-  <div class="wrap ubic__fotos">${U.fotos.map(foto).join('')}</div>
+  ${conFotos ? `<div class="wrap ubic__fotos ubic__fotos--${U.fotos.length}">${U.fotos.map(foto).join('')}</div>` : ''}
 </section>`;
 };
 
@@ -477,7 +477,7 @@ function fotoSocios(c, F = {}, cual = 'socios') { return `<figure class="foto-so
 add('/quienes-somos/', (c) => {
   const CB = QS.cabecera || {}, PQ = QS.porQue, EQ = QS.equipo;
   const fotoCab = `<figure class="foto-cab" data-foto="qs-cabecera" data-etq="Subir foto del despacho">${CB.src
-    ? `<img src="${esc(c.asset(CB.src))}" alt="${esc(plano(CB.alt || ''))}" width="1200" height="960">`
+    ? `<img src="${esc(c.asset(CB.src))}" alt="${esc(plano(CB.alt || ''))}" width="1600" height="900">`
     : `<div class="foto-desp__hueco" data-hueco role="img" aria-label="${esc(plano(CB.alt || ''))}">${icon('pin', 34)}<span>${t(CB.pendiente || 'PENDIENTE: foto')}</span></div>`}
     ${CB.pie ? `<figcaption class="foto-cab__pie">${icon('pin', 18)} <span>${t(CB.pie)}</span></figcaption>` : ''}</figure>`;
   const parrafos = String(PQ.texto || '').split(/\n\s*\n/);
@@ -607,7 +607,7 @@ add('/contacto/', (c) => {
     <address class="aside__addr">${esc(E.titular)} · CIF ${esc(E.cif)}<br>${esc(E.domicilio)}</address>
   </aside>
 </div>
-${ubicacion(c)}`,
+${ubicacion(c, 'ubic-t', 'sec--suave', false)}`,
   });
 });
 

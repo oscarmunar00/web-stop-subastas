@@ -32,6 +32,7 @@ Nada se inventa:
   PDF cuando estén; menú actualizado y tarjeta «Guía gratuita» en cada situación. Copia de seguridad completa:
   `sueltos/STOP Subastas - web completa 9 dic.zip`.
 - **21 dic 2026 — Foto de los socios**: puesta la foto de Óscar y Outman (src/assets/fotos/socios.webp) en Quiénes somos y en «Sobre nosotros» de la portada; en la portada el nombre va debajo de la foto.
+- **1 ene 2027 — Fotos del despacho**: 3 fotos del cliente, solo en Quiénes somos (cabecera y «Dónde estamos», 2 fotos). En Contacto, «Dónde estamos» ya no lleva huecos de fotos.
 - **8 dic 2026 — Quiénes somos rehecha**: foto del despacho en la cabecera, nota del fundador, equipo de 4 (2 fichas
   PENDIENTES) y mapa de Google directo en la vista previa en Chrome. Fotos nuevas que se pueden subir desde la vista
   previa: cabecera, 4 del equipo. HTML suelto: `sueltos/STOP Subastas - quienes somos.html`.
