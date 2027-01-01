@@ -240,8 +240,8 @@ Si algo de la web contradice este archivo, manda este archivo.
   `src/assets/fotos/socios.webp` (quienes-somos.json → porQue.foto.src). Sale en Quiénes somos y en «Sobre nosotros» de la
   portada; en la portada el nombre va debajo de la foto, no encima, para no tapar a nadie.
 - **Fotos del despacho (1 ene 2027, entregadas por el cliente)**: solo en Quiénes somos. Cabecera: el despacho con el
-  letrero luminoso (`fotos/despacho-cabecera.webp`); en «Dónde estamos» de Quiénes somos, la oficina con el logo y la sala de
-  espera (`contacto.json` → ubicacion.fotos). En Contacto, «Dónde estamos» va sin fotos (solo texto y mapa). La foto de
+  letrero luminoso (`fotos/despacho-cabecera.webp`); en «Dónde estamos» de Quiénes somos, las 3 fotos (la oficina con el logo,
+  el despacho del letrero y la sala de espera; `contacto.json` → ubicacion.fotos). En Contacto, «Dónde estamos» va sin fotos (solo texto y mapa). La foto de
   los socios sigue en Quiénes somos junto a la nota del fundador y en la portada.
 - **Información y guías (9 dic 2026, pedido por el cliente)**: página `/informacion-y-guias/` en el menú, entre
   Preguntas frecuentes y Contacto. Una guía en PDF descargable (gratis, sin pedir datos) por cada una de las 6
