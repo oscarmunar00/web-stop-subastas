@@ -980,8 +980,14 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 }
 /* «Por qué existe STOP Subastas» (1 ene 2027): en ordenador la foto de los socios va en vertical y acompaña la lectura;
    sin pie, porque la historia ya va firmada por los dos justo al lado */
-@media (min-width: 900px) {
-  .nota-sec .foto-socios:has(img) { aspect-ratio: 4 / 5; }
-  .nota-sec .foto-socios:has(img) img { height: 100% !important; object-fit: cover; object-position: 48% 50%; }
-  .nota-sec .foto-socios__pie { display: none; }
-}
+/* 1 ene 2027 (segunda versión): la foto ya no va fija al lado; es la cabecera de la propia hoja, a lo ancho, y la
+   historia se lee debajo en una sola columna centrada. Sin pie: la historia va firmada por los dos */
+.nota-sec .carta { display: block; max-width: 880px; margin-inline: auto; }
+.nota-sec .foto-socios, .nota-sec .foto-socios:has(img) { position: relative; top: auto; aspect-ratio: 16 / 10; border-radius: 24px 24px 0 0; box-shadow: none; }
+.nota-sec .foto-socios img, .nota-sec .foto-socios:has(img) img { height: 100% !important; object-fit: cover; object-position: 50% 30%; }
+.nota-sec .foto-socios__pie { display: none; }
+.nota-sec .nota { border-top-left-radius: 0; border-top-right-radius: 0; border-top: 0; }
+.nota-sec .nota::before { display: none; }
+
+/* «Lo que haces tú» (Cómo trabajamos): texto claro sobre el fondo oscuro para que se lea bien */
+.rol--tu p { color: rgba(255, 255, 255, .88); }

@@ -113,7 +113,7 @@ const franjaCompromiso = (id = 'comp-t') => {
 
 const tarjetasPerfil = (c, { hrefDe = (x) => `/tu-situacion/${x.id}/`, cls = '', excluir = '' } = {}) => `<ul class="perfiles${cls ? ' ' + cls : ''}">${PERFILES.filter((x) => x.id !== excluir).map((x, i) => `
   <li><a class="perfil" href="${c.u(hrefDe(x))}">
-    <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 18)}</span><span class="perfil__n">0${i + 1}</span></span>
+    <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 18)}</span></span>
     <span class="perfil__t">${t(x.titulo)}</span>
     ${x.resumen ? `<span class="perfil__d">${t(x.resumen)}</span>` : ''}
     <span class="perfil__go">${icon('arrow', 20)}</span>
@@ -343,7 +343,7 @@ function cuestionario(c, { portada = false } = {}) {
   const elegir = portada ? selectorCaso(c) : `
         <ul class="perfiles perfiles--diag perfiles--3">${PERFILES.map((x, i) => `
           <li><a class="perfil" href="${c.u(`/tu-situacion/${x.id}/`)}" data-elegir="${x.id}">
-            <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 18)}</span><span class="perfil__n">0${i + 1}</span></span>
+            <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 18)}</span></span>
             <span class="perfil__t">${t(x.titulo)}</span>${x.resumen ? `<span class="perfil__d">${t(x.resumen)}</span>` : ''}<span class="perfil__go">${icon('arrow', 20)}</span>
           </a></li>`).join('')}</ul>
         <p class="diag__leer">${t(TS.elegir.leerPagina)}: ${PERFILES.map((x) => `<a href="${c.u(`/tu-situacion/${x.id}/`)}">${t(x.titulo)}</a>`).join(' · ')}</p>`;
@@ -557,7 +557,7 @@ add('/informacion-y-guias/', (c) => {
       <div class="guia__acc">
         ${g.pdf
           ? `<a class="btn btn--granate" href="${esc(c.asset(g.pdf))}" download>${icon('file', 18)} ${t(GU.botonDescargar)}</a><span class="guia__meta">${meta}</span>`
-          : `<span class="btn btn--linea guia__pronto" aria-disabled="true">${icon('clock', 18)} ${t(GU.proximamente)}</span><span class="guia__meta">${t('PENDIENTE: PDF de la guía')}</span>`}
+          : `<span class="btn btn--linea guia__pronto" aria-disabled="true">${icon('clock', 18)} ${t(GU.proximamente)}</span>`}
       </div>
       <a class="mas guia__ver" href="${c.u(`/tu-situacion/${x.id}/`)}">${t(GU.verSituacion)} ${icon('arrow', 18)}</a>
     </div>

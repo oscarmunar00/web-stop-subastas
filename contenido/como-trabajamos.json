@@ -11,7 +11,7 @@
     {
       "titulo": "Cita gratuita",
       "resumen": "Nos cuentas tu caso, con total confidencialidad y sin compromiso.",
-      "texto": "Hablamos contigo por teléfono, por videollamada o en persona. Nos cuentas qué ha pasado, qué documentación tienes y qué te preocupa. No te cobramos nada por escucharte ni por estudiar tu caso."
+      "texto": "Hablamos contigo por teléfono, por videollamada o en persona. Nos cuentas qué ha pasado, qué documentación tienes y qué te preocupa. Esta primera cita es gratuita y sin compromiso."
     },
     {
       "titulo": "Análisis y propuesta",
@@ -46,8 +46,8 @@
       "texto": "Estudiar tu caso, proponerte soluciones, llevar las negociaciones, preparar la documentación y coordinar a los abogados cuando hace falta. En muchos casos no es necesario contratar a un abogado y a un procurador para regularizar tu situación."
     },
     "abogados": {
-      "nombre": "Despachos de abogados colaboradores",
-      "texto": "Llevan la tramitación judicial cuando el caso lo requiere. Contamos con más de 15 despachos colaboradores, con abogados de más de 25 años de ejercicio y una amplia experiencia en ejecuciones hipotecarias, subastas BOE y desahucios."
+      "nombre": "Abogados colaboradores",
+      "texto": "Llevan la tramitación judicial cuando el caso lo requiere. Contamos con más de 15 abogados colaboradores con amplia experiencia en ejecuciones hipotecarias, subastas BOE y desahucios, entre ellos abogados senior con más de 25 años de ejercicio."
     },
     "tu": {
       "nombre": "Lo que haces tú",

@@ -32,7 +32,11 @@ Si algo de la web contradice este archivo, manda este archivo.
   inversores. Punto fuerte de la marca: están 100% del lado de las personas afectadas.
 
 ## Datos que SÍ se pueden afirmar (confirmados por el cliente)
-- Más de 15 despachos colaboradores (no 50).
+- Más de 15 abogados colaboradores (no 50). **Nunca «despachos colaboradores»** (1 ene 2027, el cliente): STOP Subastas
+  es a quien se dirige el cliente y trabaja con abogados colaboradores, no deriva a otros despachos. Evitar la palabra
+  «despacho» para los colaboradores en toda la web (sí se puede usar para la oficina de STOP Subastas).
+- Reseñas en Google (1 ene 2027, el cliente): tienen ficha de Google con unas 50 reseñas de 5 estrellas. Quiere que se vea
+  en la web (falta el enlace a la ficha y decidir dónde).
 - Cifras de la red (1 ene 2027, textos del cliente): en granate «+15 abogados colaboradores» (debajo «especialistas en
   ejecuciones hipotecarias, subastas BOE y desahucios») y «+25 años de ejercicio» (debajo «de los abogados senior que
   colaboran con nosotros»); «Universidad de Alicante» (debajo «colaboramos con abogados y docentes de la Universidad de
@@ -46,7 +50,9 @@ Si algo de la web contradice este archivo, manda este archivo.
   mensualmente»; el mismo texto dice que el equipo lo forman solo los dos socios fundadores).
 - **Primera cita gratuita** (8 dic 2026: el cliente ya no ofrece «estudio del caso gratuito»; no quiere comprometerse a
   revisar gratis toda la documentación de un caso. Lo gratis es solo la primera cita. No volver a escribir «estudio
-  gratuito» ni «valoración gratuita»).
+  gratuito» ni «valoración gratuita»). 1 ene 2027: después de la primera cita normalmente se pide una provisión de fondos
+  para terminar de estudiar el caso; eso NO se explica en la web (no hablar de honorarios), pero ningún texto puede
+  decir que estudiar el caso es gratis.
 
 ## Prohibido inventar
 - Nada de cifras, años de experiencia, número de casos, testimonios, reseñas o casos de éxito que no estén en la lista
@@ -66,7 +72,8 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Titular de referencia: «Que gane ~~el banco~~ tu familia». La palabra tachada rota entre «el banco», «el fondo buitre»
   y «el inversor».
 - Llamada a la acción: **primera cita gratuita**. No explicar honorarios ni forma de cobro en la web.
-- NO hay página de "Comprueba que somos nosotros" (descartada).
+- NO hay página de "Comprueba que somos nosotros" (descartada). Tampoco la pregunta frecuente «¿Cómo sé que sois de fiar?»
+  (quitada el 1 ene 2027: el cliente cree que genera más inseguridad).
 
 ## Cliente objetivo (el visitante)
 - Persona que vive en una vivienda con préstamo hipotecario impagado, en ejecución o en subasta, a menudo tras recibir una
@@ -233,7 +240,8 @@ Si algo de la web contradice este archivo, manda este archivo.
 - **Por qué existe STOP Subastas y equipo (1 ene 2027, pedido por el cliente)**: ya no es «Nota del fundador». Es la
   historia de los dos socios (empezaron los dos igual), en plural, con la etiqueta «Nuestra historia» y firmada por
   «Óscar Munar Gisbert y Outman Amal · Socios fundadores y directores»; en ordenador, la foto de los dos va en vertical
-  al lado, sin pie. Equipo: solo los dos socios (se quitan las 2 fichas PENDIENTES), con fotos individuales recortadas
+  al lado, sin pie. Segunda versión del mismo día (el cliente: la foto fija al lado «no está integrada»): la foto va
+  a lo ancho como cabecera de la propia hoja y la historia debajo, en una columna centrada. Equipo: solo los dos socios (se quitan las 2 fichas PENDIENTES), con fotos individuales recortadas
   de la foto de los socios (`fotos/oscar.webp`, `fotos/outman.webp`); el texto del equipo habla de los dos socios
   graduados en Derecho junto a los abogados colaboradores. Esto sustituye al «equipo de 4» de entradas anteriores.
 - **Foto de los socios (21 dic 2026, entregada por el cliente)**: Óscar y Outman delante del logo luminoso, en
@@ -243,7 +251,8 @@ Si algo de la web contradice este archivo, manda este archivo.
   letrero luminoso (`fotos/despacho-cabecera.webp`); en «Dónde estamos» de Quiénes somos, las 3 fotos (la oficina con el logo,
   el despacho del letrero y la sala de espera; `contacto.json` → ubicacion.fotos). En Contacto, «Dónde estamos» va sin fotos (solo texto y mapa). La foto de
   los socios sigue en Quiénes somos junto a la nota del fundador y en la portada.
-- **Información y guías (9 dic 2026, pedido por el cliente)**: página `/informacion-y-guias/` en el menú, entre
+- **Información y guías (9 dic 2026, pedido por el cliente; 1 ene 2027: los PDF no se suben de momento, las guías salen
+  como «Próximamente» sin marca PENDIENTE)**: página `/informacion-y-guias/` en el menú, entre
   Preguntas frecuentes y Contacto. Una guía en PDF descargable (gratis, sin pedir datos) por cada una de las 6
   situaciones; los PDF los hace el cliente aparte. Textos en `contenido/guias.json` (PROPUESTA). Para publicar una guía:
   PDF en `src/assets/guias/` y su nombre en guias[i].pdf; vacío = «Próximamente». Cada página de situación enlaza a su

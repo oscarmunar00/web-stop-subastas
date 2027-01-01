@@ -25,6 +25,3 @@ Cada línea es un hueco visible en la web marcado como «Pendiente». Se rellena
 ## /tu-situacion/vivo-sin-contrato/
 - nota breve de que la información es orientativa y cada caso se estudia por separado
 - titular que invita a hacer el diagnóstico
-
-## /informacion-y-guias/
-- PDF de la guía
