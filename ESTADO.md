@@ -39,7 +39,7 @@ Nada se inventa:
 - **1 ene 2027 — Nuestra historia y equipo**: «Por qué existe STOP Subastas» en plural y firmada por los dos socios; equipo de 2 con fotos recortadas de la foto de los socios.
 - **1 ene 2027 — Cómo trabajamos**: aplicados 5 cambios más del cliente desde la vista previa (con «no saber qué» y «cuál» corregidos).
 - **1 ene 2027 — Revisión general (1.ª parte)**: fuera «despachos colaboradores» (ahora abogados colaboradores), fuera «ni por estudiar tu caso», fuera la pregunta «¿Cómo sé que sois de fiar?», fuera los números 01–06 de los casos, guías «Próximamente» sin PENDIENTE, «a vuestro favor», contraste de «Lo que haces tú», foto de Nuestra historia integrada en la hoja. Pendiente: dos puntos (el cliente las revisa), reseñas de Google (enlace y sitio), preguntas frecuentes y cuestionarios con el cliente.
-- **1 ene 2027 — Reseñas de Google**: sello «5,0 ★ · 50 reseñas en Google» con enlace a la ficha en el hero, Contacto y pie (sitio.json → resenas). «Cómo llegar» abre la ficha. Número por confirmar con el cliente.
+- **1 ene 2027 — Reseñas de Google**: el sello pequeño se quita (al cliente le pareció cutre). Ahora, sección con formato de Google en la portada (antes del cierre) y caja resumen en Contacto. Faltan las reseñas reales para las 3 tarjetas (PENDIENTE, capturas del cliente) y confirmar el número total.
 - **8 dic 2026 — Quiénes somos rehecha**: foto del despacho en la cabecera, nota del fundador, equipo de 4 (2 fichas
   PENDIENTES) y mapa de Google directo en la vista previa en Chrome. Fotos nuevas que se pueden subir desde la vista
   previa: cabecera, 4 del equipo. HTML suelto: `sueltos/STOP Subastas - quienes somos.html`.

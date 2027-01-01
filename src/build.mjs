@@ -6,7 +6,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { cargar, esc, t, p, plano, esPendiente, PENDIENTES, setPagina } from './lib/texto.mjs';
-import { ctx, page, phero, btnCita, resenas } from './lib/layout.mjs';
+import { ctx, page, phero, btnCita, G_LOGO, estrellas } from './lib/layout.mjs';
 import { icon } from './lib/icons.mjs';
 import { paginasLegales } from './lib/legal.mjs';
 
@@ -47,6 +47,32 @@ const ORG_SCHEMA = {
 
 /* ───────────────────────── Piezas reutilizables ───────────────────────── */
 const enlaceMas = (c, href, txt) => `<a class="mas" href="${c.u(href)}">${t(txt)} ${icon('arrow', 18)}</a>`;
+/* Reseñas de Google: la caja resumen (logo G, nota, estrellas, total, botón) y la sección completa de la portada */
+const RS = S.resenas || {};
+const resumenResenas = (cls = '') => RS.enlace ? `<div class="g-resumen${cls ? ' ' + cls : ''}">
+  <p class="g-resumen__marca">${G_LOGO}<span>${t(RS.etiqueta)}</span></p>
+  <p class="g-resumen__cal">${t(RS.calificacion)}</p>
+  <p class="g-resumen__nota"><strong>${esc(RS.nota)}</strong>${estrellas()}</p>
+  <p class="g-resumen__total">${esc(RS.total)} ${t(RS.textoTotal)}</p>
+  <a class="btn btn--linea g-resumen__btn" href="${esc(RS.enlace)}" target="_blank" rel="noopener">${t(RS.botonVer)} ${icon('arrow', 16)}</a>
+</div>` : '';
+const inicial = (n) => (esPendiente(n) ? '?' : String(n).trim().charAt(0).toUpperCase());
+const tarjetaResena = (r) => `<li class="g-card">
+  <div class="g-card__top"><span class="g-card__av" aria-hidden="true">${esc(inicial(r.nombre))}</span><span class="g-card__quien"><strong>${t(r.nombre)}</strong>${r.fecha ? `<span>${t(r.fecha)}</span>` : ''}</span>${G_LOGO}</div>
+  ${estrellas('g-estrellas--sm')}
+  <p class="g-card__txt">${t(r.texto)}</p>
+</li>`;
+const seccionResenas = () => RS.enlace ? `
+<section class="sec sec--suave resenas-sec" aria-labelledby="res-t">
+  <div class="wrap">
+    <p class="kicker">${t(RS.etiqueta)}</p>
+    <h2 id="res-t">${t(RS.titulo)}</h2>
+    <div class="resenas-sec__grid">
+      ${resumenResenas()}
+      ${RS.lista && RS.lista.length ? `<ul class="g-cards">${RS.lista.map(tarjetaResena).join('')}</ul>` : ''}
+    </div>
+  </div>
+</section>` : '';
 const garantias = (cls = '') => `<ul class="garantias${cls ? ' ' + cls : ''}">${S.garantias.map((g) => `<li>${icon('check', 18)} ${t(g)}</li>`).join('')}</ul>`;
 const datosConfianza = (lista, cls = '') => `<ul class="datos${cls ? ' ' + cls : ''}">${lista.map((d) => `<li><strong>${t(d.cifra)}</strong><span>${t(d.texto)}</span></li>`).join('')}</ul>`;
 const cabSeccion = (etiqueta, titulo, aside = '', id = '') => `<div class="sec__head${aside ? ' sec__head--split' : ''}"><div>${etiqueta ? `<p class="kicker">${t(etiqueta)}</p>` : ''}<h2${id ? ` id="${id}"` : ''}>${t(titulo)}</h2></div>${aside}</div>`;
@@ -260,7 +286,6 @@ add('/', (c) => {
         ${E.telefono2 ? `<a class="btn btn--linea btn--lg" href="${esc(E.telefono2Enlace)}" aria-label="${esc(plano(H.llamar || 'Llámanos'))} al ${esc(E.telefono2)}">${icon('phone', 18)} ${t(E.telefono2)}</a>` : ''}
       </div>
       ${garantias('hero__gar')}
-      ${resenas(S, 'hero__res')}
     </div>
     ${hoja}
   </div>
@@ -301,7 +326,7 @@ ${franjaCompromiso('comp-t')}
     <p class="caso__mas">${enlaceMas(c, '/tu-situacion/', TSI.enlace)}</p>
   </div>
 </section>
-
+${seccionResenas()}
 ${cierre(c)}
 
 <section class="sec sec--suave" aria-labelledby="faq-t">
@@ -608,7 +633,7 @@ add('/contacto/', (c) => {
       </ul>
     </div>
     <div class="aside__card aside__card--cita">${garantias('garantias--claro')}</div>
-    ${resenas(S, 'aside__res')}
+    ${resumenResenas('g-resumen--aside')}
     <address class="aside__addr">${esc(E.titular)} · CIF ${esc(E.cif)}<br>${esc(E.domicilio)}</address>
   </aside>
 </div>

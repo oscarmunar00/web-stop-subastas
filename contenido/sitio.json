@@ -113,9 +113,31 @@
   "whatsappCorto": "WhatsApp",
   "llamarBoton": "Llámanos",
   "resenas": {
-    "_ayuda": "Sello de reseñas de Google (1 ene 2027, pedido por el cliente). Pon aquí la nota y el número tal como salen en la ficha de Google. Vacía «enlace» para quitarlo de toda la web.",
+    "_ayuda": "Reseñas de Google (1 ene 2027, pedido por el cliente). nota y total tal como salen en la ficha de Google. En «lista» van reseñas REALES copiadas literales de Google (nombre como sale en Google, fecha y texto); nunca inventadas. Vacía «enlace» para quitar la sección.",
+    "etiqueta": "Reseñas de Google",
+    "titulo": "Lo que dicen las familias que ya han confiado en nosotros.",
     "nota": "5,0",
-    "texto": "50 reseñas en Google",
-    "enlace": "https://www.google.com/maps/place/STOP+Subastas/@38.4246477,-0.3925053,17z/data=!4m6!3m5!1s0xd623b28961e3b0f:0x1c90197ef111a787!8m2!3d38.4246477!4d-0.3925053!16s%2Fg%2F11nhjs630r"
+    "total": "50",
+    "textoTotal": "reseñas",
+    "calificacion": "Excelente",
+    "botonVer": "Ver todas las reseñas en Google",
+    "enlace": "https://www.google.com/maps?cid=2058173062709356423",
+    "lista": [
+      {
+        "nombre": "PENDIENTE: nombre como sale en Google",
+        "fecha": "",
+        "texto": "PENDIENTE: texto literal de una reseña real de Google"
+      },
+      {
+        "nombre": "PENDIENTE: nombre como sale en Google",
+        "fecha": "",
+        "texto": "PENDIENTE: texto literal de una reseña real de Google"
+      },
+      {
+        "nombre": "PENDIENTE: nombre como sale en Google",
+        "fecha": "",
+        "texto": "PENDIENTE: texto literal de una reseña real de Google"
+      }
+    ]
   }
 }

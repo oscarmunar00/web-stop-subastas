@@ -36,9 +36,12 @@ Si algo de la web contradice este archivo, manda este archivo.
   es a quien se dirige el cliente y trabaja con abogados colaboradores, no deriva a otros despachos. Evitar la palabra
   «despacho» para los colaboradores en toda la web (sí se puede usar para la oficina de STOP Subastas).
 - Reseñas en Google (1 ene 2027, el cliente): tienen ficha de Google con unas 50 reseñas de 5 estrellas. Quiere que se vea
-  en la web. Hecho: sello «5,0 ★ · 50 reseñas en Google» que enlaza a la ficha, en el hero de la portada, en Contacto y
-  en el pie (`sitio.json` → resenas; nota y número los pone el cliente tal como salen en Google). «Cómo llegar» abre
-  también la ficha.
+  en la web con el formato típico de Google (el cliente rechazó un primer sello pequeño en el hero y el pie por «cutre»).
+  Hecho: sección «Reseñas de Google» en la portada, entre «Cuéntanos tu caso» y el cierre granate (caja con logo G,
+  «Excelente», 5,0, estrellas doradas de Google, total y «Ver todas las reseñas en Google») y 3 tarjetas de reseñas; en
+  Contacto, solo la caja resumen. Las estrellas doradas son otra excepción a los colores de marca (formato de Google).
+  Las reseñas de las tarjetas son REALES y literales (las manda el cliente en capturas); mientras no lleguen, PENDIENTE.
+  Datos en `sitio.json` → resenas. «Cómo llegar» abre también la ficha.
 - Cifras de la red (1 ene 2027, textos del cliente): en granate «+15 abogados colaboradores» (debajo «especialistas en
   ejecuciones hipotecarias, subastas BOE y desahucios») y «+25 años de ejercicio» (debajo «de los abogados senior que
   colaboran con nosotros»); «Universidad de Alicante» (debajo «colaboramos con abogados y docentes de la Universidad de
