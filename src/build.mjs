@@ -508,7 +508,7 @@ add('/quienes-somos/', (c) => {
   const fotoCab = `<figure class="foto-cab" data-foto="qs-cabecera" data-etq="Subir foto del despacho">${CB.src
     ? `<img src="${esc(c.asset(CB.src))}" alt="${esc(plano(CB.alt || ''))}" width="1600" height="900">`
     : `<div class="foto-desp__hueco" data-hueco role="img" aria-label="${esc(plano(CB.alt || ''))}">${icon('pin', 34)}<span>${t(CB.pendiente || 'PENDIENTE: foto')}</span></div>`}
-    ${CB.pie ? `<figcaption class="foto-cab__pie">${icon('pin', 18)} <span>${t(CB.pie)}</span></figcaption>` : ''}</figure>`;
+    ${CB.pie ? `<figcaption class="foto-cab__pie">${CB.cargo ? `<span><strong>${t(CB.pie)}</strong><small>${t(CB.cargo)}</small></span>` : `${icon('pin', 18)} <span>${t(CB.pie)}</span>`}</figcaption>` : ''}</figure>`;
   const parrafos = String(PQ.texto || '').split(/\n\s*\n/);
   // La frase destacada sale en grande en su sitio dentro de la nota (no se repite en el párrafo)
   const cita = `<blockquote class="nota__cita"><p>${t(PQ.destacado || '')}</p></blockquote>`;

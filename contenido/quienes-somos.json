@@ -9,10 +9,11 @@
   "entradilla": "Somos una asesoría jurídica y financiera especializada en defender a aquellas personas que residen en viviendas con hipotecas impagadas y que se enfrentan a un procedimiento judicial o que han sido embargadas. Nuestra misión es defender a las familias frente a la desinformación y los abusos que practican bancos, fondos buitre, inversores y empresas de desocupación, que intimidan en lugar de mediar.",
   "cabecera": {
     "_ayuda": "Foto de la cabecera de Quiénes somos (8 dic 2026, pedido por el cliente): una foto del despacho a la derecha del titular. Guárdala en src/assets/fotos/ y pon su nombre en 'src'. Mientras esté vacío se ve un hueco PENDIENTE. Se puede subir desde la vista previa. 'pie', 'boton' y 'enlaceEquipo': PROPUESTA de Claude.",
-    "src": "fotos/despacho-cabecera.webp",
-    "alt": "Despacho de STOP Subastas en El Campello (Alicante), con el logo iluminado en la pared",
-    "pendiente": "PENDIENTE: foto del despacho",
-    "pie": "Nuestra oficina en El Campello (Alicante)",
+    "src": "fotos/socios.webp",
+    "alt": "Óscar Munar Gisbert y Outman Amal, socios directores de STOP Subastas, bajo el letrero luminoso de la oficina",
+    "pendiente": "PENDIENTE: foto de los socios",
+    "pie": "Óscar Munar Gisbert y Outman Amal",
+    "cargo": "Socios directores",
     "enlaceEquipo": "Conoce al equipo"
   },
   "porQue": {
@@ -21,8 +22,8 @@
     "firma": "Óscar Munar Gisbert y Outman Amal",
     "foto": {
       "_ayuda": "Foto de Óscar y Outman junto a la carta. Cuando esté, guarda la foto en src/assets/fotos/ y pon su nombre en 'src' (por ejemplo fotos/socios.jpg). Mientras 'src' esté vacío se ve un hueco marcado como PENDIENTE. 'pie' y 'cargo': PROPUESTA de Claude (7 dic 2026).",
-      "src": "fotos/socios.webp",
-      "alt": "Óscar Munar Gisbert y Outman Amal, socios directores de STOP Subastas",
+      "src": "fotos/despacho-cabecera.webp",
+      "alt": "Oficina de STOP Subastas en El Campello (Alicante), con el logo iluminado en la pared",
       "pendiente": "PENDIENTE: foto de Óscar y Outman juntos",
       "pie": "Óscar Munar Gisbert y Outman Amal",
       "cargo": "Socios directores"

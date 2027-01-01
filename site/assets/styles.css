@@ -1024,3 +1024,12 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
   .resenas-sec__grid { grid-template-columns: 300px 1fr; align-items: stretch; gap: 24px; }
   .g-cards { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); overflow: visible; padding: 0; }
 }
+
+/* Cabecera de Quiénes somos con la foto de los socios (1 ene 2027): apaisada, encuadre con el letrero y los dos */
+.phero--qs .foto-cab { aspect-ratio: 4 / 3.3; }
+.phero--qs .foto-cab img { object-position: 50% 30%; }
+.foto-cab__pie strong { display: block; font-size: .95rem; }
+.foto-cab__pie small { display: block; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--granate); font-weight: 700; margin-top: 2px; }
+.phero--qs .foto-cab { overflow: visible; background: none; box-shadow: none; aspect-ratio: auto; border-radius: 0; }
+.phero--qs .foto-cab img { aspect-ratio: 4 / 3; height: auto !important; border-radius: 24px; box-shadow: 0 34px 64px -38px rgba(0, 0, 0, .5); }
+.phero--qs .foto-cab__pie { position: static; display: flex; margin-top: 14px; padding: 0 4px; background: none; box-shadow: none; border-radius: 0; }

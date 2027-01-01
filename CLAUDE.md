@@ -252,8 +252,9 @@ Si algo de la web contradice este archivo, manda este archivo.
 - **Foto de los socios (21 dic 2026, entregada por el cliente)**: Óscar y Outman delante del logo luminoso, en
   `src/assets/fotos/socios.webp` (quienes-somos.json → porQue.foto.src). Sale en Quiénes somos y en «Sobre nosotros» de la
   portada; en la portada el nombre va debajo de la foto, no encima, para no tapar a nadie.
-- **Fotos del despacho (1 ene 2027, entregadas por el cliente)**: solo en Quiénes somos. Cabecera: el despacho con el
-  letrero luminoso (`fotos/despacho-cabecera.webp`); en «Dónde estamos» de Quiénes somos, las 3 fotos (la oficina con el logo,
+- **Fotos del despacho (1 ene 2027, entregadas por el cliente)**: solo en Quiénes somos. Cabecera: desde la segunda
+  petición del 1 ene, la foto de los dos socios bajo el letrero (`fotos/socios.webp`), apaisada y con los nombres debajo;
+  la del despacho con el letrero (`fotos/despacho-cabecera.webp`) pasa a encabezar «Nuestra historia»; en «Dónde estamos» de Quiénes somos, las 3 fotos (la oficina con el logo,
   el despacho del letrero y la sala de espera; `contacto.json` → ubicacion.fotos). En Contacto, «Dónde estamos» va sin fotos (solo texto y mapa). La foto de
   los socios sigue en Quiénes somos junto a la nota del fundador y en la portada.
 - **Información y guías (9 dic 2026, pedido por el cliente; 1 ene 2027: los PDF no se suben de momento, las guías salen

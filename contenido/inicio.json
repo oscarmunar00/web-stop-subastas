@@ -45,7 +45,7 @@
     "equipoTitulo": "Quién está detrás",
     "foto": {
       "_ayuda": "Foto de Óscar y Outman en la portada, junto a «Quiénes somos». Guarda la foto en src/assets/fotos/ y pon su nombre en 'src' (por ejemplo fotos/socios-portada.jpg). Si 'src' está vacío se usa la misma foto que en la página Quiénes somos; si tampoco hay, se ve el hueco marcado como PENDIENTE.",
-      "src": ""
+      "src": "fotos/socios.webp"
     }
   },
   "tuSituacion": {
