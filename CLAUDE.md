@@ -230,6 +230,12 @@ Si algo de la web contradice este archivo, manda este archivo.
   redacciones). Equipo de 4 personas: Óscar, Outman y 2 fichas PENDIENTES (nombre, cargo, texto y foto); fotos de
   ficha en equipo.fichas[i].foto o desde la vista previa (`fotos/equipo-1..4`). Después, la red de abogados, Dónde
   estamos (con mapa) y Nuestro compromiso.
+- **Por qué existe STOP Subastas y equipo (1 ene 2027, pedido por el cliente)**: ya no es «Nota del fundador». Es la
+  historia de los dos socios (empezaron los dos igual), en plural, con la etiqueta «Nuestra historia» y firmada por
+  «Óscar Munar Gisbert y Outman Amal · Socios fundadores y directores»; en ordenador, la foto de los dos va en vertical
+  al lado, sin pie. Equipo: solo los dos socios (se quitan las 2 fichas PENDIENTES), con fotos individuales recortadas
+  de la foto de los socios (`fotos/oscar.webp`, `fotos/outman.webp`); el texto del equipo habla de los dos socios
+  graduados en Derecho junto a los abogados colaboradores. Esto sustituye al «equipo de 4» de entradas anteriores.
 - **Foto de los socios (21 dic 2026, entregada por el cliente)**: Óscar y Outman delante del logo luminoso, en
   `src/assets/fotos/socios.webp` (quienes-somos.json → porQue.foto.src). Sale en Quiénes somos y en «Sobre nosotros» de la
   portada; en la portada el nombre va debajo de la foto, no encima, para no tapar a nadie.

@@ -17,8 +17,8 @@
   },
   "porQue": {
     "titulo": "Por qué existe STOP Subastas",
-    "texto": "Entré en este sector por la otra puerta, la de los inversores. Me propusieron trabajar para quienes compran deudas y viviendas de familias en apuros, y desde dentro vi cómo funcionaba. Vi a personas que no conocían sus derechos, acuerdos injustos que se presentaban como la única salida y mucha prisa para que firmaran cuanto antes.\n\nDije que no. Una casa no es un activo más. Es el lugar donde descansas, donde crías a tus hijos, donde estudias y trabajas, el sitio en el que puedes respirar sin una piedra en el pecho. No iba a ganar dinero aprovechándome del miedo de alguien que no sabe lo que tiene.\n\nPor eso hice lo contrario. Fundé STOP Subastas, que hoy dirijo junto a Outman Amal, para poner al servicio de las familias todo lo que sabemos sobre cómo piensan y negocian los bancos y los fondos. Es el camino largo, pero es el único que encaja con nuestros valores.",
-    "firma": "Óscar Munar Gisbert",
+    "texto": "Conocimos este sector por la otra puerta, la de los inversores. Nos propusieron trabajar para quienes compran deudas y viviendas de familias en apuros, y desde dentro vimos cómo funciona y cómo se opera. Conocimos a personas que no sabían cuáles eran sus derechos y obligaciones y que aceptaban acuerdos injustos presentados como la única salida, con mucha prisa para que firmaran cuanto antes y sin información.\n\nDijimos que no. Una casa no es un activo más. Es el lugar donde descansas, donde crías a tus hijos, donde estudias y trabajas. En ese mismo momento decidimos que no íbamos a ganar dinero aprovechándonos del miedo de quien no conoce sus derechos. No estudiamos Derecho para aprovecharnos de los demás, sino para ayudarles.\n\nPor eso hicimos lo contrario. Fundamos STOP Subastas para poner al servicio de las familias todo lo que sabemos sobre cómo piensan y negocian los bancos, los fondos y los inversores. Es el camino largo, pero es el único que encaja con nuestros valores.",
+    "firma": "Óscar Munar Gisbert y Outman Amal",
     "foto": {
       "_ayuda": "Foto de Óscar y Outman junto a la carta. Cuando esté, guarda la foto en src/assets/fotos/ y pon su nombre en 'src' (por ejemplo fotos/socios.jpg). Mientras 'src' esté vacío se ve un hueco marcado como PENDIENTE. 'pie' y 'cargo': PROPUESTA de Claude (7 dic 2026).",
       "src": "fotos/socios.webp",
@@ -27,39 +27,27 @@
       "pie": "Óscar Munar Gisbert y Outman Amal",
       "cargo": "Socios directores"
     },
-    "_ayuda": "Nota del fundador (8 dic 2026). El cliente pidió una redacción más profesional y sin dos puntos; el texto es PROPUESTA de Claude a partir del suyo, sin añadir hechos. 'destacado' es la frase que se ve en grande dentro de la nota. Los párrafos se separan con una línea en blanco (\\n\\n).",
-    "etiqueta": "Nota del fundador",
+    "_ayuda": "«Por qué existe STOP Subastas» (1 ene 2027, pedido por el cliente): ya no es una nota del fundador; la historia es de los dos socios, en plural y firmada por los dos. Texto del cliente pasado a plural. 'destacado' es la frase que se ve en grande. Los párrafos se separan con una línea en blanco (\\n\\n).",
+    "etiqueta": "Nuestra historia",
     "destacado": "Una casa no es un activo más.",
-    "firmaCargo": "Fundador y socio director de STOP Subastas"
+    "firmaCargo": "Socios fundadores y directores de STOP Subastas"
   },
   "equipo": {
-    "_ayuda": "Equipo: somos 4 personas (8 dic 2026). Fichas 3 y 4 pendientes de nombre, cargo, texto y foto. 'entradilla': PROPUESTA de Claude. Fotos de cada ficha: guárdalas en src/assets/fotos/ y pon su nombre en 'foto' (por ejemplo fotos/oscar.jpg); se pueden subir desde la vista previa.",
+    "_ayuda": "Equipo (1 ene 2027, el cliente): los dos socios fundadores, graduados en Derecho, y los abogados colaboradores (sin fichas). Fotos de las fichas recortadas de la foto de los socios (fotos/oscar.webp y fotos/outman.webp). Para añadir a alguien más, copia una ficha entera (de { a }).",
     "titulo": "El equipo",
-    "entradilla": "El equipo de STOP Subastas únicamente lo formamos los dos socios fundadores. Entre nosotros y los más de 15 abogados colaboradores damos servicio a más de 20 familias mensualmente para ayudarles a que vuelvan a vivir tranquilos.",
+    "entradilla": "El equipo de STOP Subastas lo formamos los dos socios fundadores, graduados en Derecho, junto a los más de 15 abogados colaboradores. Entre todos damos servicio a más de 20 familias mensualmente para ayudarles a que vuelvan a vivir tranquilos.",
     "fichas": [
       {
         "nombre": "Óscar Munar Gisbert",
         "cargo": "Socio director · Asesor jurídico y analista",
         "texto": "Graduado en Derecho. Estudia cada caso y diseña la estrategia jurídica y la negociación con bancos y fondos.",
-        "foto": ""
+        "foto": "fotos/oscar.webp"
       },
       {
         "nombre": "Outman Amal",
         "cargo": "Socio director · Experto inmobiliario y analista",
         "texto": "Graduado en Derecho y con amplia experiencia en el sector inmobiliario. Valora cada vivienda y estructura cada operación para que nuestro cliente obtenga el mayor beneficio posible.",
-        "foto": ""
-      },
-      {
-        "nombre": "PENDIENTE: nombre",
-        "cargo": "PENDIENTE: cargo",
-        "texto": "PENDIENTE: dos o tres líneas sobre su formación y lo que hace por el cliente",
-        "foto": ""
-      },
-      {
-        "nombre": "PENDIENTE: nombre",
-        "cargo": "PENDIENTE: cargo",
-        "texto": "PENDIENTE: dos o tres líneas sobre su formación y lo que hace por el cliente",
-        "foto": ""
+        "foto": "fotos/outman.webp"
       }
     ]
   },
@@ -68,10 +56,12 @@
     "texto": "Trabajamos con más de 15 despachos colaboradores. Cuando tu caso necesita defensa judicial, la asumen abogados con más de 25 años de ejercicio, entre ellos profesores de la Universidad de Alicante. Nosotros seguimos a tu lado durante todo el proceso.",
     "datos": [
       {
-        "cifra": "+15 abogados colaboradores", "texto": "especialistas en ejecuciones hipotecarias, subastas BOE y desahucios"
+        "cifra": "+15 abogados colaboradores",
+        "texto": "especialistas en ejecuciones hipotecarias, subastas BOE y desahucios"
       },
       {
-        "cifra": "+25 años de ejercicio", "texto": "de los abogados senior que colaboran con nosotros"
+        "cifra": "+25 años de ejercicio",
+        "texto": "de los abogados senior que colaboran con nosotros"
       },
       {
         "cifra": "Universidad de Alicante",

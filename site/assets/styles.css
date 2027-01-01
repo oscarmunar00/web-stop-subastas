@@ -969,3 +969,19 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 }
 /* Pie sin la frase de naturaleza de la marca (1 ene 2027): aire entre el logo y el aviso de ocupación */
 .footer__brand .aviso-ocupacion { margin-top: 18px; }
+/* Equipo de 2 (1 ene 2027): los dos socios, en dos fichas anchas con la foto al lado del texto */
+@media (min-width: 1100px) {
+  .equipo--n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+  .equipo--n2 .ficha { display: grid; grid-template-columns: 42% minmax(0, 1fr); align-items: stretch; }
+  .equipo--n2 .ficha__foto { aspect-ratio: auto; min-height: 100%; }
+  .equipo--n2 .ficha__foto img { object-fit: cover; object-position: 50% 20%; width: 100%; }
+  .equipo--n2 .ficha__txt { padding: 32px 30px; align-self: center; }
+  .equipo--n2 .ficha__txt h3 { font-size: 1.6rem; }
+}
+/* «Por qué existe STOP Subastas» (1 ene 2027): en ordenador la foto de los socios va en vertical y acompaña la lectura;
+   sin pie, porque la historia ya va firmada por los dos justo al lado */
+@media (min-width: 900px) {
+  .nota-sec .foto-socios:has(img) { aspect-ratio: 4 / 5; }
+  .nota-sec .foto-socios:has(img) img { height: 100% !important; object-fit: cover; object-position: 48% 50%; }
+  .nota-sec .foto-socios__pie { display: none; }
+}

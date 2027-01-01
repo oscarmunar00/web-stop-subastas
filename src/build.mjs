@@ -494,7 +494,7 @@ add('/quienes-somos/', (c) => {
   }).join('');
   const ficha = (f, i) => `<li class="ficha">
       <figure class="ficha__foto" data-foto="equipo-${i + 1}" data-etq="Subir foto">${f.foto
-        ? `<img src="${esc(c.asset(f.foto))}" alt="${esc(plano(f.nombre))}" loading="lazy" width="600" height="750">`
+        ? `<img src="${esc(c.asset(f.foto))}" alt="${esc(plano(f.nombre))}" loading="lazy" width="400" height="500">`
         : `<div class="ficha__hueco" data-hueco role="img" aria-label="${esc(esPendiente(f.nombre) ? 'Foto pendiente' : plano(f.nombre))}"><span class="ficha__ini" aria-hidden="true">${esc(iniciales(f.nombre)) || icon('user', 44)}</span><span class="ficha__pend">${t('PENDIENTE: foto')}</span></div>`}</figure>
       <div class="ficha__txt"><h3>${t(f.nombre)}</h3><p class="ficha__cargo">${t(f.cargo)}</p>${p(f.texto)}</div>
     </li>`;
@@ -517,7 +517,7 @@ add('/quienes-somos/', (c) => {
 <section class="sec" id="equipo" aria-labelledby="eq-t">
   <div class="wrap">
     <div class="sec__head"><div><h2 id="eq-t">${t(EQ.titulo)}</h2>${EQ.entradilla ? `<p class="sec__sub">${t(EQ.entradilla)}</p>` : ''}</div></div>
-    <ul class="equipo equipo--4">${EQ.fichas.map(ficha).join('')}</ul>
+    <ul class="equipo equipo--4 equipo--n${EQ.fichas.length}">${EQ.fichas.map(ficha).join('')}</ul>
   </div>
 </section>
 <section class="sec sec--suave" aria-labelledby="red-t">
