@@ -6,7 +6,7 @@
   },
   "etiqueta": "Quiénes somos",
   "titulo": "Expertos en defenderte frente a quien abusa de ti.",
-  "entradilla": "Somos una asesoría jurídica y financiera especializada en viviendas con hipotecas impagadas o que ya pertenecen a un banco o un fondo buitre. Te defendemos frente a bancos, fondos buitre, inversores y empresas de desocupación que intimidan en lugar de mediar.",
+  "entradilla": "Somos una asesoría jurídica y financiera especializada en defender a aquellas personas que residen en viviendas con hipotecas impagadas y que se enfrentan a un procedimiento judicial o que han sido embargadas. Nuestra misión es defender a las familias frente a la desinformación y los abusos que practican bancos, fondos buitre, inversores y empresas de desocupación, que intimidan en lugar de mediar.",
   "cabecera": {
     "_ayuda": "Foto de la cabecera de Quiénes somos (8 dic 2026, pedido por el cliente): una foto del despacho a la derecha del titular. Guárdala en src/assets/fotos/ y pon su nombre en 'src'. Mientras esté vacío se ve un hueco PENDIENTE. Se puede subir desde la vista previa. 'pie', 'boton' y 'enlaceEquipo': PROPUESTA de Claude.",
     "src": "fotos/despacho-cabecera.webp",
@@ -35,7 +35,7 @@
   "equipo": {
     "_ayuda": "Equipo: somos 4 personas (8 dic 2026). Fichas 3 y 4 pendientes de nombre, cargo, texto y foto. 'entradilla': PROPUESTA de Claude. Fotos de cada ficha: guárdalas en src/assets/fotos/ y pon su nombre en 'foto' (por ejemplo fotos/oscar.jpg); se pueden subir desde la vista previa.",
     "titulo": "El equipo",
-    "entradilla": "Somos cuatro personas y trabajamos solo para quien vive en la vivienda.",
+    "entradilla": "El equipo de STOP Subastas únicamente lo formamos los dos socios fundadores. Entre nosotros y los más de 15 abogados colaboradores damos servicio a más de 20 familias mensualmente para ayudarles a que vuelvan a vivir tranquilos.",
     "fichas": [
       {
         "nombre": "Óscar Munar Gisbert",

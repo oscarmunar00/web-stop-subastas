@@ -6,27 +6,27 @@
   },
   "etiqueta": "Cómo trabajamos",
   "titulo": "Te ayudamos a encontrar la solución.",
-  "entradilla": "Cuando recibes una notificación del juzgado o la visita de un fondo, lo peor es no saber qué viene después. Por eso te explicamos cada paso antes de darlo.",
+  "entradilla": "Cuando recibes una notificación del juzgado o la visita de un fondo, gestor o una empresa de desocupación, lo peor es no saber qué viene después, cuáles son tus derechos y cuáles son tus obligaciones. Por eso te explicamos cada paso antes de darlo.",
   "pasos": [
     {
       "titulo": "Cita gratuita",
       "resumen": "Nos cuentas tu caso, con total confidencialidad y sin compromiso.",
-      "texto": "Hablamos contigo por teléfono, por videollamada o en persona. Nos cuentas qué ha pasado, qué te ha llegado y qué te preocupa. No te cobramos nada por escucharte ni por estudiar tu caso."
+      "texto": "Hablamos contigo por teléfono, por videollamada o en persona. Nos cuentas qué ha pasado, qué documentación tienes y qué te preocupa. No te cobramos nada por escucharte ni por estudiar tu caso."
     },
     {
       "titulo": "Análisis y propuesta",
       "resumen": "Estudiamos tu documentación, solicitamos la que falte y te proponemos soluciones.",
-      "texto": "Revisamos tu escritura, las notificaciones y el estado del procedimiento. Después te explicamos qué opciones tienes de verdad, qué supone cada una y cuánto dinero hay en juego en cada caso."
+      "texto": "Revisamos toda la documentación disponible y, si es necesario, solicitamos el resto de documentos necesarios para poder darte una respuesta. Una vez reunamos toda la documentación, te explicamos qué opciones tienes, qué supone cada una y ponemos todos los números encima de la mesa."
     },
     {
       "titulo": "Valoras las opciones",
       "resumen": "Decides qué propuesta se ajusta mejor a tu situación y a los intereses de tu familia.",
-      "texto": "La decisión es siempre tuya. Una vez que eliges, preparamos la estrategia y nos ponemos a trabajar: tú dejas de lidiar solo con el banco o el fondo."
+      "texto": "La decisión final es siempre tuya. Una vez que has estudiado las opciones que tienes y elegido la que mejor se adapta a tus intereses, preparamos la estrategia y nos ponemos a trabajar. Tú dejas de lidiar solo con el problema."
     },
     {
       "titulo": "Trabajamos hasta resolverlo",
       "resumen": "Negociamos por ti y realizamos todas las gestiones necesarias hasta regularizar tu situación por completo.",
-      "texto": "Negociamos con el banco, el fondo o el inversor, preparamos la documentación y, si hace falta ir al juzgado, coordinamos a los abogados colaboradores. No damos el caso por cerrado hasta que tu situación queda resuelta."
+      "texto": "Negociamos con el banco, el fondo o el inversor, preparamos toda la documentación y, si hace falta ir al juzgado, coordinamos a los abogados colaboradores. No damos el caso por cerrado hasta que tu situación queda resuelta."
     }
   ],
   "compromisos": {
@@ -35,7 +35,7 @@
       "Primera cita gratuita y sin compromiso.",
       "Te contactamos en menos de 24 horas.",
       "Te explicamos cada opción con números antes de que decidas nada.",
-      "Tú decides; nosotros ejecutamos.",
+      "Tú decides, nosotros ejecutamos.",
       "Atendemos en toda España."
     ]
   },
@@ -43,15 +43,15 @@
     "titulo": "Quién hace cada cosa",
     "nosotros": {
       "nombre": "Lo que hace STOP Subastas",
-      "texto": "Estudiar tu caso, proponerte soluciones, negociar con el banco o el fondo, preparar la documentación y coordinar a los abogados cuando hace falta."
+      "texto": "Estudiar tu caso, proponerte soluciones, llevar las negociaciones, preparar la documentación y coordinar a los abogados cuando hace falta. En muchos casos no es necesario contratar a un abogado y a un procurador."
     },
     "abogados": {
       "nombre": "Despachos de abogados colaboradores",
-      "texto": "Llevan la tramitación judicial. Más de 15 despachos colaboradores, con abogados de más de 25 años de ejercicio."
+      "texto": "Llevan la tramitación judicial cuando el caso lo requiere. Contamos con más de 15 despachos colaboradores, con abogados de más de 25 años de ejercicio."
     },
     "tu": {
-      "nombre": "Lo que decides tú",
-      "texto": "Qué solución quieres y si aceptas o no cada acuerdo. Nunca firmamos nada por ti sin tu aprobación."
+      "nombre": "Lo que haces tú",
+      "texto": "Elegir qué solución se adapta mejor a las necesidades e intereses de tu familia. Nunca se firma nada por ti sin tu aprobación previa."
     }
   }
 }
