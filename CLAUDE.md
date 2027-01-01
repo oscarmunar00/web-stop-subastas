@@ -42,6 +42,8 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Atiende en toda España: con cita online en toda España y de forma presencial en Alicante (8 dic 2026, palabras del
   cliente).
 - Contacta en menos de 24 h.
+- Más de 20 familias al mes (1 ene 2027: lo escribió el cliente en Quiénes somos, «damos servicio a más de 20 familias
+  mensualmente»; el mismo texto dice que el equipo lo forman solo los dos socios fundadores).
 - **Primera cita gratuita** (8 dic 2026: el cliente ya no ofrece «estudio del caso gratuito»; no quiere comprometerse a
   revisar gratis toda la documentación de un caso. Lo gratis es solo la primera cita. No volver a escribir «estudio
   gratuito» ni «valoración gratuita»).
