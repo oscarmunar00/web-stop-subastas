@@ -135,3 +135,21 @@ Método acordado: de atrás hacia delante (primero las respuestas finales, despu
   Ley de Segunda Oportunidad.
 - **Ley de Segunda Oportunidad**: hay que mencionarla (si tiene deudas), siempre es una opción, pero hay que mirar todos
   los números; normalmente es el último recurso, sobre todo cuando son propietarios.
+
+### Respuestas de Óscar a las 4 dudas (2 ene 2027)
+
+- **Demanda o requerimiento del juzgado**: NO es urgente como la subasta. Nadie cumple los 10 días; con cláusulas
+  abusivas ese plazo no cuenta y se pueden presentar escritos después; la oposición es más estrategia procesal.
+- **«La vivienda ya se ha subastado»**: es más bien ex propietario. Si alguien lo marca como propietario, recibe la
+  misma respuesta que el ex propietario: hay que analizar toda la documentación y ver la deuda que sigue a su nombre para
+  valorar la Ley de Segunda Oportunidad y que se quede sin deuda, y después negociar para que reciba una indemnización
+  justa y suficiente y no la pierda pagando otras deudas.
+- **Años sin pagar**: depende (puede ser bueno o malo según lo cerca que esté la subasta y cómo vaya el procedimiento).
+  No se pregunta.
+- **Las respuestas al propietario son siempre muy parecidas**: si la casa vale más de lo que debe, hay que asegurarse de
+  que es él quien se queda ese dinero, no un banco o un inversor. Si vale menos, negociar para que se lleve una buena
+  indemnización o se quede en la vivienda, y tramitar la Segunda Oportunidad para que no le sigan reclamando lo que
+  sobra. Hay mucha normativa a favor de los propietarios que pierden su vivienda frente a bancos y fondos, pero hay que
+  actuar para asegurarse de que se aplica y conseguir las mejores condiciones.
+- **Horario de atención**: de 9 de la mañana a 8 de la noche. Fuera de ese horario, la línea de WhatsApp está abierta
+  24 horas (sin garantizar respuesta inmediata).
