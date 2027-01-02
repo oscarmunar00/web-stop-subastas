@@ -104,7 +104,7 @@ const ubicacion = (c, id = 'ubic-t', cls = 'sec--suave', conFotos = true) => {
       <div class="mapa__fondo" aria-hidden="true"></div>
       <div class="mapa__marca">
         <span class="mapa__pin" aria-hidden="true">${icon('pin', 30)}</span>
-        <p class="mapa__etq"><strong>${t(U.etiquetaMapa)}</strong><span>${esc(E.domicilio)}</span></p>
+        <p class="mapa__etq"><strong>${t(U.etiquetaMapa)}</strong></p>
         ${EDITOR ? `<p class="mapa__aviso">${t(U.avisoVistaPrevia || '')}</p>` : `<button type="button" class="btn btn--sm btn--granate mapa__ver">${t(U.verMapa)}</button>
         <p class="mapa__aviso">${t(U.avisoMapa)}</p>`}
       </div>
