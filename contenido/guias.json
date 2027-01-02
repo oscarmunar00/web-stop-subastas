@@ -1,8 +1,8 @@
 {
   "_ayuda": "Textos de /informacion-y-guias/ (9 dic 2026, pedido por el cliente). Hay una guía en PDF para cada una de las 6 situaciones de «Cuéntanos tu caso». Títulos, resúmenes y textos: PROPUESTA de Claude, por revisar. Para publicar una guía: guarda el PDF en src/assets/guias/ (por ejemplo guias/propietario.pdf) y pon ese nombre en 'pdf'. Mientras 'pdf' esté vacío, la guía sale como «Próximamente». 'paginas' es opcional (por ejemplo \"12\").",
   "seo": {
-    "titulo": "Información y guías gratuitas",
-    "descripcion": "Guías gratuitas en PDF para propietarios, ex propietarios, avalistas, familiares, inquilinos y personas que viven sin contrato en una vivienda con hipoteca impagada, en subasta o del banco."
+    "titulo": "Información y guías",
+    "descripcion": "Pronto publicaremos guías gratuitas para cada situación: propietario, ex propietario, avalista, familiar, inquilino y quien vive sin contrato."
   },
   "etiqueta": "Información y guías",
   "titulo": "Guías gratuitas para entender tu situación.",

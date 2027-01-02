@@ -42,6 +42,9 @@ const ORG_SCHEMA = {
   '@context': 'https://schema.org', '@type': 'ProfessionalService',
   name: E.marca, legalName: E.titular, taxID: E.cif, url: E.dominio, email: E.correo, areaServed: 'ES',
   ...(E.telefonoEnlace ? { telephone: E.telefonoEnlace.replace('tel:', '') } : {}),
+  ...(E.telefono2Enlace ? { contactPoint: [E.telefonoEnlace, E.telefono2Enlace].map((x) => ({ '@type': 'ContactPoint', telephone: x.replace('tel:', ''), contactType: 'customer service', availableLanguage: 'es' })) } : {}),
+  openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '20:00' }, { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '10:00', closes: '14:00' }],
+  ...(S.pie.mapa ? { hasMap: S.pie.mapa } : {}),
   address: { '@type': 'PostalAddress', streetAddress: 'Carrer de Sant Bartomeu, 35, local 57', postalCode: '03560', addressLocality: 'El Campello', addressRegion: 'Alicante', addressCountry: 'ES' },
 };
 
@@ -447,7 +450,8 @@ function bloquePerfil(k, txt) {
 }
 for (const x of PERFILES) {
   add(`/tu-situacion/${x.id}/`, (c) => render(c, {
-    title: x.titulo, description: x.seoDescripcion || plano(x.entradilla),
+    title: x.seoTitulo || x.titulo, description: x.seoDescripcion || plano(x.entradilla),
+    schema: { '@context': 'https://schema.org', '@type': 'Service', name: plano(x.titulo), description: x.seoDescripcion || plano(x.entradilla), serviceType: 'Asesoría jurídica y financiera', areaServed: 'ES', provider: { '@type': 'ProfessionalService', name: E.marca, url: E.dominio } },
     body: phero(c, { etiqueta: PP.etiqueta, titulo: x.titulo, entradilla: x.entradilla, migas: [['Tu situación', '/tu-situacion/'], [x.titulo, `/tu-situacion/${x.id}/`]], cls: 'phero--perfil',
       extra: x.resumen ? `<p class="phero__resumen">${icon(ICONO_PERFIL[x.id], 18)} ${t(x.resumen)}</p>` : '' }) + `
 <div class="wrap layout">
@@ -513,6 +517,7 @@ add('/como-trabajamos/', (c) => render(c, {
 /* ───────────────────────── 4. Preguntas frecuentes ───────────────────────── */
 add('/preguntas-frecuentes/', (c) => render(c, {
   title: FAQ.seo.titulo, description: FAQ.seo.descripcion,
+  schema: { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQ.temas.flatMap((tm) => tm.preguntas).map((x) => ({ '@type': 'Question', name: plano(x.pregunta), acceptedAnswer: { '@type': 'Answer', text: plano(x.respuesta) } })) },
   body: phero(c, { etiqueta: FAQ.etiqueta, titulo: FAQ.titulo, entradilla: FAQ.entradilla, migas: [['Preguntas frecuentes', '/preguntas-frecuentes/']],
     extra: `<label class="buscador" for="faq-q">${icon('search', 20)}<span class="visually-hidden">${esc(FAQ.buscador)}</span><input id="faq-q" type="search" placeholder="${esc(FAQ.buscador)}…" autocomplete="off" data-faq-buscar></label>` }) + `
 <section class="sec sec--top0">

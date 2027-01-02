@@ -1,8 +1,8 @@
 {
   "_ayuda": "Textos de la portada (/). En el titular, ~~ ~~ tacha una palabra y * * la destaca en granate. 'tachadoRota': las palabras tachadas que van rotando en el titular (la primera es la del titular y la única que se ve si el visitante tiene desactivadas las animaciones). 'titularLectores': lo que lee un lector de pantalla. 'notificacion': la hoja de juzgado de la derecha.",
   "seo": {
-    "titulo": "STOP Subastas · Que gane tu familia",
-    "descripcion": "Expertos en defender a familias frente a bancos y fondos buitre. Hipoteca impagada, subasta o vivienda ya adjudicada: primera cita gratuita y respuesta en menos de 24 h."
+    "titulo": "Ayuda si van a subastar tu casa · STOP Subastas",
+    "descripcion": "Defendemos a las familias frente a bancos, fondos e inversores. Hipoteca impagada, subasta o vivienda ya subastada. Primera cita gratuita y respuesta en menos de 24 h."
   },
   "hero": {
     "titular": "Que gane ~~el banco~~ *tu familia*",

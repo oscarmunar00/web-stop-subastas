@@ -1,8 +1,8 @@
 {
   "_ayuda": "Preguntas frecuentes, agrupadas por tema. 'principal': true las muestra en la portada (máximo 5). 'video': deja vacío si no hay vídeo; si lo hay, pon la ruta del archivo (p. ej. /videos/pregunta-1.mp4) y se mostrará junto a la respuesta.",
   "seo": {
-    "titulo": "Preguntas frecuentes",
-    "descripcion": "Preguntas frecuentes sobre hipotecas impagadas, subastas y viviendas adjudicadas: qué hacer, cuánto cuesta la primera cita y cómo trabajamos."
+    "titulo": "Preguntas sobre subastas e hipotecas impagadas",
+    "descripcion": "Respuestas claras a lo que más nos preguntan las familias: hipoteca impagada, subasta, avalistas, inquilinos, plazos y cuánto cuesta la primera cita."
   },
   "etiqueta": "Preguntas frecuentes",
   "titulo": "Lo que nos preguntan todas las familias antes de llamarnos.",

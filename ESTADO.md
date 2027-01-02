@@ -205,3 +205,7 @@ Nada se inventa:
 - **2 ene 2027 — Cuestionarios terminados** (los 6 casos con el cliente, urgencias, párrafo común, solo Ley 1/2013 y
   Segunda Oportunidad) y **Preguntas frecuentes** al día con lo que contó el cliente (5 respuestas corregidas y 3 nuevas:
   qué hacer si llaman a la puerta, vivienda sin contrato y horario).
+- **2 ene 2027 — SEO básico**: títulos y descripciones pensados en lo que busca la gente (perfiles.json → seoTitulo y
+  seoDescripcion; seo de cada página), datos para Google de las preguntas frecuentes (FAQPage, se actualiza solo), de
+  cada caso (Service) y horario y teléfonos en la ficha de la portada. Pendiente del cliente: ficha de Google con la web
+  y el horario, y Search Console cuando esté en Hostinger.

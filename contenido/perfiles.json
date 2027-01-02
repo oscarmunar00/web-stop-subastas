@@ -6,7 +6,7 @@
       "titulo": "Soy el propietario",
       "resumen": "Firmé la hipoteca y tengo cuotas sin pagar.",
       "icono": "home",
-      "seoDescripcion": "",
+      "seoDescripcion": "¿No puedes pagar la hipoteca? Aún hay salidas: negociar la deuda, quedarte en tu casa o salir con dinero. Primera cita gratuita, en Alicante y online en toda España.",
       "entradilla": "Si no puedes pagar la hipoteca, no estás solo y no todo está perdido. Cuanto antes actúes, más opciones tendrás.",
       "bloques": {
         "pasando": "Cuando dejas de pagar varias cuotas, el banco o el fondo que compró tu deuda puede reclamarte todo el préstamo y pedir al juzgado que la vivienda salga a subasta.",
@@ -14,14 +14,15 @@
         "esperar": "Notificaciones del juzgado, llamadas o cartas del banco, del fondo o de empresas que gestionan la deuda, y a veces visitas a tu casa.",
         "salidas": "negociar una refinanciación o un plan de pagos; quedarte en la vivienda con un acuerdo; vender antes de la subasta en mejores condiciones; revisar si hay cláusulas o defectos que puedan alegarse.",
         "ayuda": "Estudiamos tu préstamo y tu procedimiento, calculamos qué te conviene y negociamos por ti con el banco o el fondo."
-      }
+      },
+      "seoTitulo": "No puedo pagar la hipoteca, ¿qué hago?"
     },
     {
       "id": "ex-propietario",
       "titulo": "Soy el ex propietario",
       "resumen": "La vivienda ya es del banco o de un fondo.",
       "icono": "building",
-      "seoDescripcion": "",
+      "seoDescripcion": "Aunque tu casa ya se haya subastado, vivir en ella tiene valor. Puedes quedarte con un alquiler, recomprarla o irte con una buena indemnización. Primera cita gratuita.",
       "entradilla": "Aunque la vivienda ya no esté a tu nombre, todavía puede haber salida. Muchas familias no lo saben y firman lo primero que les ofrecen.",
       "bloques": {
         "pasando": "Tras la subasta, la vivienda pasó al banco, a un fondo o a un comprador. El nuevo dueño quiere recuperarla, y a veces te sigue reclamando parte de la deuda.",
@@ -29,14 +30,15 @@
         "esperar": "Cartas o visitas del nuevo propietario o de empresas de desocupación con ofertas para que entregues las llaves.",
         "salidas": "negociar quedarte con un alquiler; recuperar la vivienda comprándola; pactar tu salida con una compensación justa; revisar si la deuda que queda puede reducirse o cancelarse.",
         "ayuda": "Antes de que firmes nada o entregues las llaves, valoramos tu caso y negociamos con el nuevo propietario para defender lo que más os importa."
-      }
+      },
+      "seoTitulo": "Mi casa ya se ha subastado, ¿qué puedo hacer?"
     },
     {
       "id": "avalista",
       "titulo": "Soy avalista",
       "resumen": "Avalé la hipoteca de otra persona y me reclaman la deuda.",
       "icono": "file",
-      "seoDescripcion": "",
+      "seoDescripcion": "Si avalaste una hipoteca que no se paga, te pueden reclamar la deuda. Te ayudamos a proteger tu patrimonio. Primera cita gratuita, en Alicante y online en toda España.",
       "entradilla": "Avalar una hipoteca puede poner en riesgo tu propia casa y tu nómina. Conocer tus opciones a tiempo marca la diferencia.",
       "bloques": {
         "pasando": "Si el titular deja de pagar, el banco o el fondo puede reclamarte la deuda a ti, aunque la vivienda no sea tuya.",
@@ -44,14 +46,15 @@
         "esperar": "Reclamaciones del banco o del fondo y, si no se llega a un acuerdo, posibles embargos de tu nómina, cuentas o bienes.",
         "salidas": "negociar un acuerdo que limite tu responsabilidad; buscar una solución conjunta con el titular; revisar las condiciones del aval; valorar la Ley de Segunda Oportunidad si la deuda es inasumible.",
         "ayuda": "Analizamos tu aval y tu patrimonio y negociamos para proteger tus bienes."
-      }
+      },
+      "seoTitulo": "Soy avalista de una hipoteca impagada"
     },
     {
       "id": "familiar-del-propietario",
       "titulo": "Soy familiar del propietario",
       "resumen": "La vivienda es de un familiar y vivo en ella.",
       "icono": "users",
-      "seoDescripcion": "",
+      "seoDescripcion": "Si vives en la casa de un familiar que va a subasta, tú también tienes derechos. Te ayudamos a quedarte o a salir con una buena indemnización. Primera cita gratuita.",
       "entradilla": "Si la vivienda de tu familia está en riesgo, tú también tienes mucho que perder. Podemos ayudaros a todos.",
       "bloques": {
         "pasando": "La deuda es del propietario, pero el procedimiento afecta a todos los que vivís en la casa.",
@@ -59,14 +62,15 @@
         "esperar": "Notificaciones dirigidas al propietario o a los ocupantes de la vivienda, y visitas del banco, del fondo o de sus representantes.",
         "salidas": "buscar con el propietario una solución que os permita quedaros; negociar un acuerdo con el acreedor; pactar una salida ordenada y en buenas condiciones.",
         "ayuda": "Hablamos con toda la familia, estudiamos el caso y negociamos una solución que tenga en cuenta a todos los que vivís en la casa."
-      }
+      },
+      "seoTitulo": "La casa de mi familia va a subasta"
     },
     {
       "id": "inquilino",
       "titulo": "Soy inquilino",
       "resumen": "Vivo de alquiler en una vivienda que va a ser subastada.",
       "icono": "key",
-      "seoDescripcion": "",
+      "seoDescripcion": "Que subasten la vivienda que alquilas no acaba con tu contrato si está bien hecho. Te ayudamos a quedarte, comprarla o irte con una indemnización. Primera cita gratuita.",
       "entradilla": "Que la vivienda que alquilas salga a subasta no significa que tengas que irte mañana. Tu contrato tiene valor.",
       "bloques": {
         "pasando": "Tu casero ha dejado de pagar su hipoteca y la vivienda está en ejecución, en subasta o ya tiene un nuevo propietario.",
@@ -74,14 +78,15 @@
         "esperar": "Notificaciones del juzgado o del nuevo propietario y, a veces, ofertas para que dejes la vivienda.",
         "salidas": "seguir viviendo con tu contrato; firmar un nuevo alquiler con el nuevo propietario; comprar la vivienda; pactar tu salida con una compensación.",
         "ayuda": "Revisamos tu contrato, te explicamos tus derechos y negociamos con el nuevo propietario."
-      }
+      },
+      "seoTitulo": "Soy inquilino y subastan la vivienda"
     },
     {
       "id": "vivo-sin-contrato",
       "titulo": "Vivo en la vivienda sin contrato y quiero regularizar mi situación",
       "resumen": "",
       "icono": "door",
-      "seoDescripcion": "",
+      "seoDescripcion": "Si vives sin contrato en una vivienda de un banco, un fondo o un inversor, te ayudamos a regularizar tu situación sin juzgarte. Primera cita gratuita.",
       "entradilla": "Si vives en una vivienda sin contrato y quieres ponerte en regla, podemos ayudarte a regularizar tu situación con el banco o el fondo propietario.",
       "bloques": {
         "pasando": "Vives en una vivienda que es de un banco o de un fondo sin un título que te ampare, y quieres una solución legal y estable.",
@@ -90,7 +95,8 @@
         "salidas": "firmar un alquiler regularizado; comprar la vivienda; pactar una salida ordenada.",
         "ayuda": "Negociamos con el propietario un acuerdo legal y estable. Solo trabajamos con quien quiere regularizar su situación: no defendemos la ocupación ilegal de viviendas de particulares."
       },
-      "compromiso": true
+      "compromiso": true,
+      "seoTitulo": "Vivo sin contrato en una casa de un banco o un fondo"
     }
   ],
   "titulosBloques": {
