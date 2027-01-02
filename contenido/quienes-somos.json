@@ -6,7 +6,7 @@
   },
   "etiqueta": "Quiénes somos",
   "titulo": "Expertos en defenderte frente a quien abusa de ti.",
-  "entradilla": "Somos una asesoría jurídica y financiera con amplia experiencia en el sector inmobiliario. Ayudamos a las familias que viven en viviendas con la hipoteca impagada o que ya han sido subastadas para que entiendan su situación y puedan defenderse frente a los abusos de bancos, fondos buitre, inversores y empresas de desocupación.\n\nAnalizamos tu caso junto a abogados que tienen más de 25 años de ejercicio para encontrar la mejor forma de proteger tu casa, tu familia y tus intereses.",
+  "entradilla": "Somos una asesoría jurídica y financiera con amplia experiencia en el sector inmobiliario. Ayudamos a las familias que viven en viviendas con la hipoteca impagada o que ya han sido subastadas para que entiendan su situación y puedan defenderse frente a los abusos de bancos, fondos buitre, inversores y empresas de desocupación.\n\nAnalizamos tu caso junto a abogados que llevan más de 25 años en ejercicio para encontrar la mejor forma de proteger tu casa, tu familia y tus intereses.",
   "cabecera": {
     "_ayuda": "Foto de la cabecera de Quiénes somos (8 dic 2026, pedido por el cliente): una foto del despacho a la derecha del titular. Guárdala en src/assets/fotos/ y pon su nombre en 'src'. Mientras esté vacío se ve un hueco PENDIENTE. Se puede subir desde la vista previa. 'pie', 'boton' y 'enlaceEquipo': PROPUESTA de Claude.",
     "src": "fotos/socios.webp",
@@ -18,19 +18,19 @@
   },
   "porQue": {
     "titulo": "Por qué existe STOP Subastas",
-    "texto": "Descubrimos este sector hace dos años y por la otra puerta, la de los inversores. Nos propusieron trabajar para quienes compran deudas y viviendas de familias en apuros, y desde dentro vimos cómo funciona y cómo se opera. Conocimos a personas que no sabían cuáles eran sus derechos y obligaciones y que aceptaban acuerdos injustos presentados como la única salida, con mucha prisa para que firmaran cuanto antes y sin información.\n\nDijimos que no. Tu vivienda no es un activo cualquiera. Es el lugar donde descansas, donde crías a tus hijos, donde estudias y trabajas. En ese mismo momento decidimos que no íbamos a ganar dinero aprovechándonos del miedo de quien no conoce sus derechos. No hemos estudiado Derecho para aprovecharnos de los demás, sino para ayudarles.\n\nPor eso hicimos lo contrario. Fundamos STOP Subastas para poner al servicio de las familias todo lo que sabemos sobre cómo piensan y negocian los bancos, los fondos y los inversores. No es el camino fácil, pero es el único que encaja con nuestros valores.",
+    "texto": "Descubrimos este sector hace dos años y por la otra puerta, la de los inversores. Nos enseñaron la forma de trabajar de quienes compran deudas y vimos desde dentro cómo funciona y cómo operan. Conocimos a personas que no sabían cuáles eran sus derechos y que aceptaban acuerdos injustos presentados como la única salida, con prisa para que firmaran cuanto antes y sin información.\n\nDijimos que no. Una vivienda no es un activo cualquiera. Es el lugar donde descansas, donde crías a tus hijos, donde estudias, trabajas y te refugias. En ese mismo momento decidimos que no íbamos a ganar dinero aprovechándonos del miedo de quien no conoce sus derechos y, por eso, hicimos lo contrario. Fundamos STOP Subastas para poner al servicio de las familias todo lo que sabemos sobre cómo piensan y negocian los bancos, los fondos y los inversores.\n\nGracias a nuestra ayuda, decenas de familias han podido informarse y contar con una solución y con un apoyo. Nuestra intención es poder ayudar a muchas familias más y continuar poniendo todo nuestro conocimiento a su servicio.",
     "firma": "Óscar Munar Gisbert y Outman Amal",
     "foto": {
       "_ayuda": "Foto de Óscar y Outman junto a la carta. Cuando esté, guarda la foto en src/assets/fotos/ y pon su nombre en 'src' (por ejemplo fotos/socios.jpg). Mientras 'src' esté vacío se ve un hueco marcado como PENDIENTE. 'pie' y 'cargo': PROPUESTA de Claude (7 dic 2026).",
       "src": "fotos/despacho-cabecera.webp",
       "alt": "Oficina de STOP Subastas en El Campello (Alicante), con el logo iluminado en la pared",
       "pendiente": "PENDIENTE: foto de Óscar y Outman juntos",
-      "pie": "Óscar Munar Gisbert y Outman Amal",
+      "pie": "Óscar Munar y Outman Amal",
       "cargo": "Socios directores"
     },
     "_ayuda": "«Por qué existe STOP Subastas» (1 ene 2027, pedido por el cliente): ya no es una nota del fundador; la historia es de los dos socios, en plural y firmada por los dos. Texto del cliente pasado a plural. 'destacado' es la frase que se ve en grande. Los párrafos se separan con una línea en blanco (\\n\\n).",
     "etiqueta": "Nuestra historia",
-    "destacado": "Tu vivienda no es un activo cualquiera.",
+    "destacado": "Una vivienda no es un activo cualquiera.",
     "firmaCargo": "Socios fundadores y directores de STOP Subastas",
     "conFoto": false,
     "_ayudaFoto": "1 ene 2027 (cliente): «Nuestra historia» va sin foto, solo la hoja. Pon conFoto a true para volver a mostrar la foto de 'foto'."
@@ -42,13 +42,13 @@
     "fichas": [
       {
         "nombre": "Óscar Munar Gisbert",
-        "cargo": "Socio director · Asesor jurídico y analista",
+        "cargo": "Socio director · Asesor jurídico y financiero",
         "texto": "Graduado en Derecho. Estudia cada caso y diseña la estrategia jurídica y la negociación con bancos y fondos.",
         "foto": "fotos/oscar.webp"
       },
       {
         "nombre": "Outman Amal",
-        "cargo": "Socio director · Experto inmobiliario y analista",
+        "cargo": "Socio director · Asesor jurídico y experto inmobiliario",
         "texto": "Graduado en Derecho y con amplia experiencia en el sector inmobiliario. Valora cada vivienda y estructura cada operación para que nuestro cliente obtenga el mayor beneficio posible.",
         "foto": "fotos/outman.webp"
       }
@@ -56,7 +56,7 @@
   },
   "red": {
     "titulo": "Cuando hay que ir al juzgado, no vas solo.",
-    "texto": "Trabajamos con más de 15 abogados colaboradores. Cuando tu caso necesita defensa judicial, la asumen abogados senior con más de 25 años de ejercicio, entre ellos profesores de la Universidad de Alicante. Nosotros seguimos a tu lado durante todo el proceso.",
+    "texto": "Trabajamos con más de 15 abogados colaboradores. Cuando tu caso necesita defensa judicial, la asumen abogados senior con más de 25 años de ejercicio, entre ellos docentes de la Universidad de Alicante. Nosotros seguimos a tu lado durante todo el proceso.",
     "datos": [
       {
         "cifra": "+15 abogados colaboradores",

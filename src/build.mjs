@@ -372,7 +372,7 @@ function cuestionario(c, { portada = false } = {}) {
             <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 18)}</span></span>
             <span class="perfil__t">${t(x.titulo)}</span>${x.resumen ? `<span class="perfil__d">${t(x.resumen)}</span>` : ''}<span class="perfil__go">${icon('arrow', 20)}</span>
           </a></li>`).join('')}</ul>
-        <p class="diag__leer">${t(TS.elegir.leerPagina)}: ${PERFILES.map((x) => `<a href="${c.u(`/tu-situacion/${x.id}/`)}">${t(x.titulo)}</a>`).join(' · ')}</p>`;
+        ${TS.elegir.leerPagina ? `<p class="diag__leer">${t(TS.elegir.leerPagina)}: ${PERFILES.map((x) => `<a href="${c.u(`/tu-situacion/${x.id}/`)}">${t(x.titulo)}</a>`).join(' · ')}</p>` : ''}`;
   return `<div class="diag${portada ? ' diag--portada' : ''}" data-diag>
       <ol class="diag__steps" aria-label="Pasos">${TS.pasos.map((x, i) => `<li data-step="${i + 1}"${i === 0 ? ' aria-current="step"' : ''}><span>${i + 1}</span> ${t(x)}</li>`).join('')}</ol>
       <div class="diag__bar" aria-hidden="true"><i data-diag-bar></i></div>

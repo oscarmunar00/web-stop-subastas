@@ -6,7 +6,7 @@
   },
   "etiqueta": "Portal de ayuda",
   "titulo": "Cuéntanos tu caso.",
-  "entradilla": "Elige tu situación y responde unas preguntas rápidas. Al final verás las vías que solemos valorar en casos como el tuyo, y podrás pedir tu cita gratuita para estudiarlo con números reales.",
+  "entradilla": "Elige tu situación y responde unas preguntas rápidas. Al final verás las vías que solemos valorar en casos como el tuyo y podrás pedir tu cita gratuita para estudiarlo con números y plazos reales.",
   "pasos": [
     "Elige tu caso",
     "Responde unas preguntas",
@@ -14,7 +14,7 @@
   ],
   "elegir": {
     "titulo": "Elige tu caso",
-    "leerPagina": "Leer la página completa"
+    "leerPagina": ""
   },
   "preguntas": {
     "progreso": "Pregunta {n} de {total}",

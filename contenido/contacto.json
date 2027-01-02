@@ -62,8 +62,8 @@
   "ubicacion": {
     "_ayuda": "Sección «Dónde estamos» (Contacto y Quiénes somos). Textos PROPUESTA de Claude (8 dic 2026). La dirección sale de sitio.json → empresa.domicilio. Fotos del despacho (1 ene 2027: el cliente las quiere solo en Quiénes somos; en Contacto no salen): guárdalas en src/assets/fotos/ y pon el nombre en 'src' (por ejemplo fotos/despacho-1.jpg); mientras 'src' esté vacío se ve un hueco PENDIENTE. Se pueden subir desde la vista previa. Mapa: 'mapaEmbed' es el mapa de Google que se ve en la página; se carga al pulsar 'Ver el mapa', porque la Política de cookies dice que la web no usa cookies de terceros sin pedir permiso.",
     "etiqueta": "Dónde estamos",
-    "titulo": "Nuestra oficina, en El Campello (Alicante).",
-    "texto": "Atendemos con cita online en toda España y de forma presencial en Alicante. Si prefieres hablar en persona, ven a vernos con cita previa.",
+    "titulo": "Nuestra oficina en El Campello, Alicante.",
+    "texto": "Atendemos con cita online en toda España y de forma presencial en El Campello, Alicante. Si prefieres hablar en persona, ven a vernos con cita previa.",
     "comoLlegar": "Cómo llegar",
     "mapa": "https://www.google.com/maps/place/STOP+Subastas/@38.4246477,-0.3925053,17z/data=!4m6!3m5!1s0xd623b28961e3b0f:0x1c90197ef111a787!8m2!3d38.4246477!4d-0.3925053!16s%2Fg%2F11nhjs630r",
     "mapaEmbed": "https://www.google.com/maps?q=Carrer+de+Sant+Bartomeu+35,+03560+El+Campello,+Alicante,+Espa%C3%B1a&z=16&output=embed",
