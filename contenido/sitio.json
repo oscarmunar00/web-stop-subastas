@@ -75,6 +75,16 @@
     "Te llamamos en menos de 24 h",
     "Atendemos en toda España"
   ],
+  "banda": {
+    "_ayuda": "Banda granate al final de las páginas interiores (2 ene 2027, PROPUESTA de Claude aprobada por el cliente). El botón usa botonCita; debajo, los teléfonos de empresa.",
+    "titulo": "¿Hablamos de tu caso?",
+    "garantias": [
+      "Primera cita gratuita y sin compromiso",
+      "Te llamamos en menos de 24 h",
+      "Cita online en toda España o presencial en El Campello"
+    ],
+    "llamar": "o llámanos al"
+  },
   "avisoOcupacion": "STOP Subastas no defiende la ocupación ilegal de viviendas de particulares.",
   "pie": {
     "naturaleza": "",

@@ -67,14 +67,18 @@ const ESTRELLA = '<svg viewBox="0 0 20 20" aria-hidden="true"><path fill="curren
 export const estrellas = (cls = '') => `<span class="g-estrellas${cls ? ' ' + cls : ''}" role="img" aria-label="5 de 5 estrellas">${ESTRELLA.repeat(5)}</span>`;
 
 export function bandaCita(c, S) {
+  const B = S.banda || {}, E = S.empresa;
   return `
 <section class="banda" aria-labelledby="banda-t">
   <div class="wrap"><div class="banda__in">
     <div>
-      <h2 class="banda__t" id="banda-t">${t(S.botonCita)}</h2>
-      <ul class="garantias garantias--claro">${S.garantias.map((g) => `<li>${icon('check', 18)} ${t(g)}</li>`).join('')}</ul>
+      <h2 class="banda__t" id="banda-t">${t(B.titulo || S.botonCita)}</h2>
+      <ul class="garantias garantias--claro">${(B.garantias || S.garantias).map((g) => `<li>${icon('check', 18)} ${t(g)}</li>`).join('')}</ul>
     </div>
-    <a class="btn btn--blanco btn--lg" href="${c.u('/contacto/')}">${t(S.botonCita)} ${icon('arrow', 18)}</a>
+    <div class="banda__cta">
+      <a class="btn btn--blanco btn--lg" href="${c.u('/contacto/')}">${t(S.botonCita)} ${icon('arrow', 18)}</a>
+      ${B.llamar ? `<p class="banda__tel">${t(B.llamar)} <a href="${esc(E.telefonoEnlace)}">${esc(E.telefono)}</a>${E.telefono2 ? ` · <a href="${esc(E.telefono2Enlace)}">${esc(E.telefono2)}</a>` : ''}</p>` : ''}
+    </div>
   </div></div>
 </section>`;
 }
