@@ -336,7 +336,25 @@ document.documentElement.classList.remove('no-js');
     const boton = (html, cls = 'opcion') => { const b = document.createElement('button'); b.type = 'button'; b.className = cls; b.innerHTML = html; return b; };
     const letra = (k) => `<span class="opcion__l">${String.fromCharCode(65 + k)}</span>`;
 
+    // Si hay fecha (subasta o lanzamiento), una pregunta más: «¿Cuándo es?». Solo la ve quien tiene fecha.
+    let cuando = null, enCuando = false;
+    const preguntaCuando = () => {
+      enCuando = true;
+      const h = $('[data-diag-q]', diag);
+      h.innerHTML = D.cuando.texto;
+      const opts = $('[data-diag-opts]', diag);
+      opts.innerHTML = ''; opts.className = 'diag__opts'; opts.setAttribute('aria-label', h.textContent);
+      ayuda.hidden = true;
+      D.cuando.respuestas.forEach((r, k) => {
+        const b = boton(`${letra(k)}<span>${r.texto}</span>`);
+        b.addEventListener('click', () => { cuando = r; enCuando = false; resultado(); });
+        opts.appendChild(b);
+      });
+      h.focus({ preventScroll: true });
+    };
+
     const pregunta = () => {
+      enCuando = false;
       const P = D.perfiles[perfil];
       const Q = P.preguntas[i];
       $$('[data-diag-perfil]', diag).forEach((el) => { el.innerHTML = P.titulo; });
@@ -404,7 +422,7 @@ document.documentElement.classList.remove('no-js');
           if (r.si && !(Array.isArray(resp[r.si[0]]) && resp[r.si[0]].includes(r.si[1]))) return;
           const b = boton(`${letra(n++)}<span>${r.texto}</span>`);
           if (Array.isArray(previa) && previa.includes(k)) b.classList.add('is-previa');
-          b.addEventListener('click', () => { resp[i] = [k]; if (r.fin) { resp.length = i + 1; resultado(); } else siguiente(); });
+          b.addEventListener('click', () => { resp[i] = [k]; cuando = null; if (r.fin) { resp.length = i + 1; if (r.cuando && D.cuando) preguntaCuando(); else resultado(); } else siguiente(); });
           opts.appendChild(b);
         });
       }
@@ -417,6 +435,7 @@ document.documentElement.classList.remove('no-js');
     // Resultado (reglas en diagnostico.json): Particular → Urgente → Hay que verlo → A tiempo.
     const valorar = () => {
       const P = D.perfiles[perfil];
+      const aTexto = (h) => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent; };
       const elegidas = P.preguntas.map((Q, j) => (Array.isArray(resp[j]) ? resp[j].map((k) => Q.respuestas[k]) : []));
       const todas = elegidas.flat();
       const dudas = elegidas.filter((rs) => rs.some((r) => r.etiquetas.includes('nolose'))).length;
@@ -430,13 +449,13 @@ document.documentElement.classList.remove('no-js');
         : (claveDuda || dudas >= 2) ? 'verlo' : 'aTiempo';
       const extra = fin ? '' : todas.map((r) => (r.añadePor && r.añadePor[clave]) || r.añade).filter(Boolean).join('');
       // «Nos cuentas que eres el propietario, que tienes fecha de subasta y que te reclama un fondo.»
-      const frases = [P.frase, ...todas.map((r) => r.frase)].filter(Boolean);
+      const frases = [P.frase, ...todas.map((r) => r.frase), cuando && cuando.frase].filter(Boolean);
       const resumen = frases.length ? `${D.introResumen} ${frases.length > 1 ? frases.slice(0, -1).join(', que ') + ' y que ' + frases[frases.length - 1] : frases[0]}.` : '';
       const respuestas = P.preguntas.map((Q, j) => {
         const r = resp[j];
         const txt = r && !Array.isArray(r) ? r.anio : (r || []).map((k) => Q.respuestas[k].plano).join(', ');
         return resp[j] === undefined ? '' : `${j + 1}. ${Q.plano}\n   → ${txt || '—'}`;
-      }).filter(Boolean).join('\n');
+      }).filter(Boolean).concat(cuando ? [`${resp.length + 1}. ${aTexto(D.cuando.texto)}\n   → ${aTexto(cuando.texto)}`] : []).join('\n');
       const aPlano = (h) => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent; };
       return { clave, resumen, indicadores: aPlano(resumen), respuestas, extra };
     };
@@ -463,10 +482,10 @@ document.documentElement.classList.remove('no-js');
       $('[data-diag-rt]', diag).focus({ preventScroll: true });
       scrollArriba();
     };
-    const empezar = (id) => { if (!D.perfiles[id]) return elegir(); perfil = id; i = 0; resp = []; pregunta(); };
+    const empezar = (id) => { if (!D.perfiles[id]) return elegir(); perfil = id; i = 0; resp = []; cuando = null; pregunta(); };
 
     $$('[data-elegir]', diag).forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); empezar(a.dataset.elegir); }));
-    $('[data-diag-atras]', diag).addEventListener('click', () => { if (i > 0) { i--; pregunta(); } else elegir(); });
+    $('[data-diag-atras]', diag).addEventListener('click', () => { if (enCuando) pregunta(); else if (i > 0) { i--; pregunta(); } else elegir(); });
     $$('[data-diag-reset]', diag).forEach((b) => b.addEventListener('click', () => { elegir(); scrollArriba(); }));
 
     const pre = new URLSearchParams(location.search).get('perfil');

@@ -219,3 +219,6 @@ Nada se inventa:
   vivienda con alguien viviendo dentro», «puede ser una opción», «la mejor compensación posible»); límite del nombre
   del resultado en enviar.php. Ideas para más adelante: pregunta de capacidad de pago, volver atrás desde el resultado,
   enlace «¿No sabes cuál es tu caso?».
+- **2 ene 2027 — Segunda revisión externa**: pregunta «¿Cuándo es?» para quien tiene fecha (7 respuestas en los 6 casos),
+  «compensación» en vez de «indemnización», frases del contrato de alquiler y de la Ley 1/2013 ajustadas a la ley, y
+  «sin contrato» solo descarta a quien entró sin permiso. Probadas todas las combinaciones de los 6 casos sin fallos.

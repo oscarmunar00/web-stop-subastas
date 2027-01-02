@@ -22,7 +22,7 @@
       "titulo": "Soy el ex propietario",
       "resumen": "La vivienda ya es del banco o de un fondo.",
       "icono": "building",
-      "seoDescripcion": "Aunque tu casa ya se haya subastado, vivir en ella tiene valor. Puedes quedarte con un alquiler, recomprarla o irte con una buena indemnización. Primera cita gratuita.",
+      "seoDescripcion": "Aunque tu casa ya se haya subastado, vivir en ella tiene valor. Puedes quedarte con un alquiler, recomprarla o irte con una buena compensación. Primera cita gratuita.",
       "entradilla": "Aunque la vivienda ya no esté a tu nombre, todavía puede haber salida. Muchas familias no lo saben y firman lo primero que les ofrecen.",
       "bloques": {
         "pasando": "Tras la subasta, la vivienda pasó al banco, a un fondo o a un comprador. El nuevo dueño quiere recuperarla, y a veces te sigue reclamando parte de la deuda.",
@@ -54,7 +54,7 @@
       "titulo": "Soy familiar del propietario",
       "resumen": "La vivienda es de un familiar y vivo en ella.",
       "icono": "users",
-      "seoDescripcion": "Si vives en la casa de un familiar que va a subasta, tú también tienes derechos. Te ayudamos a quedarte o a salir con una buena indemnización. Primera cita gratuita.",
+      "seoDescripcion": "Si vives en la casa de un familiar que va a subasta, tú también tienes derechos. Te ayudamos a quedarte o a salir con una buena compensación. Primera cita gratuita.",
       "entradilla": "Si la vivienda de tu familia está en riesgo, tú también tienes mucho que perder. Podemos ayudaros a todos.",
       "bloques": {
         "pasando": "La deuda es del propietario, pero el procedimiento afecta a todos los que vivís en la casa.",
@@ -70,7 +70,7 @@
       "titulo": "Soy inquilino",
       "resumen": "Vivo de alquiler en una vivienda que va a ser subastada.",
       "icono": "key",
-      "seoDescripcion": "Que subasten la vivienda que alquilas no acaba con tu contrato si está bien hecho. Te ayudamos a quedarte, comprarla o irte con una indemnización. Primera cita gratuita.",
+      "seoDescripcion": "Que subasten la vivienda que alquilas no significa que tengas que irte. Te ayudamos a quedarte, comprarla o irte con una compensación. Primera cita gratuita.",
       "entradilla": "Que la vivienda que alquilas salga a subasta no significa que tengas que irte mañana. Tu contrato tiene valor.",
       "bloques": {
         "pasando": "Tu casero ha dejado de pagar su hipoteca y la vivienda está en ejecución, en subasta o ya tiene un nuevo propietario.",

@@ -16,7 +16,7 @@ for x in PER:
         o.append(f"{i}. **{lim(q['texto'])}**")
         for r in q['respuestas']:
             extra = []
-            if r.get('fin'): extra.append(f"termina en «{lim(d['resultados'][r['fin']]['titulo'])}»")
+            if r.get('fin'): extra.append(f"termina en «{lim(d['resultados'][r['fin']]['titulo'])}»" + (' (antes pregunta «¿Cuándo es?»: 48 horas, esta semana, este mes, más de un mes, no lo recuerda)' if r.get('cuando') else ''))
             if r.get('resultado'): extra.append(f"resultado «{lim(d['resultados'][r['resultado']]['titulo'])}»")
             if r.get('añade') or r.get('añadePor'): extra.append('añade un párrafo (ver abajo)')
             o.append(f"   - {lim(r['texto'])}" + (f" → {'; '.join(extra)}" if extra else ''))

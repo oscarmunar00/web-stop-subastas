@@ -359,6 +359,12 @@ Si algo de la web contradice este archivo, manda este archivo.
   urgente (fecha para dejar la vivienda); en vivo sin contrato, «De un particular, y le pago un alquiler» sigue el
   cuestionario y solo «…y no le pago nada» termina en «Este caso no lo llevamos»; una demanda no es urgente, pero se
   añade que tiene plazos. No se suavizan los títulos ni se quita el párrafo común (decisión del cliente).
+- **Segunda revisión externa (2 ene 2027; el cliente deja que decida Claude)**: quien tiene fecha de subasta o de
+  lanzamiento responde además «¿Cuándo es?» (48 horas · esta semana · este mes · más de un mes · no lo recuerda; va en
+  el correo); «compensación» en vez de «indemnización» en toda la web (no promete un derecho); el inquilino ya no oye
+  que la subasta «no acaba con tu contrato» (art. 13 LAU: 5 o 7 años en contratos desde marzo de 2019); Ley 1/2013 →
+  «Comprobamos si cumples los requisitos y lo pedimos a tiempo»; en vivo sin contrato solo «…y entré sin su permiso»
+  queda fuera («…que me deja vivir aquí» sigue). No se cambian avalista, títulos ni «¿Qué te gustaría?» del propietario.
 - **Normas que se citan (2 ene 2027, el cliente: «solo esas dos»)**: la Ley 1/2013, de protección a los deudores
   hipotecarios (suspensión de lanzamientos de familias vulnerables; sin fechas de vigencia), y la Ley de Segunda
   Oportunidad. No citar otras sin permiso.

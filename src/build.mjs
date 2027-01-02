@@ -363,13 +363,14 @@ function cuestionario(c, { portada = false, solo = '' } = {}) {
   const datos = {
     textos: { progreso: TS.preguntas.progreso, varias: t(TS.preguntas.varias), continuar: t(TS.preguntas.continuar), anio: t(TS.preguntas.anio) },
     introResumen: t(DIAG.introResumen),
+    cuando: DIAG.cuando ? { texto: t(DIAG.cuando.texto), respuestas: DIAG.cuando.respuestas.map((r) => ({ texto: t(r.texto), frase: t(r.frase || '') })) } : null,
     resultados: resultadosDe(DIAG.resultados),
     perfiles: Object.fromEntries(lista.map((x) => [x.id, {
       resultados: DIAG.perfiles[x.id]?.resultados ? resultadosDe(DIAG.perfiles[x.id].resultados) : null,
       porDefecto: DIAG.perfiles[x.id]?.resultadoPorDefecto || '', cierre: DIAG.perfiles[x.id]?.cierre ? p(DIAG.perfiles[x.id].cierre) + (DIAG.cierreComun ? p(DIAG.cierreComun) : '') : '',
       titulo: t(x.titulo), plano: plano(x.titulo), pagina: c.u(`/tu-situacion/${x.id}/`), frase: t(DIAG.perfiles[x.id]?.frase || ''),
       preguntas: preguntasPerfil(x.id).map((q) => ({ texto: t(q.texto), plano: plano(q.texto), tipo: q.tipo || 'una', clave: !!q.clave,
-        respuestas: q.respuestas.map((r) => ({ texto: t(r.texto), plano: plano(r.texto), etiquetas: r.etiquetas || [], frase: r.frase ? t(r.frase) : '', nivel: r.nivel || '', fin: r.fin || '', si: r.si || null, resultado: r.resultado || '', añade: r['añade'] ? p(r['añade']) : '', añadePor: r['añadePor'] ? Object.fromEntries(Object.entries(r['añadePor']).map(([k, v]) => [k, p(v)])) : null })) })),
+        respuestas: q.respuestas.map((r) => ({ texto: t(r.texto), plano: plano(r.texto), etiquetas: r.etiquetas || [], frase: r.frase ? t(r.frase) : '', nivel: r.nivel || '', fin: r.fin || '', cuando: !!r.cuando, si: r.si || null, resultado: r.resultado || '', añade: r['añade'] ? p(r['añade']) : '', añadePor: r['añadePor'] ? Object.fromEntries(Object.entries(r['añadePor']).map(([k, v]) => [k, p(v)])) : null })) })),
     }])),
   };
   const R = TS.resultado;
