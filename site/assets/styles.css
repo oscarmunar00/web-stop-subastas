@@ -1114,3 +1114,9 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .footer__aten-c p { margin: 0 0 14px; width: 0; min-width: 100%; }
 .footer a.footer__mapa { white-space: nowrap; justify-content: center; }
 .btn--prox { opacity: .55; cursor: default; pointer-events: none; }
+/* Frases de los casos (2 ene 2027): sin una palabra sola en la última línea */
+.perfil__d, .phero__resumen { text-wrap: balance; }
+@media (max-width: 599px) {
+  .phero__resumen { display: flex; align-items: flex-start; border: 0; border-radius: 0; background: none; padding: 0; line-height: 1.45; text-wrap: pretty; }
+  .phero__resumen .ico { margin-top: 2px; }
+}
