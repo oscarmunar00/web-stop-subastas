@@ -342,6 +342,9 @@ Si algo de la web contradice este archivo, manda este archivo.
 - **Urgencias del avalista y del familiar (2 ene 2027, aprobado por el cliente)**: última pregunta (avalista: fecha de
   subasta o embargo; familiar: fecha de subasta o para dejar la vivienda). Si la hay, termina en «Hay que moverse ya»
   con el horario y «llámanos ahora».
+- **Normas que se citan (2 ene 2027, el cliente: «solo esas dos»)**: la Ley 1/2013, de protección a los deudores
+  hipotecarios (suspensión de lanzamientos de familias vulnerables; sin fechas de vigencia), y la Ley de Segunda
+  Oportunidad. No citar otras sin permiso.
 - **Párrafo común a los 6 casos (2 ene 2027, el cliente)**: diagnostico.json → cierreComun (cómo actuar cuando llaman a
   la puerta, con quién hablar, qué información dar). Los 6 casos tienen ya su cuestionario propio; los resultados
   generales de diagnostico.json quedan sin usar.
