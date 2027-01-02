@@ -209,3 +209,6 @@ Nada se inventa:
   seoDescripcion; seo de cada página), datos para Google de las preguntas frecuentes (FAQPage, se actualiza solo), de
   cada caso (Service) y horario y teléfonos en la ficha de la portada. Pendiente del cliente: ficha de Google con la web
   y el horario, y Search Console cuando esté en Hostinger.
+- **2 ene 2027 — Prueba oficial de Google (Lighthouse)** en 6 páginas: velocidad 89–98, accesibilidad 95–100, buenas
+  prácticas 100, SEO 100. Corregido el contraste de textos grises (pasos, pie, tachado del titular). El tachado del
+  titular puede seguir saliendo en la prueba porque se mide mientras la palabra cambia.
