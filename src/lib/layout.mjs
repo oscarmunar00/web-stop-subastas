@@ -25,7 +25,7 @@ export function ctx(path) {
 
 export function logo(c, S, { claro = false } = {}) {
   return `<a class="logo${claro ? ' logo--claro' : ''}" href="${c.u('/')}" aria-label="${esc(S.empresa.marca)}, ir al inicio">
-    <img class="logo__img" src="${c.asset('marca/logo-horizontal.svg')}" alt="${esc(S.empresa.marca)}" width="207" height="40">
+    <img class="logo__img" src="${c.asset(claro ? 'marca/logo-horizontal-claro.svg' : 'marca/logo-horizontal.svg')}" alt="${esc(S.empresa.marca)}" width="207" height="40">
   </a>`;
 }
 
@@ -93,6 +93,11 @@ function footer(c, S, PERFILES) {
       ${S.pie.naturaleza ? `<p class="footer__nat">${t(S.pie.naturaleza)}</p>` : ''}
       <p class="aviso-ocupacion">${icon('info', 15)} ${t(S.avisoOcupacion)}</p>
     </div>
+    ${S.pie.atencion ? `<div class="footer__aten">
+      <p class="footer__h">${t(S.pie.atencionTitulo || 'Dónde atendemos')}</p>
+      <p class="footer__aten-t">${icon('pin', 16)} <span>${t(S.pie.atencion)}</span></p>
+      ${S.pie.mapa ? `<a class="footer__mapa" href="${esc(S.pie.mapa)}" target="_blank" rel="noopener">${t(S.pie.comoLlegar || 'Cómo llegar')} ${icon('arrow', 16)}</a>` : ''}
+    </div>` : ''}
     <div class="footer__contacto">
       <p class="footer__h">${t(S.pie.contactoTitulo || 'Contacto')}</p>
       <a class="footer__tel" href="${esc(E.telefonoEnlace)}">${icon('phone', 20)} ${t(E.telefono)}</a>

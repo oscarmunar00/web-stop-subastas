@@ -108,8 +108,8 @@ h1 .pend__k, h2 .pend__k { vertical-align: .28em; font-size: 10.5px; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--tinta); flex: none; }
 .logo__img { height: 36px; width: auto; }
 @media (min-width: 720px) { .logo__img { height: 42px; } }
-.logo--claro { background: #fff; padding: 12px 16px; border-radius: 12px; display: inline-flex; }
-.logo--claro .logo__img { height: 38px; }
+.logo--claro { display: inline-flex; }
+.logo--claro .logo__img { height: 40px; width: auto; }
 .header__menu { position: relative; order: 3; }
 .header__cta { order: 2; display: flex; align-items: center; gap: 10px; }
 .header__btn { display: none; }
@@ -1073,4 +1073,20 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
   .resenas-sec__grid--solo .g-resumen p { margin: 0 !important; }
   .resenas-sec__grid--solo .g-resumen__marca { padding-right: 36px; border-right: 1px solid var(--gris-2); align-self: stretch; }
   .resenas-sec__grid--solo .g-resumen__btn { width: auto; margin: 0 0 0 auto; }
+}
+
+/* Pie (2 ene 2027, pedido por el cliente): logo en su versión para fondo oscuro (casa y «Subastas» en blanco, STOP en
+   granate), columna «Dónde atendemos» en el centro y un móvil más compacto */
+.footer__aten-t { display: flex; gap: 10px; margin: 0 0 12px; max-width: 30ch; color: rgba(255,255,255,.78); line-height: 1.55; }
+.footer__aten-t .ico { flex: none; margin-top: 3px; opacity: .6; }
+.footer__mapa { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; padding-left: 26px; }
+@media (min-width: 900px) {
+  .footer__top { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto; }
+}
+@media (max-width: 899px) {
+  .footer { padding-top: 40px; }
+  .footer__top { gap: 28px; }
+  .logo--claro .logo__img { height: 34px; }
+  .footer__tel { font-size: 1.45rem; margin-bottom: 8px; }
+  .footer__bottom { margin-top: 28px; }
 }

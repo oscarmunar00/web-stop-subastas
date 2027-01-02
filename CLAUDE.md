@@ -156,6 +156,9 @@ Si algo de la web contradice este archivo, manda este archivo.
     y aviso de ocupación a la izquierda (1 ene 2027: el cliente quitó la frase «STOP Subastas es una marca comercial de
     AyM Amana Abogados… no un despacho de abogados…»; `sitio.json` → pie.naturaleza vacío); contacto a la derecha (teléfono grande, WhatsApp, correo).
     Abajo, una línea con © titular, CIF y domicilio, y los enlaces legales. Sin menú repetido.
+    2 ene 2027 (pedido por el cliente): logo en su versión para fondo oscuro (`marca/logo-horizontal-claro.svg`: casa y
+    nombre en blanco, señal STOP granate con letras blancas), sin recuadro blanco; en el centro, columna «Dónde
+    atendemos» («Con cita online en toda España y de forma presencial en Alicante.» y «Cómo llegar»; sitio.json → pie).
   - Hero: titular y hoja forman una sola pieza centrada en la pantalla (7 dic 2026, pedido por el cliente; el texto
     sigue alineado a la izquierda y «Asesoría jurídica y financiera» se queda encima del titular). Titular (con el tachado que rota y la raya centrada en la palabra), subtítulo, «Analiza tu situación» y el
     teléfono como segundo botón, garantías; a la derecha (debajo en móvil) la hoja de juzgado de primera instancia.

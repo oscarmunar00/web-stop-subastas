@@ -84,6 +84,10 @@
   "avisoOcupacion": "STOP Subastas no defiende la ocupación ilegal de viviendas de particulares.",
   "pie": {
     "naturaleza": "",
+    "atencionTitulo": "Dónde atendemos",
+    "atencion": "Con cita online en toda España y de forma presencial en Alicante.",
+    "comoLlegar": "Cómo llegar",
+    "mapa": "https://www.google.com/maps/place/STOP+Subastas/@38.4246477,-0.3925053,17z/data=!4m6!3m5!1s0xd623b28961e3b0f:0x1c90197ef111a787!8m2!3d38.4246477!4d-0.3925053!16s%2Fg%2F11nhjs630r",
     "legales": [
       {
         "texto": "Aviso legal",
