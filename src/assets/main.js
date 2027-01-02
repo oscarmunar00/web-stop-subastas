@@ -17,11 +17,20 @@ document.documentElement.classList.remove('no-js');
       raiz.classList.add('intro-on');
       const lim = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
       let objetivo = 0; let p = 0; let raf = 0; let s0 = 200; let y0 = null; let hecho = false;
-      const medir = () => { s0 = Math.round(lim(innerWidth * .28, 150, 260)); intro.style.setProperty('--s0', s0 + 'px'); };
+      // Logo completo (casa con el STOP y el nombre debajo, 782 × 382). La ventana nace en el octógono del STOP:
+      // su centro está al 62,2 % del ancho y al 32,3 % del alto del logo, y mide el 25,2 % del ancho.
+      let cx = 0; let cy = 0;
+      const medir = () => {
+        s0 = Math.round(lim(Math.min(innerWidth * .72, innerHeight * 1.1), 240, 480));
+        intro.style.setProperty('--s0', s0 + 'px');
+        cx = innerWidth / 2 + (.6222 - .5) * s0; cy = innerHeight / 2 + (.3234 - .5) * s0 * 382.2 / 782;
+        intro.style.setProperty('--cx', cx.toFixed(1) + 'px'); intro.style.setProperty('--cy', cy.toFixed(1) + 'px');
+      };
       const pintar = () => {
         const W = innerWidth; const H = innerHeight;
-        const a0 = s0 * 64 / 140 * .82;                                 // la ventana nace dentro del sello
-        const aMax = Math.max(W / 2, H / 2, (W + H) / 2 / 1.4142) + 8;   // lo justo para cubrir la pantalla
+        const a0 = s0 * .2515 / 2 * .82;                                 // la ventana nace dentro del STOP del logo
+        const dx = Math.max(cx, W - cx); const dy = Math.max(cy, H - cy);
+        const aMax = Math.max(dx, dy, (dx + dy) / 1.4142) + 8;           // lo justo para cubrir la pantalla
         const a = p <= 0 ? 0 : a0 + (aMax - a0) * p * p;
         intro.style.setProperty('--r', a.toFixed(1) + 'px');
         intro.style.setProperty('--ss', (p <= 0 ? 1 : a / a0).toFixed(3));

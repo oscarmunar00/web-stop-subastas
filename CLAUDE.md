@@ -202,6 +202,9 @@ Si algo de la web contradice este archivo, manda este archivo.
   ventana octogonal que deja ver la portada, que no se mueve mientras tanto; después el sello de la hoja del juzgado
   cae sobre el papel. Un gesto corto basta: pasado un poco, se abre sola. No aparece si se prefiere sin movimiento,
   si se entra a un punto concreto de la portada (#…) ni sin JavaScript. Solo en la portada.
+  2 ene 2027 (pedido por el cliente): en lugar de la señal STOP sola cae el logo completo (la casa con el STOP y el
+  nombre «STOP Subastas» debajo, versión clara `marca/logo-completo-claro.svg`); al deslizar, el logo crece hacia su
+  STOP y la ventana octogonal se abre desde ese STOP, con el mismo efecto de antes.
 - **Modo edición en la vista previa (8 dic 2026, pedido por el cliente)**. En el artefacto de vista previa
   (slug ac04f9ee-327a-4215-8822-ccd20cf79004) hay un botón «Editar textos»: el cliente cambia cualquier texto en la
   propia página y se guarda solo en la base de datos del artefacto (colección `cambios`: pagina, original, nuevo,

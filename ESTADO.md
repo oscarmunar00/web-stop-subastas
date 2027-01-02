@@ -50,6 +50,7 @@ Nada se inventa:
 - **2 ene 2027 — Portada**: el cierre granate ya no repite «Cuéntanos tu caso» y lleva los dos teléfonos en una línea. La cifra «Toda España» sigue con «Alicante» (el cliente prefiere Alicante a El Campello; ver CLAUDE.md).
 - **2 ene 2027 — Reseñas**: el cliente pidió quitar las 3 tarjetas PENDIENTE hasta tener reseñas reales; la sección deja solo el recuadro de Google, en horizontal en ordenador (sitio.json → resenas.lista vacía).
 - **2 ene 2027 — Reseñas fuera**: el cliente pidió quitar el apartado de reseñas de toda la web (portada y caja de Contacto). sitio.json → resenas.mostrar false; se recupera poniéndolo en true.
+- **2 ene 2027 — Apertura de la portada con el logo**: cae el logo completo (casa con el STOP y el nombre debajo, en blanco y granate) en vez de la señal sola; al deslizar crece hacia el STOP del logo y la ventana se abre desde ahí. Probado con rueda (ordenador) y toque (móvil).
 - **8 dic 2026 — Quiénes somos rehecha**: foto del despacho en la cabecera, nota del fundador, equipo de 4 (2 fichas
   PENDIENTES) y mapa de Google directo en la vista previa en Chrome. Fotos nuevas que se pueden subir desde la vista
   previa: cabecera, 4 del equipo. HTML suelto: `sueltos/STOP Subastas - quienes somos.html`.
