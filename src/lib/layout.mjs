@@ -73,7 +73,7 @@ export function bandaCita(c, S) {
   <div class="wrap"><div class="banda__in">
     <div>
       <h2 class="banda__t" id="banda-t">${t(B.titulo || S.botonCita)}</h2>
-      <ul class="garantias garantias--claro">${(B.garantias || S.garantias).map((g) => `<li>${icon('check', 18)} ${t(g)}</li>`).join('')}</ul>
+      ${(B.garantias || S.garantias).length ? `<ul class="garantias garantias--claro">${(B.garantias || S.garantias).map((g) => `<li>${icon('check', 18)} ${t(g)}</li>`).join('')}</ul>` : ''}
     </div>
     <div class="banda__cta">
       <a class="btn btn--blanco btn--lg" href="${c.u('/contacto/')}">${t(S.botonCita)} ${icon('arrow', 18)}</a>

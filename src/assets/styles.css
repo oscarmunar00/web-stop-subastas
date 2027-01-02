@@ -1050,3 +1050,8 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .banda__tel a:hover { text-decoration: underline; }
 @media (min-width: 900px) { .banda__cta { justify-items: center; } }
 @media (max-width: 899px) { .banda__cta .btn { width: 100%; justify-content: center; } .banda__cta { justify-items: stretch; } .banda__tel { text-align: center; } }
+
+/* Banda solo con título (2 ene 2027): más compacta; título y botón en una línea en ordenador */
+.banda__t:last-child { margin-bottom: 0; }
+@media (min-width: 900px) { .banda__in { padding: 44px 64px; } }
+@media (max-width: 899px) { .banda__t:last-child { text-align: center; } }
