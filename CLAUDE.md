@@ -308,6 +308,9 @@ Si algo de la web contradice este archivo, manda este archivo.
   formulario.ultimoOpciones): las respuestas de juzgado, fechas o embargo ponen [URGENTE] en el asunto del correo. Desde
   la página de un caso, «Pide tu cita» abre Contacto con la situación ya elegida. El cuestionario sigue en
   diagnostico.json y en el código, sin usar, por si se recupera. Esto sustituye a la entrada siguiente.
+  2 ene 2027 (después): el cliente decide rehacer el cuestionario «bien», caso por caso, empezando por el propietario,
+  con lo que cuenta en audios (se apunta en `docs/cuestionario-entrevista.md`). Hasta que esté cerrado, la web sigue sin
+  cuestionario.
 - **Cuestionario corto (2 ene 2027, SUSTITUIDO el mismo día por la entrada anterior)**:
   de 3 a 4 preguntas por caso, una por pantalla, sin datos personales ni cantidades. El resultado no adivina la solución:
   repite lo que ha contado («Nos cuentas que…») y da uno de 4 mensajes (Urgente si hay fecha de subasta, de lanzamiento
