@@ -375,157 +375,157 @@ ex-propietario [0,3,6,2] → Hay que verlo con tus papeles
 ex-propietario [0,3,6,3] → Hay que verlo con tus papeles
    Nos cuentas que la vivienda era tuya, que sigues viviendo en ella y que quieres que te orientemos.
 ex-propietario [1,0,0,0] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
 ex-propietario [1,0,0,1] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,0,0,2] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
 ex-propietario [1,0,0,3] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que todavía no te ha llegado nada y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que todavía no te ha llegado nada y que quieres que te orientemos.
 ex-propietario [1,0,2,0] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te reclaman la deuda que queda y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que te reclaman la deuda que queda y que quieres quedarte o recuperarla.
 ex-propietario [1,0,2,1] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te reclaman la deuda que queda y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que te reclaman la deuda que queda y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,0,2,2] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te reclaman la deuda que queda y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que te reclaman la deuda que queda y que quieres quitarte la deuda que queda.
 ex-propietario [1,0,2,3] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te reclaman la deuda que queda y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que te reclaman la deuda que queda y que quieres que te orientemos.
 ex-propietario [1,0,3,0] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
 ex-propietario [1,0,3,1] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,0,3,2] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
 ex-propietario [1,0,3,3] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
 ex-propietario [1,0,5,0] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te han embargado la nómina o las cuentas y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que te han embargado la nómina o las cuentas y que quieres quedarte o recuperarla.
 ex-propietario [1,0,5,1] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te han embargado la nómina o las cuentas y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que te han embargado la nómina o las cuentas y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,0,5,2] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te han embargado la nómina o las cuentas y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que te han embargado la nómina o las cuentas y que quieres quitarte la deuda que queda.
 ex-propietario [1,0,5,3] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te han embargado la nómina o las cuentas y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco, que te han embargado la nómina o las cuentas y que quieres que te orientemos.
 ex-propietario [1,0,6,0] → Hay que verlo con tus papeles
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco y que quieres quedarte o recuperarla.
 ex-propietario [1,0,6,1] → Hay que verlo con tus papeles
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,0,6,2] → Hay que verlo con tus papeles
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco y que quieres quitarte la deuda que queda.
 ex-propietario [1,0,6,3] → Hay que verlo con tus papeles
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es del banco y que quieres que te orientemos.
 ex-propietario [1,1,0,0] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
 ex-propietario [1,1,0,1] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,1,0,2] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
 ex-propietario [1,1,0,3] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que todavía no te ha llegado nada y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que todavía no te ha llegado nada y que quieres que te orientemos.
 ex-propietario [1,1,2,0] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te reclaman la deuda que queda y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que te reclaman la deuda que queda y que quieres quedarte o recuperarla.
 ex-propietario [1,1,2,1] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te reclaman la deuda que queda y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que te reclaman la deuda que queda y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,1,2,2] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te reclaman la deuda que queda y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que te reclaman la deuda que queda y que quieres quitarte la deuda que queda.
 ex-propietario [1,1,2,3] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te reclaman la deuda que queda y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que te reclaman la deuda que queda y que quieres que te orientemos.
 ex-propietario [1,1,3,0] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
 ex-propietario [1,1,3,1] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,1,3,2] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
 ex-propietario [1,1,3,3] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
 ex-propietario [1,1,5,0] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te han embargado la nómina o las cuentas y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que te han embargado la nómina o las cuentas y que quieres quedarte o recuperarla.
 ex-propietario [1,1,5,1] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te han embargado la nómina o las cuentas y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que te han embargado la nómina o las cuentas y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,1,5,2] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te han embargado la nómina o las cuentas y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que te han embargado la nómina o las cuentas y que quieres quitarte la deuda que queda.
 ex-propietario [1,1,5,3] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te han embargado la nómina o las cuentas y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo, que te han embargado la nómina o las cuentas y que quieres que te orientemos.
 ex-propietario [1,1,6,0] → Hay que verlo con tus papeles
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo y que quieres quedarte o recuperarla.
 ex-propietario [1,1,6,1] → Hay que verlo con tus papeles
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,1,6,2] → Hay que verlo con tus papeles
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo y que quieres quitarte la deuda que queda.
 ex-propietario [1,1,6,3] → Hay que verlo con tus papeles
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un fondo y que quieres que te orientemos.
 ex-propietario [1,2,0,0] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
 ex-propietario [1,2,0,1] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,2,0,2] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
 ex-propietario [1,2,0,3] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que quieres que te orientemos.
 ex-propietario [1,2,2,0] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te reclaman la deuda que queda y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que te reclaman la deuda que queda y que quieres quedarte o recuperarla.
 ex-propietario [1,2,2,1] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te reclaman la deuda que queda y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que te reclaman la deuda que queda y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,2,2,2] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te reclaman la deuda que queda y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que te reclaman la deuda que queda y que quieres quitarte la deuda que queda.
 ex-propietario [1,2,2,3] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te reclaman la deuda que queda y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que te reclaman la deuda que queda y que quieres que te orientemos.
 ex-propietario [1,2,3,0] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
 ex-propietario [1,2,3,1] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,2,3,2] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
 ex-propietario [1,2,3,3] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
 ex-propietario [1,2,5,0] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te han embargado la nómina o las cuentas y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que te han embargado la nómina o las cuentas y que quieres quedarte o recuperarla.
 ex-propietario [1,2,5,1] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te han embargado la nómina o las cuentas y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que te han embargado la nómina o las cuentas y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,2,5,2] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te han embargado la nómina o las cuentas y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que te han embargado la nómina o las cuentas y que quieres quitarte la deuda que queda.
 ex-propietario [1,2,5,3] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te han embargado la nómina o las cuentas y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular, que te han embargado la nómina o las cuentas y que quieres que te orientemos.
 ex-propietario [1,2,6,0] → Hay que verlo con tus papeles
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular y que quieres quedarte o recuperarla.
 ex-propietario [1,2,6,1] → Hay que verlo con tus papeles
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,2,6,2] → Hay que verlo con tus papeles
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular y que quieres quitarte la deuda que queda.
 ex-propietario [1,2,6,3] → Hay que verlo con tus papeles
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que ahora es de un inversor o un particular y que quieres que te orientemos.
 ex-propietario [1,3,0,0] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
 ex-propietario [1,3,0,1] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,3,0,2] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
 ex-propietario [1,3,0,3] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que todavía no te ha llegado nada y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que todavía no te ha llegado nada y que quieres que te orientemos.
 ex-propietario [1,3,2,0] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te reclaman la deuda que queda y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que te reclaman la deuda que queda y que quieres quedarte o recuperarla.
 ex-propietario [1,3,2,1] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te reclaman la deuda que queda y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que te reclaman la deuda que queda y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,3,2,2] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te reclaman la deuda que queda y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que te reclaman la deuda que queda y que quieres quitarte la deuda que queda.
 ex-propietario [1,3,2,3] → Estás a tiempo
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te reclaman la deuda que queda y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que te reclaman la deuda que queda y que quieres que te orientemos.
 ex-propietario [1,3,3,0] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
 ex-propietario [1,3,3,1] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,3,3,2] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
 ex-propietario [1,3,3,3] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
 ex-propietario [1,3,5,0] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te han embargado la nómina o las cuentas y que quieres quedarte o recuperarla.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que te han embargado la nómina o las cuentas y que quieres quedarte o recuperarla.
 ex-propietario [1,3,5,1] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te han embargado la nómina o las cuentas y que prefieres salir con el mejor acuerdo.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que te han embargado la nómina o las cuentas y que prefieres salir con el mejor acuerdo.
 ex-propietario [1,3,5,2] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te han embargado la nómina o las cuentas y que quieres quitarte la deuda que queda.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que te han embargado la nómina o las cuentas y que quieres quitarte la deuda que queda.
 ex-propietario [1,3,5,3] → Tu caso es urgente
-   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te han embargado la nómina o las cuentas y que quieres que te orientemos.
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, que te han embargado la nómina o las cuentas y que quieres que te orientemos.
 ex-propietario [1,3,6,0] → Hay que verlo con tus papeles
    Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda y que quieres quedarte o recuperarla.
 ex-propietario [1,3,6,1] → Hay que verlo con tus papeles
