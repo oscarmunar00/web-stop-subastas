@@ -9,8 +9,9 @@ Si algo de la web contradice este archivo, manda este archivo.
   domicilio social Carrer Sant Bartomeu 35, local 57, 03560 El Campello (Alicante). Correo: contacto@stopsubastas.com.
 - Teléfono y WhatsApp (confirmados por el cliente, 6 dic 2026): 603 67 80 93. Van en la web y en el aviso legal.
 - Segundo teléfono (1 ene 2027, pedido por el cliente): 641 00 23 43 (`sitio.json` → telefono2). Sale junto al 603 en
-  todos los sitios donde aparece el teléfono (cabecera en pantallas anchas, hero, casos, cierre, pie y Contacto). WhatsApp
-  sigue solo en el 603. La barra inferior del móvil («Llamar») y el aviso legal siguen solo con el 603: el aviso legal
+  todos los sitios donde aparece el teléfono (cabecera en pantallas anchas, hero, casos, cierre, pie y Contacto). Los dos
+  tienen WhatsApp (2 ene 2027, el cliente): en Contacto cada número lleva «Llamar» y «WhatsApp»; el botón flotante y el
+  pie siguen con el 603. La barra inferior del móvil («Llamar») y el aviso legal siguen solo con el 603: el aviso legal
   no se toca sin permiso del cliente.
 - Nunca pongas a Óscar Munar como titular ni datos personales suyos en aviso legal, privacidad o pie.
 - Hosting: Hostinger. Sin WordPress. Web estática. Solo en español.
@@ -296,6 +297,8 @@ Si algo de la web contradice este archivo, manda este archivo.
   barra inferior del móvil («Llámanos») y en el pie.
 - Tipografía: serif (Source Serif) para títulos y frases destacadas; Arial para el texto, etiquetas y botones.
 - Formularios: script PHP propio (`enviar.php`); nada de Web3Forms ni servicios externos.
+- Aviso de privacidad de los formularios (2 ene 2027): una frase corta sin dos puntos (contacto.json → rgpd.texto) con
+  responsable, finalidad y derechos, y enlace a la Política de privacidad. No quitarlo del todo (primera capa, AEPD).
 - Estado del trabajo, lo que falta y cómo se trabaja: `ESTADO.md` (mantenerlo al día en cada entrega).
 
 ## Marca

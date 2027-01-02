@@ -14,9 +14,9 @@
   ],
   "canales": {
     "titulo": "Otras formas de contactar",
-    "telefono": "Teléfono",
-    "whatsapp": "WhatsApp",
-    "correo": "Correo"
+    "correo": "Correo",
+    "llamar": "Llamar",
+    "escribir": "WhatsApp"
   },
   "formulario": {
     "titulo": "Déjanos tus datos",
@@ -42,22 +42,8 @@
     "comercial": "Quiero recibir información sobre los servicios de STOP Subastas."
   },
   "rgpd": {
-    "_ayuda": "Primera capa de información (guía AEPD) al pie de cada formulario.",
-    "filas": [
-      [
-        "Responsable",
-        "AyM Amana Abogados, S.L."
-      ],
-      [
-        "Finalidad",
-        "estudiar tu caso y contactarte."
-      ],
-      [
-        "Derechos",
-        "acceso, rectificación, supresión y otros, en contacto@stopsubastas.com."
-      ]
-    ],
-    "masInfo": "Más información en la",
+    "_ayuda": "Información básica de privacidad (primera capa, guía AEPD) al pie de cada formulario. El enlace se añade al final.",
+    "texto": "Tus datos los trata AyM Amana Abogados, S.L. solo para estudiar tu caso y contactarte. Puedes ejercer tus derechos escribiendo a contacto@stopsubastas.com. Más información en la",
     "masInfoEnlace": "Política de privacidad"
   },
   "oficina": {

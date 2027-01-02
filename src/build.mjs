@@ -176,7 +176,7 @@ function formulario(c, id = 'form-cita', { titulo = true, diag = false } = {}) {
       <select id="${id}-perfil" name="situacion" required><option value="">${esc(F.perfilElige)}</option>${PERFILES.map((x) => `<option value="${esc(plano(x.titulo))}">${esc(plano(x.titulo))}</option>`).join('')}<option>${esc(F.perfilOtra)}</option></select></div>
     <div class="field"><label for="${id}-mensaje">${t(F.mensaje)} <span class="opt">${t(F.opcional)}</span></label><textarea id="${id}-mensaje" name="mensaje" rows="4"></textarea></div>`}
     <div class="form__legal">
-      <p class="form__aviso">${CO.rgpd.filas.map(([k, v]) => `<b>${t(k)}:</b> ${t(v)}`).join(' ')} ${t(CO.rgpd.masInfo)} <a href="${c.u('/privacidad/')}">${t(CO.rgpd.masInfoEnlace)}</a>.</p>
+      <p class="form__aviso">${t(CO.rgpd.texto)} <a href="${c.u('/privacidad/')}">${t(CO.rgpd.masInfoEnlace)}</a>.</p>
       <div class="field field--check"><label><input type="checkbox" name="privacidad" value="acepto" required> <span>${t(F.consentimiento)} <a href="${c.u('/privacidad/')}">${t(F.consentimientoEnlace)}</a>.</span></label></div>
       <div class="field field--check"><label><input type="checkbox" name="comercial" value="si"> <span>${t(F.comercial)} <span class="opt">${t(F.opcional)}</span></span></label></div>
     </div>
@@ -616,7 +616,6 @@ add('/informacion-y-guias/', (c) => {
 /* ───────────────────────── 6. Contacto ───────────────────────── */
 add('/contacto/', (c) => {
   const K = CO.canales;
-  const canal = (ico, label, valor, href, extra) => `<li>${icon(ico, 20)}<div><span class="canal__l">${t(label)}</span>${href ? `<a href="${esc(href)}">${t(valor)}</a>` : `<span>${t(valor)}</span>`}${extra || ''}</div></li>`;
   return render(c, {
     title: CO.seo.titulo, description: CO.seo.descripcion, banda: false,
     body: phero(c, { etiqueta: CO.etiqueta, titulo: CO.titulo, entradilla: CO.entradilla, migas: [['Contacto', '/contacto/']] }) + `
@@ -625,10 +624,12 @@ add('/contacto/', (c) => {
   <aside class="aside">
     <div class="aside__card">
       <h2>${t(K.titulo)}</h2>
-      <ul class="canales">
-        ${canal('phone', K.telefono, E.telefono, E.telefonoEnlace, E.telefono2 ? `<a href="${esc(E.telefono2Enlace)}">${t(E.telefono2)}</a>` : '')}
-        ${canal('whatsapp', K.whatsapp, E.whatsapp, E.whatsappEnlace)}
-        ${canal('mail', K.correo, E.correo, `mailto:${E.correo}`)}
+      <ul class="canales2">
+        ${[[E.telefono, E.telefonoEnlace, E.whatsappEnlace], [E.telefono2, E.telefono2Enlace, E.whatsapp2Enlace]].filter(([n]) => n).map(([n, tel, wa]) => `<li class="canal2">
+          <span class="canal2__num">${t(n)}</span>
+          <span class="canal2__acc"><a class="canal2__btn" href="${esc(tel)}" aria-label="${esc(plano(K.llamar))} al ${esc(n)}">${icon('phone', 17)} ${t(K.llamar)}</a>${wa ? `<a class="canal2__btn canal2__btn--wa" href="${esc(wa)}" rel="noopener" aria-label="WhatsApp al ${esc(n)}">${icon('whatsapp', 17)} ${t(K.escribir)}</a>` : ''}</span>
+        </li>`).join('')}
+        <li class="canal2 canal2--mail"><span class="canal2__l">${t(K.correo)}</span><a href="mailto:${esc(E.correo)}">${icon('mail', 17)} ${esc(E.correo)}</a></li>
       </ul>
     </div>
     <div class="aside__card aside__card--cita">${CO.garantias ? `<ul class="garantias garantias--claro">${CO.garantias.map((g) => `<li>${icon('check', 18)} ${t(g)}</li>`).join('')}</ul>` : garantias('garantias--claro')}</div>

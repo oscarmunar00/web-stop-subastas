@@ -1090,3 +1090,19 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
   .footer__tel { font-size: 1.45rem; margin-bottom: 8px; }
   .footer__bottom { margin-top: 28px; }
 }
+
+/* Contacto, «Otras formas de contactar» (2 ene 2027, pedido por el cliente): cada teléfono con Llamar y WhatsApp */
+.canales2 { display: grid; margin: 0; padding: 0; list-style: none; }
+.canal2 { padding: 16px 0; border-top: 1px solid var(--gris-2); margin: 0; }
+.canal2:first-child { border-top: 0; padding-top: 0; }
+.canal2__num { display: block; font: 600 1.6rem/1.2 var(--serif); color: var(--tinta); margin-bottom: 12px; letter-spacing: .01em; }
+.canal2__acc { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.canal2__btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 14px;
+  border-radius: 999px; border: 1.5px solid var(--granate); color: var(--granate); font-weight: 700; font-size: .95rem; text-decoration: none; }
+.canal2__btn:hover { background: var(--granate); color: #fff; }
+.canal2__btn--wa { background: var(--granate); color: #fff; }
+.canal2__btn--wa:hover { background: var(--granate-2, #6a1114); border-color: var(--granate-2, #6a1114); }
+.canal2__l { display: block; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--gris-6); margin-bottom: 6px; }
+.canal2--mail a { display: inline-flex; align-items: center; gap: 8px; color: var(--tinta); font-weight: 700; text-decoration: none; word-break: break-word; }
+.canal2--mail a .ico { color: var(--granate); flex: none; }
+.canal2--mail a:hover { color: var(--granate); text-decoration: underline; }
