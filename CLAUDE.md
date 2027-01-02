@@ -335,6 +335,13 @@ Si algo de la web contradice este archivo, manda este archivo.
 - **Inquilino hecho (2 ene 2027)**: 4 preguntas (qué quiere hacer, contacto con el propietario, cuándo firmó el contrato,
   si tiene copia) y 4 resultados (comprar con descuento; seguir de alquiler, la subasta no acaba con un contrato bien
   hecho; irse con indemnización; no lo tiene claro). Idea clave: el contrato de alquiler tiene valor económico.
+- **Vivo sin contrato hecho (2 ene 2027)**: 3 preguntas (de quién es la vivienda, qué quiere, si se han puesto en contacto)
+  y 5 resultados (particular → «Este caso no lo llevamos», sin formulario; alquiler; comprar; irse; no lo tiene claro).
+  Empieza por el porqué: la vivienda es un bien de primera necesidad, no juzgamos a nadie. Realismo: no pagar nada y que
+  nadie moleste no es viable.
+- **Párrafo común a los 6 casos (2 ene 2027, el cliente)**: diagnostico.json → cierreComun (cómo actuar cuando llaman a
+  la puerta, con quién hablar, qué información dar). Los 6 casos tienen ya su cuestionario propio; los resultados
+  generales de diagnostico.json quedan sin usar.
 - **Horario de atención (2 ene 2027, el cliente)**: lunes a viernes de 9:00 a 20:00, sábados de 10:00 a 14:00; WhatsApp
   abierto las 24 horas (sin garantizar respuesta inmediata). sitio.json → empresa.horario. Sale en Contacto y en el pie.
 - **Cuestionario corto (2 ene 2027, SUSTITUIDO el mismo día por la entrada anterior)**:

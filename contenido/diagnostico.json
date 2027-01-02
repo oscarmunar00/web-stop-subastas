@@ -586,75 +586,85 @@
       "resultadoPorDefecto": "noClaro"
     },
     "vivo-sin-contrato": {
+      "_ayuda": "Cuestionario de quien vive sin contrato (entrevista con Óscar, 2 ene 2027). Si la vivienda es de un particular, termina con el resultado 'particular' (sin resumen ni formulario, solo teléfono y WhatsApp).",
       "frase": "vives en la vivienda sin contrato",
       "preguntas": [
         {
-          "texto": "¿De quién es la vivienda?",
+          "texto": "¿De quién es ahora la vivienda?",
+          "clave": true,
           "respuestas": [
             {
-              "texto": "De un banco o un fondo",
-              "frase": "es de un banco o un fondo"
+              "texto": "De un banco",
+              "frase": "la vivienda es de un banco"
             },
             {
-              "texto": "De un inversor o una empresa",
-              "frase": "es de un inversor o una empresa"
+              "texto": "De un fondo o una empresa",
+              "frase": "la vivienda es de un fondo o una empresa"
             },
             {
-              "texto": "De un particular",
+              "texto": "De un inversor",
+              "frase": "la vivienda es de un inversor"
+            },
+            {
+              "texto": "De una familia o un particular",
               "fin": "particular"
             },
             {
               "texto": "No lo sé",
               "etiquetas": [
                 "nolose"
-              ]
+              ],
+              "frase": "no sabes de quién es ahora la vivienda",
+              "añade": "Lo primero es averiguar de quién es ahora la vivienda. Si es de una familia o un particular, no es un caso que llevemos."
             }
           ]
         },
         {
-          "texto": "¿Qué es lo último que te ha llegado?",
-          "clave": true,
+          "texto": "¿Qué te gustaría?",
+          "sinNoLoSe": true,
           "respuestas": [
             {
-              "texto": "Nada todavía",
-              "frase": "todavía no te ha llegado nada"
+              "texto": "Quedarme con un alquiler",
+              "frase": "quieres quedarte con un alquiler",
+              "resultado": "alquiler"
             },
             {
-              "texto": "Una carta o una visita del dueño",
-              "frase": "te ha llegado una carta o una visita del dueño"
+              "texto": "Comprar la vivienda",
+              "frase": "te interesa comprar la vivienda",
+              "resultado": "comprar"
             },
             {
-              "texto": "Una notificación del juzgado",
-              "frase": "te ha llegado una notificación del juzgado",
-              "nivel": "urgente"
+              "texto": "Irme con una buena compensación",
+              "frase": "prefieres irte con una buena compensación",
+              "resultado": "salir"
             },
             {
-              "texto": "Una fecha para dejar la vivienda",
-              "frase": "tienes fecha para dejar la vivienda",
-              "nivel": "urgente"
-            },
-            {
-              "texto": "No lo sé",
-              "etiquetas": [
-                "nolose"
-              ]
+              "texto": "No lo tengo claro",
+              "frase": "todavía no tienes claro qué hacer",
+              "resultado": "noClaro"
             }
           ]
         },
         {
-          "texto": "Si se pudiera regularizar, ¿podrías pagar un alquiler?",
+          "texto": "¿Se han puesto en contacto contigo?",
           "respuestas": [
             {
-              "texto": "Sí",
-              "frase": "podrías pagar un alquiler"
+              "texto": "Todavía no",
+              "frase": "todavía no se han puesto en contacto contigo"
             },
             {
-              "texto": "Con ayuda",
-              "frase": "podrías pagar un alquiler con ayuda"
+              "texto": "Sí, con cartas, llamadas o visitas",
+              "frase": "te han llegado cartas, llamadas o visitas"
             },
             {
-              "texto": "Ahora mismo no",
-              "frase": "ahora mismo no podrías pagar un alquiler"
+              "texto": "Me han ofrecido dinero por irme",
+              "frase": "te han ofrecido dinero por irte",
+              "añade": "No aceptes la primera oferta ni firmes nada sin que la revisemos. Lo que suelen ofrecer al principio está muy por debajo de lo que vale que salgas de la vivienda."
+            },
+            {
+              "texto": "Un papel del juzgado",
+              "frase": "te ha llegado un papel del juzgado",
+              "añade": "Con un papel del juzgado conviene moverse cuanto antes. Llámanos y lo revisamos."
             },
             {
               "texto": "No lo sé",
@@ -664,7 +674,37 @@
             }
           ]
         }
-      ]
+      ],
+      "cierre": "Que no pagues nada y que nadie te moleste no es realista. Es normal que llamen a tu puerta, que te llamen o que alguien intente aprovecharse. Por eso tienes que regularizar tu situación y conocer tus derechos. Cuéntanos tu caso con total confianza.",
+      "resultados": {
+        "particular": {
+          "nombre": "Vive sin contrato · Vivienda de un particular",
+          "titulo": "Este caso no lo llevamos",
+          "sinCierre": true,
+          "texto": "Ayudamos a familias que necesitan regularizar su situación frente a bancos, fondos e inversores. No representamos a quien ocupa ilegalmente la vivienda de un particular.\n\nSi lo que quieres es llegar a un acuerdo para regularizar tu situación sin perjudicar a esa familia, llámanos y lo hablamos."
+        },
+        "alquiler": {
+          "nombre": "Vive sin contrato · Quiere alquiler",
+          "titulo": "Podemos regularizar tu situación",
+          "texto": "La vivienda es un bien de primera necesidad. El banco, el fondo o el inversor están haciendo negocio, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nNegociamos con el banco, el fondo o el inversor para regularizar tu situación, a ser posible con un alquiler, y conseguirte las mejores condiciones posibles."
+        },
+        "comprar": {
+          "nombre": "Vive sin contrato · Quiere comprar",
+          "titulo": "Puedes comprarla por debajo de su precio",
+          "texto": "La vivienda es un bien de primera necesidad. El banco, el fondo o el inversor están haciendo negocio, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nVivir en la casa tiene valor económico, porque el dueño no puede venderla ni alquilarla mientras sigas en ella. Eso se puede reflejar en el precio, y por eso es posible que la compres por debajo del precio de mercado."
+        },
+        "salir": {
+          "nombre": "Vive sin contrato · Quiere irse",
+          "titulo": "Si te vas, que sea con una buena indemnización",
+          "texto": "La vivienda es un bien de primera necesidad. El banco, el fondo o el inversor están haciendo negocio, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nSi no puedes pagar o tienes otro sitio al que ir, negociamos para que te vayas con la mayor indemnización posible y no aceptes cualquier miseria que te ofrezcan. Que el negocio lo hagas tú."
+        },
+        "noClaro": {
+          "nombre": "Vive sin contrato · No lo tiene claro",
+          "titulo": "Tienes más opciones de las que crees",
+          "texto": "La vivienda es un bien de primera necesidad. El banco, el fondo o el inversor están haciendo negocio, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nPuedes regularizar tu situación con un alquiler, comprar la vivienda por debajo de su precio, porque vivir en ella tiene valor económico, o irte con la mayor indemnización posible en lugar de aceptar cualquier miseria."
+        }
+      },
+      "resultadoPorDefecto": "noClaro"
     }
   },
   "resultados": {
@@ -688,5 +728,6 @@
       "titulo": "Estás a tiempo",
       "texto": "No tienes fechas encima, y eso te da ventaja. Cuanto antes lo veamos, más opciones tendrás. En tu primera cita, que es gratuita, te explicamos qué puede pasar y qué opciones reales tienes."
     }
-  }
+  },
+  "cierreComun": "Desde el primer día te explicamos cómo actuar cuando llamen a tu puerta o te llamen por teléfono, con quién hablar y con quién no, y qué información dar y cuál no. Sin saberlo, puedes perjudicarte. Cualquier dato, aunque te parezca sin importancia, puede tener mucho peso."
 }

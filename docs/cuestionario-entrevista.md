@@ -218,3 +218,24 @@ Método acordado: de atrás hacia delante (primero las respuestas finales, despu
 - Si no quiere ni seguir ni comprar: su derecho de arrendamiento tiene valor económico; le ayudamos a que le paguen la
   indemnización correspondiente antes de salir, en vez de aceptar cualquier acuerdo. Según la renta y otras cosas, a
   veces se negocian indemnizaciones enormes, y eso no se lo dice nadie salvo nosotros o un buen abogado.
+
+---
+
+## Vivo sin contrato (2 ene 2027, audio de Óscar)
+- Primero, aclarar que no es lo mismo si la vivienda es de un banco, un fondo o un inversor. Le defendemos y explicamos
+  por qué: la vivienda es un bien de primera necesidad; el banco, el fondo o el inversor hacen negocio y no ven su vida
+  trastocada; quien lo pasa mal es él. No juzgamos a nadie; las situaciones de las familias a veces son difíciles.
+- Salidas: regularizar con un alquiler o una negociación; comprar por debajo del precio de mercado (la posesión material
+  tiene valor económico); o, si no puede pagar o tiene otro sitio, irse con la mayor indemnización posible, sin aceptar
+  cualquier miseria.
+- Realismo: que no pague nada, que nadie le eche y que nadie le moleste es prácticamente inviable. Es normal que le
+  molesten, que intenten estafarle, que llamen a la puerta. Necesita regularizar y conocer sus derechos.
+- Si la vivienda es de una familia particular (entrada por la fuerza o con contratos fraudulentos): no defendemos esas
+  situaciones; como mucho se ayuda a negociar con el fin de regularizar sin perjudicar a una familia de a pie.
+- Caso típico: vivía en una casa que pasó a un fondo (el ex propietario dejó de pagar, se subastó) y se ha visto en una
+  situación complicada; ahora quieren aprovecharse y ofrecerle miserias.
+
+## Para todos los casos (2 ene 2027)
+- Sin nosotros no conocen sus derechos ni saben reaccionar cuando les tocan la puerta o les llaman. Con nosotros sabrán
+  cómo actuar, con quién hablar y con quién no, qué información dar y cuál no. Pueden perjudicarse sin saberlo, y
+  cualquier información, aunque parezca irrelevante, puede tener mucha importancia.
