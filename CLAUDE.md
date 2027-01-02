@@ -325,6 +325,10 @@ Si algo de la web contradice este archivo, manda este archivo.
   lanzamiento → «llámanos ahora»; quedarse; irse; no lo tiene claro). Idea clave del cliente: vivir en la casa (la
   posesión) tiene valor económico; da igual quién se quedó la casa. Se citan normas reales (Ley 1/2013, Segunda
   Oportunidad); el cliente quiere ir mencionando la normativa que les protege.
+- **Avalista hecho (2 ene 2027)**: 4 preguntas (lo último que ha llegado, relación con el propietario, si sigue en
+  contacto, si tiene bienes) y 3 resultados (con contacto → reunión con el propietario; sin contacto → proteger su
+  patrimonio con un abogado colaborador senior; sin bienes → Segunda Oportunidad). Cierre: la cláusula abusiva que
+  puede liberar al avalista.
 - **Horario de atención (2 ene 2027, el cliente)**: lunes a viernes de 9:00 a 20:00, sábados de 10:00 a 14:00; WhatsApp
   abierto las 24 horas (sin garantizar respuesta inmediata). sitio.json → empresa.horario. Sale en Contacto y en el pie.
 - **Cuestionario corto (2 ene 2027, SUSTITUIDO el mismo día por la entrada anterior)**:

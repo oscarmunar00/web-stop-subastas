@@ -170,3 +170,21 @@ Método acordado: de atrás hacia delante (primero las respuestas finales, despu
 - Da igual quién se quedó la casa (banco, fondo o inversor): hace lo mismo. Defiende su derecho, que no le echen y, si
   decide irse por voluntad propia, que le den una indemnización mucho mayor de la que le ofrecerían. Eslogan: que el
   negocio lo haga tu familia, no un banco, un fondo o un inversor. Él hace los números.
+
+---
+
+## Avalista (2 ene 2027, audio de Óscar)
+
+- Lo que les preocupa: que les quiten sus bienes, responder de la deuda con su patrimonio personal y verse afectados
+  cuando se subaste el inmueble.
+- Primeras preguntas: ¿tienes contacto con el propietario? ¿Qué relación tienes con él? ¿Sigues manteniendo contacto?
+- Mensaje: hay que organizar una reunión con el avalista y el propietario o propietarios para valorar todas las
+  opciones; como avalista solo no se puede hacer tanto como con el apoyo del propietario. Hay normativa que permite
+  sacar al avalista si la cláusula por la que se le incluyó era abusiva, pero lo más efectivo suele ser a través de los
+  propietarios. Si no es posible la reunión, igualmente se analiza bien la documentación para asegurarse de que no
+  responde con sus bienes.
+- Sin bienes: le preocupa menos; aunque tenga deuda, se tramita la Segunda Oportunidad.
+- Con bienes: se habla con el propietario para regularizar y llegar a una buena negociación. O vender la vivienda y que
+  nadie se quede con deuda, o recuperarla y recomprarla entre ellos (aunque sea hipotecándose o financiando). Si deciden
+  no hacer nada, o no hay contacto con el propietario, que tenga claro que su patrimonio queda protegido; se reúne con
+  uno de los abogados senior para buscar la mejor manera de protegerlo.

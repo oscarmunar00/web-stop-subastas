@@ -285,6 +285,7 @@
       "resultadoPorDefecto": "noClaro"
     },
     "avalista": {
+      "_ayuda": "Cuestionario del avalista (entrevista con Óscar, 2 ene 2027). El resultado sale del contacto con el propietario y de si tiene bienes (gana la última respuesta con 'resultado': sin bienes manda).",
       "frase": "avalaste la hipoteca de otra persona",
       "preguntas": [
         {
@@ -296,23 +297,22 @@
               "frase": "todavía no te ha llegado nada"
             },
             {
-              "texto": "Cartas o llamadas",
-              "frase": "te han llegado cartas o llamadas"
+              "texto": "Cartas o llamadas reclamándome la deuda",
+              "frase": "te han llegado cartas o llamadas reclamándote la deuda"
             },
             {
-              "texto": "Una demanda del juzgado",
-              "frase": "te ha llegado una demanda del juzgado",
-              "nivel": "urgente"
-            },
-            {
-              "texto": "Un embargo de nómina o de cuentas",
-              "frase": "te han embargado la nómina o las cuentas",
-              "nivel": "urgente"
+              "texto": "Un papel del juzgado",
+              "frase": "te ha llegado un papel del juzgado"
             },
             {
               "texto": "Una fecha de subasta de la vivienda",
-              "frase": "hay fecha de subasta de la vivienda",
-              "nivel": "urgente"
+              "frase": "la vivienda tiene fecha de subasta",
+              "añade": "Con la subasta señalada el tiempo no sobra. Llámanos cuanto antes."
+            },
+            {
+              "texto": "Un embargo de mi nómina o de mis cuentas",
+              "frase": "ya te están embargando la nómina o las cuentas",
+              "añade": "Si ya te están embargando, hay que moverse cuanto antes para proteger lo que te queda."
             },
             {
               "texto": "No lo sé",
@@ -323,62 +323,86 @@
           ]
         },
         {
-          "texto": "¿Avalaste con tu propia vivienda?",
-          "respuestas": [
-            {
-              "texto": "Sí",
-              "frase": "la avalaste con tu propia vivienda"
-            },
-            {
-              "texto": "No",
-              "frase": "no la avalaste con tu vivienda"
-            },
-            {
-              "texto": "No lo sé",
-              "etiquetas": [
-                "nolose"
-              ]
-            }
-          ]
-        },
-        {
-          "texto": "¿Quién te reclama la deuda?",
-          "respuestas": [
-            {
-              "texto": "El banco con el que firmé",
-              "frase": "te reclama el banco con el que firmaste"
-            },
-            {
-              "texto": "Un fondo u otra empresa",
-              "frase": "te reclama un fondo u otra empresa"
-            },
-            {
-              "texto": "No lo sé",
-              "etiquetas": [
-                "nolose"
-              ]
-            }
-          ]
-        },
-        {
-          "texto": "¿Qué te gustaría?",
+          "texto": "¿Qué relación tienes con el propietario?",
           "sinNoLoSe": true,
           "respuestas": [
             {
-              "texto": "Quitarme la deuda",
-              "frase": "quieres quitarte la deuda"
+              "texto": "Es de mi familia",
+              "frase": "el propietario es de tu familia"
             },
             {
-              "texto": "Ayudar a resolver el caso del titular",
-              "frase": "quieres ayudar a resolver el caso del titular"
+              "texto": "Es un amigo",
+              "frase": "el propietario es un amigo"
             },
             {
-              "texto": "No lo tengo claro, que me orientéis",
-              "frase": "quieres que te orientemos"
+              "texto": "Otra relación",
+              "frase": "tienes otra relación con el propietario"
+            }
+          ]
+        },
+        {
+          "texto": "¿Sigues en contacto con el propietario?",
+          "sinNoLoSe": true,
+          "respuestas": [
+            {
+              "texto": "Sí, y nos llevamos bien",
+              "frase": "sigues en contacto con él",
+              "resultado": "conContacto"
+            },
+            {
+              "texto": "Sí, pero la relación es complicada",
+              "frase": "seguís en contacto aunque la relación es complicada",
+              "resultado": "conContacto",
+              "añade": "Aunque la relación sea complicada, merece la pena intentar esa reunión. Si no es posible, seguimos protegiendo tu patrimonio igualmente."
+            },
+            {
+              "texto": "No tengo contacto",
+              "frase": "no tienes contacto con él",
+              "resultado": "sinContacto"
+            }
+          ]
+        },
+        {
+          "texto": "¿Tienes bienes a tu nombre, como una vivienda u otros inmuebles o ahorros?",
+          "respuestas": [
+            {
+              "texto": "Sí",
+              "frase": "tienes bienes a tu nombre"
+            },
+            {
+              "texto": "No",
+              "frase": "no tienes bienes a tu nombre",
+              "resultado": "sinBienes"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ],
+              "frase": "no tienes claro qué bienes pueden verse afectados"
             }
           ]
         }
-      ]
+      ],
+      "cierre": "Hay normativa que permite liberar al avalista cuando la cláusula por la que se le incluyó era abusiva, pero hay que verlo en tu documentación. Reunámonos para estudiar tu caso.",
+      "resultados": {
+        "conContacto": {
+          "nombre": "Avalista · Con contacto",
+          "titulo": "Lo más eficaz es sentarnos con el propietario",
+          "texto": "Como avalista solo no podemos hacer tanto como con el apoyo del propietario. Por eso lo mejor es organizar una reunión contigo y con el propietario para valorar todas las opciones.\n\nCon una buena negociación se puede vender la vivienda sin que nadie se quede con deuda, o recuperarla y recomprarla entre vosotros, aunque sea financiándola. Y si decidís no hacer nada, tu patrimonio tiene que quedar bien protegido."
+        },
+        "sinContacto": {
+          "nombre": "Avalista · Sin contacto",
+          "titulo": "Protegemos tu patrimonio aunque no puedas contar con el propietario",
+          "texto": "Sin el propietario podemos hacer menos, pero no estás atado de manos. Analizamos bien tu documentación para asegurarnos de que no respondes con tus bienes, y te reúnes con uno de nuestros abogados colaboradores senior para buscar la mejor manera de proteger tu patrimonio."
+        },
+        "sinBienes": {
+          "nombre": "Avalista · Sin bienes",
+          "titulo": "Puedes quedarte sin deuda",
+          "texto": "Si no tienes bienes a tu nombre, la reclamación te afecta menos. Aunque te quede deuda, la Ley de Segunda Oportunidad puede permitir que te quedes sin ella. Primero hay que analizar bien tu documentación."
+        }
+      },
+      "resultadoPorDefecto": "sinContacto"
     },
     "familiar-del-propietario": {
       "frase": "la vivienda es de un familiar y vives en ella",
