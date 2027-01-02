@@ -231,7 +231,7 @@ const cierre = (c) => {
 // hero → compromiso → quiénes somos (en corto) → tu caso → cómo trabajamos → preguntas → cierre.
 add('/', (c) => {
   const H = INICIO.hero;
-  const principales = FAQ.temas.flatMap((x) => x.preguntas).filter((q) => q.principal).slice(0, 5);
+  const principales = FAQ.temas.flatMap((x) => x.preguntas).filter((q) => q.principal).sort((a, b) => (Number(a.principal) || 99) - (Number(b.principal) || 99)).slice(0, 5);
   const TSI = INICIO.tuSituacion;
   const QI = INICIO.quienesSomos;
   // Titular: la palabra tachada rota (el banco → el fondo buitre → el inversor). Todas ocupan la misma celda,

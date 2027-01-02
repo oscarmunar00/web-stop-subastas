@@ -61,6 +61,9 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Datos de la práctica (2 ene 2027, el cliente, para las preguntas frecuentes): los procedimientos suelen durar de 2 a 4
   años; clientes que llevan más de 12 años en la vivienda gracias a la Ley 1/2013; indemnizaciones desde 5.000 hasta
   150.000 euros en los casos que han llevado.
+- Preguntas de la portada (2 ene 2027, elegidas con el cliente, en este orden): ¿Por qué vinisteis a mi casa? · No puedo
+  pagar la hipoteca, ¿voy a perder mi casa? · Mi casa ya se ha subastado, ¿todavía se puede hacer algo? · ¿Me pueden
+  echar sin orden judicial? · ¿Cuánto cuesta la primera cita? (preguntas-frecuentes.json → principal 1 a 5).
 - Preguntas frecuentes (2 ene 2027): 41, en 7 temas, con las respuestas dictadas por el cliente. Las normas citadas se
   comprobaron en el BOE (Ley 5/2019 art. 24; Ley 1/2013 art. 1, suspensión hasta el 15 de mayo de 2028; LAU arts. 13 y
   25; LEC arts. 607 y 695; Código Penal art. 172). Aprobadas por el cliente, incluida la preferencia del inquilino

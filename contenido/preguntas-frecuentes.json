@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Preguntas frecuentes, agrupadas por tema. 'principal': true las muestra en la portada (máximo 5). 'video': deja vacío si no hay vídeo; si lo hay, pon la ruta del archivo (p. ej. /videos/pregunta-1.mp4) y se mostrará junto a la respuesta.",
+  "_ayuda": "Preguntas frecuentes, agrupadas por tema. 'principal': un número (1 a 5) las muestra en la portada en ese orden; false, no salen en la portada. 'video': deja vacío si no hay vídeo; si lo hay, pon la ruta del archivo (p. ej. /videos/pregunta-1.mp4) y se mostrará junto a la respuesta.",
   "seo": {
     "titulo": "Preguntas sobre subastas e hipotecas impagadas",
     "descripcion": "Respuestas claras a lo que más nos preguntan las familias: hipoteca impagada, subasta, avalistas, inquilinos, plazos y cuánto cuesta la primera cita."
@@ -20,13 +20,13 @@
         {
           "pregunta": "¿Cuánto cuesta la primera cita?",
           "respuesta": "Nada. La primera cita es gratuita y sin compromiso.",
-          "principal": true,
+          "principal": 5,
           "video": ""
         },
         {
           "pregunta": "¿Sois un despacho de abogados?",
           "respuesta": "Somos una asesoría jurídica y financiera formada por graduados en Derecho. Cuando tu caso necesita ir al juzgado, lo llevan abogados colaboradores con más de 25 años de ejercicio, y nosotros seguimos a tu lado.",
-          "principal": true,
+          "principal": false,
           "video": ""
         },
         {
@@ -38,7 +38,7 @@
         {
           "pregunta": "¿Por qué vinisteis a mi casa?",
           "respuesta": "Las viviendas con hipotecas impagadas o ya subastadas aparecen en listados que circulan entre miles de inversores, y muchos los usan para aprovecharse de estas situaciones. Nosotros usamos esa información para lo contrario, ir en persona a ofrecer nuestra ayuda a las familias que viven en ellas.",
-          "principal": false,
+          "principal": 1,
           "video": ""
         },
         {
@@ -61,7 +61,7 @@
         {
           "pregunta": "No puedo pagar la hipoteca, ¿voy a perder mi casa?",
           "respuesta": "No necesariamente. Casi siempre hay margen para negociar, y cuanto antes actúes, más opciones tendrás.",
-          "principal": true,
+          "principal": 2,
           "video": ""
         },
         {
@@ -138,7 +138,7 @@
         {
           "pregunta": "Mi casa ya se ha subastado, ¿todavía se puede hacer algo?",
           "respuesta": "En muchos casos, sí. Vivir en la casa tiene valor económico, porque el nuevo dueño no puede venderla ni alquilarla mientras sigas en ella. Por eso se puede negociar quedarte con un alquiler, recuperarla comprándola por debajo de su precio o irte con una indemnización mucho mayor.",
-          "principal": true,
+          "principal": 3,
           "video": ""
         },
         {
@@ -162,7 +162,7 @@
         {
           "pregunta": "¿Me pueden echar sin orden judicial?",
           "respuesta": "No. Te cuenten lo que te cuenten, para sacarte de la vivienda hace falta una orden judicial, aunque la casa ya no sea tuya. No hagas caso a quien te diga lo contrario.",
-          "principal": false,
+          "principal": 4,
           "video": ""
         },
         {
@@ -243,7 +243,7 @@
         {
           "pregunta": "Me ha llegado una carta o una visita de una empresa de desocupación, ¿qué hago?",
           "respuesta": "No firmes nada ni entregues las llaves sin asesorarte antes. Lo primero que ofrecen suele estar muy por debajo de lo que vale que salgas de tu casa. Llámanos y revisamos la oferta.",
-          "principal": true,
+          "principal": false,
           "video": ""
         },
         {
