@@ -1157,3 +1157,4 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .canal2--horario p { display: flex; gap: 8px; align-items: flex-start; margin: 0; color: var(--tinta); font-weight: 600; line-height: 1.5; }
 .canal2--horario .ico { color: var(--granate); flex: none; margin-top: 3px; }
 .footer__horario { align-items: flex-start !important; line-height: 1.5; }
+.casos-lista__t { margin: 0 0 24px; }

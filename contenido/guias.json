@@ -83,8 +83,8 @@
   "aviso": "Las guías son información general y orientativa, cada caso es distinto. Para saber qué hacer en el tuyo, pide tu primera cita gratuita y obtén información personalizada.",
   "ayuda": {
     "titulo": "¿No sabes cuál es tu guía?",
-    "texto": "Mira lo que suele pasar en cada caso y cuál se parece más al tuyo. Si tienes dudas, llámanos y te orientamos.",
-    "boton": "Ver los casos"
+    "texto": "Responde unas preguntas sencillas y te orientamos sobre tu caso y las opciones que tienes.",
+    "boton": "Analiza tu situación"
   },
   "enPerfil": {
     "_ayuda": "Tarjeta que sale en la página de cada situación (Tu situación → perfil) y lleva a su guía.",

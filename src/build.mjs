@@ -199,7 +199,7 @@ const contactoDirecto = (cls = '') => `<div class="directo${cls ? ' ' + cls : ''
 const selectorCaso = (c) => {
   const TSI = INICIO.tuSituacion;
   return `<ul class="casos">${PERFILES.map((x) => `
-      <li><a class="caso-btn" href="${c.u(`/tu-situacion/${x.id}/`)}"><span class="caso-btn__ico">${icon(ICONO_PERFIL[x.id], 22)}</span><span class="caso-btn__t">${t(x.titulo)}</span>${icon('arrow', 18)}</a></li>`).join('')}
+      <li><a class="caso-btn" href="${c.u(`/tu-situacion/?perfil=${x.id}`)}" data-elegir="${x.id}"><span class="caso-btn__ico">${icon(ICONO_PERFIL[x.id], 22)}</span><span class="caso-btn__t">${t(x.titulo)}</span>${icon('arrow', 18)}</a></li>`).join('')}
     </ul>
     <p class="casos__hablar"><span>${t(TSI.hablar)}</span><a href="${esc(E.telefonoEnlace)}">${icon('phone', 16)} ${t(E.telefono)}</a>${E.telefono2 ? `<a href="${esc(E.telefono2Enlace)}">${icon('phone', 16)} ${t(E.telefono2)}</a>` : ''}<a href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 16)} ${t(S.whatsappBoton)}</a></p>`;
 };
@@ -322,7 +322,7 @@ ${franjaCompromiso('comp-t')}
       <h2 id="sit-t">${t(TSI.titulo)}</h2>
       ${TSI.entrada ? `<p>${t(TSI.entrada)}</p>` : ''}
     </div>
-    ${selectorCaso(c)}
+    ${cuestionario(c, { portada: true })}
     <p class="caso__mas">${enlaceMas(c, '/tu-situacion/', TSI.enlace)}</p>
   </div>
 </section>
@@ -416,6 +416,12 @@ add('/tu-situacion/', (c) => {
     body: phero(c, { etiqueta: TS.etiqueta, titulo: TS.titulo, entradilla: TS.entradilla, migas: [['Tu situación', '/tu-situacion/']] }) + `
 <section class="sec sec--top0">
   <div class="wrap">
+    ${cuestionario(c)}
+  </div>
+</section>
+<section class="sec sec--suave" aria-labelledby="casos-t">
+  <div class="wrap">
+    <h2 id="casos-t" class="casos-lista__t">${t(TS.casos.titulo)}</h2>
     <div class="situaciones">${PERFILES.map((x) => `
       <article class="situacion" id="${x.id}">
         <a class="situacion__cab" href="${c.u(`/tu-situacion/${x.id}/`)}"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 20)}</span><span><span class="situacion__t">${t(x.titulo)}</span>${x.resumen ? `<span class="situacion__d">${t(x.resumen)}</span>` : ''}</span></a>
@@ -423,20 +429,9 @@ add('/tu-situacion/', (c) => {
           <div><h3>${t(TS.casos.pasando)}</h3>${p(x.bloques.pasando)}</div>
           <div><h3>${t(TS.casos.salidas)}</h3>${bloquePerfil('salidas', x.bloques.salidas)}</div>
         </div>
-        <p class="situacion__pie">${DIAG.perfiles[x.id]?.resultados ? `<a class="btn btn--granate" href="${c.u(`/tu-situacion/${x.id}/`)}#analiza">${t(TS.analiza.enlace)} ${icon('arrow', 18)}</a>` : ''}<a class="mas" href="${c.u(`/tu-situacion/${x.id}/`)}">${t(TS.casos.ver)} ${icon('arrow', 18)}</a></p>
+        <p class="situacion__pie"><a class="btn btn--granate" href="${c.u(`/tu-situacion/?perfil=${x.id}`)}">${t(TS.analiza.enlace)} ${icon('arrow', 18)}</a><a class="mas" href="${c.u(`/tu-situacion/${x.id}/`)}">${t(TS.casos.ver)} ${icon('arrow', 18)}</a></p>
       </article>`).join('')}
     </div>
-  </div>
-</section>
-<section class="sec sec--suave" id="cita" aria-labelledby="cita-t">
-  <div class="wrap situacion-cita">
-    <div>
-      <p class="kicker">${t(TS.cierre.etiqueta)}</p>
-      <h2 id="cita-t">${t(TS.cierre.titulo)}</h2>
-      ${CO.garantias ? `<ul class="garantias">${CO.garantias.map((g) => `<li>${icon('check', 18)} ${t(g)}</li>`).join('')}</ul>` : garantias()}
-      <div class="resultado__directo"><p>${t(INICIO.tuSituacion.hablar)}</p>${contactoDirecto('directo--sm')}</div>
-    </div>
-    ${formulario(c, 'form-situacion', { titulo: false })}
   </div>
 </section>`,
   });
@@ -461,7 +456,7 @@ for (const x of PERFILES) {
     <div class="nota-orient">${icon('info', 18)} <div>${p(PP.avisoOrientativo)}</div></div>
   </article>
   <aside class="aside">
-    ${DIAG.perfiles[x.id]?.resultados ? `<div class="aside__card aside__card--diag">
+    ${DIAG.perfiles[x.id] ? `<div class="aside__card aside__card--diag">
       <p class="kicker">${t(TS.analiza.etiqueta)}</p>
       <h2>${t(PP.diagnosticoTitulo)}</h2>
       <a class="btn btn--linea btn--block" href="#analiza">${t(TS.analiza.enlace)} ${icon('arrow', 18)}</a>
@@ -478,7 +473,7 @@ for (const x of PERFILES) {
     </div>` : ''}
   </aside>
 </div>
-${DIAG.perfiles[x.id]?.resultados ? `<section class="sec sec--suave analiza" id="analiza" aria-labelledby="analiza-t">
+${DIAG.perfiles[x.id] ? `<section class="sec sec--suave analiza" id="analiza" aria-labelledby="analiza-t">
   <div class="wrap">
     <p class="kicker">${t(TS.analiza.etiqueta)}</p>
     <h2 id="analiza-t" class="analiza__t">${t(TS.analiza.titulo)}</h2>

@@ -1,12 +1,12 @@
 {
-  "_ayuda": "Textos de la página /tu-situacion/ (2 ene 2027: sin cuestionario). Los 6 casos muestran «Qué te está pasando» y «Posibles salidas» de perfiles.json, con enlace a su página, y al final el formulario de cita. El cuestionario antiguo sigue en diagnostico.json, sin usar.",
+  "_ayuda": "Textos de la página /tu-situacion/. Arriba el cuestionario (eliges tu caso y respondes unas preguntas); debajo, los 6 casos con lo que suele pasar y las salidas. Preguntas y resultados en diagnostico.json.",
   "seo": {
     "titulo": "Tu situación",
     "descripcion": "Descubre qué está pasando con tu vivienda y qué salidas tienes: hipoteca impagada, subasta, vivienda adjudicada, avalista, familiar o inquilino."
   },
   "etiqueta": "Portal de ayuda",
   "titulo": "Cuéntanos tu caso.",
-  "entradilla": "Elige tu situación y te contamos lo que suele pasar y qué salidas hay. Cuando quieras, pide tu primera cita gratuita y lo vemos con tus papeles.",
+  "entradilla": "Elige tu situación y responde unas preguntas rápidas. Al final te orientamos sobre tu caso y puedes pedir tu primera cita gratuita.",
   "pasos": [
     "Elige tu caso",
     "Responde unas preguntas",
@@ -38,7 +38,8 @@
   "casos": {
     "pasando": "Lo que suele pasar",
     "salidas": "Posibles salidas",
-    "ver": "Todo sobre tu caso"
+    "ver": "Todo sobre tu caso",
+    "titulo": "Lo que suele pasar en cada caso"
   },
   "analiza": {
     "etiqueta": "Analiza tu caso",

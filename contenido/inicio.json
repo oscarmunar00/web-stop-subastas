@@ -51,10 +51,10 @@
   "tuSituacion": {
     "etiqueta": "Tu situación",
     "titulo": "Cuéntanos tu caso.",
-    "_ayuda": "Bloque «Cuéntanos tu caso» de la portada: los 6 casos, cada uno lleva a su página (2 ene 2027: sin cuestionario). 'entrada' y 'hablar': PROPUESTA de Claude.",
-    "enlace": "Ver todas las situaciones",
+    "_ayuda": "Bloque «Cuéntanos tu caso» de la portada: los 6 casos; al pulsar uno empieza el cuestionario aquí mismo (2 ene 2027, vuelta al cuestionario).",
+    "enlace": "Ver la página de cada situación",
     "hablar": "¿Prefieres hablar con nosotros?",
-    "entrada": "Elige tu caso y te explicamos lo que suele pasar y qué salidas hay."
+    "entrada": "Elige tu caso y responde unas preguntas rápidas para ver qué posibilidades tienes."
   },
   "comoTrabajamos": {
     "etiqueta": "Cómo trabajamos",

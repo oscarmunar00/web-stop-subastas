@@ -314,7 +314,12 @@ Si algo de la web contradice este archivo, manda este archivo.
   resultados propios (subasta señalada → «llámanos ahora»; ya subastada → respuesta del ex propietario; vale más; debe
   lo mismo o más; no sabe), con párrafos que se añaden según las respuestas y un cierre común. Va dentro de la página
   del caso (sección #analiza) y Tu situación enlaza a él. Textos en diagnostico.json → perfiles.propietario. Los demás
-  casos siguen sin cuestionario hasta rehacerlos.
+  casos siguen con el cuestionario corto anterior hasta rehacerlos.
+- **Vuelta al cuestionario (2 ene 2027, el cliente: «volvamos a lo que era hacer el cuestionario completo», no solo
+  información genérica)**: en la portada, los 6 botones de «Cuéntanos tu caso» abren el cuestionario ahí mismo; en Tu
+  situación, arriba el cuestionario (eliges caso y respondes) y debajo «Lo que suele pasar en cada caso» con «Analiza tu
+  caso» (abre el cuestionario de ese caso) y «Todo sobre tu caso»; en la página de cada caso, la sección «Analiza tu caso»
+  con su cuestionario. Todos terminan en el resultado y el formulario. Esto sustituye a «Sin cuestionario».
 - **Horario de atención (2 ene 2027, el cliente)**: lunes a viernes de 9:00 a 20:00, sábados de 10:00 a 14:00; WhatsApp
   abierto las 24 horas (sin garantizar respuesta inmediata). sitio.json → empresa.horario. Sale en Contacto y en el pie.
 - **Cuestionario corto (2 ene 2027, SUSTITUIDO el mismo día por la entrada anterior)**:

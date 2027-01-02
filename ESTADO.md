@@ -199,3 +199,6 @@ Nada se inventa:
 - **2 ene 2027 — Cuestionario del propietario** rehecho con Óscar (5 preguntas, 5 resultados propios) dentro de la
   página del caso; simuladas las 194 formas de contestar, 0 fallos. Horario de atención en Contacto y en el pie.
   Faltan los cuestionarios de los otros 5 casos.
+- **2 ene 2027 — Vuelta al cuestionario** (pedido por el cliente): cuestionario en la portada, arriba en Tu situación y
+  en la página de cada caso. Propietario con el cuestionario nuevo; los otros 5, con el corto anterior hasta rehacerlos.
+  Simuladas las 856 formas de contestar en Tu situación, 0 fallos; portada y páginas de caso comprobadas.
