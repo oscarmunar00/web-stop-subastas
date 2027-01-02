@@ -102,8 +102,8 @@
   },
   "paginaPerfil": {
     "etiqueta": "Tu situación",
-    "avisoOrientativo": "PENDIENTE: nota breve de que la información es orientativa y cada caso se estudia por separado",
-    "diagnosticoTitulo": "PENDIENTE: titular que invita a hacer el diagnóstico",
+    "avisoOrientativo": "Esta información es orientativa. Cada caso es distinto y lo estudiamos por separado en la primera cita.",
+    "diagnosticoTitulo": "¿Quieres saber qué opciones tienes tú?",
     "diagnosticoBoton": "Analiza tu situación",
     "otrosPerfiles": "Otras situaciones"
   }

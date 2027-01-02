@@ -1113,3 +1113,4 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .footer__aten-c { display: flex; flex-direction: column; align-items: center; width: max-content; max-width: 100%; }
 .footer__aten-c p { margin: 0 0 14px; width: 0; min-width: 100%; }
 .footer a.footer__mapa { white-space: nowrap; justify-content: center; }
+.btn--prox { opacity: .55; cursor: default; pointer-events: none; }

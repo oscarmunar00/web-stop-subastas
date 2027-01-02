@@ -56,6 +56,7 @@ Nada se inventa:
 - **2 ene 2027 — Contacto (2)**: aviso de privacidad en una frase corta (también en los cuestionarios) y «Otras formas de contactar» rehecho: cada teléfono con botones Llamar y WhatsApp (los dos números tienen WhatsApp, sitio.json → whatsapp2Enlace) y el correo debajo.
 - **2 ene 2027 — Contacto (3)**: nombre al lado de cada teléfono en «Otras formas de contactar» (603 Óscar Munar, 641 Outman Amal), con el mismo formato que el número (el nombre encima).
 - **2 ene 2027 — Cómo trabajamos**: paso 2 sin repetir «documentación», «enfrentarte solo al problema» y «Cita online en toda España o presencial en Alicante.» en Lo que puedes esperar.
+- **2 ene 2027 — Tu situación**: rellenados los 2 PENDIENTE de las 6 páginas (nota orientativa y «¿Quieres saber qué opciones tienes tú?», PROPUESTA), garantías con Alicante en el recuadro de la cita, botón de la guía «Próximamente» sin enlace mientras no haya PDF y tarjetas de casos sin la frase de debajo (también en la portada). Ya no queda ningún PENDIENTE visible.
 - **8 dic 2026 — Quiénes somos rehecha**: foto del despacho en la cabecera, nota del fundador, equipo de 4 (2 fichas
   PENDIENTES) y mapa de Google directo en la vista previa en Chrome. Fotos nuevas que se pueden subir desde la vista
   previa: cabecera, 4 del equipo. HTML suelto: `sueltos/STOP Subastas - quienes somos.html`.
