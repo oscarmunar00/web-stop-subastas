@@ -26,7 +26,7 @@ const MAX_POR_HORA   = 3;     // envíos por IP en una hora
 const MAX_POR_DIA    = 6;      // envíos por IP en 24 horas
 const MAX_TOTAL_DIA  = 150;    // envíos de toda la web en 24 horas (protege el cupo de correo)
 const SEGUNDOS_MIN   = 3;                    // un humano tarda más que esto en rellenar el formulario
-const SITUACIONES    = ['Soy el propietario', 'Soy el ex propietario', 'Soy avalista', 'Soy familiar del propietario y vivo en la casa', 'Soy inquilino', 'Vivo en la vivienda sin contrato y quiero regularizar mi situación', 'Otra situación'];
+const SITUACIONES    = ['Soy el propietario', 'Soy el ex propietario', 'Soy avalista', 'Soy familiar del propietario', 'Soy inquilino', 'Vivo en la vivienda sin contrato y quiero regularizar mi situación', 'Otra situación'];
 const VALORACIONES   = ['Prioritario', 'Interesante', 'Seguimiento', 'Caso particular'];
 const TEXTOS         = ['ok' => 'Recibido. Te contactamos en menos de 24 h.', 'datos' => 'Revisa los datos marcados y la casilla de privacidad.', 'limite' => 'Ya hemos recibido varias peticiones desde tu conexión. Si es urgente, llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.', 'saturado' => 'No hemos podido enviar tu petición. Llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.', 'envio' => 'No hemos podido enviar tu petición. Llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.', 'error' => 'No hemos podido enviar tu petición. Llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.'];
 

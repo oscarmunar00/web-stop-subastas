@@ -56,7 +56,7 @@ Además, cada perfil tiene su página completa (para Google y para quien prefier
 - `/tu-situacion/propietario/` — Soy el propietario (firmé la hipoteca).
 - `/tu-situacion/ex-propietario/` — Soy el ex propietario (la vivienda ya es del banco o de un fondo).
 - `/tu-situacion/avalista/` — Soy avalista.
-- `/tu-situacion/familiar-del-propietario/` — Soy familiar del propietario y vivo en la casa.
+- `/tu-situacion/familiar-del-propietario/` — Soy familiar del propietario (hasta el 2 ene 2027, «… y vivo en la casa»).
 - `/tu-situacion/inquilino/` — Soy inquilino.
 - `/tu-situacion/vivo-sin-contrato/` — Vivo en la vivienda sin contrato y quiero regularizar mi situación.
 Estructura de cada una: qué te está pasando · plazos · qué esperar · posibles salidas · cómo te ayudamos · botón al diagnóstico · cita gratuita.

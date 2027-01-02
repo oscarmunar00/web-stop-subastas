@@ -4,7 +4,7 @@
     {
       "id": "propietario",
       "titulo": "Soy el propietario",
-      "resumen": "Firmé la hipoteca.",
+      "resumen": "Firmé la hipoteca y tengo cuotas sin pagar.",
       "icono": "home",
       "seoDescripcion": "",
       "entradilla": "Si no puedes pagar la hipoteca, no estás solo y no todo está perdido. Cuanto antes actúes, más opciones tendrás.",
@@ -34,7 +34,7 @@
     {
       "id": "avalista",
       "titulo": "Soy avalista",
-      "resumen": "",
+      "resumen": "Avalé la hipoteca de otra persona y me reclaman la deuda.",
       "icono": "file",
       "seoDescripcion": "",
       "entradilla": "Avalar una hipoteca puede poner en riesgo tu propia casa y tu nómina. Conocer tus opciones a tiempo marca la diferencia.",
@@ -48,8 +48,8 @@
     },
     {
       "id": "familiar-del-propietario",
-      "titulo": "Soy familiar del propietario y vivo en la casa",
-      "resumen": "",
+      "titulo": "Soy familiar del propietario",
+      "resumen": "La vivienda es de un familiar y vivo en ella.",
       "icono": "users",
       "seoDescripcion": "",
       "entradilla": "Si la vivienda de tu familia está en riesgo, tú también tienes mucho que perder. Podemos ayudaros a todos.",
@@ -64,7 +64,7 @@
     {
       "id": "inquilino",
       "titulo": "Soy inquilino",
-      "resumen": "",
+      "resumen": "Vivo de alquiler en una vivienda que va a ser subastada.",
       "icono": "key",
       "seoDescripcion": "",
       "entradilla": "Que la vivienda que alquilas salga a subasta no significa que tengas que irte mañana. Tu contrato tiene valor.",

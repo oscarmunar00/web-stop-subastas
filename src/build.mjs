@@ -141,7 +141,7 @@ const tarjetasPerfil = (c, { hrefDe = (x) => `/tu-situacion/${x.id}/`, cls = '',
   <li><a class="perfil" href="${c.u(hrefDe(x))}">
     <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 18)}</span></span>
     <span class="perfil__t">${t(x.titulo)}</span>
-    
+    ${x.resumen ? `<span class="perfil__d">${t(x.resumen)}</span>` : ''}
     <span class="perfil__go">${icon('arrow', 20)}</span>
   </a></li>`).join('')}</ul>`;
 
@@ -369,7 +369,7 @@ function cuestionario(c, { portada = false } = {}) {
         <ul class="perfiles perfiles--diag perfiles--3">${PERFILES.map((x, i) => `
           <li><a class="perfil" href="${c.u(`/tu-situacion/${x.id}/`)}" data-elegir="${x.id}">
             <span class="perfil__top"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 18)}</span></span>
-            <span class="perfil__t">${t(x.titulo)}</span><span class="perfil__go">${icon('arrow', 20)}</span>
+            <span class="perfil__t">${t(x.titulo)}</span>${x.resumen ? `<span class="perfil__d">${t(x.resumen)}</span>` : ''}<span class="perfil__go">${icon('arrow', 20)}</span>
           </a></li>`).join('')}</ul>
         ${TS.elegir.leerPagina ? `<p class="diag__leer">${t(TS.elegir.leerPagina)}: ${PERFILES.map((x) => `<a href="${c.u(`/tu-situacion/${x.id}/`)}">${t(x.titulo)}</a>`).join(' · ')}</p>` : ''}`;
   return `<div class="diag${portada ? ' diag--portada' : ''}" data-diag>

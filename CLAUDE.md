@@ -111,9 +111,13 @@ Si algo de la web contradice este archivo, manda este archivo.
      1. Soy el propietario (firmé la hipoteca)
      2. Soy el ex propietario (la vivienda ya es del banco o de un fondo)
      3. Soy avalista
-     4. Soy familiar del propietario y vivo en la casa
+     4. Soy familiar del propietario (2 ene 2027, el cliente; antes «… y vivo en la casa»)
      5. Soy inquilino
      6. Vivo en la vivienda sin contrato y quiero regularizar mi situación
+     Debajo de cada caso, una línea (2 ene 2027, pedido por el cliente; perfiles.json → resumen): 1 «Firmé la hipoteca y
+     tengo cuotas sin pagar.», 2 «La vivienda ya es del banco o de un fondo.», 3 «Avalé la hipoteca de otra persona y me
+     reclaman la deuda.», 4 «La vivienda es de un familiar y vivo en ella.», 5 «Vivo de alquiler en una vivienda que va a
+     ser subastada.», 6 sin frase.
   3. Cómo trabajamos.
   4. Preguntas frecuentes: en texto para el lanzamiento, con hueco por pregunta para un vídeo corto de Óscar.
   5. Quiénes somos: equipo con fichas (lanzamiento: Óscar y Outman; quizá 2-3 colaboradores más adelante). Abogados
