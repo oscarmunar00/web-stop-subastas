@@ -329,6 +329,9 @@ Si algo de la web contradice este archivo, manda este archivo.
   teniendo relación, si tiene patrimonio que proteger; no se pregunta lo último que ha llegado) y 3 resultados (con contacto → reunión con el propietario; sin contacto → proteger su
   patrimonio con un abogado colaborador senior; sin bienes → Segunda Oportunidad). Cierre: la cláusula abusiva que
   puede liberar al avalista.
+- **Familiar del propietario hecho (2 ene 2027)**: 3 preguntas (relación, si el propietario sigue en vida, qué acuerdo
+  tienen para vivir en la casa) y 2 resultados (en vida → dejarlo todo documentado con el propietario; fallecido → reunir
+  a los herederos, y normativa de vivienda habitual frente a desahucios).
 - **Horario de atención (2 ene 2027, el cliente)**: lunes a viernes de 9:00 a 20:00, sábados de 10:00 a 14:00; WhatsApp
   abierto las 24 horas (sin garantizar respuesta inmediata). sitio.json → empresa.horario. Sale en Contacto y en el pie.
 - **Cuestionario corto (2 ene 2027, SUSTITUIDO el mismo día por la entrada anterior)**:

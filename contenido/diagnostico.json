@@ -372,99 +372,95 @@
       "resultadoPorDefecto": "sinContacto"
     },
     "familiar-del-propietario": {
-      "frase": "la vivienda es de un familiar y vives en ella",
+      "_ayuda": "Cuestionario del familiar del propietario (entrevista con Óscar, 2 ene 2027). Se da por hecho que vive en la casa. El resultado sale de si el propietario está en vida; el contrato añade un párrafo.",
+      "frase": "vives en la vivienda de un familiar",
       "preguntas": [
         {
-          "texto": "¿Qué es lo último que ha llegado?",
+          "texto": "¿Qué relación tienes con el propietario?",
           "clave": true,
+          "sinNoLoSe": true,
           "respuestas": [
             {
-              "texto": "Nada todavía",
-              "frase": "todavía no ha llegado nada"
+              "texto": "Soy su hijo o su hija",
+              "frase": "eres su hijo o su hija"
             },
             {
-              "texto": "Cartas, llamadas o visitas",
-              "frase": "han llegado cartas, llamadas o visitas"
+              "texto": "Soy su padre o su madre",
+              "frase": "eres su padre o su madre"
             },
             {
-              "texto": "Un requerimiento o una demanda del juzgado",
-              "frase": "ha llegado un requerimiento o una demanda del juzgado",
-              "nivel": "urgente"
+              "texto": "Soy su hermano o su hermana",
+              "frase": "eres su hermano o su hermana"
             },
             {
-              "texto": "Una fecha de subasta",
-              "frase": "hay fecha de subasta",
-              "nivel": "urgente"
+              "texto": "Soy su pareja",
+              "frase": "eres su pareja"
             },
             {
-              "texto": "La vivienda ya se ha subastado",
-              "frase": "la vivienda ya se ha subastado",
-              "nivel": "urgente"
-            },
-            {
-              "texto": "No lo sé",
-              "etiquetas": [
-                "nolose"
-              ]
+              "texto": "Otro familiar",
+              "frase": "eres otro familiar"
             }
           ]
         },
         {
-          "texto": "¿El propietario sigue viviendo en la casa?",
+          "texto": "¿El propietario sigue en vida?",
           "sinNoLoSe": true,
           "respuestas": [
             {
               "texto": "Sí",
-              "frase": "el propietario sigue viviendo en la casa"
+              "frase": "el propietario sigue en vida",
+              "resultado": "vivo"
             },
             {
-              "texto": "No",
-              "frase": "el propietario ya no vive en la casa"
+              "texto": "No, ha fallecido",
+              "frase": "el propietario ha fallecido",
+              "resultado": "fallecido"
             }
           ]
         },
         {
-          "texto": "¿Quién reclama la deuda?",
+          "texto": "¿Tenéis algún acuerdo con el propietario para vivir en la casa?",
           "respuestas": [
             {
-              "texto": "El banco",
-              "frase": "la deuda la reclama el banco"
+              "texto": "Sí, un contrato firmado",
+              "frase": "tenéis un contrato firmado",
+              "añade": "Que tengáis un contrato firmado ayuda mucho. Lo revisamos para asegurarnos de que os protege como debe."
             },
             {
-              "texto": "Un fondo u otra empresa",
-              "frase": "la deuda la reclama un fondo u otra empresa"
+              "texto": "Solo un acuerdo de palabra",
+              "frase": "solo tenéis un acuerdo de palabra",
+              "añade": "Un acuerdo de palabra también puede tener valor, pero hay que poder demostrarlo. Revisamos qué pruebas tenéis de que vivís en la casa con su permiso."
+            },
+            {
+              "texto": "No hay ningún acuerdo",
+              "frase": "no tenéis ningún acuerdo",
+              "añade": "Aunque no haya ningún acuerdo, no estáis sin opciones. Estudiamos vuestra situación para ver cómo protegeros."
             },
             {
               "texto": "No lo sé",
               "etiquetas": [
                 "nolose"
-              ]
-            }
-          ]
-        },
-        {
-          "texto": "¿Qué os gustaría?",
-          "sinNoLoSe": true,
-          "respuestas": [
-            {
-              "texto": "Seguir viviendo en ella",
-              "frase": "queréis seguir viviendo en ella"
-            },
-            {
-              "texto": "Que la compre alguien de la familia",
-              "frase": "queréis que la compre alguien de la familia"
-            },
-            {
-              "texto": "Salir con un acuerdo",
-              "frase": "preferís salir con un acuerdo"
-            },
-            {
-              "texto": "No lo tenemos claro, que nos orientéis",
-              "frase": "queréis que os orientemos"
+              ],
+              "frase": "no sabes si tenéis algún acuerdo",
+              "añade": "Revisamos qué papeles tenéis para saber en qué situación estáis y cómo protegeros."
             }
           ]
         }
-      ]
+      ],
+      "cierre": "Contacta con nosotros. Lo analizamos todo y estudiamos a fondo todas las posibilidades.",
+      "resultados": {
+        "vivo": {
+          "nombre": "Familiar · Propietario en vida",
+          "titulo": "Hay que dejarlo todo bien atado con el propietario",
+          "texto": "Lo primero es contactar con el propietario y dejarlo todo bien documentado y bien hecho, para que nadie pueda echaros de la vivienda. Y si algún día decidís iros, que podamos exigir la máxima indemnización posible."
+        },
+        "fallecido": {
+          "nombre": "Familiar · Propietario fallecido",
+          "titulo": "Hay que reunir a los herederos",
+          "texto": "Lo primero es reunir a los herederos y preparar una estrategia para que podáis seguir viviendo en la casa o, si preferís iros, para que obtengáis la mayor indemnización posible.\n\nAunque no se pueda reunir a todos los herederos, si es vuestra vivienda habitual hay normativa que os protege frente a los desahucios de bancos, fondos e inversores."
+        }
+      },
+      "resultadoPorDefecto": "vivo"
     },
     "inquilino": {
       "frase": "vives de alquiler",

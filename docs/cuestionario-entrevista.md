@@ -188,3 +188,19 @@ Método acordado: de atrás hacia delante (primero las respuestas finales, despu
   nadie se quede con deuda, o recuperarla y recomprarla entre ellos (aunque sea hipotecándose o financiando). Si deciden
   no hacer nada, o no hay contacto con el propietario, que tenga claro que su patrimonio queda protegido; se reúne con
   uno de los abogados senior para buscar la mejor manera de protegerlo.
+
+### Avalista, corrección (2 ene 2027)
+- No se le pregunta «lo último que te ha llegado». Preguntas: relación con quien firmó la hipoteca, si sigue teniendo
+  relación con esa persona y si tiene patrimonio a su nombre que necesite proteger.
+
+---
+
+## Familiar del propietario (2 ene 2027, audio de Óscar)
+- Preguntas: qué relación tienes con el propietario; ¿está en vida o ha fallecido?; ¿tenéis un contrato firmado con el
+  propietario, o solo un acuerdo de palabra, o nada?
+- Si está en vida: hay que contactar con el propietario y dejarlo todo bien documentado y bien hecho para que nadie
+  pueda echarlos de la vivienda; y si deciden irse, poder exigir la máxima indemnización posible.
+- Si ha fallecido: hay que reunir a los herederos y establecer una estrategia para que puedan quedarse o para que
+  obtengan la mayor indemnización posible. Aunque no se pueda reunir a los herederos, si es su vivienda habitual, hay
+  normativa que les protege frente a los desahucios de fondos, bancos e inversores.
+- Cierre: contacta con nosotros, lo analizamos todo y estudiamos a fondo todas las posibilidades.
