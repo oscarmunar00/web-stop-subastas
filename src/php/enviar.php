@@ -146,7 +146,7 @@ $indicadores = $linea(campo('indicadores', 400));
 $respuestas  = campo('respuestas', 5000);
 
 $malos = mb_strlen($nombre) < 2 || !preg_match('/^[0-9+().\s-]{6,30}$/', $telefono) || !in_array($situacion, SITUACIONES, true) || !$acepta;
-if ($esDiag) $malos = $malos || mb_strlen($municipio) < 2 || $horario === '' || !in_array($valoracion, VALORACIONES, true);
+if ($esDiag) $malos = $malos || !in_array($valoracion, VALORACIONES, true);
 if ($malos) responder(false, 'datos', 422);
 
 $limite = comprobar_limites();
@@ -154,10 +154,11 @@ if ($limite !== '') responder(false, $limite, 429);
 
 /* ───────── Correo ───────── */
 $cuerpo = "Nueva petición de cita gratuita desde la web.\n\n"
-        . ($esDiag ? "VALORACIÓN INTERNA: $valoracion\n$indicadores\n\n" : '')
+        . ($esDiag ? "RESULTADO DEL CUESTIONARIO: $valoracion\n$indicadores\n\n" : '')
         . "Nombre: $nombre\n"
         . "Teléfono: $telefono\n"
-        . ($esDiag ? "Municipio: $municipio\nMejor horario para llamar: $horario\n" : '')
+        . ($esDiag && $municipio !== '' ? "Municipio: $municipio\n" : '')
+        . ($esDiag && $horario !== '' ? "Mejor horario para llamar: $horario\n" : '')
         . "Situación: $situacion\n"
         . "Formulario: " . ($esDiag ? 'Cuestionario «Tu situación»' : 'Página de contacto') . "\n"
         . "Fecha: " . date('d/m/Y H:i') . "\n\n"

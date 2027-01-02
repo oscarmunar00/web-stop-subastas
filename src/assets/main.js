@@ -398,7 +398,7 @@ document.documentElement.classList.remove('no-js');
         Q.respuestas.forEach((r, k) => {
           const b = boton(`${letra(k)}<span>${r.texto}</span>`);
           if (Array.isArray(previa) && previa.includes(k)) b.classList.add('is-previa');
-          b.addEventListener('click', () => { resp[i] = [k]; siguiente(); });
+          b.addEventListener('click', () => { resp[i] = [k]; if (r.fin) { resp.length = i + 1; resultado(); } else siguiente(); });
           opts.appendChild(b);
         });
       }
@@ -408,42 +408,26 @@ document.documentElement.classList.remove('no-js');
       scrollArriba();
     };
 
-    // Puntuación interna (reglas en diagnostico.json → «puntuacion»). El visitante no la ve.
+    // Resultado (reglas en diagnostico.json): Particular → Urgente → Hay que verlo → A tiempo.
     const valorar = () => {
       const P = D.perfiles[perfil];
-      const R = D.puntuacion;
-      const etiquetas = [];
-      let dudas = 0;
-      P.preguntas.forEach((Q, j) => {
-        const r = resp[j];
-        if (!Array.isArray(r)) return;
-        const et = r.flatMap((k) => Q.respuestas[k].etiquetas);
-        if (et.includes('nolose') || et.includes('otra')) dudas++;
-        etiquetas.push(...et);
-      });
-      const tiene = (x) => etiquetas.includes(x);
-      const num = (pref) => { const e = etiquetas.find((x) => x.startsWith(pref)); return e ? Number(e.slice(pref.length)) : null; };
-      const deuda = num('deuda-hasta:');
-      const valor = num('valor-desde:');
-      const patrimonio = tiene('patrimonio') || (deuda !== null && valor !== null && valor >= deuda);
-      const urgencia = tiene('urgencia-alta') ? 'alta' : tiene('urgencia-media') ? 'media' : 'baja';
-      const acreedor = tiene('acreedor-fondo') ? 'fondo o gestora' : tiene('acreedor-banco') ? 'banco original' : tiene('acreedor-particular') ? 'particular' : 'sin dato';
-      const capacidad = tiene('capacidad-si') ? 'sí' : tiene('capacidad-no') ? 'ahora no' : 'sin dato';
-      const encajeBajo = tiene('vacia') && tiene('capacidad-no');
-      const puntos = Object.entries(R.puntos).reduce((n, [k, v]) => n + ((k === 'patrimonio' ? patrimonio : tiene(k)) ? v : 0), 0);
-      const proporcion = dudas / P.preguntas.length;
-      const clave = encajeBajo ? 'casoParticular'
-        : urgencia === 'alta' ? 'prioritario'
-        : proporcion >= R.casoParticularDesde ? 'casoParticular'
-        : puntos >= R.interesanteDesde ? 'interesante' : 'seguimiento';
-      const indicadores = [`Urgencia: ${urgencia}`, `Patrimonio a proteger: ${patrimonio ? 'sí' : 'no'}`, `Acreedor: ${acreedor}`, `Capacidad de pago: ${capacidad}`,
-        `Encaje: ${encajeBajo ? 'bajo (vivienda vacía y sin capacidad de pago)' : 'normal'}`, `Puntos: ${puntos}`, `«No lo sé» u «Otra»: ${dudas} de ${P.preguntas.length}`].join(' · ');
+      const elegidas = P.preguntas.map((Q, j) => (Array.isArray(resp[j]) ? resp[j].map((k) => Q.respuestas[k]) : []));
+      const todas = elegidas.flat();
+      const dudas = elegidas.filter((rs) => rs.some((r) => r.etiquetas.includes('nolose'))).length;
+      const claveDuda = P.preguntas.some((Q, j) => Q.clave && elegidas[j].some((r) => r.etiquetas.includes('nolose')));
+      const clave = todas.some((r) => r.fin === 'particular') ? 'particular'
+        : todas.some((r) => r.nivel === 'urgente') ? 'urgente'
+        : (claveDuda || dudas >= 2) ? 'verlo' : 'aTiempo';
+      // «Nos cuentas que eres el propietario, que tienes fecha de subasta y que te reclama un fondo.»
+      const frases = [P.frase, ...todas.map((r) => r.frase)].filter(Boolean);
+      const resumen = frases.length ? `${D.introResumen} ${frases.length > 1 ? frases.slice(0, -1).join(', que ') + ' y que ' + frases[frases.length - 1] : frases[0]}.` : '';
       const respuestas = P.preguntas.map((Q, j) => {
         const r = resp[j];
         const txt = r && !Array.isArray(r) ? r.anio : (r || []).map((k) => Q.respuestas[k].plano).join(', ');
-        return `${j + 1}. ${Q.plano}\n   → ${txt || '—'}`;
-      }).join('\n');
-      return { clave, indicadores, respuestas };
+        return resp[j] === undefined ? '' : `${j + 1}. ${Q.plano}\n   → ${txt || '—'}`;
+      }).filter(Boolean).join('\n');
+      const aPlano = (h) => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent; };
+      return { clave, resumen, indicadores: aPlano(resumen), respuestas };
     };
 
     const resultado = () => {
@@ -451,8 +435,12 @@ document.documentElement.classList.remove('no-js');
       const v = valorar();
       const R = D.resultados[v.clave];
       $$('[data-diag-perfil]', diag).forEach((el) => { el.innerHTML = P.titulo; });
+      $('[data-diag-rt]', diag).innerHTML = R.titulo;
+      const res = $('[data-diag-resumen]', diag);
+      res.innerHTML = v.clave === 'particular' ? '' : v.resumen; res.hidden = !res.innerHTML;
       $('[data-diag-texto]', diag).innerHTML = R.texto;
       $('[data-diag-pagina]', diag).href = P.pagina;
+      panels.resultado.dataset.nivel = v.clave;
       const f = $('#form-diag');
       if (f) {
         $('[data-diag-situacion]', f).value = P.plano;

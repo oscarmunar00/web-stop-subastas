@@ -90,7 +90,10 @@ Nada se inventa:
   - titular «Que gane ~~el banco~~ tu familia», con la palabra tachada rotando entre el banco, el fondo buitre y el inversor;
   - cédula del juzgado pequeña, en segundo plano;
   - franja «Nuestro compromiso», que se repite en Quiénes somos y en el perfil 6.
-- Cuestionario «Tu situación» completo:
+- **2 ene 2027 — Cuestionario corto**: de 3 a 4 preguntas por caso, resultado con resumen de lo contado y 4 mensajes
+  (Urgente, Hay que verlo, A tiempo, Particular); formulario con nombre y teléfono. Probados los 6 casos. Pendiente: que
+  el cliente revise preguntas y textos.
+- Cuestionario «Tu situación» completo (versión anterior, sustituida el 2 ene 2027):
   - 6 perfiles, bloques comunes, una pregunta por pantalla, «No lo sé» en todas;
   - resultado según la puntuación interna;
   - datos de contacto al final;

@@ -168,8 +168,7 @@ function formulario(c, id = 'form-cita', { titulo = true, diag = false } = {}) {
     <input type="hidden" name="valoracion" value="" data-diag-valoracion>
     <input type="hidden" name="indicadores" value="" data-diag-indicadores>
     <input type="hidden" name="respuestas" value="" data-diag-respuestas>
-    <div class="form__row">${campo('municipio', F.municipio, 'autocomplete="address-level2"')}${campo('nombre', F.nombre, 'autocomplete="name"')}</div>
-    <div class="form__row">${campo('telefono', F.telefono, 'type="tel" autocomplete="tel" inputmode="tel"')}${campo('horario', F.horario)}</div>
+    <div class="form__row">${campo('nombre', F.nombre, 'autocomplete="name"')}${campo('telefono', F.telefono, 'type="tel" autocomplete="tel" inputmode="tel"')}</div>
     <div class="field"><label for="${id}-mensaje">${t(F.mensajeDiag)} <span class="opt">${t(F.opcional)}</span></label><textarea id="${id}-mensaje" name="mensaje" rows="3"></textarea></div>` : `
     <div class="form__row">${campo('nombre', F.nombre, 'autocomplete="name"')}${campo('telefono', F.telefono, 'type="tel" autocomplete="tel" inputmode="tel"')}</div>
     <div class="field"><label for="${id}-perfil">${t(F.perfil)}</label>
@@ -349,19 +348,19 @@ const preguntasPerfil = (id) => (DIAG.perfiles[id]?.preguntas || []).map((q) => 
   return { ...base, ...q };
 });
 for (const x of PERFILES) {
-  for (const q of preguntasPerfil(x.id)) if (!q.respuestas.some((r) => (r.etiquetas || []).includes('nolose'))) console.warn(`⚠ diagnostico.json: «${q.texto}» (${x.id}) no tiene «No lo sé».`);
+  for (const q of preguntasPerfil(x.id)) if (!q.sinNoLoSe && !q.respuestas.some((r) => (r.etiquetas || []).includes('nolose'))) console.warn(`⚠ diagnostico.json: «${q.texto}» (${x.id}) no tiene «No lo sé».`);
 }
 // Cuestionario «Tu situación»: el mismo componente en /tu-situacion/ y, con casillas compactas, en la portada.
 function cuestionario(c, { portada = false } = {}) {
   // Datos que usa el cuestionario en el navegador (textos ya convertidos a HTML).
   const datos = {
     textos: { progreso: TS.preguntas.progreso, varias: t(TS.preguntas.varias), continuar: t(TS.preguntas.continuar), anio: t(TS.preguntas.anio) },
-    puntuacion: DIAG.puntuacion,
-    resultados: Object.fromEntries(Object.entries(DIAG.resultados).map(([k, v]) => [k, { nombre: plano(v.nombre), texto: p(v.texto) }])),
+    introResumen: t(DIAG.introResumen),
+    resultados: Object.fromEntries(Object.entries(DIAG.resultados).map(([k, v]) => [k, { nombre: plano(v.nombre), titulo: t(v.titulo), texto: p(v.texto) }])),
     perfiles: Object.fromEntries(PERFILES.map((x) => [x.id, {
-      titulo: t(x.titulo), plano: plano(x.titulo), pagina: c.u(`/tu-situacion/${x.id}/`),
-      preguntas: preguntasPerfil(x.id).map((q) => ({ texto: t(q.texto), plano: plano(q.texto), tipo: q.tipo || 'una',
-        respuestas: q.respuestas.map((r) => ({ texto: t(r.texto), plano: plano(r.texto), etiquetas: r.etiquetas || [] })) })),
+      titulo: t(x.titulo), plano: plano(x.titulo), pagina: c.u(`/tu-situacion/${x.id}/`), frase: t(DIAG.perfiles[x.id]?.frase || ''),
+      preguntas: preguntasPerfil(x.id).map((q) => ({ texto: t(q.texto), plano: plano(q.texto), tipo: q.tipo || 'una', clave: !!q.clave,
+        respuestas: q.respuestas.map((r) => ({ texto: t(r.texto), plano: plano(r.texto), etiquetas: r.etiquetas || [], frase: r.frase ? t(r.frase) : '', nivel: r.nivel || '', fin: r.fin || '' })) })),
     }])),
   };
   const R = TS.resultado;
@@ -391,6 +390,7 @@ function cuestionario(c, { portada = false } = {}) {
       <div class="diag__panel" data-panel="resultado" hidden>
         <p class="kicker">${t(R.etiqueta)} · <span data-diag-perfil></span></p>
         <h2 class="diag__t" tabindex="-1" data-diag-rt>${t(TS.pasos[2])}</h2>
+        <p class="resultado__resumen" data-diag-resumen hidden></p>
         <div class="resultado__texto" data-diag-texto></div>
         <div class="resultado__aviso">${icon('info', 18)} <div>${p(R.aviso)}</div></div>
         <div class="resultado__cita">

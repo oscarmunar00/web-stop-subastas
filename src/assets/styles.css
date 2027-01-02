@@ -1120,3 +1120,11 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
   .phero__resumen { display: flex; align-items: flex-start; border: 0; border-radius: 0; background: none; padding: 0; line-height: 1.45; text-wrap: pretty; }
   .phero__resumen .ico { margin-top: 2px; }
 }
+
+/* Cuestionario corto (2 ene 2027): resumen de lo que ha contado el visitante y variantes del resultado */
+.resultado__resumen { margin: 0 0 18px; max-width: 62ch; font-size: 1.02rem; line-height: 1.55; color: var(--gris-6); }
+.diag__panel[data-nivel="urgente"] .resultado__directo,
+.diag__panel[data-nivel="particular"] .resultado__directo { order: -1; margin-top: 0; padding-top: 0; border-top: 0; }
+.diag__panel[data-nivel="particular"] .resultado__cita > :not(.resultado__directo),
+.diag__panel[data-nivel="particular"] .resultado__aviso { display: none; }
+.diag__panel[data-panel="resultado"] > .kicker { flex-wrap: wrap; row-gap: 2px; }

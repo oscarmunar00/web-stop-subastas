@@ -27,7 +27,7 @@ const MAX_POR_DIA    = 6;      // envíos por IP en 24 horas
 const MAX_TOTAL_DIA  = 150;    // envíos de toda la web en 24 horas (protege el cupo de correo)
 const SEGUNDOS_MIN   = 3;                    // un humano tarda más que esto en rellenar el formulario
 const SITUACIONES    = ['Soy el propietario', 'Soy el ex propietario', 'Soy avalista', 'Soy familiar del propietario', 'Soy inquilino', 'Vivo en la vivienda sin contrato y quiero regularizar mi situación', 'Otra situación'];
-const VALORACIONES   = ['Prioritario', 'Interesante', 'Seguimiento', 'Caso particular'];
+const VALORACIONES   = ['Particular', 'URGENTE', 'Hay que verlo', 'A tiempo'];
 const TEXTOS         = ['ok' => 'Recibido. Te contactamos en menos de 24 h.', 'datos' => 'Revisa los datos marcados y la casilla de privacidad.', 'limite' => 'Ya hemos recibido varias peticiones desde tu conexión. Si es urgente, llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.', 'saturado' => 'No hemos podido enviar tu petición. Llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.', 'envio' => 'No hemos podido enviar tu petición. Llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.', 'error' => 'No hemos podido enviar tu petición. Llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.'];
 
 /* ───────── Respuesta: JSON para la web (JavaScript) o página sencilla si el navegador no usa JavaScript ───────── */
@@ -146,7 +146,7 @@ $indicadores = $linea(campo('indicadores', 400));
 $respuestas  = campo('respuestas', 5000);
 
 $malos = mb_strlen($nombre) < 2 || !preg_match('/^[0-9+().\s-]{6,30}$/', $telefono) || !in_array($situacion, SITUACIONES, true) || !$acepta;
-if ($esDiag) $malos = $malos || mb_strlen($municipio) < 2 || $horario === '' || !in_array($valoracion, VALORACIONES, true);
+if ($esDiag) $malos = $malos || !in_array($valoracion, VALORACIONES, true);
 if ($malos) responder(false, 'datos', 422);
 
 $limite = comprobar_limites();
@@ -154,10 +154,11 @@ if ($limite !== '') responder(false, $limite, 429);
 
 /* ───────── Correo ───────── */
 $cuerpo = "Nueva petición de cita gratuita desde la web.\n\n"
-        . ($esDiag ? "VALORACIÓN INTERNA: $valoracion\n$indicadores\n\n" : '')
+        . ($esDiag ? "RESULTADO DEL CUESTIONARIO: $valoracion\n$indicadores\n\n" : '')
         . "Nombre: $nombre\n"
         . "Teléfono: $telefono\n"
-        . ($esDiag ? "Municipio: $municipio\nMejor horario para llamar: $horario\n" : '')
+        . ($esDiag && $municipio !== '' ? "Municipio: $municipio\n" : '')
+        . ($esDiag && $horario !== '' ? "Mejor horario para llamar: $horario\n" : '')
         . "Situación: $situacion\n"
         . "Formulario: " . ($esDiag ? 'Cuestionario «Tu situación»' : 'Página de contacto') . "\n"
         . "Fecha: " . date('d/m/Y H:i') . "\n\n"

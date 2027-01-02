@@ -299,7 +299,15 @@ Si algo de la web contradice este archivo, manda este archivo.
 - **Sistema de trabajo (15 dic 2026, palabras del cliente)**: dos salidas principales. O te quedas / recuperas la
   vivienda porque te negociamos la deuda y puedes pagarla, o te conseguimos el mejor acuerdo para que te vayas con el
   dinero en el bolsillo. El cliente no quiere explicarlo en la web general: va en el resultado de cada cuestionario y en
-  las guías. El cuestionario se va a rehacer: al cliente no le gusta cómo están separadas las preguntas.
+  las guías.
+- **Cuestionario corto (2 ene 2027, el cliente pidió la versión más profesional y aprobó montarla para revisarla)**:
+  de 3 a 4 preguntas por caso, una por pantalla, sin datos personales ni cantidades. El resultado no adivina la solución:
+  repite lo que ha contado («Nos cuentas que…») y da uno de 4 mensajes (Urgente si hay fecha de subasta, de lanzamiento
+  o embargo; Hay que verlo si no sabe el último papel o contesta «No lo sé» 2 veces; A tiempo; y Particular si en el caso
+  6 la vivienda es de un particular: aviso de ocupación, sin formulario). Formulario: nombre, teléfono y mensaje opcional.
+  El correo llega con la etiqueta del resultado en el asunto. Textos en `contenido/diagnostico.json` (PROPUESTA; el
+  cliente los está revisando). Lo que contó Óscar del propietario (deber más de lo que vale, Segunda Oportunidad…) va a
+  las guías y a las páginas de cada situación, no al cuestionario.
 - WhatsApp (6 dic 2026): enlace directo (wa.me) en un botón flotante en todas las páginas, en el pie y junto a los
   formularios. Número de la empresa, sin datos personales de Óscar.
 - Teléfono visible en toda la web (7 dic 2026): en la cabecera (número en pantallas anchas, icono en las demás), en la
