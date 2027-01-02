@@ -1,3 +1,5 @@
+// Fecha de la última vez que se pasaron los cambios del cliente a la web (2 ene 2027)
+const APLICADOS_HASTA = '2027-01-02T02:10:00Z';
 // STOP Subastas — modo edición de la vista previa (solo en el artefacto de Claude, nunca en la web de Hostinger).
 // Óscar pulsa «Editar textos», cambia cualquier texto en la misma página y el cambio se guarda solo.
 // Después le dice a Claude «aplica mis cambios»: Claude los pasa a contenido/*.json y publica.
@@ -158,6 +160,8 @@
       snap.docs.forEach((d) => {
         const c = d.data();
         if (c.estado !== 'pendiente') return;
+        // Los cambios anteriores a la última vez que se aplicaron ya están en la web (o se descartaron): no se vuelven a pintar
+        if (!c.fecha || c.fecha < APLICADOS_HASTA) return;
         const el = bloques.find((x) => x.dataset.edOrig === c.original);
         if (!el) return;
         ponerTexto(el, c.nuevo); el.classList.add('ed-cambiado');
