@@ -1106,5 +1106,5 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .canal2--mail a { display: inline-flex; align-items: center; gap: 8px; color: var(--tinta); font-weight: 700; text-decoration: none; word-break: break-word; }
 .canal2--mail a .ico { color: var(--granate); flex: none; }
 .canal2--mail a:hover { color: var(--granate); text-decoration: underline; }
-.canal2__num { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-.canal2__quien { font: 600 .95rem var(--sans); color: var(--gris-6); letter-spacing: 0; }
+.canal2__num span { display: block; }
+.canal2__quien { margin-bottom: 2px; }
