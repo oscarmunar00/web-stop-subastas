@@ -153,3 +153,20 @@ Método acordado: de atrás hacia delante (primero las respuestas finales, despu
   actuar para asegurarse de que se aplica y conseguir las mejores condiciones.
 - **Horario de atención**: de 9 de la mañana a 8 de la noche. Fuera de ese horario, la línea de WhatsApp está abierta
   24 horas (sin garantizar respuesta inmediata).
+
+---
+
+## Ex propietario (2 ene 2027, audio de Óscar)
+
+- Quedarse con un alquiler o recomprar la casa es real. Como vive en la casa y tiene la posesión (un derecho con valor
+  económico), casi siempre compra por debajo del precio de mercado o consigue un alquiler en mejores condiciones.
+- Se da por hecho que el ex propietario vive en la casa y que es su vivienda habitual (si no, no llamaría). No se
+  pregunta. (Al propietario sí, porque puede tenerla alquilada o ser segunda residencia.)
+- Con fecha de lanzamiento: que contacte lo antes posible, como el propietario con subasta, para intentar que se le
+  aplique la normativa de vulnerables. Se puede mencionar la norma de suspensión de lanzamientos de ejecutados
+  hipotecarios.
+- Quiere mencionar las normas favorables en las que se apoyan (a propietarios, ex propietarios…), para que el visitante
+  pueda comprobar que son reales.
+- Da igual quién se quedó la casa (banco, fondo o inversor): hace lo mismo. Defiende su derecho, que no le echen y, si
+  decide irse por voluntad propia, que le den una indemnización mucho mayor de la que le ofrecerían. Eslogan: que el
+  negocio lo haga tu familia, no un banco, un fondo o un inversor. Él hace los números.

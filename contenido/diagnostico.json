@@ -154,45 +154,9 @@
       "resultadoPorDefecto": "noSabe"
     },
     "ex-propietario": {
-      "frase": "la vivienda era tuya",
+      "_ayuda": "Cuestionario del ex propietario (entrevista con Óscar, 2 ene 2027). Se da por hecho que vive en la casa y que es su vivienda habitual. Misma mecánica que el propietario.",
+      "frase": "eres el ex propietario y sigues viviendo en la casa",
       "preguntas": [
-        {
-          "texto": "¿Sigues viviendo en la vivienda?",
-          "sinNoLoSe": true,
-          "respuestas": [
-            {
-              "texto": "Sí",
-              "frase": "sigues viviendo en ella"
-            },
-            {
-              "texto": "No, pero me siguen reclamando deuda",
-              "frase": "ya no vives en ella"
-            }
-          ]
-        },
-        {
-          "texto": "¿De quién es ahora la vivienda?",
-          "respuestas": [
-            {
-              "texto": "Del banco",
-              "frase": "ahora es del banco"
-            },
-            {
-              "texto": "De un fondo",
-              "frase": "ahora es de un fondo"
-            },
-            {
-              "texto": "De un inversor o un particular",
-              "frase": "ahora es de un inversor o un particular"
-            },
-            {
-              "texto": "No lo sé",
-              "etiquetas": [
-                "nolose"
-              ]
-            }
-          ]
-        },
         {
           "texto": "¿Qué es lo último que te ha llegado?",
           "clave": true,
@@ -202,43 +166,23 @@
               "frase": "todavía no te ha llegado nada"
             },
             {
-              "texto": "Una carta o una visita del nuevo dueño",
-              "frase": "te ha llegado una carta o una visita del nuevo dueño",
-              "si": [
-                0,
-                0
-              ]
+              "texto": "Cartas, llamadas o visitas del nuevo dueño",
+              "frase": "te han llegado cartas, llamadas o visitas del nuevo dueño"
             },
             {
-              "texto": "Una reclamación de la deuda que queda",
-              "frase": "te reclaman la deuda que queda",
-              "si": [
-                0,
-                1
-              ]
+              "texto": "Una oferta de dinero por entregar las llaves",
+              "frase": "te han ofrecido dinero por entregar las llaves",
+              "añade": "No firmes nada ni entregues las llaves sin que revisemos la oferta. Lo primero que te ofrecen suele estar muy por debajo de lo que vale que salgas de tu casa."
             },
             {
-              "texto": "Una notificación del juzgado",
-              "frase": "te ha llegado una notificación del juzgado",
-              "nivel": "urgente"
+              "texto": "Un papel del juzgado para dejar la vivienda",
+              "frase": "te ha llegado un papel del juzgado para dejar la vivienda",
+              "añade": "Que te haya llegado un papel del juzgado no significa que tengas que irte ya. Todavía hay margen para negociar, pero conviene moverse cuanto antes."
             },
             {
-              "texto": "Una fecha para dejar la vivienda",
-              "frase": "tienes fecha para dejar la vivienda",
-              "nivel": "urgente",
-              "si": [
-                0,
-                0
-              ]
-            },
-            {
-              "texto": "Un embargo de nómina o de cuentas",
-              "frase": "te han embargado la nómina o las cuentas",
-              "nivel": "urgente",
-              "si": [
-                0,
-                1
-              ]
+              "texto": "Una fecha de lanzamiento (el día para dejar la vivienda)",
+              "frase": "tienes fecha de lanzamiento",
+              "fin": "lanzamiento"
             },
             {
               "texto": "No lo sé",
@@ -253,24 +197,92 @@
           "sinNoLoSe": true,
           "respuestas": [
             {
-              "texto": "Quedarme o recuperarla",
-              "frase": "quieres quedarte o recuperarla"
+              "texto": "Quedarme en mi casa",
+              "frase": "quieres quedarte en tu casa",
+              "resultado": "quedarse"
             },
             {
-              "texto": "Salir con el mejor acuerdo",
-              "frase": "prefieres salir con el mejor acuerdo"
+              "texto": "Irme con el mejor acuerdo",
+              "frase": "prefieres irte con el mejor acuerdo",
+              "resultado": "salir"
             },
             {
-              "texto": "Quitarme la deuda que queda",
-              "frase": "quieres quitarte la deuda que queda"
+              "texto": "No lo tengo claro",
+              "frase": "todavía no tienes claro qué hacer",
+              "resultado": "noClaro"
+            }
+          ]
+        },
+        {
+          "texto": "¿Te siguen reclamando parte de la deuda?",
+          "respuestas": [
+            {
+              "texto": "Sí",
+              "frase": "te siguen reclamando parte de la deuda",
+              "añade": "Si te siguen reclamando deuda, la Ley de Segunda Oportunidad puede permitir que te quedes sin ella. Hay que estudiar bien tus números antes de decidirlo."
             },
             {
-              "texto": "No lo tengo claro, que me orientéis",
-              "frase": "quieres que te orientemos"
+              "texto": "No",
+              "frase": "no te reclaman deuda"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ],
+              "frase": "no sabes si te siguen reclamando deuda",
+              "añade": "Conviene revisar si sigue habiendo deuda a tu nombre. Si la hay, la Ley de Segunda Oportunidad puede permitir que te quedes sin ella."
+            }
+          ]
+        },
+        {
+          "texto": "¿En tu casa vive algún menor, alguna persona mayor o con discapacidad, o tenéis ingresos bajos?",
+          "respuestas": [
+            {
+              "texto": "Sí",
+              "frase": "en tu familia hay personas especialmente protegidas o ingresos bajos",
+              "añade": "Que en tu casa viva alguien especialmente protegido, o que tengáis ingresos bajos, cuenta mucho. La Ley 1/2013, de protección a los deudores hipotecarios, permite suspender el lanzamiento de la vivienda habitual de las familias vulnerables. Nos aseguramos de que se te aplique."
+            },
+            {
+              "texto": "No",
+              "frase": "no hay menores, mayores ni ingresos bajos en casa"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ],
+              "frase": "no sabes si se te puede considerar vulnerable"
             }
           ]
         }
-      ]
+      ],
+      "cierre": "Da igual quién se haya quedado la casa, un banco, un fondo o un inversor. Defendemos tu derecho a no quedarte en la calle y hacemos los números para que el negocio lo haga tu familia y no ellos. Hay normativa que protege a quien ha perdido su vivienda, y nos apoyamos en ella. Reunámonos para preparar la estrategia.",
+      "resultados": {
+        "lanzamiento": {
+          "nombre": "URGENTE · Fecha de lanzamiento",
+          "titulo": "Tienes fecha para dejar tu casa. Hay que moverse ya",
+          "urgente": true,
+          "sinCierre": true,
+          "texto": "Con fecha de lanzamiento no sirven las respuestas genéricas y el tiempo no sobra. La Ley 1/2013, de protección a los deudores hipotecarios, permite suspender el lanzamiento de la vivienda habitual de las familias vulnerables. Pero hay que pedirlo a tiempo y con la documentación correcta.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
+        },
+        "quedarse": {
+          "nombre": "Ex propietario · Quiere quedarse",
+          "titulo": "Puedes seguir en tu casa",
+          "texto": "Aunque la vivienda ya no esté a tu nombre, puedes seguir en ella con un alquiler o recuperarla comprándola. Vivir en la casa te da fuerza para negociar, porque el nuevo dueño necesita que salgas para sacar la vivienda al mercado. Por eso suele aceptar vender por debajo de su precio o un alquiler en mejores condiciones."
+        },
+        "salir": {
+          "nombre": "Ex propietario · Quiere irse",
+          "titulo": "Si te vas, que sea cuando tú decidas y bien pagado",
+          "texto": "Vivir en la casa tiene valor económico, porque el nuevo dueño no puede venderla ni alquilarla mientras sigas en ella. Negociamos para que te vayas cuando tú lo decidas y con una indemnización mucho mayor que la que te ofrecerían."
+        },
+        "noClaro": {
+          "nombre": "Ex propietario · No lo tiene claro",
+          "titulo": "Vivir en tu casa tiene valor",
+          "texto": "Vivir en la casa te da fuerza para negociar, porque el nuevo dueño no puede venderla ni alquilarla mientras sigas en ella. Puedes quedarte con un alquiler o recuperarla comprándola, normalmente por debajo de su precio. O puedes irte cuando tú lo decidas, con una indemnización mucho mayor que la que te ofrecerían."
+        }
+      },
+      "resultadoPorDefecto": "noClaro"
     },
     "avalista": {
       "frase": "avalaste la hipoteca de otra persona",

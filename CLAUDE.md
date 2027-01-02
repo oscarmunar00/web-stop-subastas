@@ -320,6 +320,11 @@ Si algo de la web contradice este archivo, manda este archivo.
   situación, arriba el cuestionario (eliges caso y respondes) y debajo «Lo que suele pasar en cada caso» con «Analiza tu
   caso» (abre el cuestionario de ese caso) y «Todo sobre tu caso»; en la página de cada caso, la sección «Analiza tu caso»
   con su cuestionario. Todos terminan en el resultado y el formulario. Esto sustituye a «Sin cuestionario».
+- **Ex propietario hecho (2 ene 2027)**: se da por hecho que vive en la casa (no se pregunta). 4 preguntas (lo último que
+  ha llegado, qué quiere, si le reclaman deuda, si hay personas vulnerables o ingresos bajos) y 4 resultados (fecha de
+  lanzamiento → «llámanos ahora»; quedarse; irse; no lo tiene claro). Idea clave del cliente: vivir en la casa (la
+  posesión) tiene valor económico; da igual quién se quedó la casa. Se citan normas reales (Ley 1/2013, Segunda
+  Oportunidad); el cliente quiere ir mencionando la normativa que les protege.
 - **Horario de atención (2 ene 2027, el cliente)**: lunes a viernes de 9:00 a 20:00, sábados de 10:00 a 14:00; WhatsApp
   abierto las 24 horas (sin garantizar respuesta inmediata). sitio.json → empresa.horario. Sale en Contacto y en el pie.
 - **Cuestionario corto (2 ene 2027, SUSTITUIDO el mismo día por la entrada anterior)**:
