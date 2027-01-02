@@ -335,6 +335,9 @@ Si algo de la web contradice este archivo, manda este archivo.
   lanzamiento → «llámanos ahora»; quedarse; irse; no lo tiene claro). Idea clave del cliente: vivir en la casa (la
   posesión) tiene valor económico; da igual quién se quedó la casa. Se citan normas reales (Ley 1/2013, Segunda
   Oportunidad); el cliente quiere ir mencionando la normativa que les protege.
+- **Propietario, ajustes aprobados (2 ene 2027)**: «Cartas, llamadas o visitas del banco»; pregunta del valor «Si vendieras
+  hoy tu casa, ¿te llegaría para pagar toda la hipoteca?»; el texto de «otras deudas» cambia según el resultado
+  (respuesta → añadePor). El cliente aprobó todos los textos del propietario.
 - **Avalista hecho (2 ene 2027)**: 3 preguntas (pedido por el cliente: relación con quien firmó la hipoteca, si sigue
   teniendo relación, si tiene patrimonio que proteger; no se pregunta lo último que ha llegado) y 3 resultados (con contacto → reunión con el propietario; sin contacto → proteger su
   patrimonio con un abogado colaborador senior; sin bienes → Segunda Oportunidad). Cierre: la cláusula abusiva que
