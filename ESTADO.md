@@ -52,6 +52,7 @@ Nada se inventa:
 - **2 ene 2027 — Reseñas fuera**: el cliente pidió quitar el apartado de reseñas de toda la web (portada y caja de Contacto). sitio.json → resenas.mostrar false; se recupera poniéndolo en true.
 - **2 ene 2027 — Apertura de la portada con el logo original**: el logo tal cual (colores de las tarjetas) sobre blanco; al deslizar, la vista entra por la señal STOP y la portada aparece a través del octógono. Sin borrosidad al crecer; probado con rueda (ordenador) y toque (móvil).
 - **2 ene 2027 — Pie**: logo en versión para fondo oscuro sin recuadro blanco, columna «Dónde atendemos» (Alicante, Cómo llegar) y móvil más compacto.
+- **2 ene 2027 — Contacto**: entradilla sin la coma sobrante, garantías propias en el recuadro granate (contacto.json → garantias, con «Cita online en toda España o presencial en Alicante») y fuera la línea repetida de titular, CIF y domicilio bajo el recuadro.
 - **8 dic 2026 — Quiénes somos rehecha**: foto del despacho en la cabecera, nota del fundador, equipo de 4 (2 fichas
   PENDIENTES) y mapa de Google directo en la vista previa en Chrome. Fotos nuevas que se pueden subir desde la vista
   previa: cabecera, 4 del equipo. HTML suelto: `sueltos/STOP Subastas - quienes somos.html`.

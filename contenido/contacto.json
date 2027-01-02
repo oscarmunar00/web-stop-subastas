@@ -6,7 +6,12 @@
   },
   "etiqueta": "Contacto",
   "titulo": "Cuéntanos tu caso.",
-  "entradilla": "Rellena el formulario o escríbenos por WhatsApp. Te contactamos en menos de 24 horas, y la primera cita es gratuita.",
+  "entradilla": "Rellena el formulario o escríbenos por WhatsApp. Te contactamos en menos de 24 horas y la primera cita es gratuita.",
+  "garantias": [
+    "Primera cita gratuita",
+    "Te llamamos en menos de 24 h",
+    "Cita online en toda España o presencial en Alicante"
+  ],
   "canales": {
     "titulo": "Otras formas de contactar",
     "telefono": "Teléfono",

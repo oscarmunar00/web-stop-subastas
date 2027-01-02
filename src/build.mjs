@@ -631,9 +631,8 @@ add('/contacto/', (c) => {
         ${canal('mail', K.correo, E.correo, `mailto:${E.correo}`)}
       </ul>
     </div>
-    <div class="aside__card aside__card--cita">${garantias('garantias--claro')}</div>
+    <div class="aside__card aside__card--cita">${CO.garantias ? `<ul class="garantias garantias--claro">${CO.garantias.map((g) => `<li>${icon('check', 18)} ${t(g)}</li>`).join('')}</ul>` : garantias('garantias--claro')}</div>
     ${resumenResenas('g-resumen--aside')}
-    <address class="aside__addr">${esc(E.titular)} · CIF ${esc(E.cif)}<br>${esc(E.domicilio)}</address>
   </aside>
 </div>
 ${ubicacion(c, 'ubic-t', 'sec--suave', false)}`,
