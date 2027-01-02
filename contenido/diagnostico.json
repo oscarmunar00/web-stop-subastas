@@ -1,10 +1,11 @@
 {
-  "_ayuda": "Cuestionario de /tu-situacion/ y de la portada (versión corta, 2 ene 2027; PROPUESTA de Claude por revisar con el cliente). Cada perfil lleva entre 3 y 4 preguntas, una por pantalla. En cada respuesta: 'texto' es lo que ve el visitante; 'frase' es lo que se repite en el resumen del resultado («Nos cuentas que …»; sin frase, no sale); 'nivel': 'urgente' hace que el resultado sea Urgente; 'fin': 'particular' corta el cuestionario y muestra el resultado Particular (aviso de ocupación). 'etiquetas': ['nolose'] marca el «No lo sé». La pregunta con 'clave': true es «¿Qué es lo último que te ha llegado?»: si contesta «No lo sé» ahí, o en 2 o más preguntas, sale «Hay que verlo». 'sinNoLoSe': true en las preguntas en las que «No lo sé» no tiene sentido. Orden del resultado: Particular → Urgente → Hay que verlo → A tiempo. El 'nombre' de cada resultado es la etiqueta del correo que llega a contacto@stopsubastas.com; el visitante ve 'titulo' y 'texto'. Todo papel del juzgado cuenta como urgente (suele haber plazos cortos para oponerse); «A tiempo» es solo para quien aún no tiene nada en el juzgado. 'si': [pregunta, respuesta] (contando desde 0) hace que esa respuesta solo salga si antes se eligió esa otra respuesta.",
+  "_ayuda": "Cuestionario de /tu-situacion/ y de la portada (versión corta, 2 ene 2027; PROPUESTA de Claude por revisar con el cliente). Cada perfil lleva entre 3 y 4 preguntas, una por pantalla. En cada respuesta: 'texto' es lo que ve el visitante; 'frase' es lo que se repite en el resumen del resultado («Nos cuentas que …»; sin frase, no sale); 'nivel': 'urgente' hace que el resultado sea Urgente; 'fin': 'particular' corta el cuestionario y muestra el resultado Particular (aviso de ocupación). 'etiquetas': ['nolose'] marca el «No lo sé». La pregunta con 'clave': true es «¿Qué es lo último que te ha llegado?»: si contesta «No lo sé» ahí, o en 2 o más preguntas, sale «Hay que verlo». 'sinNoLoSe': true en las preguntas en las que «No lo sé» no tiene sentido. Orden del resultado: Particular → Urgente → Hay que verlo → A tiempo. El 'nombre' de cada resultado es la etiqueta del correo que llega a contacto@stopsubastas.com; el visitante ve 'titulo' y 'texto'. Todo papel del juzgado cuenta como urgente (suele haber plazos cortos para oponerse); «A tiempo» es solo para quien aún no tiene nada en el juzgado. 'si': [pregunta, respuesta] (contando desde 0) hace que esa respuesta solo salga si antes se eligió esa otra respuesta. Un perfil puede llevar sus propios 'resultados' (ver propietario); si no, usa los generales.",
   "minimoPreguntas": 3,
-  "maximoPreguntas": 4,
+  "maximoPreguntas": 8,
   "introResumen": "Nos cuentas que",
   "perfiles": {
     "propietario": {
+      "_ayuda": "Cuestionario del propietario (entrevista con Óscar, 2 ene 2027; docs/cuestionario-entrevista.md). Resultados propios: 'fin' corta el cuestionario con ese resultado; 'resultado' fija el resultado; 'añade' suma un párrafo al resultado (en el orden de las preguntas); 'cierre' va al final de los resultados que no llevan 'sinCierre'.",
       "frase": "eres el propietario",
       "preguntas": [
         {
@@ -21,18 +22,17 @@
             },
             {
               "texto": "Un requerimiento o una demanda del juzgado",
-              "frase": "te ha llegado un requerimiento o una demanda del juzgado",
-              "nivel": "urgente"
+              "frase": "te ha llegado un requerimiento o una demanda del juzgado"
             },
             {
               "texto": "Una fecha de subasta",
-              "frase": "hay fecha de subasta",
-              "nivel": "urgente"
+              "frase": "tienes fecha de subasta",
+              "fin": "subasta"
             },
             {
               "texto": "La vivienda ya se ha subastado",
               "frase": "la vivienda ya se ha subastado",
-              "nivel": "urgente"
+              "fin": "subastada"
             },
             {
               "texto": "No lo sé",
@@ -43,35 +43,29 @@
           ]
         },
         {
-          "texto": "¿Quién te reclama la deuda?",
+          "texto": "Lo que debes, comparado con lo que vale tu casa hoy, es…",
           "respuestas": [
             {
-              "texto": "El banco con el que firmé",
-              "frase": "te reclama el banco con el que firmaste"
+              "texto": "Menos",
+              "frase": "debes menos de lo que vale tu casa",
+              "resultado": "valeMas"
             },
             {
-              "texto": "Un fondo u otra empresa",
-              "frase": "te reclama un fondo u otra empresa"
+              "texto": "Más o menos lo mismo",
+              "frase": "debes más o menos lo que vale tu casa",
+              "resultado": "debeMas"
+            },
+            {
+              "texto": "Más",
+              "frase": "debes más de lo que vale tu casa",
+              "resultado": "debeMas"
             },
             {
               "texto": "No lo sé",
               "etiquetas": [
                 "nolose"
-              ]
-            }
-          ]
-        },
-        {
-          "texto": "¿Es tu vivienda habitual?",
-          "sinNoLoSe": true,
-          "respuestas": [
-            {
-              "texto": "Sí",
-              "frase": "es tu vivienda habitual"
-            },
-            {
-              "texto": "No",
-              "frase": "no es tu vivienda habitual"
+              ],
+              "resultado": "noSabe"
             }
           ]
         },
@@ -81,19 +75,83 @@
           "respuestas": [
             {
               "texto": "Quedarme en mi casa",
-              "frase": "quieres quedarte en tu casa"
+              "frase": "quieres quedarte en tu casa",
+              "añade": "Si quieres quedarte, negociamos para que puedas seguir en tu casa."
             },
             {
               "texto": "Salir con el mejor acuerdo",
-              "frase": "prefieres salir con el mejor acuerdo"
+              "frase": "prefieres salir con el mejor acuerdo",
+              "añade": "Si prefieres salir, negociamos para que te vayas en las mejores condiciones."
             },
             {
-              "texto": "No lo tengo claro, que me orientéis",
-              "frase": "quieres que te orientemos"
+              "texto": "No lo tengo claro",
+              "frase": "todavía no tienes claro qué hacer"
+            }
+          ]
+        },
+        {
+          "texto": "¿Tendrías otra vivienda a la que ir si hiciera falta?",
+          "sinNoLoSe": true,
+          "respuestas": [
+            {
+              "texto": "Sí",
+              "frase": "tendrías otra vivienda a la que ir"
+            },
+            {
+              "texto": "No",
+              "frase": "no tendrías otra vivienda a la que ir",
+              "añade": "Que no tengas otra vivienda a la que ir se tiene en cuenta. La ley protege a las familias vulnerables, y lo usamos en la negociación."
+            }
+          ]
+        },
+        {
+          "texto": "¿Tienes otras deudas aparte de la hipoteca?",
+          "sinNoLoSe": true,
+          "respuestas": [
+            {
+              "texto": "Sí",
+              "frase": "tienes otras deudas",
+              "añade": "La Ley de Segunda Oportunidad siempre es una opción, pero suele ser el último recurso. Antes hay que mirar bien todos los números."
+            },
+            {
+              "texto": "No",
+              "frase": "no tienes otras deudas"
             }
           ]
         }
-      ]
+      ],
+      "cierre": "Hay mucha normativa a favor de los propietarios frente a bancos y fondos, pero hay que actuar para que se te aplique. Si no haces nada y la vivienda sale a subasta, puedes perder tu casa y encima quedarte con deudas. Reunámonos para conocer tus intereses y preparar la estrategia que mejor los defienda.",
+      "resultados": {
+        "subasta": {
+          "nombre": "URGENTE · Subasta señalada",
+          "titulo": "Tienes la subasta encima. Hay que moverse ya",
+          "urgente": true,
+          "sinCierre": true,
+          "texto": "Con la subasta señalada no sirven las respuestas genéricas. Hay que estudiar toda tu documentación, y el tiempo no sobra. Hay cosas que se pueden hacer, incluso detener la subasta o que recuperes tu vivienda, pero hay que moverse ya.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
+        },
+        "subastada": {
+          "nombre": "Propietario · Ya subastada",
+          "titulo": "Todavía puedes salir sin deudas y con una indemnización",
+          "sinCierre": true,
+          "texto": "Lo primero es analizar toda tu documentación y ver qué deuda sigue a tu nombre. Así valoramos la Ley de Segunda Oportunidad para que te quedes sin deuda. Después negociamos para que recibas una indemnización justa y suficiente, y para que no la pierdas pagando otras deudas."
+        },
+        "valeMas": {
+          "nombre": "Propietario · Vale más de lo que debe",
+          "titulo": "Esa diferencia es tuya",
+          "texto": "Tu casa vale más de lo que debes, y esa diferencia es tuya. Tenemos que asegurarnos de que eres tú quien se queda ese dinero, y no un banco o un inversor."
+        },
+        "debeMas": {
+          "nombre": "Propietario · Debe lo mismo o más",
+          "titulo": "No está todo perdido",
+          "texto": "Aunque debas más de lo que vale tu casa, no está todo perdido. Negociamos para que te lleves una buena indemnización o puedas quedarte en la vivienda. Además, tramitamos la Ley de Segunda Oportunidad para que no te sigan reclamando lo que quede de deuda."
+        },
+        "noSabe": {
+          "nombre": "Propietario · No sabe valor o deuda",
+          "titulo": "Lo primero son los números",
+          "texto": "Lo primero es saber cuánto vale de verdad tu casa y cuánto debes. Si vale más, tenemos que asegurarnos de que esa diferencia es para ti. Si vale menos, negociamos una indemnización o que te quedes, y la Segunda Oportunidad para que no te quede deuda."
+        }
+      },
+      "resultadoPorDefecto": "noSabe"
     },
     "ex-propietario": {
       "frase": "la vivienda era tuya",

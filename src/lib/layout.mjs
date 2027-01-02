@@ -105,6 +105,7 @@ function footer(c, S, PERFILES) {
       <ul class="footer__contact">
         ${E.whatsappEnlace ? `<li>${icon('whatsapp', 16)} <a href="${esc(E.whatsappEnlace)}" rel="noopener">${t(S.whatsappBoton || 'WhatsApp')}</a></li>` : ''}
         <li>${icon('mail', 16)} <a href="mailto:${esc(E.correo)}">${esc(E.correo)}</a></li>
+        ${E.horario ? `<li class="footer__horario">${icon('clock', 16)} <span>${t(E.horario)}<br>${t(E.horarioWhatsapp)}</span></li>` : ''}
       </ul>
     </div>
   </div>

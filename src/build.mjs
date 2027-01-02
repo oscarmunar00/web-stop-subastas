@@ -353,16 +353,20 @@ for (const x of PERFILES) {
   for (const q of preguntasPerfil(x.id)) if (!q.sinNoLoSe && !q.respuestas.some((r) => (r.etiquetas || []).includes('nolose'))) console.warn(`⚠ diagnostico.json: «${q.texto}» (${x.id}) no tiene «No lo sé».`);
 }
 // Cuestionario «Tu situación»: el mismo componente en /tu-situacion/ y, con casillas compactas, en la portada.
-function cuestionario(c, { portada = false } = {}) {
+function cuestionario(c, { portada = false, solo = '' } = {}) {
+  const lista = solo ? PERFILES.filter((x) => x.id === solo) : PERFILES;
+  const resultadosDe = (rs) => Object.fromEntries(Object.entries(rs).map(([k, v]) => [k, { nombre: plano(v.nombre), titulo: t(v.titulo), texto: p(v.texto), urgente: !!v.urgente, sinCierre: !!v.sinCierre }]));
   // Datos que usa el cuestionario en el navegador (textos ya convertidos a HTML).
   const datos = {
     textos: { progreso: TS.preguntas.progreso, varias: t(TS.preguntas.varias), continuar: t(TS.preguntas.continuar), anio: t(TS.preguntas.anio) },
     introResumen: t(DIAG.introResumen),
-    resultados: Object.fromEntries(Object.entries(DIAG.resultados).map(([k, v]) => [k, { nombre: plano(v.nombre), titulo: t(v.titulo), texto: p(v.texto) }])),
-    perfiles: Object.fromEntries(PERFILES.map((x) => [x.id, {
+    resultados: resultadosDe(DIAG.resultados),
+    perfiles: Object.fromEntries(lista.map((x) => [x.id, {
+      resultados: DIAG.perfiles[x.id]?.resultados ? resultadosDe(DIAG.perfiles[x.id].resultados) : null,
+      porDefecto: DIAG.perfiles[x.id]?.resultadoPorDefecto || '', cierre: DIAG.perfiles[x.id]?.cierre ? p(DIAG.perfiles[x.id].cierre) : '',
       titulo: t(x.titulo), plano: plano(x.titulo), pagina: c.u(`/tu-situacion/${x.id}/`), frase: t(DIAG.perfiles[x.id]?.frase || ''),
       preguntas: preguntasPerfil(x.id).map((q) => ({ texto: t(q.texto), plano: plano(q.texto), tipo: q.tipo || 'una', clave: !!q.clave,
-        respuestas: q.respuestas.map((r) => ({ texto: t(r.texto), plano: plano(r.texto), etiquetas: r.etiquetas || [], frase: r.frase ? t(r.frase) : '', nivel: r.nivel || '', fin: r.fin || '', si: r.si || null })) })),
+        respuestas: q.respuestas.map((r) => ({ texto: t(r.texto), plano: plano(r.texto), etiquetas: r.etiquetas || [], frase: r.frase ? t(r.frase) : '', nivel: r.nivel || '', fin: r.fin || '', si: r.si || null, resultado: r.resultado || '', añade: r['añade'] ? p(r['añade']) : '' })) })),
     }])),
   };
   const R = TS.resultado;
@@ -373,7 +377,7 @@ function cuestionario(c, { portada = false } = {}) {
             <span class="perfil__t">${t(x.titulo)}</span>${x.resumen ? `<span class="perfil__d">${t(x.resumen)}</span>` : ''}<span class="perfil__go">${icon('arrow', 20)}</span>
           </a></li>`).join('')}</ul>
         ${TS.elegir.leerPagina ? `<p class="diag__leer">${t(TS.elegir.leerPagina)}: ${PERFILES.map((x) => `<a href="${c.u(`/tu-situacion/${x.id}/`)}">${t(x.titulo)}</a>`).join(' · ')}</p>` : ''}`;
-  return `<div class="diag${portada ? ' diag--portada' : ''}" data-diag>
+  return `<div class="diag${portada ? ' diag--portada' : ''}" data-diag${solo ? ` data-solo="${solo}"` : ''}>
       <ol class="diag__steps" aria-label="Pasos">${TS.pasos.map((x, i) => `<li data-step="${i + 1}"${i === 0 ? ' aria-current="step"' : ''}><span>${i + 1}</span> ${t(x)}</li>`).join('')}</ol>
       <div class="diag__bar" aria-hidden="true"><i data-diag-bar></i></div>
 
@@ -419,7 +423,7 @@ add('/tu-situacion/', (c) => {
           <div><h3>${t(TS.casos.pasando)}</h3>${p(x.bloques.pasando)}</div>
           <div><h3>${t(TS.casos.salidas)}</h3>${bloquePerfil('salidas', x.bloques.salidas)}</div>
         </div>
-        <a class="mas" href="${c.u(`/tu-situacion/${x.id}/`)}">${t(TS.casos.ver)} ${icon('arrow', 18)}</a>
+        <p class="situacion__pie">${DIAG.perfiles[x.id]?.resultados ? `<a class="btn btn--granate" href="${c.u(`/tu-situacion/${x.id}/`)}#analiza">${t(TS.analiza.enlace)} ${icon('arrow', 18)}</a>` : ''}<a class="mas" href="${c.u(`/tu-situacion/${x.id}/`)}">${t(TS.casos.ver)} ${icon('arrow', 18)}</a></p>
       </article>`).join('')}
     </div>
   </div>
@@ -457,6 +461,11 @@ for (const x of PERFILES) {
     <div class="nota-orient">${icon('info', 18)} <div>${p(PP.avisoOrientativo)}</div></div>
   </article>
   <aside class="aside">
+    ${DIAG.perfiles[x.id]?.resultados ? `<div class="aside__card aside__card--diag">
+      <p class="kicker">${t(TS.analiza.etiqueta)}</p>
+      <h2>${t(PP.diagnosticoTitulo)}</h2>
+      <a class="btn btn--linea btn--block" href="#analiza">${t(TS.analiza.enlace)} ${icon('arrow', 18)}</a>
+    </div>` : ''}
     <div class="aside__card aside__card--cita">
       <h2>${t(S.botonCita)}</h2>
       ${CO.garantias ? `<ul class="garantias garantias--claro">${CO.garantias.map((g) => `<li>${icon('check', 18)} ${t(g)}</li>`).join('')}</ul>` : garantias('garantias--claro')}
@@ -469,6 +478,13 @@ for (const x of PERFILES) {
     </div>` : ''}
   </aside>
 </div>
+${DIAG.perfiles[x.id]?.resultados ? `<section class="sec sec--suave analiza" id="analiza" aria-labelledby="analiza-t">
+  <div class="wrap">
+    <p class="kicker">${t(TS.analiza.etiqueta)}</p>
+    <h2 id="analiza-t" class="analiza__t">${t(TS.analiza.titulo)}</h2>
+    ${cuestionario(c, { solo: x.id })}
+  </div>
+</section>` : ''}
 ${x.compromiso ? franjaCompromiso(`comp-${x.id}`) : ''}
 <section class="sec sec--suave" aria-labelledby="otros-t">
   <div class="wrap">${cabSeccion('', PP.otrosPerfiles, '', 'otros-t')}${tarjetasPerfil(c, { excluir: x.id, cls: 'perfiles--3' })}</div>
@@ -649,6 +665,7 @@ add('/contacto/', (c) => {
           <span class="canal2__acc"><a class="canal2__btn" href="${esc(tel)}" aria-label="${esc(plano(K.llamar))} al ${esc(n)}">${icon('phone', 17)} ${t(K.llamar)}</a>${wa ? `<a class="canal2__btn canal2__btn--wa" href="${esc(wa)}" rel="noopener" aria-label="WhatsApp al ${esc(n)}">${icon('whatsapp', 17)} ${t(K.escribir)}</a>` : ''}</span>
         </li>`).join('')}
         <li class="canal2 canal2--mail"><span class="canal2__l">${t(K.correo)}</span><a href="mailto:${esc(E.correo)}">${icon('mail', 17)} ${esc(E.correo)}</a></li>
+        ${E.horario ? `<li class="canal2 canal2--horario"><span class="canal2__l">${t(E.horarioTitulo)}</span><p>${icon('clock', 17)} <span>${t(E.horario)}<br>${t(E.horarioWhatsapp)}</span></p></li>` : ''}
       </ul>
     </div>
     <div class="aside__card aside__card--cita">${CO.garantias ? `<ul class="garantias garantias--claro">${CO.garantias.map((g) => `<li>${icon('check', 18)} ${t(g)}</li>`).join('')}</ul>` : garantias('garantias--claro')}</div>
@@ -697,7 +714,7 @@ if (process.env.EDITOR === '1') cpSync(join(ROOT, 'src/editor/editor.js'), join(
   const arr = (o) => `[${Object.entries(o).map(([k, v]) => `'${q(k)}' => '${q(v)}'`).join(', ')}]`;
   const situaciones = `[${[...PERFILES.map((x) => plano(x.titulo)), plano(F.perfilOtra)].map((s) => `'${q(s)}'`).join(', ')}]`;
   const textos = arr({ ok: plano(F.ok), datos: plano(F.errorDatos), limite: plano(F.errorLimite), saturado: plano(F.errorEnvio), envio: plano(F.errorEnvio), error: plano(F.errorEnvio) });
-  const valoraciones = `[${Object.values(DIAG.resultados).map((v) => `'${q(plano(v.nombre))}'`).join(', ')}]`;
+  const valoraciones = `[${[...Object.values(DIAG.resultados), ...Object.values(DIAG.perfiles).flatMap((x) => Object.values(x.resultados || {}))].map((v) => `'${q(plano(v.nombre))}'`).join(', ')}]`;
   const valores = { VALORACIONES: valoraciones, DESTINO: q(FORM.destino), REMITENTE: q(FORM.remitente), NOMBRE_REMITE: q(FORM.nombreRemitente), ASUNTO: q(FORM.asunto), MAX_POR_HORA: Number(FORM.maxPorHora) || 3, MAX_POR_DIA: Number(FORM.maxPorDia) || 6, MAX_TOTAL_DIA: Number(FORM.maxTotalDia) || 150, SITUACIONES: situaciones, TEXTOS: textos, ULTIMOS: `[${F.ultimoOpciones.map((o) => `'${q(plano(o.texto))}'`).join(', ')}]`, URGENTES: `[${F.ultimoOpciones.filter((o) => o.urgente).map((o) => `'${q(plano(o.texto))}'`).join(', ')}]` };
   const plantilla = readFileSync(join(ROOT, 'src/php/enviar.php'), 'utf8').replace(/\{\{(\w+)\}\}/g, (m, k) => (k in valores ? String(valores[k]) : m));
   writeFileSync(join(OUT, FORM.script.replace(/^\//, '')), plantilla);

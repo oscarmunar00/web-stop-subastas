@@ -196,3 +196,6 @@ Nada se inventa:
 - Subir el contenido de `site/` a `public_html`, incluidos `enviar.php` y `.htaccess`.
 - Enviar un formulario de prueba y comprobar que llega, mirando también la carpeta de spam.
   Si `mail()` falla, se cambia a envío por SMTP.
+- **2 ene 2027 — Cuestionario del propietario** rehecho con Óscar (5 preguntas, 5 resultados propios) dentro de la
+  página del caso; simuladas las 194 formas de contestar, 0 fallos. Horario de atención en Contacto y en el pie.
+  Faltan los cuestionarios de los otros 5 casos.

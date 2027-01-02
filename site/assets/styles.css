@@ -1146,3 +1146,14 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .situacion-cita h2 { margin: 0 0 18px; max-width: 24ch; }
 .situacion-cita .garantias { margin: 0 0 8px; }
 @media (min-width: 960px) { .situacion-cita { grid-template-columns: 5fr 7fr; gap: 56px; } }
+
+/* Cuestionario dentro de la página de un caso (2 ene 2027) */
+.analiza { scroll-margin-top: 90px; }
+.analiza__t { max-width: 28ch; margin: 0 0 26px; }
+.analiza .diag { background: #fff; border: 1px solid var(--gris-2); border-radius: 16px; padding: clamp(22px, 3vw, 38px); }
+[data-solo] .diag__steps li:first-child, [data-solo] [data-panel="pregunta"] [data-diag-reset], [data-solo] [data-diag-pagina] { display: none; }
+.situacion__pie { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin: 22px 0 0; }
+.situacion > .mas { margin-top: 22px; }
+.canal2--horario p { display: flex; gap: 8px; align-items: flex-start; margin: 0; color: var(--tinta); font-weight: 600; line-height: 1.5; }
+.canal2--horario .ico { color: var(--granate); flex: none; margin-top: 3px; }
+.footer__horario { align-items: flex-start !important; line-height: 1.5; }

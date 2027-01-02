@@ -325,10 +325,13 @@ document.documentElement.classList.remove('no-js');
       bar.style.setProperty('--p', pct + '%');
     };
     const scrollArriba = () => {
+      if (quieto) return;
       const top = diag.getBoundingClientRect().top + window.scrollY - (header ? header.offsetHeight : 0) - 16;
       if (Math.abs(window.scrollY - top) > 40) window.scrollTo({ top, behavior: motionOk ? 'smooth' : 'auto' });
     };
-    const elegir = () => { perfil = null; mostrar('elegir', 1, 8); };
+    const solo = diag.dataset.solo;
+    let quieto = false; // al cargar la página no se mueve la pantalla
+    const elegir = () => { if (solo) return empezar(solo); perfil = null; mostrar('elegir', 1, 8); };
     const siguiente = () => { const P = D.perfiles[perfil]; if (i + 1 < P.preguntas.length) { i++; pregunta(); } else resultado(); };
     const boton = (html, cls = 'opcion') => { const b = document.createElement('button'); b.type = 'button'; b.className = cls; b.innerHTML = html; return b; };
     const letra = (k) => `<span class="opcion__l">${String.fromCharCode(65 + k)}</span>`;
@@ -418,9 +421,14 @@ document.documentElement.classList.remove('no-js');
       const todas = elegidas.flat();
       const dudas = elegidas.filter((rs) => rs.some((r) => r.etiquetas.includes('nolose'))).length;
       const claveDuda = P.preguntas.some((Q, j) => Q.clave && elegidas[j].some((r) => r.etiquetas.includes('nolose')));
-      const clave = todas.some((r) => r.fin === 'particular') ? 'particular'
+      const fin = todas.find((r) => r.fin);
+      const fijado = [...todas].reverse().find((r) => r.resultado);
+      const clave = P.resultados
+        ? (fin ? fin.fin : fijado ? fijado.resultado : P.porDefecto)
+        : todas.some((r) => r.fin === 'particular') ? 'particular'
         : todas.some((r) => r.nivel === 'urgente') ? 'urgente'
         : (claveDuda || dudas >= 2) ? 'verlo' : 'aTiempo';
+      const extra = fin ? '' : todas.map((r) => r.añade).filter(Boolean).join('');
       // «Nos cuentas que eres el propietario, que tienes fecha de subasta y que te reclama un fondo.»
       const frases = [P.frase, ...todas.map((r) => r.frase)].filter(Boolean);
       const resumen = frases.length ? `${D.introResumen} ${frases.length > 1 ? frases.slice(0, -1).join(', que ') + ' y que ' + frases[frases.length - 1] : frases[0]}.` : '';
@@ -430,20 +438,20 @@ document.documentElement.classList.remove('no-js');
         return resp[j] === undefined ? '' : `${j + 1}. ${Q.plano}\n   → ${txt || '—'}`;
       }).filter(Boolean).join('\n');
       const aPlano = (h) => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent; };
-      return { clave, resumen, indicadores: aPlano(resumen), respuestas };
+      return { clave, resumen, indicadores: aPlano(resumen), respuestas, extra };
     };
 
     const resultado = () => {
       const P = D.perfiles[perfil];
       const v = valorar();
-      const R = D.resultados[v.clave];
+      const R = (P.resultados || D.resultados)[v.clave];
       $$('[data-diag-perfil]', diag).forEach((el) => { el.innerHTML = P.titulo; });
       $('[data-diag-rt]', diag).innerHTML = R.titulo;
       const res = $('[data-diag-resumen]', diag);
       res.innerHTML = v.clave === 'particular' ? '' : v.resumen; res.hidden = !res.innerHTML;
-      $('[data-diag-texto]', diag).innerHTML = R.texto;
+      $('[data-diag-texto]', diag).innerHTML = R.texto + v.extra + (P.resultados && !R.sinCierre ? P.cierre : '');
       $('[data-diag-pagina]', diag).href = P.pagina;
-      panels.resultado.dataset.nivel = v.clave;
+      panels.resultado.dataset.nivel = R.urgente ? 'urgente' : v.clave;
       const f = $('#form-diag');
       if (f) {
         $('[data-diag-situacion]', f).value = P.plano;
@@ -462,7 +470,8 @@ document.documentElement.classList.remove('no-js');
     $$('[data-diag-reset]', diag).forEach((b) => b.addEventListener('click', () => { elegir(); scrollArriba(); }));
 
     const pre = new URLSearchParams(location.search).get('perfil');
-    if (pre && D.perfiles[pre]) empezar(pre); else elegir();
+    if (solo) { quieto = true; empezar(solo); quieto = false; }
+    else if (pre && D.perfiles[pre]) empezar(pre); else elegir();
   }
 
   // Contacto desde la página de un caso: la situación llega ya elegida

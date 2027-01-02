@@ -309,8 +309,14 @@ Si algo de la web contradice este archivo, manda este archivo.
   la página de un caso, «Pide tu cita» abre Contacto con la situación ya elegida. El cuestionario sigue en
   diagnostico.json y en el código, sin usar, por si se recupera. Esto sustituye a la entrada siguiente.
   2 ene 2027 (después): el cliente decide rehacer el cuestionario «bien», caso por caso, empezando por el propietario,
-  con lo que cuenta en audios (se apunta en `docs/cuestionario-entrevista.md`). Hasta que esté cerrado, la web sigue sin
-  cuestionario.
+  con lo que cuenta en audios (se apunta en `docs/cuestionario-entrevista.md`). Método: de atrás hacia delante (primero
+  los resultados, después las preguntas que llevan a ellos). **Propietario hecho (2 ene 2027)**: 5 preguntas y 5
+  resultados propios (subasta señalada → «llámanos ahora»; ya subastada → respuesta del ex propietario; vale más; debe
+  lo mismo o más; no sabe), con párrafos que se añaden según las respuestas y un cierre común. Va dentro de la página
+  del caso (sección #analiza) y Tu situación enlaza a él. Textos en diagnostico.json → perfiles.propietario. Los demás
+  casos siguen sin cuestionario hasta rehacerlos.
+- **Horario de atención (2 ene 2027, el cliente)**: lunes a viernes de 9:00 a 20:00, sábados de 10:00 a 14:00; WhatsApp
+  abierto las 24 horas (sin garantizar respuesta inmediata). sitio.json → empresa.horario. Sale en Contacto y en el pie.
 - **Cuestionario corto (2 ene 2027, SUSTITUIDO el mismo día por la entrada anterior)**:
   de 3 a 4 preguntas por caso, una por pantalla, sin datos personales ni cantidades. El resultado no adivina la solución:
   repite lo que ha contado («Nos cuentas que…») y da uno de 4 mensajes (Urgente si hay fecha de subasta, de lanzamiento

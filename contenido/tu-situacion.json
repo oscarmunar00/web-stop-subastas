@@ -39,5 +39,10 @@
     "pasando": "Lo que suele pasar",
     "salidas": "Posibles salidas",
     "ver": "Todo sobre tu caso"
+  },
+  "analiza": {
+    "etiqueta": "Analiza tu caso",
+    "titulo": "Responde unas preguntas rápidas y te orientamos sobre tu caso.",
+    "enlace": "Analiza tu caso"
   }
 }
