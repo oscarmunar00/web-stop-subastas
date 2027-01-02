@@ -58,6 +58,12 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Dónde se atiende (2 ene 2027, el cliente): prefiere decir «Alicante» antes que «El Campello» (también atienden en
   oficinas de Alicante). El Campello solo para la dirección de la oficina y su sección «Dónde estamos».
 - Contacta en menos de 24 h.
+- Datos de la práctica (2 ene 2027, el cliente, para las preguntas frecuentes): los procedimientos suelen durar de 2 a 4
+  años; clientes que llevan más de 12 años en la vivienda gracias a la Ley 1/2013; indemnizaciones desde 5.000 hasta
+  150.000 euros en los casos que han llevado.
+- Preguntas frecuentes (2 ene 2027): 41, en 7 temas, con las respuestas dictadas por el cliente. Las normas citadas se
+  comprobaron en el BOE (Ley 5/2019 art. 24; Ley 1/2013 art. 1, suspensión hasta el 15 de mayo de 2028; LAU arts. 13 y
+  25; LEC arts. 607 y 695; Código Penal art. 172).
 - Más de 20 familias al mes (1 ene 2027: lo escribió el cliente en Quiénes somos, «damos servicio a más de 20 familias
   mensualmente»; el mismo texto dice que el equipo lo forman solo los dos socios fundadores).
 - **Primera cita gratuita** (8 dic 2026: el cliente ya no ofrece «estudio del caso gratuito»; no quiere comprometerse a
