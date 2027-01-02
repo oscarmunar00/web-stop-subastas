@@ -107,7 +107,7 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 
 **Tienes fecha para dejar tu casa. Hay que moverse ya**
 
-> Con fecha de lanzamiento no sirven las respuestas genéricas y el tiempo no sobra. La Ley 1/2013, de protección a los deudores hipotecarios, permite suspender el lanzamiento de la vivienda habitual de las familias vulnerables que cumplen sus requisitos. Hay que pedirlo a tiempo y con la documentación correcta.
+> Con fecha de lanzamiento no sirven las respuestas genéricas y el tiempo no sobra. La Ley 1/2013, de protección a los deudores hipotecarios, permite suspender el lanzamiento de la vivienda habitual de las familias vulnerables que cumplen sus requisitos. Hay que pedirlo a tiempo y con la documentación correcta. Y si quien pide el lanzamiento es un fondo o un inversor, el Real Decreto-ley 29/2026 también protege a las familias vulnerables sin otra vivienda.
 > Llámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas.
 
 **Todavía puedes luchar por quedarte en tu casa**
@@ -233,7 +233,7 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 
 **Hay que moverse ya**
 
-> Con una fecha de subasta o para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Si es vuestra vivienda habitual, en algunos casos la Ley 1/2013, de protección a los deudores hipotecarios, permite suspender el lanzamiento de las familias vulnerables. Comprobamos si es el vuestro, y hay que pedirlo a tiempo y con la documentación correcta.
+> Con una fecha de subasta o para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Si es vuestra vivienda habitual, en algunos casos la Ley 1/2013, de protección a los deudores hipotecarios, permite suspender el lanzamiento de las familias vulnerables. Comprobamos si es el vuestro, y hay que pedirlo a tiempo y con la documentación correcta. Y si quien pide el lanzamiento es un fondo o un inversor, el Real Decreto-ley 29/2026 también protege a las familias vulnerables sin otra vivienda.
 > Llámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas.
 
 ### Párrafos que se añaden según las respuestas
@@ -300,7 +300,7 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 
 **Hay que moverse ya**
 
-> Con fecha para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Como inquilino puedes tener derechos que hay que defender ya, con tu contrato y los recibos del alquiler. Si eres vulnerable y no tienes otra vivienda, en algunos casos se puede pedir que el desahucio se suspenda. Comprobamos si es el tuyo.
+> Con fecha para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Como inquilino puedes tener derechos que hay que defender ya, con tu contrato y los recibos del alquiler. Si eres vulnerable y no tienes otra vivienda, el Real Decreto-ley 29/2026 permite pedir al juez que suspenda el desahucio, sobre todo cuando quien lo pide es un fondo o un inversor. Comprobamos si cumples los requisitos.
 > Llámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas.
 
 ### Párrafos que se añaden según las respuestas
@@ -373,7 +373,7 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 
 **Hay que moverse ya**
 
-> Con fecha para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Hay que estudiar tu situación ya para negociar antes de que llegue ese día. Si eres vulnerable y no tienes otra vivienda, en algunos casos se puede pedir que el desahucio se suspenda. Comprobamos si es el tuyo.
+> Con fecha para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Hay que estudiar tu situación ya para negociar antes de que llegue ese día. Si eres vulnerable y no tienes otra vivienda, el Real Decreto-ley 29/2026 permite pedir al juez que suspenda el desahucio, sobre todo cuando quien lo pide es un fondo o un inversor. Comprobamos si cumples los requisitos.
 > Llámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas.
 
 ### Párrafos que se añaden según las respuestas

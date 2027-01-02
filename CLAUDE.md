@@ -376,13 +376,16 @@ Si algo de la web contradice este archivo, manda este archivo.
   discurso contra bancos y fondos solo sale si la casa es suya; títulos que prometían un resultado, cambiados; nada de
   «tramitamos»: con abogados colaboradores; ex propietario sin preguntar por discapacidad; debajo de cada resultado,
   cita, teléfono y WhatsApp (urgentes: teléfono primero); «¿Tu caso es otro…?» bajo los 6 casos; botón «Analiza tu
-  caso» en la cabecera de cada caso. Sin nombrar el Real Decreto-ley 29/2026, los urgentes del inquilino y sin contrato
-  dicen que en algunos casos se puede pedir que el desahucio se suspenda. FAQ corregidas (Segunda Oportunidad como pidió
+  caso» en la cabecera de cada caso. Los urgentes citan el Real Decreto-ley 29/2026
+  (ver «Normas que se citan»). FAQ corregidas (Segunda Oportunidad como pidió
   el cliente, nómina con el RDL 8/2011, subida del alquiler art. 18 LAU, preferencia de compra, parar la subasta sin el
   art. 655 bis anulado, papel del juzgado con sus plazos, «¿Por qué vinisteis?» igual que la política de privacidad).
 - **Normas que se citan (2 ene 2027, el cliente: «solo esas dos»)**: la Ley 1/2013, de protección a los deudores
   hipotecarios (suspensión de lanzamientos de familias vulnerables; sin fechas de vigencia), y la Ley de Segunda
   Oportunidad. No citar otras sin permiso.
+  2 ene 2027 (el cliente: «sí citarlo»): también el Real Decreto-ley 29/2026 (art. 2, suspensión de desahucios de
+  personas vulnerables sin otra vivienda, sobre todo si demanda un fondo; convalidado, BOE-A-2026-23755), solo en los
+  resultados urgentes de ex propietario, familiar, inquilino y vivo sin contrato.
 - **Párrafo común a los 6 casos (2 ene 2027, el cliente)**: diagnostico.json → cierreComun (cómo actuar cuando llaman a
   la puerta, con quién hablar, qué información dar). Los 6 casos tienen ya su cuestionario propio; los resultados
   generales de diagnostico.json quedan sin usar.

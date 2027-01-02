@@ -225,5 +225,5 @@ Nada se inventa:
 - **2 ene 2027 — Tercera y cuarta revisión externa (ChatGPT y otra sesión de Claude)**: aplicado lo comprobado en el BOE
   (ver CLAUDE.md). Formulario probado en local con PHP: el correo llega con [FECHA: 48 HORAS] en el asunto. Pendiente
   del cliente: confirmar «+15 abogados especialistas…», «más de 20 familias al mes» y «rechazamos trabajar para bancos y
-  fondos» (que AyM Amana no trabaje con inversores con otra marca); si se cita el Real Decreto-ley 29/2026; qué abogado
+  fondos» (que AyM Amana no trabaje con inversores con otra marca); qué abogado
   colaborador revisa los textos. Ideas para después: «¿Cómo nos has conocido?» en los formularios.
