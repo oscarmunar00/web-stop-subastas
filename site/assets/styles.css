@@ -1108,3 +1108,4 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .canal2--mail a:hover { color: var(--granate); text-decoration: underline; }
 .canal2__num span { display: block; }
 .canal2__quien { margin-bottom: 2px; }
+.footer__nota { font-weight: 400; color: rgba(255,255,255,.62); }

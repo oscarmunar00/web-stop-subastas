@@ -51,7 +51,7 @@ Nada se inventa:
 - **2 ene 2027 — Reseñas**: el cliente pidió quitar las 3 tarjetas PENDIENTE hasta tener reseñas reales; la sección deja solo el recuadro de Google, en horizontal en ordenador (sitio.json → resenas.lista vacía).
 - **2 ene 2027 — Reseñas fuera**: el cliente pidió quitar el apartado de reseñas de toda la web (portada y caja de Contacto). sitio.json → resenas.mostrar false; se recupera poniéndolo en true.
 - **2 ene 2027 — Apertura de la portada con el logo original**: el logo tal cual (colores de las tarjetas) sobre blanco; al deslizar, la vista entra por la señal STOP y la portada aparece a través del octógono. Sin borrosidad al crecer; probado con rueda (ordenador) y toque (móvil).
-- **2 ene 2027 — Pie**: logo en versión para fondo oscuro sin recuadro blanco, columna «Dónde atendemos» (Alicante, Cómo llegar) y móvil más compacto.
+- **2 ene 2027 — Pie**: logo en versión para fondo oscuro sin recuadro blanco, columna «Dónde atendemos» (Alicante, «Cómo llegar (enlace a Google Maps)») y móvil más compacto.
 - **2 ene 2027 — Contacto**: entradilla sin la coma sobrante, garantías propias en el recuadro granate (contacto.json → garantias, con «Cita online en toda España o presencial en Alicante») y fuera la línea repetida de titular, CIF y domicilio bajo el recuadro.
 - **2 ene 2027 — Contacto (2)**: aviso de privacidad en una frase corta (también en los cuestionarios) y «Otras formas de contactar» rehecho: cada teléfono con botones Llamar y WhatsApp (los dos números tienen WhatsApp, sitio.json → whatsapp2Enlace) y el correo debajo.
 - **2 ene 2027 — Contacto (3)**: nombre al lado de cada teléfono en «Otras formas de contactar» (603 Óscar Munar, 641 Outman Amal), con el mismo formato que el número (el nombre encima).
