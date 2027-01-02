@@ -38,7 +38,7 @@
   "equipo": {
     "_ayuda": "Equipo (1 ene 2027, el cliente): los dos socios fundadores, graduados en Derecho, y los abogados colaboradores (sin fichas). Fotos de las fichas recortadas de la foto de los socios (fotos/oscar.webp y fotos/outman.webp). Para añadir a alguien más, copia una ficha entera (de { a }).",
     "titulo": "El equipo",
-    "entradilla": "El equipo de STOP Subastas lo formamos los dos socios fundadores, graduados en Derecho, junto a los más de 15 abogados colaboradores. Entre todos damos servicio a más de 20 familias mensualmente para ayudarles a que vuelvan a vivir tranquilos.",
+    "entradilla": "El equipo de STOP Subastas lo formamos los dos socios fundadores, graduados en Derecho, junto a los más de 15 abogados colaboradores. Entre todos damos servicio a más de 20 familias mensualmente para ayudarles a que vuelvan a vivir con tranquilidad.",
     "fichas": [
       {
         "nombre": "Óscar Munar Gisbert",
@@ -56,7 +56,7 @@
   },
   "red": {
     "titulo": "Cuando hay que ir al juzgado, no vas solo.",
-    "texto": "Trabajamos con más de 15 abogados colaboradores. Cuando tu caso necesita defensa judicial, la asumen abogados senior con más de 25 años de ejercicio, entre ellos docentes de la Universidad de Alicante. Nosotros seguimos a tu lado durante todo el proceso.",
+    "texto": "Trabajamos con más de 15 abogados colaboradores. Cuando tu caso necesita defensa judicial, la asumen nuestros abogados colaboradores. Nosotros seguimos a tu lado durante todo el proceso.",
     "datos": [
       {
         "cifra": "+15 abogados colaboradores",
