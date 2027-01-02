@@ -63,7 +63,8 @@ Si algo de la web contradice este archivo, manda este archivo.
   150.000 euros en los casos que han llevado.
 - Preguntas frecuentes (2 ene 2027): 41, en 7 temas, con las respuestas dictadas por el cliente. Las normas citadas se
   comprobaron en el BOE (Ley 5/2019 art. 24; Ley 1/2013 art. 1, suspensión hasta el 15 de mayo de 2028; LAU arts. 13 y
-  25; LEC arts. 607 y 695; Código Penal art. 172).
+  25; LEC arts. 607 y 695; Código Penal art. 172). Aprobadas por el cliente, incluida la preferencia del inquilino
+  (art. 25 LAU) y «¿Por qué vinisteis a mi casa?» sin hablar de listados que venden los fondos (conviene que la lea un abogado).
 - Más de 20 familias al mes (1 ene 2027: lo escribió el cliente en Quiénes somos, «damos servicio a más de 20 familias
   mensualmente»; el mismo texto dice que el equipo lo forman solo los dos socios fundadores).
 - **Primera cita gratuita** (8 dic 2026: el cliente ya no ofrece «estudio del caso gratuito»; no quiere comprometerse a
