@@ -31,10 +31,13 @@ document.documentElement.classList.remove('no-js');
         const a0 = s0 * .2515 / 2 * .82;                                 // la ventana nace dentro del STOP del logo
         const dx = Math.max(cx, W - cx); const dy = Math.max(cy, H - cy);
         const aMax = Math.max(dx, dy, (dx + dy) / 1.4142) + 8;           // lo justo para cubrir la pantalla
-        const a = p <= 0 ? 0 : a0 + (aMax - a0) * p * p;
+        // Primero la vista se acerca a la señal STOP (zoom continuo); a partir de un tercio del recorrido se abre la
+        // ventana dentro del octógono y crece con él hasta cubrir la pantalla.
+        const ss = Math.pow(aMax * 1.35 / a0, p);                       // algo de margen: cubre antes de acabar
+        const w = lim((p - .28) / .34); const suave = w * w * (3 - 2 * w);
+        const a = a0 * ss * suave;
         intro.style.setProperty('--r', a.toFixed(1) + 'px');
-        intro.style.setProperty('--ss', (p <= 0 ? 1 : a / a0).toFixed(3));
-        intro.style.setProperty('--so', lim(1 - p * 2.4).toFixed(3));
+        intro.style.setProperty('--ss', ss.toFixed(4));
         intro.style.setProperty('--so-baja', lim(p * 4).toFixed(3));
       };
       const fin = () => {

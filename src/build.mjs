@@ -270,7 +270,7 @@ add('/', (c) => {
     body: `
 <div class="intro" data-intro aria-hidden="true">
   <div class="intro__velo"></div>
-  <div class="intro__sello"><img class="intro__logo" src="${c.asset('marca/logo-completo-claro.svg')}" alt="" width="782" height="382" decoding="sync" fetchpriority="high"></div>
+  <div class="intro__sello"><img class="intro__logo" src="${c.asset('marca/logo-completo.svg')}" alt="" width="782" height="382" decoding="sync" fetchpriority="high"></div>
   <span class="intro__baja"><i></i></span>
 </div>
 <section class="hero" aria-labelledby="hero-t">
