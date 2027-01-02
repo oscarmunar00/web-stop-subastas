@@ -625,8 +625,8 @@ add('/contacto/', (c) => {
     <div class="aside__card">
       <h2>${t(K.titulo)}</h2>
       <ul class="canales2">
-        ${[[E.telefono, E.telefonoEnlace, E.whatsappEnlace], [E.telefono2, E.telefono2Enlace, E.whatsapp2Enlace]].filter(([n]) => n).map(([n, tel, wa]) => `<li class="canal2">
-          <span class="canal2__num">${t(n)}</span>
+        ${[[E.telefono, E.telefonoEnlace, E.whatsappEnlace, E.telefonoNombre], [E.telefono2, E.telefono2Enlace, E.whatsapp2Enlace, E.telefono2Nombre]].filter(([n]) => n).map(([n, tel, wa, quien]) => `<li class="canal2">
+          <span class="canal2__num">${t(n)}${quien ? `<span class="canal2__quien">${t(quien)}</span>` : ''}</span>
           <span class="canal2__acc"><a class="canal2__btn" href="${esc(tel)}" aria-label="${esc(plano(K.llamar))} al ${esc(n)}">${icon('phone', 17)} ${t(K.llamar)}</a>${wa ? `<a class="canal2__btn canal2__btn--wa" href="${esc(wa)}" rel="noopener" aria-label="WhatsApp al ${esc(n)}">${icon('whatsapp', 17)} ${t(K.escribir)}</a>` : ''}</span>
         </li>`).join('')}
         <li class="canal2 canal2--mail"><span class="canal2__l">${t(K.correo)}</span><a href="mailto:${esc(E.correo)}">${icon('mail', 17)} ${esc(E.correo)}</a></li>

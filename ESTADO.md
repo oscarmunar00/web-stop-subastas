@@ -54,6 +54,7 @@ Nada se inventa:
 - **2 ene 2027 — Pie**: logo en versión para fondo oscuro sin recuadro blanco, columna «Dónde atendemos» (Alicante, Cómo llegar) y móvil más compacto.
 - **2 ene 2027 — Contacto**: entradilla sin la coma sobrante, garantías propias en el recuadro granate (contacto.json → garantias, con «Cita online en toda España o presencial en Alicante») y fuera la línea repetida de titular, CIF y domicilio bajo el recuadro.
 - **2 ene 2027 — Contacto (2)**: aviso de privacidad en una frase corta (también en los cuestionarios) y «Otras formas de contactar» rehecho: cada teléfono con botones Llamar y WhatsApp (los dos números tienen WhatsApp, sitio.json → whatsapp2Enlace) y el correo debajo.
+- **2 ene 2027 — Contacto (3)**: nombre al lado de cada teléfono en «Otras formas de contactar» (603 Óscar, 641 Outman).
 - **8 dic 2026 — Quiénes somos rehecha**: foto del despacho en la cabecera, nota del fundador, equipo de 4 (2 fichas
   PENDIENTES) y mapa de Google directo en la vista previa en Chrome. Fotos nuevas que se pueden subir desde la vista
   previa: cabecera, 4 del equipo. HTML suelto: `sueltos/STOP Subastas - quienes somos.html`.

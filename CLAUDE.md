@@ -11,7 +11,8 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Segundo teléfono (1 ene 2027, pedido por el cliente): 641 00 23 43 (`sitio.json` → telefono2). Sale junto al 603 en
   todos los sitios donde aparece el teléfono (cabecera en pantallas anchas, hero, casos, cierre, pie y Contacto). Los dos
   tienen WhatsApp (2 ene 2027, el cliente): en Contacto cada número lleva «Llamar» y «WhatsApp»; el botón flotante y el
-  pie siguen con el 603. La barra inferior del móvil («Llamar») y el aviso legal siguen solo con el 603: el aviso legal
+  pie siguen con el 603. En Contacto cada número lleva al lado el nombre (pedido por el cliente): 603 Óscar, 641 Outman
+  (sitio.json → telefonoNombre, telefono2Nombre). La barra inferior del móvil («Llamar») y el aviso legal siguen solo con el 603: el aviso legal
   no se toca sin permiso del cliente.
 - Nunca pongas a Óscar Munar como titular ni datos personales suyos en aviso legal, privacidad o pie.
 - Hosting: Hostinger. Sin WordPress. Web estática. Solo en español.
