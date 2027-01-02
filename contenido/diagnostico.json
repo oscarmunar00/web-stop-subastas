@@ -289,64 +289,31 @@
       "frase": "avalaste la hipoteca de otra persona",
       "preguntas": [
         {
-          "texto": "¿Qué es lo último que te ha llegado?",
-          "clave": true,
-          "respuestas": [
-            {
-              "texto": "Nada todavía",
-              "frase": "todavía no te ha llegado nada"
-            },
-            {
-              "texto": "Cartas o llamadas reclamándome la deuda",
-              "frase": "te han llegado cartas o llamadas reclamándote la deuda"
-            },
-            {
-              "texto": "Un papel del juzgado",
-              "frase": "te ha llegado un papel del juzgado"
-            },
-            {
-              "texto": "Una fecha de subasta de la vivienda",
-              "frase": "la vivienda tiene fecha de subasta",
-              "añade": "Con la subasta señalada el tiempo no sobra. Llámanos cuanto antes."
-            },
-            {
-              "texto": "Un embargo de mi nómina o de mis cuentas",
-              "frase": "ya te están embargando la nómina o las cuentas",
-              "añade": "Si ya te están embargando, hay que moverse cuanto antes para proteger lo que te queda."
-            },
-            {
-              "texto": "No lo sé",
-              "etiquetas": [
-                "nolose"
-              ]
-            }
-          ]
-        },
-        {
-          "texto": "¿Qué relación tienes con el propietario?",
+          "texto": "¿Qué relación tienes con la persona que firmó la hipoteca?",
           "sinNoLoSe": true,
           "respuestas": [
             {
               "texto": "Es de mi familia",
-              "frase": "el propietario es de tu familia"
+              "frase": "quien firmó la hipoteca es de tu familia"
             },
             {
               "texto": "Es un amigo",
-              "frase": "el propietario es un amigo"
+              "frase": "quien firmó la hipoteca es un amigo"
             },
             {
               "texto": "Otra relación",
-              "frase": "tienes otra relación con el propietario"
+              "frase": "tienes otra relación con quien firmó la hipoteca"
             }
-          ]
+          ],
+          "clave": true
         },
         {
-          "texto": "¿Sigues en contacto con el propietario?",
+          "texto": "¿Sigues teniendo relación con esa persona?",
           "sinNoLoSe": true,
           "respuestas": [
             {
               "texto": "Sí, y nos llevamos bien",
-              "frase": "sigues en contacto con él",
+              "frase": "seguís teniendo buena relación",
               "resultado": "conContacto"
             },
             {
@@ -356,22 +323,22 @@
               "añade": "Aunque la relación sea complicada, merece la pena intentar esa reunión. Si no es posible, seguimos protegiendo tu patrimonio igualmente."
             },
             {
-              "texto": "No tengo contacto",
-              "frase": "no tienes contacto con él",
+              "texto": "No, ya no tenemos relación",
+              "frase": "ya no tenéis relación",
               "resultado": "sinContacto"
             }
           ]
         },
         {
-          "texto": "¿Tienes bienes a tu nombre, como una vivienda u otros inmuebles o ahorros?",
+          "texto": "¿Tienes patrimonio a tu nombre que necesites proteger, como una vivienda u otros inmuebles o ahorros?",
           "respuestas": [
             {
               "texto": "Sí",
-              "frase": "tienes bienes a tu nombre"
+              "frase": "tienes patrimonio que proteger"
             },
             {
               "texto": "No",
-              "frase": "no tienes bienes a tu nombre",
+              "frase": "no tienes patrimonio a tu nombre",
               "resultado": "sinBienes"
             },
             {
@@ -388,18 +355,18 @@
       "resultados": {
         "conContacto": {
           "nombre": "Avalista · Con contacto",
-          "titulo": "Lo más eficaz es sentarnos con el propietario",
-          "texto": "Como avalista solo no podemos hacer tanto como con el apoyo del propietario. Por eso lo mejor es organizar una reunión contigo y con el propietario para valorar todas las opciones.\n\nCon una buena negociación se puede vender la vivienda sin que nadie se quede con deuda, o recuperarla y recomprarla entre vosotros, aunque sea financiándola. Y si decidís no hacer nada, tu patrimonio tiene que quedar bien protegido."
+          "titulo": "Lo más eficaz es sentarnos con quien firmó la hipoteca",
+          "texto": "Si solo contamos contigo como avalista, no podemos hacer tanto como con el apoyo de quien firmó la hipoteca. Por eso lo mejor es organizar una reunión con los dos para valorar todas las opciones.\n\nCon una buena negociación se puede vender la vivienda sin que nadie se quede con deuda, o recuperarla y recomprarla entre vosotros, aunque sea financiándola. Y si decidís no hacer nada, tu patrimonio tiene que quedar bien protegido."
         },
         "sinContacto": {
           "nombre": "Avalista · Sin contacto",
-          "titulo": "Protegemos tu patrimonio aunque no puedas contar con el propietario",
-          "texto": "Sin el propietario podemos hacer menos, pero no estás atado de manos. Analizamos bien tu documentación para asegurarnos de que no respondes con tus bienes, y te reúnes con uno de nuestros abogados colaboradores senior para buscar la mejor manera de proteger tu patrimonio."
+          "titulo": "Protegemos tu patrimonio aunque no puedas contar con quien firmó la hipoteca",
+          "texto": "Sin esa persona podemos hacer menos, pero no estás atado de manos. Analizamos bien tu documentación para asegurarnos de que no respondes con tus bienes, y te reúnes con uno de nuestros abogados colaboradores senior para buscar la mejor manera de proteger tu patrimonio."
         },
         "sinBienes": {
           "nombre": "Avalista · Sin bienes",
           "titulo": "Puedes quedarte sin deuda",
-          "texto": "Si no tienes bienes a tu nombre, la reclamación te afecta menos. Aunque te quede deuda, la Ley de Segunda Oportunidad puede permitir que te quedes sin ella. Primero hay que analizar bien tu documentación."
+          "texto": "Si no tienes patrimonio a tu nombre, la reclamación te afecta menos. Aunque te quede deuda, la Ley de Segunda Oportunidad puede permitir que te quedes sin ella. Primero hay que analizar bien tu documentación."
         }
       },
       "resultadoPorDefecto": "sinContacto"
