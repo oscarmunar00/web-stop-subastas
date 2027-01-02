@@ -349,6 +349,32 @@
               "frase": "no tienes claro qué bienes pueden verse afectados"
             }
           ]
+        },
+        {
+          "texto": "¿Hay ya alguna fecha de subasta fijada o algún embargo?",
+          "respuestas": [
+            {
+              "texto": "No",
+              "frase": "no hay fecha de subasta ni embargo"
+            },
+            {
+              "texto": "Sí, hay fecha de subasta",
+              "frase": "hay fecha de subasta",
+              "fin": "urgente"
+            },
+            {
+              "texto": "Sí, me están embargando la nómina o las cuentas",
+              "frase": "te están embargando la nómina o las cuentas",
+              "fin": "urgente"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ],
+              "frase": "no sabes si hay fecha de subasta o embargo"
+            }
+          ]
         }
       ],
       "cierre": "Hay normativa que permite liberar al avalista cuando la cláusula por la que se le incluyó era abusiva, pero hay que verlo en tu documentación. Reunámonos para estudiar tu caso.",
@@ -367,6 +393,13 @@
           "nombre": "Avalista · Sin bienes",
           "titulo": "Puedes quedarte sin deuda",
           "texto": "Si no tienes patrimonio a tu nombre, la reclamación te afecta menos. Aunque te quede deuda, la Ley de Segunda Oportunidad puede permitir que te quedes sin ella. Primero hay que analizar bien tu documentación."
+        },
+        "urgente": {
+          "nombre": "URGENTE · Avalista con subasta o embargo",
+          "titulo": "Hay que moverse ya",
+          "urgente": true,
+          "sinCierre": true,
+          "texto": "Con una subasta señalada o un embargo en marcha no sirven las respuestas genéricas, y el tiempo no sobra. Hay que estudiar tu documentación ya para proteger tu patrimonio.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
         }
       },
       "resultadoPorDefecto": "sinContacto"
@@ -445,6 +478,32 @@
               "añade": "Revisamos qué papeles tenéis para saber en qué situación estáis y cómo protegeros."
             }
           ]
+        },
+        {
+          "texto": "¿Hay ya alguna fecha fijada, de subasta o para dejar la vivienda?",
+          "respuestas": [
+            {
+              "texto": "No",
+              "frase": "no hay ninguna fecha fijada"
+            },
+            {
+              "texto": "Sí, hay fecha de subasta",
+              "frase": "hay fecha de subasta",
+              "fin": "urgente"
+            },
+            {
+              "texto": "Sí, hay fecha para dejar la vivienda",
+              "frase": "hay fecha para dejar la vivienda",
+              "fin": "urgente"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ],
+              "frase": "no sabes si hay alguna fecha fijada"
+            }
+          ]
         }
       ],
       "cierre": "Contacta con nosotros. Lo analizamos todo y estudiamos a fondo todas las posibilidades.",
@@ -458,6 +517,13 @@
           "nombre": "Familiar · Propietario fallecido",
           "titulo": "Hay que reunir a los herederos",
           "texto": "Lo primero es reunir a los herederos y preparar una estrategia para que podáis seguir viviendo en la casa o, si preferís iros, para que obtengáis la mayor indemnización posible.\n\nAunque no se pueda reunir a todos los herederos, si es vuestra vivienda habitual hay normativa que os protege frente a los desahucios de bancos, fondos e inversores."
+        },
+        "urgente": {
+          "nombre": "URGENTE · Familiar con fecha fijada",
+          "titulo": "Hay que moverse ya",
+          "urgente": true,
+          "sinCierre": true,
+          "texto": "Con una fecha de subasta o para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Si es vuestra vivienda habitual, hay normativa que protege a las familias vulnerables, pero hay que pedirlo a tiempo y con la documentación correcta.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
         }
       },
       "resultadoPorDefecto": "vivo"
