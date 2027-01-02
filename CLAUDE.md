@@ -355,6 +355,10 @@ Si algo de la web contradice este archivo, manda este archivo.
 - **Urgencias del avalista y del familiar (2 ene 2027, aprobado por el cliente)**: última pregunta (avalista: fecha de
   subasta o embargo; familiar: fecha de subasta o para dejar la vivienda). Si la hay, termina en «Hay que moverse ya»
   con el horario y «llámanos ahora».
+- **Revisión externa del cuestionario (2 ene 2027, aprobada por el cliente)**: inquilino y vivo sin contrato tienen aviso
+  urgente (fecha para dejar la vivienda); en vivo sin contrato, «De un particular, y le pago un alquiler» sigue el
+  cuestionario y solo «…y no le pago nada» termina en «Este caso no lo llevamos»; una demanda no es urgente, pero se
+  añade que tiene plazos. No se suavizan los títulos ni se quita el párrafo común (decisión del cliente).
 - **Normas que se citan (2 ene 2027, el cliente: «solo esas dos»)**: la Ley 1/2013, de protección a los deudores
   hipotecarios (suspensión de lanzamientos de familias vulnerables; sin fechas de vigencia), y la Ley de Segunda
   Oportunidad. No citar otras sin permiso.

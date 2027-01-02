@@ -143,7 +143,7 @@ $acepta    = isset($_POST['privacidad']) && $_POST['privacidad'] !== '';
 $comercial = isset($_POST['comercial']) && $_POST['comercial'] !== '';
 $municipio   = $linea(campo('municipio', 100));
 $horario     = $linea(campo('horario', 100));
-$valoracion  = $linea(campo('valoracion', 40));
+$valoracion  = $linea(campo('valoracion', 80));
 $indicadores = $linea(campo('indicadores', 400));
 $respuestas  = campo('respuestas', 5000);
 $ultimo      = $linea(campo('ultimo', 120));

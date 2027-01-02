@@ -22,7 +22,8 @@
             },
             {
               "texto": "Un requerimiento o una demanda del juzgado",
-              "frase": "te ha llegado un requerimiento o una demanda del juzgado"
+              "frase": "te ha llegado un requerimiento o una demanda del juzgado",
+              "añade": "Si te ha llegado un requerimiento o una demanda del juzgado, tráelo a la cita cuanto antes, porque tiene plazos."
             },
             {
               "texto": "Una fecha de subasta",
@@ -112,7 +113,7 @@
             {
               "texto": "Sí",
               "frase": "tienes otras deudas",
-              "añade": "La Ley de Segunda Oportunidad siempre es una opción, pero suele ser el último recurso. Antes hay que mirar bien todos los números.",
+              "añade": "La Ley de Segunda Oportunidad puede ser una opción, pero suele ser el último recurso. Antes hay que mirar bien todos los números.",
               "añadePor": {
                 "valeMas": "Como tienes otras deudas, hay que hacer bien los números. El dinero que sobre de tu casa puede servir para saldarlas, o puede convenir protegerlo con la Ley de Segunda Oportunidad. Lo estudiamos contigo para que no lo pierdas.",
                 "debeMas": "Si además tienes otras deudas, esa misma Ley de Segunda Oportunidad puede servir para que te quedes también sin ellas. Antes hay que mirar bien todos los números, porque suele ser el último recurso.",
@@ -149,7 +150,7 @@
         "debeMas": {
           "nombre": "Propietario · Debe lo mismo o más",
           "titulo": "No está todo perdido",
-          "texto": "Aunque debas más de lo que vale tu casa, no está todo perdido. Negociamos para que te lleves una buena indemnización o puedas quedarte en la vivienda. Además, tramitamos la Ley de Segunda Oportunidad para que no te sigan reclamando lo que quede de deuda."
+          "texto": "Aunque debas lo mismo o más de lo que vale tu casa, no está todo perdido. Negociamos para que te lleves una buena indemnización o puedas quedarte en la vivienda. Además, tramitamos la Ley de Segunda Oportunidad para que no te sigan reclamando lo que quede de deuda."
         },
         "noSabe": {
           "nombre": "Propietario · No sabe valor o deuda",
@@ -280,12 +281,12 @@
         "salir": {
           "nombre": "Ex propietario · Quiere irse",
           "titulo": "Si te vas, que sea cuando tú decidas y bien pagado",
-          "texto": "Vivir en la casa tiene valor económico, porque el nuevo dueño no puede venderla ni alquilarla mientras sigas en ella. Negociamos para que te vayas cuando tú lo decidas y con una indemnización mucho mayor que la que te ofrecerían."
+          "texto": "Vivir en la casa tiene valor económico, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Negociamos para que te vayas cuando tú lo decidas y con una indemnización mucho mayor que la que te ofrecerían."
         },
         "noClaro": {
           "nombre": "Ex propietario · No lo tiene claro",
           "titulo": "Vivir en tu casa tiene valor",
-          "texto": "Vivir en la casa te da fuerza para negociar, porque el nuevo dueño no puede venderla ni alquilarla mientras sigas en ella. Puedes quedarte con un alquiler o recuperarla comprándola, normalmente por debajo de su precio. O puedes irte cuando tú lo decidas, con una indemnización mucho mayor que la que te ofrecerían."
+          "texto": "Vivir en la casa te da fuerza para negociar, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Puedes quedarte con un alquiler o recuperarla comprándola, normalmente por debajo de su precio. O puedes irte cuando tú lo decidas, con una indemnización mucho mayor que la que te ofrecerían."
         }
       },
       "resultadoPorDefecto": "noClaro"
@@ -630,6 +631,32 @@
               "añade": "Busca tu copia del contrato y los recibos o transferencias del alquiler. Son importantes para defender tus derechos."
             }
           ]
+        },
+        {
+          "texto": "¿Te ha llegado algo del juzgado o tienes fecha para dejar la vivienda?",
+          "respuestas": [
+            {
+              "texto": "No",
+              "frase": "no te ha llegado nada del juzgado"
+            },
+            {
+              "texto": "Un papel del juzgado",
+              "frase": "te ha llegado un papel del juzgado",
+              "añade": "Si te ha llegado un papel del juzgado, tráelo a la cita cuanto antes, porque puede tener plazos para defender tu contrato."
+            },
+            {
+              "texto": "Sí, tengo fecha para dejar la vivienda",
+              "frase": "tienes fecha para dejar la vivienda",
+              "fin": "urgente"
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ],
+              "frase": "no sabes si te ha llegado algo del juzgado"
+            }
+          ]
         }
       ],
       "cierre": "Contacta con nosotros. Lo analizamos todo y estudiamos a fondo todas las posibilidades.",
@@ -647,12 +674,19 @@
         "salir": {
           "nombre": "Inquilino · Quiere irse",
           "titulo": "Si te vas, que te paguen lo que vale tu contrato",
-          "texto": "Tu contrato de alquiler tiene un valor económico. Te ayudamos a que te paguen la indemnización que te corresponde antes de salir, en lugar de que aceptes cualquier acuerdo que no tenga en cuenta tus derechos ni tu capacidad de negociación.\n\nSegún la renta y otras circunstancias, a veces se negocian indemnizaciones muy altas para los inquilinos. Eso no te lo va a decir nadie más que nosotros o un buen abogado."
+          "texto": "Tu contrato de alquiler tiene un valor económico. Te ayudamos a que te paguen la mejor compensación posible antes de salir, en lugar de que aceptes cualquier acuerdo que no tenga en cuenta tus derechos ni tu capacidad de negociación.\n\nSegún la renta y otras circunstancias, a veces se negocian indemnizaciones muy altas para los inquilinos. Eso no te lo va a decir nadie más que nosotros o un buen abogado."
         },
         "noClaro": {
           "nombre": "Inquilino · No lo tiene claro",
           "titulo": "Tu contrato de alquiler tiene valor",
-          "texto": "Tu contrato de alquiler tiene un valor económico, y eso te da opciones. Puedes comprar la vivienda con un descuento sobre su precio, seguir viviendo de alquiler con todo bien atado por escrito, o irte con la indemnización que te corresponde en lugar de aceptar cualquier acuerdo. Que la vivienda se subaste no acaba con tu contrato, siempre que esté bien hecho y bien documentado."
+          "texto": "Tu contrato de alquiler tiene un valor económico, y eso te da opciones. Puedes comprar la vivienda con un descuento sobre su precio, seguir viviendo de alquiler con todo bien atado por escrito, o irte con la mejor compensación posible en lugar de aceptar cualquier acuerdo. Que la vivienda se subaste no acaba con tu contrato, siempre que esté bien hecho y bien documentado."
+        },
+        "urgente": {
+          "nombre": "URGENTE · Inquilino con fecha",
+          "titulo": "Hay que moverse ya",
+          "urgente": true,
+          "sinCierre": true,
+          "texto": "Con fecha para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Como inquilino puedes tener derechos que hay que defender ya, con tu contrato y los recibos del alquiler.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
         }
       },
       "resultadoPorDefecto": "noClaro"
@@ -678,7 +712,12 @@
               "frase": "la vivienda es de un inversor"
             },
             {
-              "texto": "De una familia o un particular",
+              "texto": "De un particular, y le pago un alquiler",
+              "frase": "la vivienda es de un particular y le pagas un alquiler",
+              "añade": "Si le pagas un alquiler al dueño, aunque sea de palabra y sin contrato escrito, puedes ser un inquilino con derechos. Hay que demostrarlo con los recibos o las transferencias."
+            },
+            {
+              "texto": "De un particular, y no le pago nada",
               "fin": "particular"
             },
             {
@@ -687,7 +726,7 @@
                 "nolose"
               ],
               "frase": "no sabes de quién es ahora la vivienda",
-              "añade": "Lo primero es averiguar de quién es ahora la vivienda. Si es de una familia o un particular, no es un caso que llevemos."
+              "añade": "Lo primero es averiguar de quién es ahora la vivienda. Si es de una familia o un particular y no le pagas un alquiler, no es un caso que llevemos."
             }
           ]
         },
@@ -739,6 +778,11 @@
               "añade": "Con un papel del juzgado conviene moverse cuanto antes. Llámanos y lo revisamos."
             },
             {
+              "texto": "Ya tengo fecha para dejar la vivienda",
+              "frase": "tienes fecha para dejar la vivienda",
+              "fin": "urgente"
+            },
+            {
               "texto": "No lo sé",
               "etiquetas": [
                 "nolose"
@@ -763,7 +807,7 @@
         "comprar": {
           "nombre": "Vive sin contrato · Quiere comprar",
           "titulo": "Puedes comprarla por debajo de su precio",
-          "texto": "La vivienda es un bien de primera necesidad. El banco, el fondo o el inversor están haciendo negocio, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nVivir en la casa tiene valor económico, porque el dueño no puede venderla ni alquilarla mientras sigas en ella. Eso se puede reflejar en el precio, y por eso es posible que la compres por debajo del precio de mercado."
+          "texto": "La vivienda es un bien de primera necesidad. El banco, el fondo o el inversor están haciendo negocio, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nVivir en la casa tiene valor económico, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Eso se puede reflejar en el precio, y por eso es posible que la compres por debajo del precio de mercado."
         },
         "salir": {
           "nombre": "Vive sin contrato · Quiere irse",
@@ -774,6 +818,13 @@
           "nombre": "Vive sin contrato · No lo tiene claro",
           "titulo": "Tienes más opciones de las que crees",
           "texto": "La vivienda es un bien de primera necesidad. El banco, el fondo o el inversor están haciendo negocio, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nPuedes regularizar tu situación con un alquiler, comprar la vivienda por debajo de su precio, porque vivir en ella tiene valor económico, o irte con la mayor indemnización posible en lugar de aceptar cualquier miseria."
+        },
+        "urgente": {
+          "nombre": "URGENTE · Sin contrato con fecha",
+          "titulo": "Hay que moverse ya",
+          "urgente": true,
+          "sinCierre": true,
+          "texto": "Con fecha para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Hay que estudiar tu situación ya para negociar antes de que llegue ese día.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
         }
       },
       "resultadoPorDefecto": "noClaro"

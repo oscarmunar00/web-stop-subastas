@@ -212,3 +212,10 @@ Nada se inventa:
 - **2 ene 2027 — Prueba oficial de Google (Lighthouse)** en 6 páginas: velocidad 89–98, accesibilidad 95–100, buenas
   prácticas 100, SEO 100. Corregido el contraste de textos grises (pasos, pie, tachado del titular). El tachado del
   titular puede seguir saliendo en la prueba porque se mide mientras la palabra cambia.
+- **2 ene 2027 — Revisión de ChatGPT aplicada (con el permiso del cliente)**: aviso urgente también para inquilino y
+  vivo sin contrato (fecha para dejar la vivienda); en «sin contrato», quien paga alquiler a un particular ya no queda
+  descartado (solo quien no paga nada); frase de plazos para quien recibe una demanda (no pasa a urgente, decisión del
+  cliente); «lo mismo o más» en el resultado del propietario; frases más exactas («casi nadie compra ni alquila una
+  vivienda con alguien viviendo dentro», «puede ser una opción», «la mejor compensación posible»); límite del nombre
+  del resultado en enviar.php. Ideas para más adelante: pregunta de capacidad de pago, volver atrás desde el resultado,
+  enlace «¿No sabes cuál es tu caso?».

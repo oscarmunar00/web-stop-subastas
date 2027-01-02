@@ -12,7 +12,7 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 1. **¿Qué es lo último que te ha llegado?**
    - Nada todavía
    - Cartas, llamadas o visitas del banco
-   - Un requerimiento o una demanda del juzgado
+   - Un requerimiento o una demanda del juzgado → añade un párrafo (ver abajo)
    - Una fecha de subasta → termina en «Tienes la subasta encima. Hay que moverse ya»
    - La vivienda ya se ha subastado → termina en «Todavía puedes salir sin deudas y con una indemnización»
    - No lo sé
@@ -53,7 +53,7 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 
 **No está todo perdido**
 
-> Aunque debas más de lo que vale tu casa, no está todo perdido. Negociamos para que te lleves una buena indemnización o puedas quedarte en la vivienda. Además, tramitamos la Ley de Segunda Oportunidad para que no te sigan reclamando lo que quede de deuda.
+> Aunque debas lo mismo o más de lo que vale tu casa, no está todo perdido. Negociamos para que te lleves una buena indemnización o puedas quedarte en la vivienda. Además, tramitamos la Ley de Segunda Oportunidad para que no te sigan reclamando lo que quede de deuda.
 
 **Lo primero son los números**
 
@@ -61,6 +61,7 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 
 ### Párrafos que se añaden según las respuestas
 
+- Si responde «Un requerimiento o una demanda del juzgado» a «¿Qué es lo último que te ha llegado?»: Si te ha llegado un requerimiento o una demanda del juzgado, tráelo a la cita cuanto antes, porque tiene plazos.
 - Si responde «Quedarme en mi casa» a «¿Qué te gustaría?»: Si quieres quedarte, negociamos para que puedas seguir en tu casa.
 - Si responde «Salir con el mejor acuerdo» a «¿Qué te gustaría?»: Si prefieres salir, negociamos para que te vayas en las mejores condiciones.
 - Si responde «No» a «¿Tendrías otra vivienda a la que ir si hiciera falta?»: Que no tengas otra vivienda a la que ir se tiene en cuenta. La ley protege a las familias vulnerables, y lo usamos en la negociación.
@@ -110,11 +111,11 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 
 **Si te vas, que sea cuando tú decidas y bien pagado**
 
-> Vivir en la casa tiene valor económico, porque el nuevo dueño no puede venderla ni alquilarla mientras sigas en ella. Negociamos para que te vayas cuando tú lo decidas y con una indemnización mucho mayor que la que te ofrecerían.
+> Vivir en la casa tiene valor económico, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Negociamos para que te vayas cuando tú lo decidas y con una indemnización mucho mayor que la que te ofrecerían.
 
 **Vivir en tu casa tiene valor**
 
-> Vivir en la casa te da fuerza para negociar, porque el nuevo dueño no puede venderla ni alquilarla mientras sigas en ella. Puedes quedarte con un alquiler o recuperarla comprándola, normalmente por debajo de su precio. O puedes irte cuando tú lo decidas, con una indemnización mucho mayor que la que te ofrecerían.
+> Vivir en la casa te da fuerza para negociar, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Puedes quedarte con un alquiler o recuperarla comprándola, normalmente por debajo de su precio. O puedes irte cuando tú lo decidas, con una indemnización mucho mayor que la que te ofrecerían.
 
 ### Párrafos que se añaden según las respuestas
 
@@ -255,6 +256,12 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
    - No → añade un párrafo (ver abajo)
    - No lo sé → añade un párrafo (ver abajo)
 
+5. **¿Te ha llegado algo del juzgado o tienes fecha para dejar la vivienda?**
+   - No
+   - Un papel del juzgado → añade un párrafo (ver abajo)
+   - Sí, tengo fecha para dejar la vivienda → termina en «Hay que moverse ya»
+   - No lo sé
+
 ### Resultados
 
 **Puedes comprar en muy buenas condiciones**
@@ -267,12 +274,17 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 
 **Si te vas, que te paguen lo que vale tu contrato**
 
-> Tu contrato de alquiler tiene un valor económico. Te ayudamos a que te paguen la indemnización que te corresponde antes de salir, en lugar de que aceptes cualquier acuerdo que no tenga en cuenta tus derechos ni tu capacidad de negociación.
+> Tu contrato de alquiler tiene un valor económico. Te ayudamos a que te paguen la mejor compensación posible antes de salir, en lugar de que aceptes cualquier acuerdo que no tenga en cuenta tus derechos ni tu capacidad de negociación.
 > Según la renta y otras circunstancias, a veces se negocian indemnizaciones muy altas para los inquilinos. Eso no te lo va a decir nadie más que nosotros o un buen abogado.
 
 **Tu contrato de alquiler tiene valor**
 
-> Tu contrato de alquiler tiene un valor económico, y eso te da opciones. Puedes comprar la vivienda con un descuento sobre su precio, seguir viviendo de alquiler con todo bien atado por escrito, o irte con la indemnización que te corresponde en lugar de aceptar cualquier acuerdo. Que la vivienda se subaste no acaba con tu contrato, siempre que esté bien hecho y bien documentado.
+> Tu contrato de alquiler tiene un valor económico, y eso te da opciones. Puedes comprar la vivienda con un descuento sobre su precio, seguir viviendo de alquiler con todo bien atado por escrito, o irte con la mejor compensación posible en lugar de aceptar cualquier acuerdo. Que la vivienda se subaste no acaba con tu contrato, siempre que esté bien hecho y bien documentado.
+
+**Hay que moverse ya**
+
+> Con fecha para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Como inquilino puedes tener derechos que hay que defender ya, con tu contrato y los recibos del alquiler.
+> Llámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas.
 
 ### Párrafos que se añaden según las respuestas
 
@@ -280,6 +292,7 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 - Si responde «No sé quién es ahora el propietario» a «¿Tienes contacto con el propietario?»: Averiguamos quién es ahora el dueño de la vivienda para negociar con él.
 - Si responde «No» a «¿Tienes una copia del contrato?»: Si no tienes copia del contrato, hay que conseguirla o poder demostrar de otra forma que vives de alquiler, por ejemplo con los recibos o las transferencias. Es importante para defender tus derechos.
 - Si responde «No lo sé» a «¿Tienes una copia del contrato?»: Busca tu copia del contrato y los recibos o transferencias del alquiler. Son importantes para defender tus derechos.
+- Si responde «Un papel del juzgado» a «¿Te ha llegado algo del juzgado o tienes fecha para dejar la vivienda?»: Si te ha llegado un papel del juzgado, tráelo a la cita cuanto antes, porque puede tener plazos para defender tu contrato.
 
 **Párrafo final** (salvo avisos urgentes): Contacta con nosotros. Lo analizamos todo y estudiamos a fondo todas las posibilidades. Desde el primer día te explicamos cómo actuar cuando llamen a tu puerta o te llamen por teléfono, con quién hablar y con quién no, y qué información dar y cuál no. Sin saberlo, puedes perjudicarte. Cualquier dato, aunque te parezca sin importancia, puede tener mucho peso.
 
@@ -291,7 +304,8 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
    - De un banco
    - De un fondo o una empresa
    - De un inversor
-   - De una familia o un particular → termina en «Este caso no lo llevamos»
+   - De un particular, y le pago un alquiler → añade un párrafo (ver abajo)
+   - De un particular, y no le pago nada → termina en «Este caso no lo llevamos»
    - No lo sé → añade un párrafo (ver abajo)
 
 2. **¿Qué te gustaría?**
@@ -305,6 +319,7 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
    - Sí, con cartas, llamadas o visitas
    - Me han ofrecido dinero por irme → añade un párrafo (ver abajo)
    - Un papel del juzgado → añade un párrafo (ver abajo)
+   - Ya tengo fecha para dejar la vivienda → termina en «Hay que moverse ya»
    - No lo sé
 
 ### Resultados
@@ -322,7 +337,7 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 **Puedes comprarla por debajo de su precio**
 
 > La vivienda es un bien de primera necesidad. El banco, el fondo o el inversor están haciendo negocio, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.
-> Vivir en la casa tiene valor económico, porque el dueño no puede venderla ni alquilarla mientras sigas en ella. Eso se puede reflejar en el precio, y por eso es posible que la compres por debajo del precio de mercado.
+> Vivir en la casa tiene valor económico, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Eso se puede reflejar en el precio, y por eso es posible que la compres por debajo del precio de mercado.
 
 **Si te vas, que sea con una buena indemnización**
 
@@ -334,9 +349,15 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 > La vivienda es un bien de primera necesidad. El banco, el fondo o el inversor están haciendo negocio, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.
 > Puedes regularizar tu situación con un alquiler, comprar la vivienda por debajo de su precio, porque vivir en ella tiene valor económico, o irte con la mayor indemnización posible en lugar de aceptar cualquier miseria.
 
+**Hay que moverse ya**
+
+> Con fecha para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Hay que estudiar tu situación ya para negociar antes de que llegue ese día.
+> Llámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas.
+
 ### Párrafos que se añaden según las respuestas
 
-- Si responde «No lo sé» a «¿De quién es ahora la vivienda?»: Lo primero es averiguar de quién es ahora la vivienda. Si es de una familia o un particular, no es un caso que llevemos.
+- Si responde «De un particular, y le pago un alquiler» a «¿De quién es ahora la vivienda?»: Si le pagas un alquiler al dueño, aunque sea de palabra y sin contrato escrito, puedes ser un inquilino con derechos. Hay que demostrarlo con los recibos o las transferencias.
+- Si responde «No lo sé» a «¿De quién es ahora la vivienda?»: Lo primero es averiguar de quién es ahora la vivienda. Si es de una familia o un particular y no le pagas un alquiler, no es un caso que llevemos.
 - Si responde «Me han ofrecido dinero por irme» a «¿Se han puesto en contacto contigo?»: No aceptes la primera oferta ni firmes nada sin que la revisemos. Lo que suelen ofrecer al principio está muy por debajo de lo que vale que salgas de la vivienda.
 - Si responde «Un papel del juzgado» a «¿Se han puesto en contacto contigo?»: Con un papel del juzgado conviene moverse cuanto antes. Llámanos y lo revisamos.
 
@@ -424,7 +445,7 @@ Es una ley que protege a las personas y a las empresas que no pueden pagar sus d
 
 **Mi casa ya se ha subastado, ¿todavía se puede hacer algo?**
 
-En muchos casos, sí. Vivir en la casa tiene valor económico, porque el nuevo dueño no puede venderla ni alquilarla mientras sigas en ella. Por eso se puede negociar quedarte con un alquiler, recuperarla comprándola por debajo de su precio o irte con una indemnización mucho mayor.
+En muchos casos, sí. Vivir en la casa tiene valor económico, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Por eso se puede negociar quedarte con un alquiler, recuperarla comprándola por debajo de su precio o irte con una indemnización mucho mayor.
 
 **¿Cuánto tiempo tengo para irme después de la subasta?**
 
