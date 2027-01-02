@@ -48,7 +48,7 @@ const ORG_SCHEMA = {
 /* ───────────────────────── Piezas reutilizables ───────────────────────── */
 const enlaceMas = (c, href, txt) => `<a class="mas" href="${c.u(href)}">${t(txt)} ${icon('arrow', 18)}</a>`;
 /* Reseñas de Google: la caja resumen (logo G, nota, estrellas, total, botón) y la sección completa de la portada */
-const RS = S.resenas || {};
+const RS = S.resenas && S.resenas.mostrar !== false ? S.resenas : {}; // mostrar false = sin reseñas en toda la web
 const resumenResenas = (cls = '') => RS.enlace ? `<div class="g-resumen${cls ? ' ' + cls : ''}">
   <p class="g-resumen__marca">${G_LOGO}<span>${t(RS.etiqueta)}</span></p>
   <p class="g-resumen__cal">${t(RS.calificacion)}</p>

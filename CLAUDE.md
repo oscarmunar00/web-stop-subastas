@@ -42,6 +42,8 @@ Si algo de la web contradice este archivo, manda este archivo.
   Contacto, solo la caja resumen. Las estrellas doradas son otra excepción a los colores de marca (formato de Google).
   Las reseñas de las tarjetas son REALES y literales (las manda el cliente en capturas); 2 ene 2027: mientras no
   lleguen, sin tarjetas (solo el recuadro de Google, en horizontal), por decisión del cliente.
+  **2 ene 2027 (después): el cliente pidió quitar el apartado de reseñas entero** (portada y Contacto); sitio.json →
+  resenas.mostrar false. Los datos y el diseño se conservan por si lo quiere recuperar.
   Datos en `sitio.json` → resenas. «Cómo llegar» abre también la ficha.
 - Cifras de la red (1 ene 2027, textos del cliente): en granate «+15 abogados colaboradores» (debajo «especialistas en
   ejecuciones hipotecarias, subastas BOE y desahucios») y «+25 años de ejercicio» (debajo «de los abogados senior que

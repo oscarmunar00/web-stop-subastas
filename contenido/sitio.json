@@ -119,7 +119,8 @@
   "whatsappCorto": "WhatsApp",
   "llamarBoton": "Llámanos",
   "resenas": {
-    "_ayuda": "Reseñas de Google (1 ene 2027, pedido por el cliente). nota y total tal como salen en la ficha de Google. En «lista» van reseñas REALES copiadas literales de Google (nombre como sale en Google, fecha y texto); nunca inventadas. Vacía «enlace» para quitar la sección. 2 ene 2027: el cliente pidió quitar las tarjetas mientras no haya reseñas reales; con «lista» vacía sale solo el recuadro resumen. Formato de cada reseña: {\"nombre\": \"…\", \"fecha\": \"…\", \"texto\": \"…\"}.",
+    "_ayuda": "Reseñas de Google (1 ene 2027, pedido por el cliente). nota y total tal como salen en la ficha de Google. En «lista» van reseñas REALES copiadas literales de Google (nombre como sale en Google, fecha y texto); nunca inventadas. Vacía «enlace» para quitar la sección. 2 ene 2027: el cliente pidió quitar las tarjetas mientras no haya reseñas reales; con «lista» vacía sale solo el recuadro resumen. Formato de cada reseña: {\"nombre\": \"…\", \"fecha\": \"…\", \"texto\": \"…\"}. 2 ene 2027: el cliente pidió quitar el apartado de reseñas entero (portada y Contacto). Para volver a mostrarlo, «mostrar» en true.",
+    "mostrar": false,
     "etiqueta": "Reseñas de Google",
     "titulo": "Lo que dicen las familias que ya han confiado en nosotros.",
     "nota": "5,0",

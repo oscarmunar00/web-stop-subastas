@@ -49,6 +49,7 @@ Nada se inventa:
 - **2 ene 2027 — Banda granate de cita (páginas interiores)**: por decisión del cliente solo lleva el título «¿Hablamos de tu caso?», el botón «Pide tu cita gratuita» y debajo «o llámanos al» con los dos teléfonos (sitio.json → banda; sin lista de garantías).
 - **2 ene 2027 — Portada**: el cierre granate ya no repite «Cuéntanos tu caso» y lleva los dos teléfonos en una línea. La cifra «Toda España» sigue con «Alicante» (el cliente prefiere Alicante a El Campello; ver CLAUDE.md).
 - **2 ene 2027 — Reseñas**: el cliente pidió quitar las 3 tarjetas PENDIENTE hasta tener reseñas reales; la sección deja solo el recuadro de Google, en horizontal en ordenador (sitio.json → resenas.lista vacía).
+- **2 ene 2027 — Reseñas fuera**: el cliente pidió quitar el apartado de reseñas de toda la web (portada y caja de Contacto). sitio.json → resenas.mostrar false; se recupera poniéndolo en true.
 - **8 dic 2026 — Quiénes somos rehecha**: foto del despacho en la cabecera, nota del fundador, equipo de 4 (2 fichas
   PENDIENTES) y mapa de Google directo en la vista previa en Chrome. Fotos nuevas que se pueden subir desde la vista
   previa: cabecera, 4 del equipo. HTML suelto: `sueltos/STOP Subastas - quienes somos.html`.
