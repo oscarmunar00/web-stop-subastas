@@ -10,8 +10,8 @@ propia web y los formularios se envían con un script PHP propio (`enviar.php`),
   - `inicio.json` — portada: titular, subtítulo y la notificación en papel que lo acompaña.
   - `perfiles.json` — los 6 perfiles de «Tu situación» y el contenido de su página completa.
   - `tu-situacion.json` — textos de la herramienta de diagnóstico.
-  - `diagnostico.json` — **el cuestionario de «Tu situación»**: bloques comunes, preguntas de cada perfil (6 a 9; el build
-    avisa si no cuadra), etiquetas y reglas de la puntuación interna, y los textos de cada resultado.
+  - `diagnostico.json` — **los cuestionarios**: preguntas de cada uno de los 6 casos, resultados propios de cada caso,
+    frases que se añaden según las respuestas (`añade`, `añadePor`), avisos urgentes (`fin`) y el párrafo común final.
   - `legal.json` y `legal/*.md` — aviso legal, privacidad y cookies (texto aprobado por el cliente; no tocar sin permiso).
   - `como-trabajamos.json`, `preguntas-frecuentes.json`, `quienes-somos.json`, `contacto.json`.
 - `src/` — el diseño y el generador: `build.mjs` (monta las páginas), `lib/layout.mjs` (cabecera, menú, pie),
