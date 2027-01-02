@@ -332,6 +332,9 @@ Si algo de la web contradice este archivo, manda este archivo.
 - **Familiar del propietario hecho (2 ene 2027)**: 3 preguntas (relación, si el propietario sigue en vida, qué acuerdo
   tienen para vivir en la casa) y 2 resultados (en vida → dejarlo todo documentado con el propietario; fallecido → reunir
   a los herederos, y normativa de vivienda habitual frente a desahucios).
+- **Inquilino hecho (2 ene 2027)**: 4 preguntas (qué quiere hacer, contacto con el propietario, cuándo firmó el contrato,
+  si tiene copia) y 4 resultados (comprar con descuento; seguir de alquiler, la subasta no acaba con un contrato bien
+  hecho; irse con indemnización; no lo tiene claro). Idea clave: el contrato de alquiler tiene valor económico.
 - **Horario de atención (2 ene 2027, el cliente)**: lunes a viernes de 9:00 a 20:00, sábados de 10:00 a 14:00; WhatsApp
   abierto las 24 horas (sin garantizar respuesta inmediata). sitio.json → empresa.horario. Sale en Contacto y en el pie.
 - **Cuestionario corto (2 ene 2027, SUSTITUIDO el mismo día por la entrada anterior)**:

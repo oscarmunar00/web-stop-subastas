@@ -204,3 +204,17 @@ Método acordado: de atrás hacia delante (primero las respuestas finales, despu
   obtengan la mayor indemnización posible. Aunque no se pueda reunir a los herederos, si es su vivienda habitual, hay
   normativa que les protege frente a los desahucios de fondos, bancos e inversores.
 - Cierre: contacta con nosotros, lo analizamos todo y estudiamos a fondo todas las posibilidades.
+
+---
+
+## Inquilino (2 ene 2027, audio de Óscar)
+- Lo que pregunta: si tiene interés en comprar la vivienda; si tiene contacto directo con el propietario o ha dejado de
+  contestarle (pasa mucho); hace cuánto firmó el contrato de alquiler; si tiene copia.
+- Si quiere comprar: intentamos dar con el propietario y conseguir que compre en muy buenas condiciones; el derecho de
+  arrendamiento tiene valor económico, que se refleja en un descuento sobre el precio.
+- Si quiere seguir de alquiler: le ayudamos a negociar el alquiler con el propietario, o con el nuevo propietario si se
+  subasta o ya se ha subastado, dejarlo todo bien atado en papeles y defender sus derechos. Que se subaste no extingue
+  el contrato, siempre que esté bien hecho y bien documentado.
+- Si no quiere ni seguir ni comprar: su derecho de arrendamiento tiene valor económico; le ayudamos a que le paguen la
+  indemnización correspondiente antes de salir, en vez de aceptar cualquier acuerdo. Según la renta y otras cosas, a
+  veces se negocian indemnizaciones enormes, y eso no se lo dice nadie salvo nosotros o un buen abogado.

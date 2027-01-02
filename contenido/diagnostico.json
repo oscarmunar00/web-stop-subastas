@@ -463,93 +463,127 @@
       "resultadoPorDefecto": "vivo"
     },
     "inquilino": {
-      "frase": "vives de alquiler",
+      "_ayuda": "Cuestionario del inquilino (entrevista con Óscar, 2 ene 2027). El resultado sale de lo que quiere hacer; contacto y copia del contrato añaden párrafos.",
+      "frase": "vives de alquiler en la vivienda",
       "preguntas": [
         {
-          "texto": "¿Tienes contrato de alquiler por escrito?",
-          "sinNoLoSe": true,
-          "respuestas": [
-            {
-              "texto": "Sí, en vigor",
-              "frase": "tienes contrato en vigor"
-            },
-            {
-              "texto": "Sí, pero vencido",
-              "frase": "tu contrato está vencido"
-            },
-            {
-              "texto": "No por escrito",
-              "frase": "no tienes contrato por escrito"
-            }
-          ]
-        },
-        {
-          "texto": "¿Sigues pagando el alquiler?",
-          "sinNoLoSe": true,
-          "respuestas": [
-            {
-              "texto": "Sí",
-              "frase": "sigues pagando el alquiler"
-            },
-            {
-              "texto": "No sé a quién pagar",
-              "frase": "no sabes a quién pagar el alquiler"
-            },
-            {
-              "texto": "No",
-              "frase": "ahora no pagas el alquiler"
-            }
-          ]
-        },
-        {
-          "texto": "¿Qué es lo último que te ha llegado?",
+          "texto": "¿Qué te gustaría hacer?",
           "clave": true,
+          "sinNoLoSe": true,
           "respuestas": [
             {
-              "texto": "Nada todavía",
-              "frase": "todavía no te ha llegado nada"
+              "texto": "Comprar la vivienda",
+              "frase": "te interesa comprar la vivienda",
+              "resultado": "comprar"
             },
             {
-              "texto": "Una carta o una visita del banco, del fondo o del nuevo dueño",
-              "frase": "te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño"
+              "texto": "Seguir viviendo de alquiler",
+              "frase": "quieres seguir viviendo de alquiler",
+              "resultado": "seguir"
             },
             {
-              "texto": "Una notificación del juzgado",
-              "frase": "te ha llegado una notificación del juzgado",
-              "nivel": "urgente"
+              "texto": "Irme con una buena compensación",
+              "frase": "prefieres irte con una buena compensación",
+              "resultado": "salir"
             },
             {
-              "texto": "Una fecha para dejar la vivienda",
-              "frase": "tienes fecha para dejar la vivienda",
-              "nivel": "urgente"
+              "texto": "No lo tengo claro",
+              "frase": "todavía no tienes claro qué hacer",
+              "resultado": "noClaro"
+            }
+          ]
+        },
+        {
+          "texto": "¿Tienes contacto con el propietario?",
+          "sinNoLoSe": true,
+          "respuestas": [
+            {
+              "texto": "Sí, me contesta",
+              "frase": "tienes contacto con el propietario"
+            },
+            {
+              "texto": "Ha dejado de contestarme",
+              "frase": "el propietario ha dejado de contestarte",
+              "añade": "Es muy habitual que el propietario deje de contestar cuando tiene problemas con el banco. Nosotros intentamos dar con él, y si no es posible, negociamos con quien se quede la vivienda."
+            },
+            {
+              "texto": "No sé quién es ahora el propietario",
+              "frase": "no sabes quién es ahora el propietario",
+              "añade": "Averiguamos quién es ahora el dueño de la vivienda para negociar con él."
+            }
+          ]
+        },
+        {
+          "texto": "¿Cuándo firmaste el contrato de alquiler?",
+          "respuestas": [
+            {
+              "texto": "Hace menos de un año",
+              "frase": "firmaste el contrato hace menos de un año"
+            },
+            {
+              "texto": "Hace entre uno y cinco años",
+              "frase": "firmaste el contrato hace entre uno y cinco años"
+            },
+            {
+              "texto": "Hace más de cinco años",
+              "frase": "firmaste el contrato hace más de cinco años"
             },
             {
               "texto": "No lo sé",
               "etiquetas": [
                 "nolose"
-              ]
+              ],
+              "frase": "no recuerdas cuándo firmaste el contrato"
             }
           ]
         },
         {
-          "texto": "¿Qué te gustaría?",
-          "sinNoLoSe": true,
+          "texto": "¿Tienes una copia del contrato?",
           "respuestas": [
             {
-              "texto": "Seguir viviendo en ella",
-              "frase": "quieres seguir viviendo en ella"
+              "texto": "Sí",
+              "frase": "tienes una copia del contrato"
             },
             {
-              "texto": "Salir con una compensación",
-              "frase": "prefieres salir con una compensación"
+              "texto": "No",
+              "frase": "no tienes copia del contrato",
+              "añade": "Si no tienes copia del contrato, hay que conseguirla o poder demostrar de otra forma que vives de alquiler, por ejemplo con los recibos o las transferencias. Es importante para defender tus derechos."
             },
             {
-              "texto": "No lo tengo claro, que me orientéis",
-              "frase": "quieres que te orientemos"
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ],
+              "frase": "no sabes si tienes copia del contrato",
+              "añade": "Busca tu copia del contrato y los recibos o transferencias del alquiler. Son importantes para defender tus derechos."
             }
           ]
         }
-      ]
+      ],
+      "cierre": "Contacta con nosotros. Lo analizamos todo y estudiamos a fondo todas las posibilidades.",
+      "resultados": {
+        "comprar": {
+          "nombre": "Inquilino · Quiere comprar",
+          "titulo": "Puedes comprar en muy buenas condiciones",
+          "texto": "Tu contrato de alquiler tiene un valor económico, y eso se refleja en un descuento sobre el precio de compra. Intentamos dar con el propietario y conseguir que puedas comprar la vivienda en muy buenas condiciones."
+        },
+        "seguir": {
+          "nombre": "Inquilino · Quiere seguir de alquiler",
+          "titulo": "Puedes seguir viviendo de alquiler",
+          "texto": "Que la vivienda salga a subasta, o que ya se haya subastado, no acaba con tu contrato de alquiler, siempre que esté bien hecho y bien documentado. Te ayudamos a negociar el alquiler con el propietario, o con el nuevo dueño si la vivienda se subasta, y a dejarlo todo bien atado por escrito para defender tus derechos."
+        },
+        "salir": {
+          "nombre": "Inquilino · Quiere irse",
+          "titulo": "Si te vas, que te paguen lo que vale tu contrato",
+          "texto": "Tu contrato de alquiler tiene un valor económico. Te ayudamos a que te paguen la indemnización que te corresponde antes de salir, en lugar de que aceptes cualquier acuerdo que no tenga en cuenta tus derechos ni tu capacidad de negociación.\n\nSegún la renta y otras circunstancias, a veces se negocian indemnizaciones muy altas para los inquilinos. Eso no te lo va a decir nadie más que nosotros o un buen abogado."
+        },
+        "noClaro": {
+          "nombre": "Inquilino · No lo tiene claro",
+          "titulo": "Tu contrato de alquiler tiene valor",
+          "texto": "Tu contrato de alquiler tiene un valor económico, y eso te da opciones. Puedes comprar la vivienda con un descuento sobre su precio, seguir viviendo de alquiler con todo bien atado por escrito, o irte con la indemnización que te corresponde en lugar de aceptar cualquier acuerdo. Que la vivienda se subaste no acaba con tu contrato, siempre que esté bien hecho y bien documentado."
+        }
+      },
+      "resultadoPorDefecto": "noClaro"
     },
     "vivo-sin-contrato": {
       "frase": "vives en la vivienda sin contrato",
