@@ -95,8 +95,8 @@ function footer(c, S, PERFILES) {
     </div>
     ${S.pie.atencion ? `<div class="footer__aten">
       <p class="footer__h">${t(S.pie.atencionTitulo || 'Dónde atendemos')}</p>
-      <p class="footer__aten-t">${icon('pin', 16)} <span>${t(S.pie.atencion)}</span></p>
-      ${S.pie.mapa ? `<a class="footer__mapa" href="${esc(S.pie.mapa)}" target="_blank" rel="noopener"><span>${t(S.pie.comoLlegar || 'Cómo llegar')}${S.pie.comoLlegarNota ? ` ${t(S.pie.comoLlegarNota)}` : ''}</span></a>` : ''}
+      <div class="footer__aten-t">${icon('pin', 16)} <div class="footer__aten-c"><p>${t(S.pie.atencion)}</p>
+      ${S.pie.mapa ? `<a class="footer__mapa" href="${esc(S.pie.mapa)}" target="_blank" rel="noopener"><span>${t(S.pie.comoLlegar || 'Cómo llegar')}${S.pie.comoLlegarNota ? ` ${t(S.pie.comoLlegarNota)}` : ''}</span></a>` : ''}</div></div>
     </div>` : ''}
     <div class="footer__contacto">
       <p class="footer__h">${t(S.pie.contactoTitulo || 'Contacto')}</p>

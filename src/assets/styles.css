@@ -1077,7 +1077,7 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 
 /* Pie (2 ene 2027, pedido por el cliente): logo en su versión para fondo oscuro (casa y «Subastas» en blanco, STOP en
    granate), columna «Dónde atendemos» en el centro y un móvil más compacto */
-.footer__aten-t { display: flex; gap: 10px; margin: 0 0 12px; max-width: 30ch; color: rgba(255,255,255,.78); line-height: 1.55; }
+.footer__aten-t { display: flex; gap: 10px; margin: 0 0 12px; color: rgba(255,255,255,.78); line-height: 1.55; }
 .footer__aten-t .ico { flex: none; margin-top: 3px; opacity: .6; }
 .footer__mapa { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; padding-left: 26px; }
 @media (min-width: 900px) {
@@ -1108,5 +1108,8 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .canal2--mail a:hover { color: var(--granate); text-decoration: underline; }
 .canal2__num span { display: block; }
 .canal2__quien { margin-bottom: 2px; }
-.footer a.footer__mapa { gap: 0; padding: 9px 16px; margin-left: 26px; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; font-weight: 600; font-size: .9rem; line-height: 1.3; }
+.footer a.footer__mapa { gap: 0; padding: 9px 16px; margin: 0; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; font-weight: 600; font-size: .9rem; line-height: 1.3; }
 .footer a.footer__mapa:hover { background: #fff; color: var(--tinta); text-decoration: none; }
+.footer__aten-c { display: flex; flex-direction: column; align-items: center; width: max-content; max-width: 100%; }
+.footer__aten-c p { margin: 0 0 14px; width: 0; min-width: 100%; }
+.footer a.footer__mapa { white-space: nowrap; justify-content: center; }
