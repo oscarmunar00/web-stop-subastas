@@ -360,7 +360,7 @@ function cuestionario(c, { portada = false } = {}) {
     perfiles: Object.fromEntries(PERFILES.map((x) => [x.id, {
       titulo: t(x.titulo), plano: plano(x.titulo), pagina: c.u(`/tu-situacion/${x.id}/`), frase: t(DIAG.perfiles[x.id]?.frase || ''),
       preguntas: preguntasPerfil(x.id).map((q) => ({ texto: t(q.texto), plano: plano(q.texto), tipo: q.tipo || 'una', clave: !!q.clave,
-        respuestas: q.respuestas.map((r) => ({ texto: t(r.texto), plano: plano(r.texto), etiquetas: r.etiquetas || [], frase: r.frase ? t(r.frase) : '', nivel: r.nivel || '', fin: r.fin || '' })) })),
+        respuestas: q.respuestas.map((r) => ({ texto: t(r.texto), plano: plano(r.texto), etiquetas: r.etiquetas || [], frase: r.frase ? t(r.frase) : '', nivel: r.nivel || '', fin: r.fin || '', si: r.si || null })) })),
     }])),
   };
   const R = TS.resultado;

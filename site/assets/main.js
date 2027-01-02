@@ -395,8 +395,11 @@ document.documentElement.classList.remove('no-js');
         opts.appendChild(seguir);
         pintar();
       } else {
+        let n = 0;
         Q.respuestas.forEach((r, k) => {
-          const b = boton(`${letra(k)}<span>${r.texto}</span>`);
+          // 'si': la respuesta solo sale si antes se eligió otra concreta
+          if (r.si && !(Array.isArray(resp[r.si[0]]) && resp[r.si[0]].includes(r.si[1]))) return;
+          const b = boton(`${letra(n++)}<span>${r.texto}</span>`);
           if (Array.isArray(previa) && previa.includes(k)) b.classList.add('is-previa');
           b.addEventListener('click', () => { resp[i] = [k]; if (r.fin) { resp.length = i + 1; resultado(); } else siguiente(); });
           opts.appendChild(b);

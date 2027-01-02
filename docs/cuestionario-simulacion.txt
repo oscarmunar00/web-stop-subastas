@@ -1,0 +1,1540 @@
+propietario [0,0,0,0] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [0,0,0,1] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [0,0,0,2] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [0,0,1,0] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [0,0,1,1] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [0,0,1,2] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [0,1,0,0] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [0,1,0,1] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [0,1,0,2] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [0,1,1,0] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [0,1,1,1] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [0,1,1,2] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [0,2,0,0] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [0,2,0,1] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [0,2,0,2] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [0,2,1,0] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [0,2,1,1] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [0,2,1,2] → Estás a tiempo
+   Nos cuentas que eres el propietario, que todavía no te ha llegado nada, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [1,0,0,0] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [1,0,0,1] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [1,0,0,2] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [1,0,1,0] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [1,0,1,1] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [1,0,1,2] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [1,1,0,0] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [1,1,0,1] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [1,1,0,2] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [1,1,1,0] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [1,1,1,1] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [1,1,1,2] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [1,2,0,0] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [1,2,0,1] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [1,2,0,2] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [1,2,1,0] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [1,2,1,1] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [1,2,1,2] → Estás a tiempo
+   Nos cuentas que eres el propietario, que te han llegado cartas, llamadas o visitas, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [2,0,0,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [2,0,0,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [2,0,0,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [2,0,1,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [2,0,1,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [2,0,1,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [2,1,0,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [2,1,0,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [2,1,0,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [2,1,1,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [2,1,1,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [2,1,1,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [2,2,0,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [2,2,0,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [2,2,0,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [2,2,1,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [2,2,1,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [2,2,1,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que te ha llegado un requerimiento o una demanda del juzgado, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [3,0,0,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [3,0,0,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [3,0,0,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [3,0,1,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [3,0,1,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [3,0,1,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [3,1,0,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [3,1,0,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [3,1,0,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [3,1,1,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [3,1,1,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [3,1,1,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [3,2,0,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [3,2,0,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [3,2,0,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [3,2,1,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [3,2,1,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [3,2,1,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que hay fecha de subasta, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [4,0,0,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [4,0,0,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [4,0,0,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [4,0,1,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [4,0,1,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [4,0,1,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [4,1,0,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [4,1,0,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [4,1,0,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [4,1,1,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [4,1,1,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [4,1,1,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [4,2,0,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [4,2,0,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [4,2,0,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [4,2,1,0] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [4,2,1,1] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [4,2,1,2] → Tu caso es urgente
+   Nos cuentas que eres el propietario, que la vivienda ya se ha subastado, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [5,0,0,0] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [5,0,0,1] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [5,0,0,2] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que te reclama el banco con el que firmaste, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [5,0,1,0] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [5,0,1,1] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [5,0,1,2] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que te reclama el banco con el que firmaste, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [5,1,0,0] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [5,1,0,1] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [5,1,0,2] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que te reclama un fondo u otra empresa, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [5,1,1,0] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [5,1,1,1] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [5,1,1,2] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que te reclama un fondo u otra empresa, que no es tu vivienda habitual y que quieres que te orientemos.
+propietario [5,2,0,0] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [5,2,0,1] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [5,2,0,2] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que es tu vivienda habitual y que quieres que te orientemos.
+propietario [5,2,1,0] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que no es tu vivienda habitual y que quieres quedarte en tu casa.
+propietario [5,2,1,1] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que no es tu vivienda habitual y que prefieres salir con el mejor acuerdo.
+propietario [5,2,1,2] → Hay que verlo con tus papeles
+   Nos cuentas que eres el propietario, que no es tu vivienda habitual y que quieres que te orientemos.
+ex-propietario [0,0,0,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
+ex-propietario [0,0,0,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,0,0,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
+ex-propietario [0,0,0,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que todavía no te ha llegado nada y que quieres que te orientemos.
+ex-propietario [0,0,1,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que te ha llegado una carta o una visita del nuevo dueño y que quieres quedarte o recuperarla.
+ex-propietario [0,0,1,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que te ha llegado una carta o una visita del nuevo dueño y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,0,1,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que te ha llegado una carta o una visita del nuevo dueño y que quieres quitarte la deuda que queda.
+ex-propietario [0,0,1,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que te ha llegado una carta o una visita del nuevo dueño y que quieres que te orientemos.
+ex-propietario [0,0,3,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
+ex-propietario [0,0,3,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,0,3,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
+ex-propietario [0,0,3,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+ex-propietario [0,0,4,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que tienes fecha para dejar la vivienda y que quieres quedarte o recuperarla.
+ex-propietario [0,0,4,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que tienes fecha para dejar la vivienda y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,0,4,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que tienes fecha para dejar la vivienda y que quieres quitarte la deuda que queda.
+ex-propietario [0,0,4,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco, que tienes fecha para dejar la vivienda y que quieres que te orientemos.
+ex-propietario [0,0,6,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco y que quieres quedarte o recuperarla.
+ex-propietario [0,0,6,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,0,6,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco y que quieres quitarte la deuda que queda.
+ex-propietario [0,0,6,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es del banco y que quieres que te orientemos.
+ex-propietario [0,1,0,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
+ex-propietario [0,1,0,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,1,0,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
+ex-propietario [0,1,0,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que todavía no te ha llegado nada y que quieres que te orientemos.
+ex-propietario [0,1,1,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que te ha llegado una carta o una visita del nuevo dueño y que quieres quedarte o recuperarla.
+ex-propietario [0,1,1,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que te ha llegado una carta o una visita del nuevo dueño y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,1,1,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que te ha llegado una carta o una visita del nuevo dueño y que quieres quitarte la deuda que queda.
+ex-propietario [0,1,1,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que te ha llegado una carta o una visita del nuevo dueño y que quieres que te orientemos.
+ex-propietario [0,1,3,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
+ex-propietario [0,1,3,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,1,3,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
+ex-propietario [0,1,3,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+ex-propietario [0,1,4,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que tienes fecha para dejar la vivienda y que quieres quedarte o recuperarla.
+ex-propietario [0,1,4,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que tienes fecha para dejar la vivienda y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,1,4,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que tienes fecha para dejar la vivienda y que quieres quitarte la deuda que queda.
+ex-propietario [0,1,4,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo, que tienes fecha para dejar la vivienda y que quieres que te orientemos.
+ex-propietario [0,1,6,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo y que quieres quedarte o recuperarla.
+ex-propietario [0,1,6,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,1,6,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo y que quieres quitarte la deuda que queda.
+ex-propietario [0,1,6,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un fondo y que quieres que te orientemos.
+ex-propietario [0,2,0,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
+ex-propietario [0,2,0,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,2,0,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
+ex-propietario [0,2,0,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que quieres que te orientemos.
+ex-propietario [0,2,1,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que te ha llegado una carta o una visita del nuevo dueño y que quieres quedarte o recuperarla.
+ex-propietario [0,2,1,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que te ha llegado una carta o una visita del nuevo dueño y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,2,1,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que te ha llegado una carta o una visita del nuevo dueño y que quieres quitarte la deuda que queda.
+ex-propietario [0,2,1,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que te ha llegado una carta o una visita del nuevo dueño y que quieres que te orientemos.
+ex-propietario [0,2,3,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
+ex-propietario [0,2,3,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,2,3,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
+ex-propietario [0,2,3,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+ex-propietario [0,2,4,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que tienes fecha para dejar la vivienda y que quieres quedarte o recuperarla.
+ex-propietario [0,2,4,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que tienes fecha para dejar la vivienda y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,2,4,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que tienes fecha para dejar la vivienda y que quieres quitarte la deuda que queda.
+ex-propietario [0,2,4,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular, que tienes fecha para dejar la vivienda y que quieres que te orientemos.
+ex-propietario [0,2,6,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular y que quieres quedarte o recuperarla.
+ex-propietario [0,2,6,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,2,6,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular y que quieres quitarte la deuda que queda.
+ex-propietario [0,2,6,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que ahora es de un inversor o un particular y que quieres que te orientemos.
+ex-propietario [0,3,0,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
+ex-propietario [0,3,0,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,3,0,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
+ex-propietario [0,3,0,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que todavía no te ha llegado nada y que quieres que te orientemos.
+ex-propietario [0,3,1,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que te ha llegado una carta o una visita del nuevo dueño y que quieres quedarte o recuperarla.
+ex-propietario [0,3,1,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que te ha llegado una carta o una visita del nuevo dueño y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,3,1,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que te ha llegado una carta o una visita del nuevo dueño y que quieres quitarte la deuda que queda.
+ex-propietario [0,3,1,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que te ha llegado una carta o una visita del nuevo dueño y que quieres que te orientemos.
+ex-propietario [0,3,3,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
+ex-propietario [0,3,3,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,3,3,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
+ex-propietario [0,3,3,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+ex-propietario [0,3,4,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que tienes fecha para dejar la vivienda y que quieres quedarte o recuperarla.
+ex-propietario [0,3,4,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que tienes fecha para dejar la vivienda y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,3,4,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que tienes fecha para dejar la vivienda y que quieres quitarte la deuda que queda.
+ex-propietario [0,3,4,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella, que tienes fecha para dejar la vivienda y que quieres que te orientemos.
+ex-propietario [0,3,6,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella y que quieres quedarte o recuperarla.
+ex-propietario [0,3,6,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella y que prefieres salir con el mejor acuerdo.
+ex-propietario [0,3,6,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella y que quieres quitarte la deuda que queda.
+ex-propietario [0,3,6,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que sigues viviendo en ella y que quieres que te orientemos.
+ex-propietario [1,0,0,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
+ex-propietario [1,0,0,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,0,0,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
+ex-propietario [1,0,0,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que todavía no te ha llegado nada y que quieres que te orientemos.
+ex-propietario [1,0,2,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te reclaman la deuda que queda y que quieres quedarte o recuperarla.
+ex-propietario [1,0,2,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te reclaman la deuda que queda y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,0,2,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te reclaman la deuda que queda y que quieres quitarte la deuda que queda.
+ex-propietario [1,0,2,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te reclaman la deuda que queda y que quieres que te orientemos.
+ex-propietario [1,0,3,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
+ex-propietario [1,0,3,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,0,3,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
+ex-propietario [1,0,3,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+ex-propietario [1,0,5,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te han embargado la nómina o las cuentas y que quieres quedarte o recuperarla.
+ex-propietario [1,0,5,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te han embargado la nómina o las cuentas y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,0,5,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te han embargado la nómina o las cuentas y que quieres quitarte la deuda que queda.
+ex-propietario [1,0,5,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco, que te han embargado la nómina o las cuentas y que quieres que te orientemos.
+ex-propietario [1,0,6,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco y que quieres quedarte o recuperarla.
+ex-propietario [1,0,6,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,0,6,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco y que quieres quitarte la deuda que queda.
+ex-propietario [1,0,6,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es del banco y que quieres que te orientemos.
+ex-propietario [1,1,0,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
+ex-propietario [1,1,0,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,1,0,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
+ex-propietario [1,1,0,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que todavía no te ha llegado nada y que quieres que te orientemos.
+ex-propietario [1,1,2,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te reclaman la deuda que queda y que quieres quedarte o recuperarla.
+ex-propietario [1,1,2,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te reclaman la deuda que queda y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,1,2,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te reclaman la deuda que queda y que quieres quitarte la deuda que queda.
+ex-propietario [1,1,2,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te reclaman la deuda que queda y que quieres que te orientemos.
+ex-propietario [1,1,3,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
+ex-propietario [1,1,3,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,1,3,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
+ex-propietario [1,1,3,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+ex-propietario [1,1,5,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te han embargado la nómina o las cuentas y que quieres quedarte o recuperarla.
+ex-propietario [1,1,5,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te han embargado la nómina o las cuentas y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,1,5,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te han embargado la nómina o las cuentas y que quieres quitarte la deuda que queda.
+ex-propietario [1,1,5,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo, que te han embargado la nómina o las cuentas y que quieres que te orientemos.
+ex-propietario [1,1,6,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo y que quieres quedarte o recuperarla.
+ex-propietario [1,1,6,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,1,6,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo y que quieres quitarte la deuda que queda.
+ex-propietario [1,1,6,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un fondo y que quieres que te orientemos.
+ex-propietario [1,2,0,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
+ex-propietario [1,2,0,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,2,0,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
+ex-propietario [1,2,0,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que todavía no te ha llegado nada y que quieres que te orientemos.
+ex-propietario [1,2,2,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te reclaman la deuda que queda y que quieres quedarte o recuperarla.
+ex-propietario [1,2,2,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te reclaman la deuda que queda y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,2,2,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te reclaman la deuda que queda y que quieres quitarte la deuda que queda.
+ex-propietario [1,2,2,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te reclaman la deuda que queda y que quieres que te orientemos.
+ex-propietario [1,2,3,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
+ex-propietario [1,2,3,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,2,3,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
+ex-propietario [1,2,3,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+ex-propietario [1,2,5,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te han embargado la nómina o las cuentas y que quieres quedarte o recuperarla.
+ex-propietario [1,2,5,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te han embargado la nómina o las cuentas y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,2,5,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te han embargado la nómina o las cuentas y que quieres quitarte la deuda que queda.
+ex-propietario [1,2,5,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular, que te han embargado la nómina o las cuentas y que quieres que te orientemos.
+ex-propietario [1,2,6,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular y que quieres quedarte o recuperarla.
+ex-propietario [1,2,6,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,2,6,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular y que quieres quitarte la deuda que queda.
+ex-propietario [1,2,6,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que ahora es de un inversor o un particular y que quieres que te orientemos.
+ex-propietario [1,3,0,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que todavía no te ha llegado nada y que quieres quedarte o recuperarla.
+ex-propietario [1,3,0,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que todavía no te ha llegado nada y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,3,0,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que todavía no te ha llegado nada y que quieres quitarte la deuda que queda.
+ex-propietario [1,3,0,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que todavía no te ha llegado nada y que quieres que te orientemos.
+ex-propietario [1,3,2,0] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te reclaman la deuda que queda y que quieres quedarte o recuperarla.
+ex-propietario [1,3,2,1] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te reclaman la deuda que queda y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,3,2,2] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te reclaman la deuda que queda y que quieres quitarte la deuda que queda.
+ex-propietario [1,3,2,3] → Estás a tiempo
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te reclaman la deuda que queda y que quieres que te orientemos.
+ex-propietario [1,3,3,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te ha llegado una notificación del juzgado y que quieres quedarte o recuperarla.
+ex-propietario [1,3,3,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te ha llegado una notificación del juzgado y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,3,3,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te ha llegado una notificación del juzgado y que quieres quitarte la deuda que queda.
+ex-propietario [1,3,3,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+ex-propietario [1,3,5,0] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te han embargado la nómina o las cuentas y que quieres quedarte o recuperarla.
+ex-propietario [1,3,5,1] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te han embargado la nómina o las cuentas y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,3,5,2] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te han embargado la nómina o las cuentas y que quieres quitarte la deuda que queda.
+ex-propietario [1,3,5,3] → Tu caso es urgente
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda, que te han embargado la nómina o las cuentas y que quieres que te orientemos.
+ex-propietario [1,3,6,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda y que quieres quedarte o recuperarla.
+ex-propietario [1,3,6,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda y que prefieres salir con el mejor acuerdo.
+ex-propietario [1,3,6,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda y que quieres quitarte la deuda que queda.
+ex-propietario [1,3,6,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda era tuya, que ya no vives en ella, pero te siguen reclamando deuda y que quieres que te orientemos.
+avalista [0,0,0,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [0,0,0,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [0,0,0,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [0,0,1,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [0,0,1,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [0,0,1,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [0,0,2,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que la avalaste con tu propia vivienda y que quieres quitarte la deuda.
+avalista [0,0,2,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que la avalaste con tu propia vivienda y que quieres ayudar a resolver el caso del titular.
+avalista [0,0,2,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que la avalaste con tu propia vivienda y que quieres que te orientemos.
+avalista [0,1,0,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [0,1,0,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [0,1,0,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [0,1,1,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [0,1,1,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [0,1,1,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [0,1,2,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que no la avalaste con tu vivienda y que quieres quitarte la deuda.
+avalista [0,1,2,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que no la avalaste con tu vivienda y que quieres ayudar a resolver el caso del titular.
+avalista [0,1,2,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que no la avalaste con tu vivienda y que quieres que te orientemos.
+avalista [0,2,0,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [0,2,0,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [0,2,0,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [0,2,1,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [0,2,1,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [0,2,1,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [0,2,2,0] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada y que quieres quitarte la deuda.
+avalista [0,2,2,1] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada y que quieres ayudar a resolver el caso del titular.
+avalista [0,2,2,2] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que todavía no te ha llegado nada y que quieres que te orientemos.
+avalista [1,0,0,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [1,0,0,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [1,0,0,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [1,0,1,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [1,0,1,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [1,0,1,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [1,0,2,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que la avalaste con tu propia vivienda y que quieres quitarte la deuda.
+avalista [1,0,2,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que la avalaste con tu propia vivienda y que quieres ayudar a resolver el caso del titular.
+avalista [1,0,2,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que la avalaste con tu propia vivienda y que quieres que te orientemos.
+avalista [1,1,0,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [1,1,0,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [1,1,0,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [1,1,1,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [1,1,1,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [1,1,1,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [1,1,2,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que no la avalaste con tu vivienda y que quieres quitarte la deuda.
+avalista [1,1,2,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que no la avalaste con tu vivienda y que quieres ayudar a resolver el caso del titular.
+avalista [1,1,2,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que no la avalaste con tu vivienda y que quieres que te orientemos.
+avalista [1,2,0,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [1,2,0,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [1,2,0,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [1,2,1,0] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [1,2,1,1] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [1,2,1,2] → Estás a tiempo
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [1,2,2,0] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas y que quieres quitarte la deuda.
+avalista [1,2,2,1] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas y que quieres ayudar a resolver el caso del titular.
+avalista [1,2,2,2] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han llegado cartas o llamadas y que quieres que te orientemos.
+avalista [2,0,0,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [2,0,0,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [2,0,0,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [2,0,1,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [2,0,1,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [2,0,1,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [2,0,2,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que la avalaste con tu propia vivienda y que quieres quitarte la deuda.
+avalista [2,0,2,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que la avalaste con tu propia vivienda y que quieres ayudar a resolver el caso del titular.
+avalista [2,0,2,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que la avalaste con tu propia vivienda y que quieres que te orientemos.
+avalista [2,1,0,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [2,1,0,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [2,1,0,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [2,1,1,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [2,1,1,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [2,1,1,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [2,1,2,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que no la avalaste con tu vivienda y que quieres quitarte la deuda.
+avalista [2,1,2,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que no la avalaste con tu vivienda y que quieres ayudar a resolver el caso del titular.
+avalista [2,1,2,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que no la avalaste con tu vivienda y que quieres que te orientemos.
+avalista [2,2,0,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [2,2,0,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [2,2,0,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [2,2,1,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [2,2,1,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [2,2,1,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [2,2,2,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado y que quieres quitarte la deuda.
+avalista [2,2,2,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado y que quieres ayudar a resolver el caso del titular.
+avalista [2,2,2,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te ha llegado una demanda del juzgado y que quieres que te orientemos.
+avalista [3,0,0,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [3,0,0,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [3,0,0,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [3,0,1,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [3,0,1,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [3,0,1,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [3,0,2,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que la avalaste con tu propia vivienda y que quieres quitarte la deuda.
+avalista [3,0,2,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que la avalaste con tu propia vivienda y que quieres ayudar a resolver el caso del titular.
+avalista [3,0,2,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que la avalaste con tu propia vivienda y que quieres que te orientemos.
+avalista [3,1,0,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [3,1,0,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [3,1,0,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [3,1,1,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [3,1,1,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [3,1,1,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [3,1,2,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que no la avalaste con tu vivienda y que quieres quitarte la deuda.
+avalista [3,1,2,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que no la avalaste con tu vivienda y que quieres ayudar a resolver el caso del titular.
+avalista [3,1,2,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que no la avalaste con tu vivienda y que quieres que te orientemos.
+avalista [3,2,0,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [3,2,0,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [3,2,0,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [3,2,1,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [3,2,1,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [3,2,1,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [3,2,2,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas y que quieres quitarte la deuda.
+avalista [3,2,2,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas y que quieres ayudar a resolver el caso del titular.
+avalista [3,2,2,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que te han embargado la nómina o las cuentas y que quieres que te orientemos.
+avalista [4,0,0,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [4,0,0,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [4,0,0,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [4,0,1,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [4,0,1,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [4,0,1,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [4,0,2,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que la avalaste con tu propia vivienda y que quieres quitarte la deuda.
+avalista [4,0,2,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que la avalaste con tu propia vivienda y que quieres ayudar a resolver el caso del titular.
+avalista [4,0,2,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que la avalaste con tu propia vivienda y que quieres que te orientemos.
+avalista [4,1,0,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [4,1,0,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [4,1,0,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [4,1,1,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [4,1,1,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [4,1,1,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [4,1,2,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que no la avalaste con tu vivienda y que quieres quitarte la deuda.
+avalista [4,1,2,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que no la avalaste con tu vivienda y que quieres ayudar a resolver el caso del titular.
+avalista [4,1,2,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que no la avalaste con tu vivienda y que quieres que te orientemos.
+avalista [4,2,0,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [4,2,0,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [4,2,0,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [4,2,1,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [4,2,1,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [4,2,1,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [4,2,2,0] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda y que quieres quitarte la deuda.
+avalista [4,2,2,1] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda y que quieres ayudar a resolver el caso del titular.
+avalista [4,2,2,2] → Tu caso es urgente
+   Nos cuentas que avalaste la hipoteca de otra persona, que hay fecha de subasta de la vivienda y que quieres que te orientemos.
+avalista [5,0,0,0] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [5,0,0,1] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [5,0,0,2] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que la avalaste con tu propia vivienda, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [5,0,1,0] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [5,0,1,1] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [5,0,1,2] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que la avalaste con tu propia vivienda, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [5,0,2,0] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que la avalaste con tu propia vivienda y que quieres quitarte la deuda.
+avalista [5,0,2,1] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que la avalaste con tu propia vivienda y que quieres ayudar a resolver el caso del titular.
+avalista [5,0,2,2] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que la avalaste con tu propia vivienda y que quieres que te orientemos.
+avalista [5,1,0,0] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [5,1,0,1] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [5,1,0,2] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que no la avalaste con tu vivienda, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [5,1,1,0] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [5,1,1,1] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [5,1,1,2] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que no la avalaste con tu vivienda, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [5,1,2,0] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que no la avalaste con tu vivienda y que quieres quitarte la deuda.
+avalista [5,1,2,1] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que no la avalaste con tu vivienda y que quieres ayudar a resolver el caso del titular.
+avalista [5,1,2,2] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que no la avalaste con tu vivienda y que quieres que te orientemos.
+avalista [5,2,0,0] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que te reclama el banco con el que firmaste y que quieres quitarte la deuda.
+avalista [5,2,0,1] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que te reclama el banco con el que firmaste y que quieres ayudar a resolver el caso del titular.
+avalista [5,2,0,2] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que te reclama el banco con el que firmaste y que quieres que te orientemos.
+avalista [5,2,1,0] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que te reclama un fondo u otra empresa y que quieres quitarte la deuda.
+avalista [5,2,1,1] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que te reclama un fondo u otra empresa y que quieres ayudar a resolver el caso del titular.
+avalista [5,2,1,2] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona, que te reclama un fondo u otra empresa y que quieres que te orientemos.
+avalista [5,2,2,0] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona y que quieres quitarte la deuda.
+avalista [5,2,2,1] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona y que quieres ayudar a resolver el caso del titular.
+avalista [5,2,2,2] → Hay que verlo con tus papeles
+   Nos cuentas que avalaste la hipoteca de otra persona y que quieres que te orientemos.
+familiar-del-propietario [0,0,0,0] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis seguir viviendo en ella.
+familiar-del-propietario [0,0,0,1] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis que la compre alguien de la familia.
+familiar-del-propietario [0,0,0,2] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que preferís salir con un acuerdo.
+familiar-del-propietario [0,0,0,3] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis que os orientemos.
+familiar-del-propietario [0,0,1,0] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis seguir viviendo en ella.
+familiar-del-propietario [0,0,1,1] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [0,0,1,2] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que preferís salir con un acuerdo.
+familiar-del-propietario [0,0,1,3] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que os orientemos.
+familiar-del-propietario [0,0,2,0] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario sigue viviendo en la casa y que queréis seguir viviendo en ella.
+familiar-del-propietario [0,0,2,1] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario sigue viviendo en la casa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [0,0,2,2] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario sigue viviendo en la casa y que preferís salir con un acuerdo.
+familiar-del-propietario [0,0,2,3] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario sigue viviendo en la casa y que queréis que os orientemos.
+familiar-del-propietario [0,1,0,0] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis seguir viviendo en ella.
+familiar-del-propietario [0,1,0,1] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis que la compre alguien de la familia.
+familiar-del-propietario [0,1,0,2] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que preferís salir con un acuerdo.
+familiar-del-propietario [0,1,0,3] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis que os orientemos.
+familiar-del-propietario [0,1,1,0] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis seguir viviendo en ella.
+familiar-del-propietario [0,1,1,1] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [0,1,1,2] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que preferís salir con un acuerdo.
+familiar-del-propietario [0,1,1,3] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que os orientemos.
+familiar-del-propietario [0,1,2,0] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario ya no vive en la casa y que queréis seguir viviendo en ella.
+familiar-del-propietario [0,1,2,1] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario ya no vive en la casa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [0,1,2,2] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario ya no vive en la casa y que preferís salir con un acuerdo.
+familiar-del-propietario [0,1,2,3] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que todavía no ha llegado nada, que el propietario ya no vive en la casa y que queréis que os orientemos.
+familiar-del-propietario [1,0,0,0] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis seguir viviendo en ella.
+familiar-del-propietario [1,0,0,1] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis que la compre alguien de la familia.
+familiar-del-propietario [1,0,0,2] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que preferís salir con un acuerdo.
+familiar-del-propietario [1,0,0,3] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis que os orientemos.
+familiar-del-propietario [1,0,1,0] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis seguir viviendo en ella.
+familiar-del-propietario [1,0,1,1] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [1,0,1,2] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que preferís salir con un acuerdo.
+familiar-del-propietario [1,0,1,3] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que os orientemos.
+familiar-del-propietario [1,0,2,0] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario sigue viviendo en la casa y que queréis seguir viviendo en ella.
+familiar-del-propietario [1,0,2,1] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario sigue viviendo en la casa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [1,0,2,2] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario sigue viviendo en la casa y que preferís salir con un acuerdo.
+familiar-del-propietario [1,0,2,3] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario sigue viviendo en la casa y que queréis que os orientemos.
+familiar-del-propietario [1,1,0,0] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis seguir viviendo en ella.
+familiar-del-propietario [1,1,0,1] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis que la compre alguien de la familia.
+familiar-del-propietario [1,1,0,2] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que preferís salir con un acuerdo.
+familiar-del-propietario [1,1,0,3] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis que os orientemos.
+familiar-del-propietario [1,1,1,0] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis seguir viviendo en ella.
+familiar-del-propietario [1,1,1,1] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [1,1,1,2] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que preferís salir con un acuerdo.
+familiar-del-propietario [1,1,1,3] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que os orientemos.
+familiar-del-propietario [1,1,2,0] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario ya no vive en la casa y que queréis seguir viviendo en ella.
+familiar-del-propietario [1,1,2,1] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario ya no vive en la casa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [1,1,2,2] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario ya no vive en la casa y que preferís salir con un acuerdo.
+familiar-del-propietario [1,1,2,3] → Estás a tiempo
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que han llegado cartas, llamadas o visitas, que el propietario ya no vive en la casa y que queréis que os orientemos.
+familiar-del-propietario [2,0,0,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis seguir viviendo en ella.
+familiar-del-propietario [2,0,0,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis que la compre alguien de la familia.
+familiar-del-propietario [2,0,0,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que preferís salir con un acuerdo.
+familiar-del-propietario [2,0,0,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis que os orientemos.
+familiar-del-propietario [2,0,1,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis seguir viviendo en ella.
+familiar-del-propietario [2,0,1,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [2,0,1,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que preferís salir con un acuerdo.
+familiar-del-propietario [2,0,1,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que os orientemos.
+familiar-del-propietario [2,0,2,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario sigue viviendo en la casa y que queréis seguir viviendo en ella.
+familiar-del-propietario [2,0,2,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario sigue viviendo en la casa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [2,0,2,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario sigue viviendo en la casa y que preferís salir con un acuerdo.
+familiar-del-propietario [2,0,2,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario sigue viviendo en la casa y que queréis que os orientemos.
+familiar-del-propietario [2,1,0,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis seguir viviendo en ella.
+familiar-del-propietario [2,1,0,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis que la compre alguien de la familia.
+familiar-del-propietario [2,1,0,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que preferís salir con un acuerdo.
+familiar-del-propietario [2,1,0,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis que os orientemos.
+familiar-del-propietario [2,1,1,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis seguir viviendo en ella.
+familiar-del-propietario [2,1,1,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [2,1,1,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que preferís salir con un acuerdo.
+familiar-del-propietario [2,1,1,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que os orientemos.
+familiar-del-propietario [2,1,2,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario ya no vive en la casa y que queréis seguir viviendo en ella.
+familiar-del-propietario [2,1,2,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario ya no vive en la casa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [2,1,2,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario ya no vive en la casa y que preferís salir con un acuerdo.
+familiar-del-propietario [2,1,2,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que ha llegado un requerimiento o una demanda del juzgado, que el propietario ya no vive en la casa y que queréis que os orientemos.
+familiar-del-propietario [3,0,0,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis seguir viviendo en ella.
+familiar-del-propietario [3,0,0,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis que la compre alguien de la familia.
+familiar-del-propietario [3,0,0,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que preferís salir con un acuerdo.
+familiar-del-propietario [3,0,0,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis que os orientemos.
+familiar-del-propietario [3,0,1,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis seguir viviendo en ella.
+familiar-del-propietario [3,0,1,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [3,0,1,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que preferís salir con un acuerdo.
+familiar-del-propietario [3,0,1,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que os orientemos.
+familiar-del-propietario [3,0,2,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario sigue viviendo en la casa y que queréis seguir viviendo en ella.
+familiar-del-propietario [3,0,2,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario sigue viviendo en la casa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [3,0,2,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario sigue viviendo en la casa y que preferís salir con un acuerdo.
+familiar-del-propietario [3,0,2,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario sigue viviendo en la casa y que queréis que os orientemos.
+familiar-del-propietario [3,1,0,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis seguir viviendo en ella.
+familiar-del-propietario [3,1,0,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis que la compre alguien de la familia.
+familiar-del-propietario [3,1,0,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que preferís salir con un acuerdo.
+familiar-del-propietario [3,1,0,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis que os orientemos.
+familiar-del-propietario [3,1,1,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis seguir viviendo en ella.
+familiar-del-propietario [3,1,1,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [3,1,1,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que preferís salir con un acuerdo.
+familiar-del-propietario [3,1,1,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que os orientemos.
+familiar-del-propietario [3,1,2,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario ya no vive en la casa y que queréis seguir viviendo en ella.
+familiar-del-propietario [3,1,2,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario ya no vive en la casa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [3,1,2,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario ya no vive en la casa y que preferís salir con un acuerdo.
+familiar-del-propietario [3,1,2,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que hay fecha de subasta, que el propietario ya no vive en la casa y que queréis que os orientemos.
+familiar-del-propietario [4,0,0,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis seguir viviendo en ella.
+familiar-del-propietario [4,0,0,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis que la compre alguien de la familia.
+familiar-del-propietario [4,0,0,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que preferís salir con un acuerdo.
+familiar-del-propietario [4,0,0,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis que os orientemos.
+familiar-del-propietario [4,0,1,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis seguir viviendo en ella.
+familiar-del-propietario [4,0,1,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [4,0,1,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que preferís salir con un acuerdo.
+familiar-del-propietario [4,0,1,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que os orientemos.
+familiar-del-propietario [4,0,2,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario sigue viviendo en la casa y que queréis seguir viviendo en ella.
+familiar-del-propietario [4,0,2,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario sigue viviendo en la casa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [4,0,2,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario sigue viviendo en la casa y que preferís salir con un acuerdo.
+familiar-del-propietario [4,0,2,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario sigue viviendo en la casa y que queréis que os orientemos.
+familiar-del-propietario [4,1,0,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis seguir viviendo en ella.
+familiar-del-propietario [4,1,0,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis que la compre alguien de la familia.
+familiar-del-propietario [4,1,0,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que preferís salir con un acuerdo.
+familiar-del-propietario [4,1,0,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis que os orientemos.
+familiar-del-propietario [4,1,1,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis seguir viviendo en ella.
+familiar-del-propietario [4,1,1,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [4,1,1,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que preferís salir con un acuerdo.
+familiar-del-propietario [4,1,1,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que os orientemos.
+familiar-del-propietario [4,1,2,0] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario ya no vive en la casa y que queréis seguir viviendo en ella.
+familiar-del-propietario [4,1,2,1] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario ya no vive en la casa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [4,1,2,2] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario ya no vive en la casa y que preferís salir con un acuerdo.
+familiar-del-propietario [4,1,2,3] → Tu caso es urgente
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que la vivienda ya se ha subastado, que el propietario ya no vive en la casa y que queréis que os orientemos.
+familiar-del-propietario [5,0,0,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis seguir viviendo en ella.
+familiar-del-propietario [5,0,0,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis que la compre alguien de la familia.
+familiar-del-propietario [5,0,0,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que preferís salir con un acuerdo.
+familiar-del-propietario [5,0,0,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario sigue viviendo en la casa, que la deuda la reclama el banco y que queréis que os orientemos.
+familiar-del-propietario [5,0,1,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis seguir viviendo en ella.
+familiar-del-propietario [5,0,1,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [5,0,1,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que preferís salir con un acuerdo.
+familiar-del-propietario [5,0,1,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario sigue viviendo en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que os orientemos.
+familiar-del-propietario [5,0,2,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario sigue viviendo en la casa y que queréis seguir viviendo en ella.
+familiar-del-propietario [5,0,2,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario sigue viviendo en la casa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [5,0,2,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario sigue viviendo en la casa y que preferís salir con un acuerdo.
+familiar-del-propietario [5,0,2,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario sigue viviendo en la casa y que queréis que os orientemos.
+familiar-del-propietario [5,1,0,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis seguir viviendo en ella.
+familiar-del-propietario [5,1,0,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis que la compre alguien de la familia.
+familiar-del-propietario [5,1,0,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que preferís salir con un acuerdo.
+familiar-del-propietario [5,1,0,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario ya no vive en la casa, que la deuda la reclama el banco y que queréis que os orientemos.
+familiar-del-propietario [5,1,1,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis seguir viviendo en ella.
+familiar-del-propietario [5,1,1,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [5,1,1,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que preferís salir con un acuerdo.
+familiar-del-propietario [5,1,1,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario ya no vive en la casa, que la deuda la reclama un fondo u otra empresa y que queréis que os orientemos.
+familiar-del-propietario [5,1,2,0] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario ya no vive en la casa y que queréis seguir viviendo en ella.
+familiar-del-propietario [5,1,2,1] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario ya no vive en la casa y que queréis que la compre alguien de la familia.
+familiar-del-propietario [5,1,2,2] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario ya no vive en la casa y que preferís salir con un acuerdo.
+familiar-del-propietario [5,1,2,3] → Hay que verlo con tus papeles
+   Nos cuentas que la vivienda es de un familiar y vives en ella, que el propietario ya no vive en la casa y que queréis que os orientemos.
+inquilino [0,0,0,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler, que todavía no te ha llegado nada y que quieres seguir viviendo en ella.
+inquilino [0,0,0,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler, que todavía no te ha llegado nada y que prefieres salir con una compensación.
+inquilino [0,0,0,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler, que todavía no te ha llegado nada y que quieres que te orientemos.
+inquilino [0,0,1,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres seguir viviendo en ella.
+inquilino [0,0,1,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que prefieres salir con una compensación.
+inquilino [0,0,1,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres que te orientemos.
+inquilino [0,0,2,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler, que te ha llegado una notificación del juzgado y que quieres seguir viviendo en ella.
+inquilino [0,0,2,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler, que te ha llegado una notificación del juzgado y que prefieres salir con una compensación.
+inquilino [0,0,2,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+inquilino [0,0,3,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler, que tienes fecha para dejar la vivienda y que quieres seguir viviendo en ella.
+inquilino [0,0,3,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler, que tienes fecha para dejar la vivienda y que prefieres salir con una compensación.
+inquilino [0,0,3,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler, que tienes fecha para dejar la vivienda y que quieres que te orientemos.
+inquilino [0,0,4,0] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler y que quieres seguir viviendo en ella.
+inquilino [0,0,4,1] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler y que prefieres salir con una compensación.
+inquilino [0,0,4,2] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que sigues pagando el alquiler y que quieres que te orientemos.
+inquilino [0,1,0,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler, que todavía no te ha llegado nada y que quieres seguir viviendo en ella.
+inquilino [0,1,0,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler, que todavía no te ha llegado nada y que prefieres salir con una compensación.
+inquilino [0,1,0,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler, que todavía no te ha llegado nada y que quieres que te orientemos.
+inquilino [0,1,1,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres seguir viviendo en ella.
+inquilino [0,1,1,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que prefieres salir con una compensación.
+inquilino [0,1,1,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres que te orientemos.
+inquilino [0,1,2,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler, que te ha llegado una notificación del juzgado y que quieres seguir viviendo en ella.
+inquilino [0,1,2,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler, que te ha llegado una notificación del juzgado y que prefieres salir con una compensación.
+inquilino [0,1,2,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+inquilino [0,1,3,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler, que tienes fecha para dejar la vivienda y que quieres seguir viviendo en ella.
+inquilino [0,1,3,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler, que tienes fecha para dejar la vivienda y que prefieres salir con una compensación.
+inquilino [0,1,3,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler, que tienes fecha para dejar la vivienda y que quieres que te orientemos.
+inquilino [0,1,4,0] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler y que quieres seguir viviendo en ella.
+inquilino [0,1,4,1] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler y que prefieres salir con una compensación.
+inquilino [0,1,4,2] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que no sabes a quién pagar el alquiler y que quieres que te orientemos.
+inquilino [0,2,0,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler, que todavía no te ha llegado nada y que quieres seguir viviendo en ella.
+inquilino [0,2,0,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler, que todavía no te ha llegado nada y que prefieres salir con una compensación.
+inquilino [0,2,0,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler, que todavía no te ha llegado nada y que quieres que te orientemos.
+inquilino [0,2,1,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres seguir viviendo en ella.
+inquilino [0,2,1,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que prefieres salir con una compensación.
+inquilino [0,2,1,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres que te orientemos.
+inquilino [0,2,2,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler, que te ha llegado una notificación del juzgado y que quieres seguir viviendo en ella.
+inquilino [0,2,2,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler, que te ha llegado una notificación del juzgado y que prefieres salir con una compensación.
+inquilino [0,2,2,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+inquilino [0,2,3,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler, que tienes fecha para dejar la vivienda y que quieres seguir viviendo en ella.
+inquilino [0,2,3,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler, que tienes fecha para dejar la vivienda y que prefieres salir con una compensación.
+inquilino [0,2,3,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler, que tienes fecha para dejar la vivienda y que quieres que te orientemos.
+inquilino [0,2,4,0] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler y que quieres seguir viviendo en ella.
+inquilino [0,2,4,1] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler y que prefieres salir con una compensación.
+inquilino [0,2,4,2] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tienes contrato en vigor, que ahora no pagas el alquiler y que quieres que te orientemos.
+inquilino [1,0,0,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler, que todavía no te ha llegado nada y que quieres seguir viviendo en ella.
+inquilino [1,0,0,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler, que todavía no te ha llegado nada y que prefieres salir con una compensación.
+inquilino [1,0,0,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler, que todavía no te ha llegado nada y que quieres que te orientemos.
+inquilino [1,0,1,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres seguir viviendo en ella.
+inquilino [1,0,1,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que prefieres salir con una compensación.
+inquilino [1,0,1,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres que te orientemos.
+inquilino [1,0,2,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler, que te ha llegado una notificación del juzgado y que quieres seguir viviendo en ella.
+inquilino [1,0,2,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler, que te ha llegado una notificación del juzgado y que prefieres salir con una compensación.
+inquilino [1,0,2,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+inquilino [1,0,3,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler, que tienes fecha para dejar la vivienda y que quieres seguir viviendo en ella.
+inquilino [1,0,3,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler, que tienes fecha para dejar la vivienda y que prefieres salir con una compensación.
+inquilino [1,0,3,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler, que tienes fecha para dejar la vivienda y que quieres que te orientemos.
+inquilino [1,0,4,0] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler y que quieres seguir viviendo en ella.
+inquilino [1,0,4,1] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler y que prefieres salir con una compensación.
+inquilino [1,0,4,2] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que sigues pagando el alquiler y que quieres que te orientemos.
+inquilino [1,1,0,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler, que todavía no te ha llegado nada y que quieres seguir viviendo en ella.
+inquilino [1,1,0,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler, que todavía no te ha llegado nada y que prefieres salir con una compensación.
+inquilino [1,1,0,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler, que todavía no te ha llegado nada y que quieres que te orientemos.
+inquilino [1,1,1,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres seguir viviendo en ella.
+inquilino [1,1,1,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que prefieres salir con una compensación.
+inquilino [1,1,1,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres que te orientemos.
+inquilino [1,1,2,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler, que te ha llegado una notificación del juzgado y que quieres seguir viviendo en ella.
+inquilino [1,1,2,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler, que te ha llegado una notificación del juzgado y que prefieres salir con una compensación.
+inquilino [1,1,2,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+inquilino [1,1,3,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler, que tienes fecha para dejar la vivienda y que quieres seguir viviendo en ella.
+inquilino [1,1,3,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler, que tienes fecha para dejar la vivienda y que prefieres salir con una compensación.
+inquilino [1,1,3,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler, que tienes fecha para dejar la vivienda y que quieres que te orientemos.
+inquilino [1,1,4,0] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler y que quieres seguir viviendo en ella.
+inquilino [1,1,4,1] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler y que prefieres salir con una compensación.
+inquilino [1,1,4,2] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que no sabes a quién pagar el alquiler y que quieres que te orientemos.
+inquilino [1,2,0,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler, que todavía no te ha llegado nada y que quieres seguir viviendo en ella.
+inquilino [1,2,0,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler, que todavía no te ha llegado nada y que prefieres salir con una compensación.
+inquilino [1,2,0,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler, que todavía no te ha llegado nada y que quieres que te orientemos.
+inquilino [1,2,1,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres seguir viviendo en ella.
+inquilino [1,2,1,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que prefieres salir con una compensación.
+inquilino [1,2,1,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres que te orientemos.
+inquilino [1,2,2,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler, que te ha llegado una notificación del juzgado y que quieres seguir viviendo en ella.
+inquilino [1,2,2,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler, que te ha llegado una notificación del juzgado y que prefieres salir con una compensación.
+inquilino [1,2,2,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+inquilino [1,2,3,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler, que tienes fecha para dejar la vivienda y que quieres seguir viviendo en ella.
+inquilino [1,2,3,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler, que tienes fecha para dejar la vivienda y que prefieres salir con una compensación.
+inquilino [1,2,3,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler, que tienes fecha para dejar la vivienda y que quieres que te orientemos.
+inquilino [1,2,4,0] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler y que quieres seguir viviendo en ella.
+inquilino [1,2,4,1] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler y que prefieres salir con una compensación.
+inquilino [1,2,4,2] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que tu contrato está vencido, que ahora no pagas el alquiler y que quieres que te orientemos.
+inquilino [2,0,0,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler, que todavía no te ha llegado nada y que quieres seguir viviendo en ella.
+inquilino [2,0,0,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler, que todavía no te ha llegado nada y que prefieres salir con una compensación.
+inquilino [2,0,0,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler, que todavía no te ha llegado nada y que quieres que te orientemos.
+inquilino [2,0,1,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres seguir viviendo en ella.
+inquilino [2,0,1,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que prefieres salir con una compensación.
+inquilino [2,0,1,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres que te orientemos.
+inquilino [2,0,2,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler, que te ha llegado una notificación del juzgado y que quieres seguir viviendo en ella.
+inquilino [2,0,2,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler, que te ha llegado una notificación del juzgado y que prefieres salir con una compensación.
+inquilino [2,0,2,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+inquilino [2,0,3,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler, que tienes fecha para dejar la vivienda y que quieres seguir viviendo en ella.
+inquilino [2,0,3,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler, que tienes fecha para dejar la vivienda y que prefieres salir con una compensación.
+inquilino [2,0,3,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler, que tienes fecha para dejar la vivienda y que quieres que te orientemos.
+inquilino [2,0,4,0] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler y que quieres seguir viviendo en ella.
+inquilino [2,0,4,1] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler y que prefieres salir con una compensación.
+inquilino [2,0,4,2] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que sigues pagando el alquiler y que quieres que te orientemos.
+inquilino [2,1,0,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler, que todavía no te ha llegado nada y que quieres seguir viviendo en ella.
+inquilino [2,1,0,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler, que todavía no te ha llegado nada y que prefieres salir con una compensación.
+inquilino [2,1,0,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler, que todavía no te ha llegado nada y que quieres que te orientemos.
+inquilino [2,1,1,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres seguir viviendo en ella.
+inquilino [2,1,1,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que prefieres salir con una compensación.
+inquilino [2,1,1,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres que te orientemos.
+inquilino [2,1,2,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler, que te ha llegado una notificación del juzgado y que quieres seguir viviendo en ella.
+inquilino [2,1,2,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler, que te ha llegado una notificación del juzgado y que prefieres salir con una compensación.
+inquilino [2,1,2,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+inquilino [2,1,3,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler, que tienes fecha para dejar la vivienda y que quieres seguir viviendo en ella.
+inquilino [2,1,3,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler, que tienes fecha para dejar la vivienda y que prefieres salir con una compensación.
+inquilino [2,1,3,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler, que tienes fecha para dejar la vivienda y que quieres que te orientemos.
+inquilino [2,1,4,0] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler y que quieres seguir viviendo en ella.
+inquilino [2,1,4,1] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler y que prefieres salir con una compensación.
+inquilino [2,1,4,2] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que no sabes a quién pagar el alquiler y que quieres que te orientemos.
+inquilino [2,2,0,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler, que todavía no te ha llegado nada y que quieres seguir viviendo en ella.
+inquilino [2,2,0,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler, que todavía no te ha llegado nada y que prefieres salir con una compensación.
+inquilino [2,2,0,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler, que todavía no te ha llegado nada y que quieres que te orientemos.
+inquilino [2,2,1,0] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres seguir viviendo en ella.
+inquilino [2,2,1,1] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que prefieres salir con una compensación.
+inquilino [2,2,1,2] → Estás a tiempo
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler, que te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño y que quieres que te orientemos.
+inquilino [2,2,2,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler, que te ha llegado una notificación del juzgado y que quieres seguir viviendo en ella.
+inquilino [2,2,2,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler, que te ha llegado una notificación del juzgado y que prefieres salir con una compensación.
+inquilino [2,2,2,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler, que te ha llegado una notificación del juzgado y que quieres que te orientemos.
+inquilino [2,2,3,0] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler, que tienes fecha para dejar la vivienda y que quieres seguir viviendo en ella.
+inquilino [2,2,3,1] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler, que tienes fecha para dejar la vivienda y que prefieres salir con una compensación.
+inquilino [2,2,3,2] → Tu caso es urgente
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler, que tienes fecha para dejar la vivienda y que quieres que te orientemos.
+inquilino [2,2,4,0] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler y que quieres seguir viviendo en ella.
+inquilino [2,2,4,1] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler y que prefieres salir con una compensación.
+inquilino [2,2,4,2] → Hay que verlo con tus papeles
+   Nos cuentas que vives de alquiler, que no tienes contrato por escrito, que ahora no pagas el alquiler y que quieres que te orientemos.
+vivo-sin-contrato [0,0,0] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo, que todavía no te ha llegado nada y que podrías pagar un alquiler.
+vivo-sin-contrato [0,0,1] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo, que todavía no te ha llegado nada y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [0,0,2] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo, que todavía no te ha llegado nada y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [0,0,3] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo y que todavía no te ha llegado nada.
+vivo-sin-contrato [0,1,0] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo, que te ha llegado una carta o una visita del dueño y que podrías pagar un alquiler.
+vivo-sin-contrato [0,1,1] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo, que te ha llegado una carta o una visita del dueño y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [0,1,2] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo, que te ha llegado una carta o una visita del dueño y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [0,1,3] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo y que te ha llegado una carta o una visita del dueño.
+vivo-sin-contrato [0,2,0] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo, que te ha llegado una notificación del juzgado y que podrías pagar un alquiler.
+vivo-sin-contrato [0,2,1] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo, que te ha llegado una notificación del juzgado y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [0,2,2] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo, que te ha llegado una notificación del juzgado y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [0,2,3] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo y que te ha llegado una notificación del juzgado.
+vivo-sin-contrato [0,3,0] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo, que tienes fecha para dejar la vivienda y que podrías pagar un alquiler.
+vivo-sin-contrato [0,3,1] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo, que tienes fecha para dejar la vivienda y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [0,3,2] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo, que tienes fecha para dejar la vivienda y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [0,3,3] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo y que tienes fecha para dejar la vivienda.
+vivo-sin-contrato [0,4,0] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo y que podrías pagar un alquiler.
+vivo-sin-contrato [0,4,1] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [0,4,2] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato, que es de un banco o un fondo y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [0,4,3] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato y que es de un banco o un fondo.
+vivo-sin-contrato [1,0,0] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa, que todavía no te ha llegado nada y que podrías pagar un alquiler.
+vivo-sin-contrato [1,0,1] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa, que todavía no te ha llegado nada y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [1,0,2] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa, que todavía no te ha llegado nada y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [1,0,3] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa y que todavía no te ha llegado nada.
+vivo-sin-contrato [1,1,0] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa, que te ha llegado una carta o una visita del dueño y que podrías pagar un alquiler.
+vivo-sin-contrato [1,1,1] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa, que te ha llegado una carta o una visita del dueño y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [1,1,2] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa, que te ha llegado una carta o una visita del dueño y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [1,1,3] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa y que te ha llegado una carta o una visita del dueño.
+vivo-sin-contrato [1,2,0] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa, que te ha llegado una notificación del juzgado y que podrías pagar un alquiler.
+vivo-sin-contrato [1,2,1] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa, que te ha llegado una notificación del juzgado y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [1,2,2] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa, que te ha llegado una notificación del juzgado y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [1,2,3] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa y que te ha llegado una notificación del juzgado.
+vivo-sin-contrato [1,3,0] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa, que tienes fecha para dejar la vivienda y que podrías pagar un alquiler.
+vivo-sin-contrato [1,3,1] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa, que tienes fecha para dejar la vivienda y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [1,3,2] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa, que tienes fecha para dejar la vivienda y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [1,3,3] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa y que tienes fecha para dejar la vivienda.
+vivo-sin-contrato [1,4,0] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa y que podrías pagar un alquiler.
+vivo-sin-contrato [1,4,1] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [1,4,2] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato, que es de un inversor o una empresa y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [1,4,3] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato y que es de un inversor o una empresa.
+vivo-sin-contrato [2] → Este caso no lo llevamos
+   
+vivo-sin-contrato [3,0,0] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que todavía no te ha llegado nada y que podrías pagar un alquiler.
+vivo-sin-contrato [3,0,1] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que todavía no te ha llegado nada y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [3,0,2] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que todavía no te ha llegado nada y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [3,0,3] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato y que todavía no te ha llegado nada.
+vivo-sin-contrato [3,1,0] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que te ha llegado una carta o una visita del dueño y que podrías pagar un alquiler.
+vivo-sin-contrato [3,1,1] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que te ha llegado una carta o una visita del dueño y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [3,1,2] → Estás a tiempo
+   Nos cuentas que vives en la vivienda sin contrato, que te ha llegado una carta o una visita del dueño y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [3,1,3] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato y que te ha llegado una carta o una visita del dueño.
+vivo-sin-contrato [3,2,0] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que te ha llegado una notificación del juzgado y que podrías pagar un alquiler.
+vivo-sin-contrato [3,2,1] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que te ha llegado una notificación del juzgado y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [3,2,2] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que te ha llegado una notificación del juzgado y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [3,2,3] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato y que te ha llegado una notificación del juzgado.
+vivo-sin-contrato [3,3,0] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que tienes fecha para dejar la vivienda y que podrías pagar un alquiler.
+vivo-sin-contrato [3,3,1] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que tienes fecha para dejar la vivienda y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [3,3,2] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato, que tienes fecha para dejar la vivienda y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [3,3,3] → Tu caso es urgente
+   Nos cuentas que vives en la vivienda sin contrato y que tienes fecha para dejar la vivienda.
+vivo-sin-contrato [3,4,0] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato y que podrías pagar un alquiler.
+vivo-sin-contrato [3,4,1] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato y que podrías pagar un alquiler con ayuda.
+vivo-sin-contrato [3,4,2] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato y que ahora mismo no podrías pagar un alquiler.
+vivo-sin-contrato [3,4,3] → Hay que verlo con tus papeles
+   Nos cuentas que vives en la vivienda sin contrato.

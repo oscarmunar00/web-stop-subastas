@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Cuestionario de /tu-situacion/ y de la portada (versión corta, 2 ene 2027; PROPUESTA de Claude por revisar con el cliente). Cada perfil lleva entre 3 y 4 preguntas, una por pantalla. En cada respuesta: 'texto' es lo que ve el visitante; 'frase' es lo que se repite en el resumen del resultado («Nos cuentas que …»; sin frase, no sale); 'nivel': 'urgente' hace que el resultado sea Urgente; 'fin': 'particular' corta el cuestionario y muestra el resultado Particular (aviso de ocupación). 'etiquetas': ['nolose'] marca el «No lo sé». La pregunta con 'clave': true es la del último papel: si contesta «No lo sé» ahí, o en 2 o más preguntas, sale «Hay que verlo». 'sinNoLoSe': true en las preguntas en las que «No lo sé» no tiene sentido. Orden del resultado: Particular → Urgente → Hay que verlo → A tiempo. El 'nombre' de cada resultado es la etiqueta del correo que llega a contacto@stopsubastas.com; el visitante ve 'titulo' y 'texto'.",
+  "_ayuda": "Cuestionario de /tu-situacion/ y de la portada (versión corta, 2 ene 2027; PROPUESTA de Claude por revisar con el cliente). Cada perfil lleva entre 3 y 4 preguntas, una por pantalla. En cada respuesta: 'texto' es lo que ve el visitante; 'frase' es lo que se repite en el resumen del resultado («Nos cuentas que …»; sin frase, no sale); 'nivel': 'urgente' hace que el resultado sea Urgente; 'fin': 'particular' corta el cuestionario y muestra el resultado Particular (aviso de ocupación). 'etiquetas': ['nolose'] marca el «No lo sé». La pregunta con 'clave': true es «¿Qué es lo último que te ha llegado?»: si contesta «No lo sé» ahí, o en 2 o más preguntas, sale «Hay que verlo». 'sinNoLoSe': true en las preguntas en las que «No lo sé» no tiene sentido. Orden del resultado: Particular → Urgente → Hay que verlo → A tiempo. El 'nombre' de cada resultado es la etiqueta del correo que llega a contacto@stopsubastas.com; el visitante ve 'titulo' y 'texto'. Todo papel del juzgado cuenta como urgente (suele haber plazos cortos para oponerse); «A tiempo» es solo para quien aún no tiene nada en el juzgado. 'si': [pregunta, respuesta] (contando desde 0) hace que esa respuesta solo salga si antes se eligió esa otra respuesta.",
   "minimoPreguntas": 3,
   "maximoPreguntas": 4,
   "introResumen": "Nos cuentas que",
@@ -8,20 +8,25 @@
       "frase": "eres el propietario",
       "preguntas": [
         {
-          "texto": "¿Cuál es el último papel que te ha llegado?",
+          "texto": "¿Qué es lo último que te ha llegado?",
           "clave": true,
           "respuestas": [
             {
-              "texto": "Solo cartas o llamadas",
-              "frase": "solo te han llegado cartas o llamadas"
+              "texto": "Nada todavía",
+              "frase": "todavía no te ha llegado nada"
+            },
+            {
+              "texto": "Cartas, llamadas o visitas",
+              "frase": "te han llegado cartas, llamadas o visitas"
             },
             {
               "texto": "Un requerimiento o una demanda del juzgado",
-              "frase": "te ha llegado un requerimiento o una demanda del juzgado"
+              "frase": "te ha llegado un requerimiento o una demanda del juzgado",
+              "nivel": "urgente"
             },
             {
               "texto": "Una fecha de subasta",
-              "frase": "tienes fecha de subasta",
+              "frase": "hay fecha de subasta",
               "nivel": "urgente"
             },
             {
@@ -83,7 +88,7 @@
               "frase": "prefieres salir con el mejor acuerdo"
             },
             {
-              "texto": "Que me orientéis",
+              "texto": "No lo tengo claro, que me orientéis",
               "frase": "quieres que te orientemos"
             }
           ]
@@ -94,27 +99,16 @@
       "frase": "la vivienda era tuya",
       "preguntas": [
         {
-          "texto": "¿Qué ha pasado con la vivienda?",
-          "clave": true,
+          "texto": "¿Sigues viviendo en la vivienda?",
+          "sinNoLoSe": true,
           "respuestas": [
             {
-              "texto": "Se subastó y sigo viviendo en ella",
-              "frase": "se subastó y sigues viviendo en ella"
+              "texto": "Sí",
+              "frase": "sigues viviendo en ella"
             },
             {
-              "texto": "Tengo fecha para dejarla",
-              "frase": "tienes fecha para dejarla",
-              "nivel": "urgente"
-            },
-            {
-              "texto": "Ya no vivo en ella, pero me siguen reclamando deuda",
+              "texto": "No, pero me siguen reclamando deuda",
               "frase": "ya no vives en ella, pero te siguen reclamando deuda"
-            },
-            {
-              "texto": "No lo sé",
-              "etiquetas": [
-                "nolose"
-              ]
             }
           ]
         },
@@ -142,6 +136,61 @@
           ]
         },
         {
+          "texto": "¿Qué es lo último que te ha llegado?",
+          "clave": true,
+          "respuestas": [
+            {
+              "texto": "Nada todavía",
+              "frase": "todavía no te ha llegado nada"
+            },
+            {
+              "texto": "Una carta o una visita del nuevo dueño",
+              "frase": "te ha llegado una carta o una visita del nuevo dueño",
+              "si": [
+                0,
+                0
+              ]
+            },
+            {
+              "texto": "Una reclamación de la deuda que queda",
+              "frase": "te reclaman la deuda que queda",
+              "si": [
+                0,
+                1
+              ]
+            },
+            {
+              "texto": "Una notificación del juzgado",
+              "frase": "te ha llegado una notificación del juzgado",
+              "nivel": "urgente"
+            },
+            {
+              "texto": "Una fecha para dejar la vivienda",
+              "frase": "tienes fecha para dejar la vivienda",
+              "nivel": "urgente",
+              "si": [
+                0,
+                0
+              ]
+            },
+            {
+              "texto": "Un embargo de nómina o de cuentas",
+              "frase": "te han embargado la nómina o las cuentas",
+              "nivel": "urgente",
+              "si": [
+                0,
+                1
+              ]
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ]
+            }
+          ]
+        },
+        {
           "texto": "¿Qué te gustaría?",
           "sinNoLoSe": true,
           "respuestas": [
@@ -158,7 +207,7 @@
               "frase": "quieres quitarte la deuda que queda"
             },
             {
-              "texto": "Que me orientéis",
+              "texto": "No lo tengo claro, que me orientéis",
               "frase": "quieres que te orientemos"
             }
           ]
@@ -169,16 +218,21 @@
       "frase": "avalaste la hipoteca de otra persona",
       "preguntas": [
         {
-          "texto": "¿Qué te ha llegado?",
+          "texto": "¿Qué es lo último que te ha llegado?",
           "clave": true,
           "respuestas": [
+            {
+              "texto": "Nada todavía",
+              "frase": "todavía no te ha llegado nada"
+            },
             {
               "texto": "Cartas o llamadas",
               "frase": "te han llegado cartas o llamadas"
             },
             {
               "texto": "Una demanda del juzgado",
-              "frase": "te ha llegado una demanda del juzgado"
+              "frase": "te ha llegado una demanda del juzgado",
+              "nivel": "urgente"
             },
             {
               "texto": "Un embargo de nómina o de cuentas",
@@ -186,8 +240,8 @@
               "nivel": "urgente"
             },
             {
-              "texto": "Una fecha de subasta",
-              "frase": "hay fecha de subasta",
+              "texto": "Una fecha de subasta de la vivienda",
+              "frase": "hay fecha de subasta de la vivienda",
               "nivel": "urgente"
             },
             {
@@ -249,7 +303,7 @@
               "frase": "quieres ayudar a resolver el caso del titular"
             },
             {
-              "texto": "Que me orientéis",
+              "texto": "No lo tengo claro, que me orientéis",
               "frase": "quieres que te orientemos"
             }
           ]
@@ -260,16 +314,21 @@
       "frase": "la vivienda es de un familiar y vives en ella",
       "preguntas": [
         {
-          "texto": "¿Cuál es el último papel que ha llegado?",
+          "texto": "¿Qué es lo último que ha llegado?",
           "clave": true,
           "respuestas": [
             {
-              "texto": "Solo cartas o llamadas",
-              "frase": "solo han llegado cartas o llamadas"
+              "texto": "Nada todavía",
+              "frase": "todavía no ha llegado nada"
+            },
+            {
+              "texto": "Cartas, llamadas o visitas",
+              "frase": "han llegado cartas, llamadas o visitas"
             },
             {
               "texto": "Un requerimiento o una demanda del juzgado",
-              "frase": "ha llegado un requerimiento o una demanda del juzgado"
+              "frase": "ha llegado un requerimiento o una demanda del juzgado",
+              "nivel": "urgente"
             },
             {
               "texto": "Una fecha de subasta",
@@ -339,7 +398,7 @@
               "frase": "preferís salir con un acuerdo"
             },
             {
-              "texto": "Que nos orientéis",
+              "texto": "No lo tenemos claro, que nos orientéis",
               "frase": "queréis que os orientemos"
             }
           ]
@@ -368,7 +427,25 @@
           ]
         },
         {
-          "texto": "¿Qué te ha llegado?",
+          "texto": "¿Sigues pagando el alquiler?",
+          "sinNoLoSe": true,
+          "respuestas": [
+            {
+              "texto": "Sí",
+              "frase": "sigues pagando el alquiler"
+            },
+            {
+              "texto": "No sé a quién pagar",
+              "frase": "no sabes a quién pagar el alquiler"
+            },
+            {
+              "texto": "No",
+              "frase": "ahora no pagas el alquiler"
+            }
+          ]
+        },
+        {
+          "texto": "¿Qué es lo último que te ha llegado?",
           "clave": true,
           "respuestas": [
             {
@@ -376,12 +453,13 @@
               "frase": "todavía no te ha llegado nada"
             },
             {
-              "texto": "Una carta del banco, del fondo o del nuevo dueño",
-              "frase": "te ha llegado una carta del banco, del fondo o del nuevo dueño"
+              "texto": "Una carta o una visita del banco, del fondo o del nuevo dueño",
+              "frase": "te ha llegado una carta o una visita del banco, del fondo o del nuevo dueño"
             },
             {
               "texto": "Una notificación del juzgado",
-              "frase": "te ha llegado una notificación del juzgado"
+              "frase": "te ha llegado una notificación del juzgado",
+              "nivel": "urgente"
             },
             {
               "texto": "Una fecha para dejar la vivienda",
@@ -409,7 +487,7 @@
               "frase": "prefieres salir con una compensación"
             },
             {
-              "texto": "Que me orientéis",
+              "texto": "No lo tengo claro, que me orientéis",
               "frase": "quieres que te orientemos"
             }
           ]
@@ -427,6 +505,10 @@
               "frase": "es de un banco o un fondo"
             },
             {
+              "texto": "De un inversor o una empresa",
+              "frase": "es de un inversor o una empresa"
+            },
+            {
               "texto": "De un particular",
               "fin": "particular"
             },
@@ -439,7 +521,7 @@
           ]
         },
         {
-          "texto": "¿Qué te ha llegado?",
+          "texto": "¿Qué es lo último que te ha llegado?",
           "clave": true,
           "respuestas": [
             {
@@ -447,16 +529,17 @@
               "frase": "todavía no te ha llegado nada"
             },
             {
-              "texto": "Una carta o una visita",
-              "frase": "te ha llegado una carta o has recibido una visita"
+              "texto": "Una carta o una visita del dueño",
+              "frase": "te ha llegado una carta o una visita del dueño"
             },
             {
               "texto": "Una notificación del juzgado",
-              "frase": "te ha llegado una notificación del juzgado"
+              "frase": "te ha llegado una notificación del juzgado",
+              "nivel": "urgente"
             },
             {
-              "texto": "Una fecha para dejarla",
-              "frase": "tienes fecha para dejarla",
+              "texto": "Una fecha para dejar la vivienda",
+              "frase": "tienes fecha para dejar la vivienda",
               "nivel": "urgente"
             },
             {
@@ -502,7 +585,7 @@
     "urgente": {
       "nombre": "URGENTE",
       "titulo": "Tu caso es urgente",
-      "texto": "Tu caso tiene fechas encima y no hay tiempo que perder. Aunque haya una fecha señalada, todavía hay margen para negociar y defenderte, pero cada día cuenta. Llámanos hoy o déjanos tus datos y te llamamos nosotros."
+      "texto": "Tu caso tiene plazos en marcha y no hay tiempo que perder. Cuando llega un papel del juzgado o hay una fecha señalada, todavía hay margen para negociar y defenderte, pero cada día cuenta. Llámanos hoy o déjanos tus datos y te llamamos nosotros."
     },
     "verlo": {
       "nombre": "Hay que verlo",
@@ -512,7 +595,7 @@
     "aTiempo": {
       "nombre": "A tiempo",
       "titulo": "Estás a tiempo",
-      "texto": "Estás a tiempo de adelantarte. Cuanto antes lo veamos, más opciones tendrás. En tu primera cita, que es gratuita, te explicamos qué puede pasar y qué opciones reales tienes."
+      "texto": "No tienes fechas encima, y eso te da ventaja. Cuanto antes lo veamos, más opciones tendrás. En tu primera cita, que es gratuita, te explicamos qué puede pasar y qué opciones reales tienes."
     }
   }
 }
