@@ -283,7 +283,7 @@ Si algo de la web contradice este archivo, manda este archivo.
   el despacho del letrero y la sala de espera; `contacto.json` → ubicacion.fotos). En Contacto, «Dónde estamos» va sin fotos (solo texto y mapa). La foto de
   los socios sigue en Quiénes somos junto a la nota del fundador y en la portada.
 - **Información y guías (9 dic 2026, pedido por el cliente; 1 ene 2027: los PDF no se suben de momento, las guías salen
-  como «Próximamente» sin marca PENDIENTE)**: página `/informacion-y-guias/` en el menú, entre
+  como «Próximamente» sin marca PENDIENTE); 2 ene 2027: se publica así, con «Próximamente», y las guías se harán con calma más adelante)**: página `/informacion-y-guias/` en el menú, entre
   Preguntas frecuentes y Contacto. Una guía en PDF descargable (gratis, sin pedir datos) por cada una de las 6
   situaciones; los PDF los hace el cliente aparte. Textos en `contenido/guias.json` (PROPUESTA). Para publicar una guía:
   PDF en `src/assets/guias/` y su nombre en guias[i].pdf; vacío = «Próximamente». Cada página de situación enlaza a su
