@@ -202,3 +202,6 @@ Nada se inventa:
 - **2 ene 2027 — Vuelta al cuestionario** (pedido por el cliente): cuestionario en la portada, arriba en Tu situación y
   en la página de cada caso. Propietario con el cuestionario nuevo; los otros 5, con el corto anterior hasta rehacerlos.
   Simuladas las 856 formas de contestar en Tu situación, 0 fallos; portada y páginas de caso comprobadas.
+- **2 ene 2027 — Cuestionarios terminados** (los 6 casos con el cliente, urgencias, párrafo común, solo Ley 1/2013 y
+  Segunda Oportunidad) y **Preguntas frecuentes** al día con lo que contó el cliente (5 respuestas corregidas y 3 nuevas:
+  qué hacer si llaman a la puerta, vivienda sin contrato y horario).
