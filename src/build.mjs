@@ -67,7 +67,7 @@ const seccionResenas = () => RS.enlace ? `
   <div class="wrap">
     <p class="kicker">${t(RS.etiqueta)}</p>
     <h2 id="res-t">${t(RS.titulo)}</h2>
-    <div class="resenas-sec__grid">
+    <div class="resenas-sec__grid${RS.lista && RS.lista.length ? '' : ' resenas-sec__grid--solo'}">
       ${resumenResenas()}
       ${RS.lista && RS.lista.length ? `<ul class="g-cards">${RS.lista.map(tarjetaResena).join('')}</ul>` : ''}
     </div>

@@ -1060,3 +1060,12 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .cierre__tels { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 8px; margin: 4px 0 0; color: rgba(255,255,255,.8); font-weight: 700; }
 .cierre__tels .cierre__tel { display: inline; padding: 0; margin: 0; min-height: 0; color: #fff; white-space: nowrap; }
 .cierre__tels svg { flex: none; }
+
+/* Reseñas sin tarjetas (2 ene 2027): el recuadro de Google en horizontal, a lo ancho */
+@media (min-width: 760px) {
+  .resenas-sec__grid--solo { grid-template-columns: 1fr !important; }
+  .resenas-sec__grid--solo .g-resumen { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 36px; padding: 28px 36px; }
+  .resenas-sec__grid--solo .g-resumen p { margin: 0 !important; }
+  .resenas-sec__grid--solo .g-resumen__marca { padding-right: 36px; border-right: 1px solid var(--gris-2); align-self: stretch; }
+  .resenas-sec__grid--solo .g-resumen__btn { width: auto; margin: 0 0 0 auto; }
+}

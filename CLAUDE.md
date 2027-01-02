@@ -40,7 +40,8 @@ Si algo de la web contradice este archivo, manda este archivo.
   Hecho: sección «Reseñas de Google» en la portada, entre «Cuéntanos tu caso» y el cierre granate (caja con logo G,
   «Excelente», 5,0, estrellas doradas de Google, total y «Ver todas las reseñas en Google») y 3 tarjetas de reseñas; en
   Contacto, solo la caja resumen. Las estrellas doradas son otra excepción a los colores de marca (formato de Google).
-  Las reseñas de las tarjetas son REALES y literales (las manda el cliente en capturas); mientras no lleguen, PENDIENTE.
+  Las reseñas de las tarjetas son REALES y literales (las manda el cliente en capturas); 2 ene 2027: mientras no
+  lleguen, sin tarjetas (solo el recuadro de Google, en horizontal), por decisión del cliente.
   Datos en `sitio.json` → resenas. «Cómo llegar» abre también la ficha.
 - Cifras de la red (1 ene 2027, textos del cliente): en granate «+15 abogados colaboradores» (debajo «especialistas en
   ejecuciones hipotecarias, subastas BOE y desahucios») y «+25 años de ejercicio» (debajo «de los abogados senior que
