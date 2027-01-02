@@ -159,7 +159,8 @@ Si algo de la web contradice este archivo, manda este archivo.
     AyM Amana Abogados… no un despacho de abogados…»; `sitio.json` → pie.naturaleza vacío); contacto a la derecha (teléfono grande, WhatsApp, correo).
     Abajo, una línea con © titular, CIF y domicilio, y los enlaces legales. Sin menú repetido.
     2 ene 2027 (pedido por el cliente): logo en su versión para fondo oscuro (`marca/logo-horizontal-claro.svg`: casa y
-    «Subastas» en blanco, señal STOP granate con letras blancas y la palabra «STOP» en el mismo granate de la señal,
+    «Subastas» en blanco, señal STOP granate con letras blancas y la palabra «STOP» en el mismo granate de la señal (algo más claro que el del
+    logo, #a61e22, para leerse sobre el gris oscuro),
     pedido por el cliente), sin recuadro blanco; en el centro, columna «Dónde
     atendemos» («Con cita online en toda España y de forma presencial en Alicante.» y «Cómo llegar»; sitio.json → pie).
   - Hero: titular y hoja forman una sola pieza centrada en la pantalla (7 dic 2026, pedido por el cliente; el texto
