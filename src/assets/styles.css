@@ -1055,3 +1055,8 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .banda__t:last-child { margin-bottom: 0; }
 @media (min-width: 900px) { .banda__in { padding: 44px 64px; } }
 @media (max-width: 899px) { .banda__t:last-child { text-align: center; } }
+
+/* Cierre de portada (2 ene 2027): los dos teléfonos en una línea */
+.cierre__tels { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 8px; margin: 4px 0 0; color: rgba(255,255,255,.8); font-weight: 700; }
+.cierre__tels .cierre__tel { display: inline; padding: 0; margin: 0; min-height: 0; color: #fff; white-space: nowrap; }
+.cierre__tels svg { flex: none; }

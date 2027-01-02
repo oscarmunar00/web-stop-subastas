@@ -216,8 +216,7 @@ const cierre = (c) => {
       <div class="cierre__acc">
         <a class="btn btn--blanco btn--lg" href="${c.u('/contacto/')}">${t(INICIO.cierre.titulo)} ${icon('arrow', 18)}</a>
         <a class="btn btn--linea-claro btn--lg" href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 20)} ${t(S.whatsappBoton)}</a>
-        <a class="cierre__tel" href="${esc(E.telefonoEnlace)}">${icon('phone', 18)} ${t(E.telefono)}</a>
-        ${E.telefono2 ? `<a class="cierre__tel" href="${esc(E.telefono2Enlace)}">${icon('phone', 18)} ${t(E.telefono2)}</a>` : ''}
+        <p class="cierre__tels">${icon('phone', 18)} <a class="cierre__tel" href="${esc(E.telefonoEnlace)}">${t(E.telefono)}</a>${E.telefono2 ? ` · <a class="cierre__tel" href="${esc(E.telefono2Enlace)}">${t(E.telefono2)}</a>` : ''}</p>
       </div>
     </div>
   </div>

@@ -50,6 +50,8 @@ Si algo de la web contradice este archivo, manda este archivo.
 - Colabora con abogados que son profesores de la Universidad de Alicante.
 - Atiende en toda España: con cita online en toda España y de forma presencial en Alicante (8 dic 2026, palabras del
   cliente).
+- Dónde se atiende (2 ene 2027, el cliente): prefiere decir «Alicante» antes que «El Campello» (también atienden en
+  oficinas de Alicante). El Campello solo para la dirección de la oficina y su sección «Dónde estamos».
 - Contacta en menos de 24 h.
 - Más de 20 familias al mes (1 ene 2027: lo escribió el cliente en Quiénes somos, «damos servicio a más de 20 familias
   mensualmente»; el mismo texto dice que el equipo lo forman solo los dos socios fundadores).
