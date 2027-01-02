@@ -428,7 +428,7 @@ document.documentElement.classList.remove('no-js');
         : todas.some((r) => r.fin === 'particular') ? 'particular'
         : todas.some((r) => r.nivel === 'urgente') ? 'urgente'
         : (claveDuda || dudas >= 2) ? 'verlo' : 'aTiempo';
-      const extra = fin ? '' : todas.map((r) => r.añade).filter(Boolean).join('');
+      const extra = fin ? '' : todas.map((r) => (r.añadePor && r.añadePor[clave]) || r.añade).filter(Boolean).join('');
       // «Nos cuentas que eres el propietario, que tienes fecha de subasta y que te reclama un fondo.»
       const frases = [P.frase, ...todas.map((r) => r.frase)].filter(Boolean);
       const resumen = frases.length ? `${D.introResumen} ${frases.length > 1 ? frases.slice(0, -1).join(', que ') + ' y que ' + frases[frases.length - 1] : frases[0]}.` : '';

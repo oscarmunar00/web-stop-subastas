@@ -17,8 +17,8 @@
               "frase": "todavía no te ha llegado nada"
             },
             {
-              "texto": "Cartas, llamadas o visitas",
-              "frase": "te han llegado cartas, llamadas o visitas"
+              "texto": "Cartas, llamadas o visitas del banco",
+              "frase": "te han llegado cartas, llamadas o visitas del banco"
             },
             {
               "texto": "Un requerimiento o una demanda del juzgado",
@@ -43,20 +43,20 @@
           ]
         },
         {
-          "texto": "Lo que debes, comparado con lo que vale tu casa hoy, es…",
+          "texto": "Si vendieras hoy tu casa, ¿te llegaría para pagar toda la hipoteca?",
           "respuestas": [
             {
-              "texto": "Menos",
-              "frase": "debes menos de lo que vale tu casa",
+              "texto": "Sí, y me sobraría dinero",
+              "frase": "tu casa vale más de lo que debes",
               "resultado": "valeMas"
             },
             {
-              "texto": "Más o menos lo mismo",
-              "frase": "debes más o menos lo que vale tu casa",
+              "texto": "Más o menos, justo",
+              "frase": "tu casa vale más o menos lo que debes",
               "resultado": "debeMas"
             },
             {
-              "texto": "Más",
+              "texto": "No, no me llegaría",
               "frase": "debes más de lo que vale tu casa",
               "resultado": "debeMas"
             },
@@ -65,7 +65,8 @@
               "etiquetas": [
                 "nolose"
               ],
-              "resultado": "noSabe"
+              "resultado": "noSabe",
+              "frase": "no sabes si tu casa vale más o menos de lo que debes"
             }
           ]
         },
@@ -111,7 +112,12 @@
             {
               "texto": "Sí",
               "frase": "tienes otras deudas",
-              "añade": "La Ley de Segunda Oportunidad siempre es una opción, pero suele ser el último recurso. Antes hay que mirar bien todos los números."
+              "añade": "La Ley de Segunda Oportunidad siempre es una opción, pero suele ser el último recurso. Antes hay que mirar bien todos los números.",
+              "añadePor": {
+                "valeMas": "Como tienes otras deudas, hay que hacer bien los números. El dinero que sobre de tu casa puede servir para saldarlas, o puede convenir protegerlo con la Ley de Segunda Oportunidad. Lo estudiamos contigo para que no lo pierdas.",
+                "debeMas": "Si además tienes otras deudas, esa misma Ley de Segunda Oportunidad puede servir para que te quedes también sin ellas. Antes hay que mirar bien todos los números, porque suele ser el último recurso.",
+                "noSabe": "Como tienes otras deudas, es todavía más importante hacer bien los números antes de decidir nada. La Segunda Oportunidad puede cubrir también esas deudas, pero suele ser el último recurso."
+              }
             },
             {
               "texto": "No",
