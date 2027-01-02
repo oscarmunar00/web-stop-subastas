@@ -227,7 +227,9 @@ Si algo de la web contradice este archivo, manda este archivo.
   cambios»: leer `cambios` y `fotos` con las herramientas del artefacto, pasar cada texto a `contenido/*.json`
   (respetando las marcas ** ~~ * que el editor no muestra; las páginas legales no se tocan sin permiso), guardar la
   foto en `src/assets/fotos/` y ponerla en `quienes-somos.json` → porQue.foto.src, compilar, comprobar, publicar la
-  vista previa con `npm run artefacto` y marcar cada cambio como «aplicado» (o borrarlo).
+  vista previa con `npm run artefacto` y marcar cada cambio como «aplicado» (o borrarlo). Después, poner la hora en
+  `src/editor/editor.js` → APLICADOS_HASTA (2 ene 2027): el editor no vuelve a pintar cambios anteriores a esa hora,
+  porque la app de Claude puede guardar copias antiguas de la base de datos.
 - **Cabecera y encuadre de la portada (8 dic 2026, pedido por el cliente)**. Sin pestañas en la barra superior: botón
   «Menú» que despliega todas las páginas (y la cita gratuita). Desde la segunda petición del 8 dic: logo a la izquierda
   y, arriba a la derecha, teléfono, «Pide tu cita gratuita» y «Menú» (el desplegable se abre hacia la derecha). El
