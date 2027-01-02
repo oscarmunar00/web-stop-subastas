@@ -18,7 +18,7 @@ AyM Amana Abogados, S.L. no es una sociedad profesional ni un despacho de abogad
 Usar esta web implica aceptar este aviso legal. Te comprometes a usarla de forma lícita y a no dañar su funcionamiento ni el de los sistemas que la soportan.
 
 ## 4. La información de esta web es orientativa
-Los contenidos de esta web, incluido el resultado del cuestionario «Tu situación», son información general y orientativa. No constituyen asesoramiento sobre un caso concreto ni sustituyen el estudio individual de tu situación, que depende de tu documentación y del estado de tu procedimiento. No garantizamos ningún resultado.
+Los contenidos de esta web son información general y orientativa. No constituyen asesoramiento sobre un caso concreto ni sustituyen el estudio individual de tu situación, que depende de tu documentación y del estado de tu procedimiento. No garantizamos ningún resultado.
 
 Procuramos que la información esté actualizada y sea correcta, pero la normativa y los criterios de los tribunales cambian. Si detectas un error, te agradeceremos que nos lo comuniques.
 

@@ -11,7 +11,7 @@ AyM Amana Abogados, S.L., con CIF B88655519 y domicilio en Carrer de Sant Bartom
 ## 2. Qué datos tratamos y de dónde salen
 **Los que tú nos das:**
 - Datos de identificación y contacto: nombre, teléfono, municipio y, si nos lo facilitas, correo electrónico.
-- Información sobre tu situación: tu relación con la vivienda, el estado del procedimiento, el acreedor, las cantidades aproximadas, quién vive en la vivienda y lo que quieres conseguir. Esto lo recogemos en el formulario de contacto, en el cuestionario «Tu situación», por teléfono, por WhatsApp o en persona.
+- Información sobre tu situación: tu relación con la vivienda, el estado del procedimiento, el acreedor, las cantidades aproximadas, quién vive en la vivienda y lo que quieres conseguir. Esto lo recogemos en el formulario de contacto, por teléfono, por WhatsApp o en persona.
 - Si nos contratas, la documentación de tu caso: escrituras, notificaciones, resoluciones judiciales y documentación económica.
 
 **Lo que no te pedimos:** datos de salud ni otros datos especialmente protegidos. Si decides contárnoslos (por ejemplo, para acreditar una situación de vulnerabilidad que pueda protegerte), solo los usaremos para tu caso y con tu consentimiento explícito.
@@ -29,7 +29,7 @@ AyM Amana Abogados, S.L., con CIF B88655519 y domicilio en Carrer de Sant Bartom
 | Enviarte información sobre nuestros servicios | Tu consentimiento (art. 6.1.a RGPD y art. 21 LSSI). Solo si lo has aceptado expresamente |
 | Cumplir nuestras obligaciones fiscales, contables y legales | Obligación legal (art. 6.1.c RGPD) |
 
-El cuestionario «Tu situación» no toma decisiones automatizadas que te afecten: su resultado es una orientación general y la clasificación interna solo sirve para decidir a quién llamamos antes. Siempre te atiende una persona.
+La web no toma decisiones automatizadas que te afecten: tu respuesta sobre lo último que te ha llegado solo sirve para decidir a quién llamamos antes. Siempre te atiende una persona.
 
 ## 4. Cuánto tiempo los conservamos
 - **Si nos has pedido información y no llegas a contratar:** 12 meses desde nuestro último contacto. Después los borramos.
