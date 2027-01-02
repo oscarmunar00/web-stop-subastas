@@ -28,6 +28,8 @@ const MAX_TOTAL_DIA  = 150;    // envíos de toda la web en 24 horas (protege el
 const SEGUNDOS_MIN   = 3;                    // un humano tarda más que esto en rellenar el formulario
 const SITUACIONES    = ['Soy el propietario', 'Soy el ex propietario', 'Soy avalista', 'Soy familiar del propietario', 'Soy inquilino', 'Vivo en la vivienda sin contrato y quiero regularizar mi situación', 'Otra situación'];
 const VALORACIONES   = ['Particular', 'URGENTE', 'Hay que verlo', 'A tiempo'];
+const ULTIMOS        = ['Nada todavía', 'Cartas, llamadas o visitas', 'Un papel del juzgado (demanda, requerimiento o notificación)', 'Una fecha de subasta o para dejar la vivienda', 'Un embargo de nómina o de cuentas', 'No lo sé'];         // «¿Qué es lo último que te ha llegado?»
+const URGENTES       = ['Un papel del juzgado (demanda, requerimiento o notificación)', 'Una fecha de subasta o para dejar la vivienda', 'Un embargo de nómina o de cuentas'];        // las que ponen [URGENTE] en el asunto
 const TEXTOS         = ['ok' => 'Recibido. Te contactamos en menos de 24 h.', 'datos' => 'Revisa los datos marcados y la casilla de privacidad.', 'limite' => 'Ya hemos recibido varias peticiones desde tu conexión. Si es urgente, llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.', 'saturado' => 'No hemos podido enviar tu petición. Llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.', 'envio' => 'No hemos podido enviar tu petición. Llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.', 'error' => 'No hemos podido enviar tu petición. Llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.'];
 
 /* ───────── Respuesta: JSON para la web (JavaScript) o página sencilla si el navegador no usa JavaScript ───────── */
@@ -144,6 +146,9 @@ $horario     = $linea(campo('horario', 100));
 $valoracion  = $linea(campo('valoracion', 40));
 $indicadores = $linea(campo('indicadores', 400));
 $respuestas  = campo('respuestas', 5000);
+$ultimo      = $linea(campo('ultimo', 120));
+if (!in_array($ultimo, ULTIMOS, true)) $ultimo = '';
+$urgente     = $ultimo !== '' && in_array($ultimo, URGENTES, true);
 
 $malos = mb_strlen($nombre) < 2 || !preg_match('/^[0-9+().\s-]{6,30}$/', $telefono) || !in_array($situacion, SITUACIONES, true) || !$acepta;
 if ($esDiag) $malos = $malos || !in_array($valoracion, VALORACIONES, true);
@@ -160,6 +165,7 @@ $cuerpo = "Nueva petición de cita gratuita desde la web.\n\n"
         . ($esDiag && $municipio !== '' ? "Municipio: $municipio\n" : '')
         . ($esDiag && $horario !== '' ? "Mejor horario para llamar: $horario\n" : '')
         . "Situación: $situacion\n"
+        . ($ultimo !== '' ? "Lo último que le ha llegado: $ultimo" . ($urgente ? ' (URGENTE)' : '') . "\n" : '')
         . "Formulario: " . ($esDiag ? 'Cuestionario «Tu situación»' : 'Página de contacto') . "\n"
         . "Fecha: " . date('d/m/Y H:i') . "\n\n"
         . ($esDiag ? "Respuestas del cuestionario:\n" . ($respuestas !== '' ? $respuestas : '—') . "\n\n" : '')
@@ -167,7 +173,7 @@ $cuerpo = "Nueva petición de cita gratuita desde la web.\n\n"
         . "Ha aceptado la política de privacidad.\n"
         . "Información comercial: " . ($comercial ? 'SÍ quiere recibirla.' : 'no la ha pedido.') . "\n";
 
-$asunto = mb_encode_mimeheader(($esDiag ? "[$valoracion] " : '') . ASUNTO . ' · ' . $situacion, 'UTF-8', 'B', "\r\n");
+$asunto = mb_encode_mimeheader(($urgente ? '[URGENTE] ' : '') . ($esDiag ? "[$valoracion] " : '') . ASUNTO . ' · ' . $situacion, 'UTF-8', 'B', "\r\n");
 $cabeceras = implode("\r\n", [
     'From: ' . mb_encode_mimeheader(NOMBRE_REMITE, 'UTF-8', 'B') . ' <' . REMITENTE . '>',
     'MIME-Version: 1.0',

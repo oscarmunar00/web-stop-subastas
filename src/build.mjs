@@ -172,7 +172,9 @@ function formulario(c, id = 'form-cita', { titulo = true, diag = false } = {}) {
     <div class="field"><label for="${id}-mensaje">${t(F.mensajeDiag)} <span class="opt">${t(F.opcional)}</span></label><textarea id="${id}-mensaje" name="mensaje" rows="3"></textarea></div>` : `
     <div class="form__row">${campo('nombre', F.nombre, 'autocomplete="name"')}${campo('telefono', F.telefono, 'type="tel" autocomplete="tel" inputmode="tel"')}</div>
     <div class="field"><label for="${id}-perfil">${t(F.perfil)}</label>
-      <select id="${id}-perfil" name="situacion" required><option value="">${esc(F.perfilElige)}</option>${PERFILES.map((x) => `<option value="${esc(plano(x.titulo))}">${esc(plano(x.titulo))}</option>`).join('')}<option>${esc(F.perfilOtra)}</option></select></div>
+      <select id="${id}-perfil" name="situacion" required><option value="">${esc(F.perfilElige)}</option>${PERFILES.map((x) => `<option value="${esc(plano(x.titulo))}" data-id="${x.id}">${esc(plano(x.titulo))}</option>`).join('')}<option>${esc(F.perfilOtra)}</option></select></div>
+    <div class="field"><label for="${id}-ultimo">${t(F.ultimo)} <span class="opt">${t(F.opcional)}</span></label>
+      <select id="${id}-ultimo" name="ultimo"><option value="">${esc(F.perfilElige)}</option>${F.ultimoOpciones.map((o) => `<option>${esc(plano(o.texto))}</option>`).join('')}</select></div>
     <div class="field"><label for="${id}-mensaje">${t(F.mensaje)} <span class="opt">${t(F.opcional)}</span></label><textarea id="${id}-mensaje" name="mensaje" rows="4"></textarea></div>`}
     <div class="form__legal">
       <p class="form__aviso">${t(CO.rgpd.texto)} <a href="${c.u('/privacidad/')}">${t(CO.rgpd.masInfoEnlace)}</a>.</p>
@@ -197,7 +199,7 @@ const contactoDirecto = (cls = '') => `<div class="directo${cls ? ' ' + cls : ''
 const selectorCaso = (c) => {
   const TSI = INICIO.tuSituacion;
   return `<ul class="casos">${PERFILES.map((x) => `
-      <li><a class="caso-btn" href="${c.u(`/tu-situacion/?perfil=${x.id}`)}" data-elegir="${x.id}"><span class="caso-btn__ico">${icon(ICONO_PERFIL[x.id], 22)}</span><span class="caso-btn__t">${t(x.titulo)}</span>${icon('arrow', 18)}</a></li>`).join('')}
+      <li><a class="caso-btn" href="${c.u(`/tu-situacion/${x.id}/`)}"><span class="caso-btn__ico">${icon(ICONO_PERFIL[x.id], 22)}</span><span class="caso-btn__t">${t(x.titulo)}</span>${icon('arrow', 18)}</a></li>`).join('')}
     </ul>
     <p class="casos__hablar"><span>${t(TSI.hablar)}</span><a href="${esc(E.telefonoEnlace)}">${icon('phone', 16)} ${t(E.telefono)}</a>${E.telefono2 ? `<a href="${esc(E.telefono2Enlace)}">${icon('phone', 16)} ${t(E.telefono2)}</a>` : ''}<a href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 16)} ${t(S.whatsappBoton)}</a></p>`;
 };
@@ -320,7 +322,7 @@ ${franjaCompromiso('comp-t')}
       <h2 id="sit-t">${t(TSI.titulo)}</h2>
       ${TSI.entrada ? `<p>${t(TSI.entrada)}</p>` : ''}
     </div>
-    ${cuestionario(c, { portada: true })}
+    ${selectorCaso(c)}
     <p class="caso__mas">${enlaceMas(c, '/tu-situacion/', TSI.enlace)}</p>
   </div>
 </section>
@@ -410,7 +412,27 @@ add('/tu-situacion/', (c) => {
     body: phero(c, { etiqueta: TS.etiqueta, titulo: TS.titulo, entradilla: TS.entradilla, migas: [['Tu situación', '/tu-situacion/']] }) + `
 <section class="sec sec--top0">
   <div class="wrap">
-    ${cuestionario(c)}
+    <div class="situaciones">${PERFILES.map((x) => `
+      <article class="situacion" id="${x.id}">
+        <a class="situacion__cab" href="${c.u(`/tu-situacion/${x.id}/`)}"><span class="perfil__ico">${icon(ICONO_PERFIL[x.id], 20)}</span><span><span class="situacion__t">${t(x.titulo)}</span>${x.resumen ? `<span class="situacion__d">${t(x.resumen)}</span>` : ''}</span></a>
+        <div class="situacion__cuerpo">
+          <div><h3>${t(TS.casos.pasando)}</h3>${p(x.bloques.pasando)}</div>
+          <div><h3>${t(TS.casos.salidas)}</h3>${bloquePerfil('salidas', x.bloques.salidas)}</div>
+        </div>
+        <a class="mas" href="${c.u(`/tu-situacion/${x.id}/`)}">${t(TS.casos.ver)} ${icon('arrow', 18)}</a>
+      </article>`).join('')}
+    </div>
+  </div>
+</section>
+<section class="sec sec--suave" id="cita" aria-labelledby="cita-t">
+  <div class="wrap situacion-cita">
+    <div>
+      <p class="kicker">${t(TS.cierre.etiqueta)}</p>
+      <h2 id="cita-t">${t(TS.cierre.titulo)}</h2>
+      ${CO.garantias ? `<ul class="garantias">${CO.garantias.map((g) => `<li>${icon('check', 18)} ${t(g)}</li>`).join('')}</ul>` : garantias()}
+      <div class="resultado__directo"><p>${t(INICIO.tuSituacion.hablar)}</p>${contactoDirecto('directo--sm')}</div>
+    </div>
+    ${formulario(c, 'form-situacion', { titulo: false })}
   </div>
 </section>`,
   });
@@ -418,10 +440,12 @@ add('/tu-situacion/', (c) => {
 
 /* ───────────────────────── 2b. Páginas de cada perfil ───────────────────────── */
 // «Posibles salidas»: cada opción separada por «;» se muestra como un punto de la lista.
-const mayus = (x) => x.charAt(0).toUpperCase() + x.slice(1);
-const bloquePerfil = (k, txt) => (k === 'salidas' && !esPendiente(txt) && txt.includes(';'))
-  ? `<ul class="salidas">${txt.split(';').map((x) => x.trim().replace(/\.$/, '')).filter(Boolean).map((x) => `<li>${t(mayus(x))}</li>`).join('')}</ul>`
-  : p(txt);
+function mayus(x) { return x.charAt(0).toUpperCase() + x.slice(1); }
+function bloquePerfil(k, txt) {
+  return (k === 'salidas' && !esPendiente(txt) && txt.includes(';'))
+    ? `<ul class="salidas">${txt.split(';').map((x) => x.trim().replace(/\.$/, '')).filter(Boolean).map((x) => `<li>${t(mayus(x))}</li>`).join('')}</ul>`
+    : p(txt);
+}
 for (const x of PERFILES) {
   add(`/tu-situacion/${x.id}/`, (c) => render(c, {
     title: x.titulo, description: x.seoDescripcion || plano(x.entradilla),
@@ -433,15 +457,10 @@ for (const x of PERFILES) {
     <div class="nota-orient">${icon('info', 18)} <div>${p(PP.avisoOrientativo)}</div></div>
   </article>
   <aside class="aside">
-    <div class="aside__card aside__card--diag">
-      <p class="kicker">${t(PP.diagnosticoBoton)}</p>
-      <h2>${t(PP.diagnosticoTitulo)}</h2>
-      <a class="btn btn--linea btn--block" href="${c.u(`/tu-situacion/?perfil=${x.id}`)}">${t(PP.diagnosticoBoton)} ${icon('arrow', 18)}</a>
-    </div>
     <div class="aside__card aside__card--cita">
       <h2>${t(S.botonCita)}</h2>
       ${CO.garantias ? `<ul class="garantias garantias--claro">${CO.garantias.map((g) => `<li>${icon('check', 18)} ${t(g)}</li>`).join('')}</ul>` : garantias('garantias--claro')}
-      ${btnCita(c, S, 'btn--blanco btn--block')}
+      <a class="btn btn--blanco btn--block" href="${c.u(`/contacto/?situacion=${x.id}`)}#form-contacto">${t(S.botonCita)} ${icon('arrow', 18)}</a>
     </div>
     ${guiaDe(x.id) ? `<div class="aside__card aside__card--guia">
       <p class="kicker">${t(GU.enPerfil.etiqueta)}</p>
@@ -679,7 +698,7 @@ if (process.env.EDITOR === '1') cpSync(join(ROOT, 'src/editor/editor.js'), join(
   const situaciones = `[${[...PERFILES.map((x) => plano(x.titulo)), plano(F.perfilOtra)].map((s) => `'${q(s)}'`).join(', ')}]`;
   const textos = arr({ ok: plano(F.ok), datos: plano(F.errorDatos), limite: plano(F.errorLimite), saturado: plano(F.errorEnvio), envio: plano(F.errorEnvio), error: plano(F.errorEnvio) });
   const valoraciones = `[${Object.values(DIAG.resultados).map((v) => `'${q(plano(v.nombre))}'`).join(', ')}]`;
-  const valores = { VALORACIONES: valoraciones, DESTINO: q(FORM.destino), REMITENTE: q(FORM.remitente), NOMBRE_REMITE: q(FORM.nombreRemitente), ASUNTO: q(FORM.asunto), MAX_POR_HORA: Number(FORM.maxPorHora) || 3, MAX_POR_DIA: Number(FORM.maxPorDia) || 6, MAX_TOTAL_DIA: Number(FORM.maxTotalDia) || 150, SITUACIONES: situaciones, TEXTOS: textos };
+  const valores = { VALORACIONES: valoraciones, DESTINO: q(FORM.destino), REMITENTE: q(FORM.remitente), NOMBRE_REMITE: q(FORM.nombreRemitente), ASUNTO: q(FORM.asunto), MAX_POR_HORA: Number(FORM.maxPorHora) || 3, MAX_POR_DIA: Number(FORM.maxPorDia) || 6, MAX_TOTAL_DIA: Number(FORM.maxTotalDia) || 150, SITUACIONES: situaciones, TEXTOS: textos, ULTIMOS: `[${F.ultimoOpciones.map((o) => `'${q(plano(o.texto))}'`).join(', ')}]`, URGENTES: `[${F.ultimoOpciones.filter((o) => o.urgente).map((o) => `'${q(plano(o.texto))}'`).join(', ')}]` };
   const plantilla = readFileSync(join(ROOT, 'src/php/enviar.php'), 'utf8').replace(/\{\{(\w+)\}\}/g, (m, k) => (k in valores ? String(valores[k]) : m));
   writeFileSync(join(OUT, FORM.script.replace(/^\//, '')), plantilla);
 }

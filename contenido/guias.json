@@ -58,17 +58,33 @@
   "contenido": {
     "titulo": "Qué encontrarás en cada guía",
     "puntos": [
-      { "icono": "info", "titulo": "Qué te está pasando", "texto": "Tu situación explicada sin tecnicismos." },
-      { "icono": "clock", "titulo": "Plazos y fases", "texto": "Qué viene después y cuánto tiempo suele haber." },
-      { "icono": "shield", "titulo": "Tus derechos y opciones", "texto": "Las salidas que pueden existir en tu caso." },
-      { "icono": "check", "titulo": "Qué hacer ahora", "texto": "Los primeros pasos y los errores que conviene evitar." }
+      {
+        "icono": "info",
+        "titulo": "Qué te está pasando",
+        "texto": "Tu situación explicada sin tecnicismos."
+      },
+      {
+        "icono": "clock",
+        "titulo": "Plazos y fases",
+        "texto": "Qué viene después y cuánto tiempo suele haber."
+      },
+      {
+        "icono": "shield",
+        "titulo": "Tus derechos y opciones",
+        "texto": "Las salidas que pueden existir en tu caso."
+      },
+      {
+        "icono": "check",
+        "titulo": "Qué hacer ahora",
+        "texto": "Los primeros pasos y los errores que conviene evitar."
+      }
     ]
   },
   "aviso": "Las guías son información general y orientativa, cada caso es distinto. Para saber qué hacer en el tuyo, pide tu primera cita gratuita y obtén información personalizada.",
   "ayuda": {
     "titulo": "¿No sabes cuál es tu guía?",
-    "texto": "Responde unas preguntas sencillas y te diremos qué situación es la tuya y qué opciones tienes.",
-    "boton": "Analiza tu situación"
+    "texto": "Mira lo que suele pasar en cada caso y cuál se parece más al tuyo. Si tienes dudas, llámanos y te orientamos.",
+    "boton": "Ver los casos"
   },
   "enPerfil": {
     "_ayuda": "Tarjeta que sale en la página de cada situación (Tu situación → perfil) y lleva a su guía.",

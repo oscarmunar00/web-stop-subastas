@@ -90,7 +90,11 @@ Nada se inventa:
   - titular «Que gane ~~el banco~~ tu familia», con la palabra tachada rotando entre el banco, el fondo buitre y el inversor;
   - cédula del juzgado pequeña, en segundo plano;
   - franja «Nuestro compromiso», que se repite en Quiénes somos y en el perfil 6.
-- **2 ene 2027 — Cuestionario corto**: de 3 a 4 preguntas por caso, resultado con resumen de lo contado y 4 mensajes
+- **2 ene 2027 — Sin cuestionario**: a petición del cliente, Tu situación pasa a mostrar los 6 casos con «Lo que suele
+  pasar» y «Posibles salidas» y el formulario de cita al final; la portada lleva cada caso a su página. El formulario de
+  cita pregunta (opcional) «¿Qué es lo último que te ha llegado?» y marca el correo como [URGENTE] si es juzgado, fecha o
+  embargo. El cuestionario queda sin usar en diagnostico.json.
+- **2 ene 2027 — Cuestionario corto (sustituido el mismo día)**: de 3 a 4 preguntas por caso, resultado con resumen de lo contado y 4 mensajes
   (Urgente, Hay que verlo, A tiempo, Particular); formulario con nombre y teléfono. Probados los 6 casos. Pendiente: que
   el cliente revise preguntas y textos.
 - Cuestionario «Tu situación» completo (versión anterior, sustituida el 2 ene 2027):

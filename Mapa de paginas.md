@@ -31,7 +31,7 @@ Web nueva «De la sombra a la luz» (7 dic 2026): empieza en grafito y se abre a
 - **Quiénes somos en corto**: titular, «Conoce quiénes somos» y las 4 cifras de la red de colaboradores. La carta del
   fundador, con la foto de los dos socios al lado, y las fichas están en la página Quiénes somos.
 - **Cómo trabajamos**: los 4 pasos; en ordenador pasan en horizontal mientras la sección se queda fija; en el móvil, en vertical.
-- **Cuéntanos tu caso**: índice de 6 filas grandes que se entintan de granate; al pulsar uno empieza el cuestionario en la misma portada. Teléfono y WhatsApp.
+- **Cuéntanos tu caso**: 6 botones, uno por caso, que llevan a la página de cada caso. Teléfono y WhatsApp.
 - **Cierre**: a sangre en granate; «Cada día que pasa, el banco gana terreno.» se enciende palabra a palabra, y debajo, más pequeño, el resto de la frase;
   cita gratuita, WhatsApp y teléfono.
 - **Preguntas frecuentes** (lo último de la portada): las 5 principales, desplegables, con «Ver todas las preguntas».
@@ -39,18 +39,15 @@ Web nueva «De la sombra a la luz» (7 dic 2026): empieza en grafito y se abre a
 
 ## 2. Tu situación (`/tu-situacion/`)
 Objetivo: portal de ayuda. El visitante entiende su situación y sus salidas ANTES de llamar.
-Se vive como una sola herramienta:
-1. Elige tu caso (6 perfiles).
-2. Responde entre 6 y 9 preguntas por perfil (una por pantalla, barra de progreso). Bloques comunes A-G (fase, acreedor,
-   deuda, valor, quién vive, objetivo, capacidad) más preguntas propias de cada perfil. Toda pregunta tiene «No lo sé».
-3. Resultado orientativo según una puntuación interna que el visitante no ve: Prioritario / Interesante / Seguimiento /
-   Caso particular, cada uno con su texto, más el aviso de que es una orientación general.
-4. Cierre: "Cada caso tiene números distintos. Pide tu cita gratuita y lo vemos con los tuyos." + datos de contacto
-   (municipio, nombre, teléfono, mejor horario, «¿Algo más que debamos saber?»), privacidad y casilla comercial opcional.
-   Las respuestas, la valoración y sus indicadores llegan por correo con enviar.php.
+Desde el 2 ene 2027 (el cliente quitó el cuestionario):
+1. Los 6 casos, cada uno con su frase, «Lo que suele pasar» y «Posibles salidas» (de perfiles.json) y «Todo sobre tu
+   caso», que lleva a su página.
+2. Cierre: "Cada caso tiene números distintos. Pide tu cita gratuita y lo vemos con los tuyos." + garantías, teléfono y
+   WhatsApp, y el formulario de cita (nombre, teléfono, situación, «¿Qué es lo último que te ha llegado?» opcional,
+   mensaje opcional, privacidad). Si lo último es un papel del juzgado, una fecha o un embargo, el correo llega con
+   [URGENTE] en el asunto.
 
-Todo en `contenido/diagnostico.json` (preguntas, etiquetas de puntuación, reglas y textos). Origen:
-`docs/textos-cliente/Textos - Tu situacion (cuestionario).md`.
+El cuestionario antiguo sigue en `contenido/diagnostico.json`, sin usar.
 
 Además, cada perfil tiene su página completa (para Google y para quien prefiere leer). Perfiles (actualizado 6 dic 2026):
 - `/tu-situacion/propietario/` — Soy el propietario (firmé la hipoteca).
@@ -59,7 +56,7 @@ Además, cada perfil tiene su página completa (para Google y para quien prefier
 - `/tu-situacion/familiar-del-propietario/` — Soy familiar del propietario (hasta el 2 ene 2027, «… y vivo en la casa»).
 - `/tu-situacion/inquilino/` — Soy inquilino.
 - `/tu-situacion/vivo-sin-contrato/` — Vivo en la vivienda sin contrato y quiero regularizar mi situación.
-Estructura de cada una: qué te está pasando · plazos · qué esperar · posibles salidas · cómo te ayudamos · botón al diagnóstico · cita gratuita.
+Estructura de cada una: qué te está pasando · plazos · qué esperar · posibles salidas · cómo te ayudamos · cita gratuita (abre Contacto con la situación ya elegida).
 El perfil 6 lleva además la franja «Nuestro compromiso».
 
 ## 3. Cómo trabajamos (`/como-trabajamos/`)
@@ -88,7 +85,7 @@ confianza y atraer visitas de Google. Contenido:
   Cada tarjeta tiene portada de documento, situación, título, resumen, botón de descarga («Próximamente» mientras no haya
   PDF) y enlace a la página de esa situación.
 - «Qué encontrarás en cada guía» (4 puntos), aviso de que es información orientativa y «¿No sabes cuál es tu guía?»
-  con el cuestionario y la cita gratuita.
+  con los 6 casos y la cita gratuita.
 - En la página de cada situación, una tarjeta «Guía gratuita» que lleva a su guía.
 Textos: PROPUESTA de Claude en `contenido/guias.json`. PDFs: PENDIENTES (los hace el cliente aparte).
 

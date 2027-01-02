@@ -1,3 +1,5 @@
+> **Sin usar desde el 2 ene 2027**: el cliente decidió quitar el cuestionario. Se guarda por si se recupera.
+
 # Cuestionario «Tu situación»: versión corta para revisar (2 ene 2027)
 
 Así está el cuestionario en la vista previa. Se genera solo a partir de `contenido/diagnostico.json`, así que coincide con la web.

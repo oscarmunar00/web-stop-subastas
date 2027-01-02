@@ -465,6 +465,10 @@ document.documentElement.classList.remove('no-js');
     if (pre && D.perfiles[pre]) empezar(pre); else elegir();
   }
 
+  // Contacto desde la página de un caso: la situación llega ya elegida
+  const sitPre = new URLSearchParams(location.search).get('situacion');
+  if (sitPre) $$('select[name="situacion"] option[data-id]').forEach((o) => { if (o.dataset.id === sitPre) o.selected = true; });
+
   // Mapa de «Dónde estamos»: Google Maps se carga solo cuando el visitante pulsa «Ver el mapa» (sin cookies de
   // terceros antes de pedir permiso). Durante la visita se recuerda y el mapa sale directamente en las demás páginas.
   const mapas = $$('[data-mapa]');

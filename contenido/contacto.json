@@ -39,7 +39,32 @@
     "municipio": "Municipio",
     "horario": "Mejor horario para llamarte",
     "mensajeDiag": "¿Algo más que debamos saber?",
-    "comercial": "Quiero recibir información sobre los servicios de STOP Subastas."
+    "comercial": "Quiero recibir información sobre los servicios de STOP Subastas.",
+    "ultimo": "¿Qué es lo último que te ha llegado?",
+    "ultimoOpciones": [
+      {
+        "texto": "Nada todavía"
+      },
+      {
+        "texto": "Cartas, llamadas o visitas"
+      },
+      {
+        "texto": "Un papel del juzgado (demanda, requerimiento o notificación)",
+        "urgente": true
+      },
+      {
+        "texto": "Una fecha de subasta o para dejar la vivienda",
+        "urgente": true
+      },
+      {
+        "texto": "Un embargo de nómina o de cuentas",
+        "urgente": true
+      },
+      {
+        "texto": "No lo sé"
+      }
+    ],
+    "_ayudaUltimo": "Pregunta del formulario de cita (2 ene 2027). Las respuestas con urgente: true hacen que el correo llegue con [URGENTE] en el asunto."
   },
   "rgpd": {
     "_ayuda": "Información básica de privacidad (primera capa, guía AEPD) al pie de cada formulario. El enlace se añade al final.",

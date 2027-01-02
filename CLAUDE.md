@@ -99,14 +99,14 @@ Si algo de la web contradice este archivo, manda este archivo.
   - La portada hace de recibidor y reparte al visitante hacia la página que le toca. **Cambio pedido por el cliente
     (6 dic 2026, revisión de la portada)**: la portada ya no es corta. Lleva el cuestionario dentro (se abre en la misma
     página) y un Quiénes somos en corto (solo el titular y las cifras de la red de colaboradores; la carta del fundador
-    y la foto de los socios viven en Quiénes somos, 7 dic 2026). Cada bloque sigue enlazando a su página. El botón «Analiza tu situación» del hero baja al cuestionario (#tu-caso).
+    y la foto de los socios viven en Quiénes somos, 7 dic 2026). Cada bloque sigue enlazando a su página. El botón «Analiza tu situación» del hero baja a «Cuéntanos tu caso» (#tu-caso).
   - Menú de navegación real con las páginas; cada página interior tiene contenido propio y suficiente.
   - Antes de diseñar nada, presenta el mapa de páginas (ruta, para quién, objetivo, contenido) y espera aprobación.
 - Mapa de páginas (cerrado el 6 dic 2026; detalle en `Mapa de paginas.md`):
   1. Inicio: hero impactante, breve presentación (qué hacemos, quiénes somos), acceso a "Tu situación", resumen de
      cómo trabajamos, preguntas más frecuentes y llamada a la cita gratuita. Cada bloque resume y enlaza a su página.
-  2. Tu situación: portal de ayuda. El visitante elige su perfil, responde unas preguntas (entre 6 y 9 por perfil) y ve qué
-     le está pasando, plazos, qué esperar y posibles salidas (siempre orientativas), y cierra pidiendo cita gratuita. Cada
+  2. Tu situación: portal de ayuda. El visitante elige su perfil y ve lo que suele pasar y las posibles salidas (siempre
+     orientativas), y cierra pidiendo cita gratuita (2 ene 2027: sin cuestionario). Cada
      perfil tiene también su propia página con contenido completo. Perfiles (6, actualizado 6 dic 2026):
      1. Soy el propietario (firmé la hipoteca)
      2. Soy el ex propietario (la vivienda ya es del banco o de un fondo)
@@ -172,8 +172,8 @@ Si algo de la web contradice este archivo, manda este archivo.
     teléfono como segundo botón, garantías; a la derecha (debajo en móvil) la hoja de juzgado de primera instancia.
   - Quiénes somos en corto: solo el titular, «Conoce quiénes somos» y las 4 cifras de la red de colaboradores. Nada de
     carta ni párrafos: eso está en la página Quiénes somos, con la foto de los dos socios al lado de la carta.
-  - Cuéntanos tu caso: 6 botones grandes con el nombre completo de cada caso; al pulsar uno empieza el cuestionario en la
-    misma portada (sin paso intermedio). Debajo, «¿Prefieres hablar con nosotros?» con teléfono y WhatsApp.
+  - Cuéntanos tu caso: 6 botones grandes con el nombre completo de cada caso; cada uno lleva a la página de su caso
+    (2 ene 2027: sin cuestionario). Debajo, «¿Prefieres hablar con nosotros?» con teléfono y WhatsApp.
   - Cómo trabajamos: la barra avanza con el scroll y enciende los pasos 1 → 4.
   - Preguntas: título a la izquierda y desplegables a la derecha.
   - Cierre: panel granate; «Cada día que pasa, el banco gana terreno.» en grande y el resto de la frase más pequeño;
@@ -300,7 +300,15 @@ Si algo de la web contradice este archivo, manda este archivo.
   vivienda porque te negociamos la deuda y puedes pagarla, o te conseguimos el mejor acuerdo para que te vayas con el
   dinero en el bolsillo. El cliente no quiere explicarlo en la web general: va en el resultado de cada cuestionario y en
   las guías.
-- **Cuestionario corto (2 ene 2027, el cliente pidió la versión más profesional y aprobó montarla para revisarla)**:
+- **Sin cuestionario (2 ene 2027, el cliente: los cuestionarios le parecían mediocres; propuso en su lugar explicar lo
+  que suele pasar y las salidas de cada caso)**: Tu situación muestra los 6 casos, cada uno con «Lo que suele pasar»
+  (perfiles.json → bloques.pasando) y «Posibles salidas» (bloques.salidas) y enlace a su página, y al final el
+  formulario de cita. En la portada, «Cuéntanos tu caso» son los 6 botones, que llevan a la página de cada caso. El
+  formulario de cita lleva la pregunta opcional «¿Qué es lo último que te ha llegado?» (contacto.json →
+  formulario.ultimoOpciones): las respuestas de juzgado, fechas o embargo ponen [URGENTE] en el asunto del correo. Desde
+  la página de un caso, «Pide tu cita» abre Contacto con la situación ya elegida. El cuestionario sigue en
+  diagnostico.json y en el código, sin usar, por si se recupera. Esto sustituye a la entrada siguiente.
+- **Cuestionario corto (2 ene 2027, SUSTITUIDO el mismo día por la entrada anterior)**:
   de 3 a 4 preguntas por caso, una por pantalla, sin datos personales ni cantidades. El resultado no adivina la solución:
   repite lo que ha contado («Nos cuentas que…») y da uno de 4 mensajes (Urgente si hay fecha de subasta, de lanzamiento
   o embargo; Hay que verlo si no sabe el último papel o contesta «No lo sé» 2 veces; A tiempo; y Particular si en el caso
