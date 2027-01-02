@@ -114,3 +114,24 @@ Frases que se añaden debajo según las respuestas:
 Debajo de todo, igual que ahora: «El resultado es una orientación general. Cada caso tiene sus propios detalles, y por eso
 lo estudiamos contigo en una cita gratuita.» (OJO: dice «estudiamos… gratuita»; cambiar a «lo vemos contigo en tu primera
 cita, que es gratuita».)
+
+---
+
+## Propietario, segunda vuelta (2 ene 2027, audio de Óscar)
+
+Método acordado: de atrás hacia delante (primero las respuestas finales, después las preguntas que llevan a ellas).
+
+### Lo que dice Óscar (resumido fiel)
+
+- **Con subasta señalada**: da igual lo que valga la casa y los números. La respuesta es «llámanos ahora, o mándanos un
+  WhatsApp si estamos fuera del horario de atención». No sirven respuestas genéricas: hay que estudiar toda la
+  documentación. Hay cosas que se pueden hacer, incluso detener la subasta o que recuperes tu vivienda, pero el tiempo
+  no sobra. Hay que actuar ya.
+- **Sin fecha de subasta**: depende de lo que valga la casa, de si se quiere quedar y de si tiene alternativa
+  habitacional; según eso se negocia una cosa u otra. Hay que reunirse para conocer sus intereses y establecer una
+  estrategia adecuada para defenderlos.
+- **En todos los casos del propietario**: es importante actuar. Si no actúa y la vivienda sale a subasta, es posible que
+  pierda la casa y encima se quede con deudas. Nosotros le ayudamos a recuperarla o a quedarse sin deudas gracias a la
+  Ley de Segunda Oportunidad.
+- **Ley de Segunda Oportunidad**: hay que mencionarla (si tiene deudas), siempre es una opción, pero hay que mirar todos
+  los números; normalmente es el último recurso, sobre todo cuando son propietarios.
