@@ -675,7 +675,7 @@
         "seguir": {
           "nombre": "Inquilino · Quiere seguir de alquiler",
           "titulo": "Puedes seguir viviendo de alquiler",
-          "texto": "Que la vivienda salga a subasta, o que ya se haya subastado, no significa que tengas que irte. Revisamos tu contrato para saber cuánto tiempo puedes seguir en la vivienda y cómo defender tus derechos. Te ayudamos a negociar el alquiler con el propietario, o con el nuevo dueño si la vivienda se subasta, y a dejarlo todo bien atado por escrito para defender tus derechos."
+          "texto": "Que la vivienda salga a subasta, o que ya se haya subastado, no significa que tengas que irte. Revisamos tu contrato para saber cuánto tiempo puedes seguir en la vivienda. Te ayudamos a negociar el alquiler con el propietario, o con el nuevo dueño si la vivienda se subasta, y a dejarlo todo bien atado por escrito para defender tus derechos."
         },
         "salir": {
           "nombre": "Inquilino · Quiere irse",
@@ -814,22 +814,22 @@
         "alquiler": {
           "nombre": "Vive sin contrato · Quiere alquiler",
           "titulo": "Podemos regularizar tu situación",
-          "texto": "La vivienda es un bien de primera necesidad. Quien es dueño de la vivienda hace negocio con ella, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nNegociamos con el dueño de la vivienda para regularizar tu situación, a ser posible con un alquiler, y conseguirte las mejores condiciones posibles."
+          "texto": "La vivienda es un bien de primera necesidad. Los bancos, los fondos y los inversores hacen negocio con la vivienda, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nNegociamos con el dueño de la vivienda para regularizar tu situación, a ser posible con un alquiler, y conseguirte las mejores condiciones posibles."
         },
         "comprar": {
           "nombre": "Vive sin contrato · Quiere comprar",
           "titulo": "Puedes comprarla por debajo de su precio",
-          "texto": "La vivienda es un bien de primera necesidad. Quien es dueño de la vivienda hace negocio con ella, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nVivir en la casa tiene valor económico, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Eso se puede reflejar en el precio, y por eso es posible que la compres por debajo del precio de mercado."
+          "texto": "La vivienda es un bien de primera necesidad. Los bancos, los fondos y los inversores hacen negocio con la vivienda, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nVivir en la casa tiene valor económico, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Eso se puede reflejar en el precio, y por eso es posible que la compres por debajo del precio de mercado."
         },
         "salir": {
           "nombre": "Vive sin contrato · Quiere irse",
           "titulo": "Si te vas, que sea con una buena compensación",
-          "texto": "La vivienda es un bien de primera necesidad. Quien es dueño de la vivienda hace negocio con ella, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nSi no puedes pagar o tienes otro sitio al que ir, negociamos para que te vayas con la mayor compensación posible y no aceptes cualquier miseria que te ofrezcan. Que el negocio lo hagas tú."
+          "texto": "La vivienda es un bien de primera necesidad. Los bancos, los fondos y los inversores hacen negocio con la vivienda, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nSi no puedes pagar o tienes otro sitio al que ir, negociamos para que te vayas con la mayor compensación posible y no aceptes cualquier miseria que te ofrezcan. Que el negocio lo hagas tú."
         },
         "noClaro": {
           "nombre": "Vive sin contrato · No lo tiene claro",
           "titulo": "Tienes más opciones de las que crees",
-          "texto": "La vivienda es un bien de primera necesidad. Quien es dueño de la vivienda hace negocio con ella, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nPuedes regularizar tu situación con un alquiler, comprar la vivienda por debajo de su precio, porque vivir en ella tiene valor económico, o irte con la mayor compensación posible en lugar de aceptar cualquier miseria."
+          "texto": "La vivienda es un bien de primera necesidad. Los bancos, los fondos y los inversores hacen negocio con la vivienda, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nPuedes regularizar tu situación con un alquiler, comprar la vivienda por debajo de su precio, porque vivir en ella tiene valor económico, o irte con la mayor compensación posible en lugar de aceptar cualquier miseria."
         },
         "urgente": {
           "nombre": "URGENTE · Sin contrato con fecha",

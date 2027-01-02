@@ -345,6 +345,7 @@ document.documentElement.classList.remove('no-js');
       const opts = $('[data-diag-opts]', diag);
       opts.innerHTML = ''; opts.className = 'diag__opts'; opts.setAttribute('aria-label', h.textContent);
       ayuda.hidden = true;
+      $('[data-diag-progreso]', diag).textContent = 'Una última pregunta';
       D.cuando.respuestas.forEach((r, k) => {
         const b = boton(`${letra(k)}<span>${r.texto}</span>`);
         b.addEventListener('click', () => { cuando = r; enCuando = false; resultado(); });

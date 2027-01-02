@@ -270,7 +270,7 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 
 **Puedes seguir viviendo de alquiler**
 
-> Que la vivienda salga a subasta, o que ya se haya subastado, no significa que tengas que irte. Revisamos tu contrato para saber cuánto tiempo puedes seguir en la vivienda y cómo defender tus derechos. Te ayudamos a negociar el alquiler con el propietario, o con el nuevo dueño si la vivienda se subasta, y a dejarlo todo bien atado por escrito para defender tus derechos.
+> Que la vivienda salga a subasta, o que ya se haya subastado, no significa que tengas que irte. Revisamos tu contrato para saber cuánto tiempo puedes seguir en la vivienda. Te ayudamos a negociar el alquiler con el propietario, o con el nuevo dueño si la vivienda se subasta, y a dejarlo todo bien atado por escrito para defender tus derechos.
 
 **Si te vas, que te paguen lo que vale tu contrato**
 
@@ -332,22 +332,22 @@ Cuestionarios de «Tu situación» y preguntas frecuentes de stopsubastas.com, t
 
 **Podemos regularizar tu situación**
 
-> La vivienda es un bien de primera necesidad. Quien es dueño de la vivienda hace negocio con ella, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.
+> La vivienda es un bien de primera necesidad. Los bancos, los fondos y los inversores hacen negocio con la vivienda, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.
 > Negociamos con el dueño de la vivienda para regularizar tu situación, a ser posible con un alquiler, y conseguirte las mejores condiciones posibles.
 
 **Puedes comprarla por debajo de su precio**
 
-> La vivienda es un bien de primera necesidad. Quien es dueño de la vivienda hace negocio con ella, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.
+> La vivienda es un bien de primera necesidad. Los bancos, los fondos y los inversores hacen negocio con la vivienda, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.
 > Vivir en la casa tiene valor económico, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Eso se puede reflejar en el precio, y por eso es posible que la compres por debajo del precio de mercado.
 
 **Si te vas, que sea con una buena compensación**
 
-> La vivienda es un bien de primera necesidad. Quien es dueño de la vivienda hace negocio con ella, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.
+> La vivienda es un bien de primera necesidad. Los bancos, los fondos y los inversores hacen negocio con la vivienda, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.
 > Si no puedes pagar o tienes otro sitio al que ir, negociamos para que te vayas con la mayor compensación posible y no aceptes cualquier miseria que te ofrezcan. Que el negocio lo hagas tú.
 
 **Tienes más opciones de las que crees**
 
-> La vivienda es un bien de primera necesidad. Quien es dueño de la vivienda hace negocio con ella, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.
+> La vivienda es un bien de primera necesidad. Los bancos, los fondos y los inversores hacen negocio con la vivienda, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.
 > Puedes regularizar tu situación con un alquiler, comprar la vivienda por debajo de su precio, porque vivir en ella tiene valor económico, o irte con la mayor compensación posible en lugar de aceptar cualquier miseria.
 
 **Hay que moverse ya**
