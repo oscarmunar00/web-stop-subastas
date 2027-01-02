@@ -365,6 +365,21 @@ Si algo de la web contradice este archivo, manda este archivo.
   que la subasta «no acaba con tu contrato» (art. 13 LAU: 5 o 7 años en contratos desde marzo de 2019); Ley 1/2013 →
   «Comprobamos si cumples los requisitos y lo pedimos a tiempo»; en vivo sin contrato solo «…y entré sin su permiso»
   queda fuera («…que me deja vivir aquí» sigue). No se cambian avalista, títulos ni «¿Qué te gustaría?» del propietario.
+- **Tercera revisión externa (2 ene 2027; el cliente deja que decida Claude)**: formulario (un envío rápido ya no se
+  descarta en silencio, va con [REVISAR: POSIBLE SPAM]; el tiempo se mide en el navegador; el formulario se puede volver a
+  usar tras «Empezar de nuevo»); «¿Cuándo es?» con 48 h · 3-7 · 8-15 · 16-30 · +30 días · no lo recuerda, y [FECHA: …] o
+  [FECHA: PLAZO JUDICIAL] en el asunto; diez días hábiles para oponerse (LEC 556 y 557) y diez días para presentar
+  títulos (LEC 661) en las respuestas de papeles del juzgado (también avalista y familiar); propietario pregunta «¿Vives
+  en esta casa?» (en lugar de «otra vivienda»); avalista pregunta primero «¿Qué firmaste?» (su casa como garantía);
+  inquilino: la fecha del contrato cambia el texto (5 y 7 años, art. 13 LAU); vivo sin contrato: «De un inversor o de
+  alguien que la compró en una subasta» y solo «De una familia o un particular, y entré sin su permiso» queda fuera; el
+  discurso contra bancos y fondos solo sale si la casa es suya; títulos que prometían un resultado, cambiados; nada de
+  «tramitamos»: con abogados colaboradores; ex propietario sin preguntar por discapacidad; debajo de cada resultado,
+  cita, teléfono y WhatsApp (urgentes: teléfono primero); «¿Tu caso es otro…?» bajo los 6 casos; botón «Analiza tu
+  caso» en la cabecera de cada caso. Sin nombrar el Real Decreto-ley 29/2026, los urgentes del inquilino y sin contrato
+  dicen que en algunos casos se puede pedir que el desahucio se suspenda. FAQ corregidas (Segunda Oportunidad como pidió
+  el cliente, nómina con el RDL 8/2011, subida del alquiler art. 18 LAU, preferencia de compra, parar la subasta sin el
+  art. 655 bis anulado, papel del juzgado con sus plazos, «¿Por qué vinisteis?» igual que la política de privacidad).
 - **Normas que se citan (2 ene 2027, el cliente: «solo esas dos»)**: la Ley 1/2013, de protección a los deudores
   hipotecarios (suspensión de lanzamientos de familias vulnerables; sin fechas de vigencia), y la Ley de Segunda
   Oportunidad. No citar otras sin permiso.

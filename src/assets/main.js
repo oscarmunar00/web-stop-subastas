@@ -226,8 +226,8 @@ document.documentElement.classList.remove('no-js');
 
   // Formularios de cita: validan y envían a enviar.php (script propio en Hostinger).
   // Sin JavaScript, el formulario se envía igual y enviar.php muestra una página de respuesta.
-  const abierto = String(Date.now());
-  $$('[data-form-t]').forEach((i) => { i.value = abierto; });
+  // Antispam: se envían los milisegundos que la persona ha tenido abierta la página (no la hora de su reloj).
+  const abierto = Date.now();
   $$('[data-form-cita]').forEach((form) => {
     const err = $('.form__err', form);
     const ok = $('.form__ok', form);
@@ -244,6 +244,7 @@ document.documentElement.classList.remove('no-js');
         return;
       }
       err.hidden = true;
+      $$('[data-form-t]', form).forEach((i) => { i.value = String(Date.now() - abierto); });
       const txt = boton.innerHTML;
       boton.disabled = true;
       boton.textContent = form.dataset.enviando;
@@ -458,7 +459,7 @@ document.documentElement.classList.remove('no-js');
         return resp[j] === undefined ? '' : `${j + 1}. ${Q.plano}\n   → ${txt || '—'}`;
       }).filter(Boolean).concat(cuando ? [`${resp.length + 1}. ${aTexto(D.cuando.texto)}\n   → ${aTexto(cuando.texto)}`] : []).join('\n');
       const aPlano = (h) => { const e = document.createElement('div'); e.innerHTML = h; return e.textContent; };
-      return { clave, resumen, indicadores: aPlano(resumen), respuestas, extra };
+      return { clave, resumen, indicadores: aPlano(resumen), respuestas, extra, plazo: todas.some((r) => r.plazo) };
     };
 
     const resultado = () => {
@@ -478,6 +479,10 @@ document.documentElement.classList.remove('no-js');
         $('[data-diag-valoracion]', f).value = R.nombre;
         $('[data-diag-indicadores]', f).value = v.indicadores;
         $('[data-diag-respuestas]', f).value = v.respuestas;
+        $('[data-diag-cuando]', f).value = cuando ? cuando.asunto : v.plazo ? 'PLAZO JUDICIAL' : '';
+        // Si ya se envió una cita antes, el formulario vuelve a estar disponible
+        $$('.field, .form__row, .form__legal, button[type=submit]', f).forEach((el) => { el.hidden = false; });
+        const okf = $('.form__ok', f); if (okf) okf.hidden = true;
       }
       mostrar('resultado', 3, 100);
       $('[data-diag-rt]', diag).focus({ preventScroll: true });

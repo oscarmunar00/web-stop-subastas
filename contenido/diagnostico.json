@@ -17,13 +17,14 @@
               "frase": "todavía no te ha llegado nada"
             },
             {
-              "texto": "Cartas, llamadas o visitas del banco",
-              "frase": "te han llegado cartas, llamadas o visitas del banco"
+              "texto": "Cartas, llamadas o visitas del banco o de un fondo",
+              "frase": "te han llegado cartas, llamadas o visitas del banco o de un fondo"
             },
             {
               "texto": "Un requerimiento o una demanda del juzgado",
               "frase": "te ha llegado un requerimiento o una demanda del juzgado",
-              "añade": "Si te ha llegado un requerimiento o una demanda del juzgado, tráelo a la cita cuanto antes, porque tiene plazos."
+              "añade": "Desde que te notifican la demanda hay diez días hábiles para oponerse. Si ya han pasado, todavía puede haber defensas. Mándanos hoy una foto del papel por WhatsApp.",
+              "plazo": true
             },
             {
               "texto": "Una fecha de subasta",
@@ -34,7 +35,8 @@
             {
               "texto": "La vivienda ya se ha subastado",
               "frase": "la vivienda ya se ha subastado",
-              "fin": "subastada"
+              "fin": "subastada",
+              "plazo": true
             },
             {
               "texto": "No lo sé",
@@ -93,17 +95,27 @@
           ]
         },
         {
-          "texto": "¿Tendrías otra vivienda a la que ir si hiciera falta?",
+          "texto": "¿Vives en esta casa?",
           "sinNoLoSe": true,
           "respuestas": [
             {
-              "texto": "Sí",
-              "frase": "tendrías otra vivienda a la que ir"
+              "texto": "Sí, y no tengo otra a la que ir",
+              "frase": "vives en la casa y no tienes otra a la que ir",
+              "añade": "Que no tengas otra vivienda a la que ir cuenta en la negociación. Además, comprobamos si tu familia cumple los requisitos que la ley exige para considerarla vulnerable."
             },
             {
-              "texto": "No",
-              "frase": "no tendrías otra vivienda a la que ir",
-              "añade": "Que no tengas otra vivienda a la que ir se tiene en cuenta. La ley protege a las familias vulnerables, y lo usamos en la negociación."
+              "texto": "Sí, pero tengo otra a la que ir",
+              "frase": "vives en la casa pero tienes otra a la que ir"
+            },
+            {
+              "texto": "No, la tengo alquilada",
+              "frase": "tienes la casa alquilada",
+              "añade": "Si la tienes alquilada, tu inquilino también tiene derechos, y hay que tenerlos en cuenta en la negociación."
+            },
+            {
+              "texto": "No, está vacía o es una segunda residencia",
+              "frase": "la casa está vacía o es una segunda residencia",
+              "añade": "Si no es tu vivienda habitual, algunas protecciones de la ley no se aplican, pero sigue habiendo margen para negociar."
             }
           ]
         },
@@ -116,7 +128,7 @@
               "frase": "tienes otras deudas",
               "añade": "La Ley de Segunda Oportunidad puede ser una opción, pero suele ser el último recurso. Antes hay que mirar bien todos los números.",
               "añadePor": {
-                "valeMas": "Como tienes otras deudas, hay que hacer bien los números. El dinero que sobre de tu casa puede servir para saldarlas, o puede convenir protegerlo con la Ley de Segunda Oportunidad. Lo estudiamos contigo para que no lo pierdas.",
+                "valeMas": "Como tienes otras deudas, hay que hacer bien los números antes de vender. Lo que sobre de tu casa puede servir para pagarlas o para negociar una rebaja. Lo vemos contigo para que elijas lo que más te conviene.",
                 "debeMas": "Si además tienes otras deudas, esa misma Ley de Segunda Oportunidad puede servir para que te quedes también sin ellas. Antes hay que mirar bien todos los números, porque suele ser el último recurso.",
                 "noSabe": "Como tienes otras deudas, es todavía más importante hacer bien los números antes de decidir nada. La Segunda Oportunidad puede cubrir también esas deudas, pero suele ser el último recurso."
               }
@@ -132,16 +144,16 @@
       "resultados": {
         "subasta": {
           "nombre": "URGENTE · Subasta señalada",
-          "titulo": "Tienes la subasta encima. Hay que moverse ya",
+          "titulo": "Tienes fecha de subasta. Hay que moverse ya",
           "urgente": true,
           "sinCierre": true,
           "texto": "Con la subasta señalada no sirven las respuestas genéricas. Hay que estudiar toda tu documentación, y el tiempo no sobra. Hay cosas que se pueden hacer, incluso detener la subasta o que recuperes tu vivienda, pero hay que moverse ya.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
         },
         "subastada": {
           "nombre": "Propietario · Ya subastada",
-          "titulo": "Todavía puedes salir sin deudas y con una compensación",
+          "titulo": "La subasta no tiene por qué ser el final",
           "sinCierre": true,
-          "texto": "Lo primero es analizar toda tu documentación y ver qué deuda sigue a tu nombre. Así valoramos la Ley de Segunda Oportunidad para que te quedes sin deuda. Después negociamos para que recibas una compensación justa y suficiente, y para que no la pierdas pagando otras deudas."
+          "texto": "Si la subasta ha sido hace poco, todavía puede haber plazos abiertos que duran muy pocos días. Llámanos hoy con el papel que tengas delante.\n\nLo primero es analizar toda tu documentación y ver qué deuda sigue a tu nombre. Así valoramos con nuestros abogados colaboradores la Ley de Segunda Oportunidad para que te quedes sin deuda. Después negociamos para que recibas una compensación justa y suficiente."
         },
         "valeMas": {
           "nombre": "Propietario · Vale más de lo que debe",
@@ -151,7 +163,7 @@
         "debeMas": {
           "nombre": "Propietario · Debe lo mismo o más",
           "titulo": "No está todo perdido",
-          "texto": "Aunque debas lo mismo o más de lo que vale tu casa, no está todo perdido. Negociamos para que te lleves una buena compensación o puedas quedarte en la vivienda. Además, tramitamos la Ley de Segunda Oportunidad para que no te sigan reclamando lo que quede de deuda."
+          "texto": "Aunque debas lo mismo o más de lo que vale tu casa, no está todo perdido. Negociamos para que te lleves una buena compensación o puedas quedarte en la vivienda. Además, con nuestros abogados colaboradores estudiamos la Ley de Segunda Oportunidad para que no te sigan reclamando lo que quede de deuda."
         },
         "noSabe": {
           "nombre": "Propietario · No sabe valor o deuda",
@@ -245,16 +257,16 @@
           ]
         },
         {
-          "texto": "¿En tu casa vive algún menor, alguna persona mayor o con discapacidad, o tenéis ingresos bajos?",
+          "texto": "¿Crees que tu familia podría estar en una situación vulnerable, por ejemplo con menores a cargo o con ingresos bajos?",
           "respuestas": [
             {
               "texto": "Sí",
-              "frase": "en tu familia hay personas especialmente protegidas o ingresos bajos",
-              "añade": "Que en tu casa viva alguien especialmente protegido, o que tengáis ingresos bajos, cuenta mucho. La Ley 1/2013, de protección a los deudores hipotecarios, permite suspender el lanzamiento de la vivienda habitual de las familias vulnerables. Comprobamos si cumples los requisitos y lo pedimos a tiempo."
+              "frase": "crees que tu familia podría estar en una situación vulnerable",
+              "añade": "Si perdiste tu vivienda habitual en una ejecución hipotecaria, la Ley 1/2013 puede suspender el lanzamiento de las familias vulnerables. Hay que cumplir a la vez requisitos familiares y económicos. Los comprobamos contigo y lo preparamos con nuestros abogados colaboradores para pedirlo a tiempo."
             },
             {
               "texto": "No",
-              "frase": "no hay menores, mayores ni ingresos bajos en casa"
+              "frase": "no crees que tu familia esté en una situación vulnerable"
             },
             {
               "texto": "No lo sé",
@@ -273,22 +285,22 @@
           "titulo": "Tienes fecha para dejar tu casa. Hay que moverse ya",
           "urgente": true,
           "sinCierre": true,
-          "texto": "Con fecha de lanzamiento no sirven las respuestas genéricas y el tiempo no sobra. La Ley 1/2013, de protección a los deudores hipotecarios, permite suspender el lanzamiento de la vivienda habitual de las familias vulnerables. Pero hay que pedirlo a tiempo y con la documentación correcta.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
+          "texto": "Con fecha de lanzamiento no sirven las respuestas genéricas y el tiempo no sobra. La Ley 1/2013, de protección a los deudores hipotecarios, permite suspender el lanzamiento de la vivienda habitual de las familias vulnerables que cumplen sus requisitos. Hay que pedirlo a tiempo y con la documentación correcta.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
         },
         "quedarse": {
           "nombre": "Ex propietario · Quiere quedarse",
-          "titulo": "Puedes seguir en tu casa",
+          "titulo": "Todavía puedes luchar por quedarte en tu casa",
           "texto": "Aunque la vivienda ya no esté a tu nombre, puedes seguir en ella con un alquiler o recuperarla comprándola. Vivir en la casa te da fuerza para negociar, porque el nuevo dueño necesita que salgas para sacar la vivienda al mercado. Por eso suele aceptar vender por debajo de su precio o un alquiler en mejores condiciones."
         },
         "salir": {
           "nombre": "Ex propietario · Quiere irse",
           "titulo": "Si te vas, que sea cuando tú decidas y bien pagado",
-          "texto": "Vivir en la casa tiene valor económico, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Negociamos para que te vayas cuando tú lo decidas y con una compensación mucho mayor que la que te ofrecerían."
+          "texto": "Vivir en la casa tiene valor económico, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Negociamos para que te vayas cuando tú lo decidas y con una compensación mayor que la primera oferta que suelen hacer."
         },
         "noClaro": {
           "nombre": "Ex propietario · No lo tiene claro",
           "titulo": "Vivir en tu casa tiene valor",
-          "texto": "Vivir en la casa te da fuerza para negociar, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Puedes quedarte con un alquiler o recuperarla comprándola, normalmente por debajo de su precio. O puedes irte cuando tú lo decidas, con una compensación mucho mayor que la que te ofrecerían."
+          "texto": "Vivir en la casa te da fuerza para negociar, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Puedes quedarte con un alquiler o recuperarla comprándola, normalmente por debajo de su precio. O puedes irte cuando tú lo decidas, con una compensación mayor que la primera oferta que suelen hacer."
         }
       },
       "resultadoPorDefecto": "noClaro"
@@ -297,6 +309,29 @@
       "_ayuda": "Cuestionario del avalista (entrevista con Óscar, 2 ene 2027). El resultado sale del contacto con el propietario y de si tiene bienes (gana la última respuesta con 'resultado': sin bienes manda).",
       "frase": "avalaste la hipoteca de otra persona",
       "preguntas": [
+        {
+          "texto": "¿Qué firmaste?",
+          "sinNoLoSe": true,
+          "respuestas": [
+            {
+              "texto": "Solo el aval",
+              "frase": "solo firmaste el aval"
+            },
+            {
+              "texto": "También puse mi casa como garantía",
+              "frase": "también pusiste tu casa como garantía",
+              "añade": "Si pusiste tu casa como garantía, también puede salir a subasta. Trae la escritura a la primera cita, porque es lo primero que hay que mirar."
+            },
+            {
+              "texto": "No lo sé",
+              "etiquetas": [
+                "nolose"
+              ],
+              "frase": "no sabes exactamente qué firmaste",
+              "añade": "Trae a la cita la escritura de la hipoteca o lo que firmaste. Es lo primero que hay que mirar."
+            }
+          ]
+        },
         {
           "texto": "¿Qué relación tienes con la persona que firmó la hipoteca?",
           "sinNoLoSe": true,
@@ -329,7 +364,9 @@
               "texto": "Sí, pero la relación es complicada",
               "frase": "seguís en contacto aunque la relación es complicada",
               "resultado": "conContacto",
-              "añade": "Aunque la relación sea complicada, merece la pena intentar esa reunión. Si no es posible, seguimos protegiendo tu patrimonio igualmente."
+              "añadePor": {
+                "conContacto": "Aunque la relación sea complicada, merece la pena intentar esa reunión. Si no es posible, seguimos protegiendo tu patrimonio igualmente."
+              }
             },
             {
               "texto": "No, ya no tenemos relación",
@@ -360,7 +397,7 @@
           ]
         },
         {
-          "texto": "¿Hay ya alguna fecha de subasta fijada o algún embargo?",
+          "texto": "¿Hay ya alguna fecha de subasta, algún embargo o algún papel del juzgado?",
           "respuestas": [
             {
               "texto": "No",
@@ -378,6 +415,12 @@
               "fin": "urgente"
             },
             {
+              "texto": "Me ha llegado un papel del juzgado",
+              "frase": "te ha llegado un papel del juzgado",
+              "plazo": true,
+              "añade": "Desde que te notifican una demanda de ejecución hay diez días hábiles para oponerse. Si ya han pasado, todavía puede haber defensas. Mándanos hoy una foto del papel por WhatsApp."
+            },
+            {
               "texto": "No lo sé",
               "etiquetas": [
                 "nolose"
@@ -387,7 +430,7 @@
           ]
         }
       ],
-      "cierre": "Hay normativa que permite liberar al avalista cuando la cláusula por la que se le incluyó era abusiva, pero hay que verlo en tu documentación. Reunámonos para estudiar tu caso.",
+      "cierre": "En algunos casos un juez puede anular el aval si la cláusula por la que se te incluyó era abusiva, pero hay que verlo en tu documentación. Reunámonos para estudiar tu caso.",
       "resultados": {
         "conContacto": {
           "nombre": "Avalista · Con contacto",
@@ -397,12 +440,12 @@
         "sinContacto": {
           "nombre": "Avalista · Sin contacto",
           "titulo": "Protegemos tu patrimonio aunque no puedas contar con quien firmó la hipoteca",
-          "texto": "Sin esa persona podemos hacer menos, pero no estás atado de manos. Analizamos bien tu documentación para asegurarnos de que no respondes con tus bienes, y te reúnes con uno de nuestros abogados colaboradores senior para buscar la mejor manera de proteger tu patrimonio."
+          "texto": "Sin esa persona podemos hacer menos, pero no estás atado de manos. Analizamos tu aval para ver si se puede anular o limitar, y buscamos con uno de nuestros abogados colaboradores senior la mejor defensa legal de tu patrimonio."
         },
         "sinBienes": {
           "nombre": "Avalista · Sin bienes",
-          "titulo": "Puedes quedarte sin deuda",
-          "texto": "Si no tienes patrimonio a tu nombre, la reclamación te afecta menos. Aunque te quede deuda, la Ley de Segunda Oportunidad puede permitir que te quedes sin ella. Primero hay que analizar bien tu documentación."
+          "titulo": "La deuda también puede tener salida",
+          "texto": "Aunque no tengas bienes, pueden embargarte parte de la nómina. La Ley de Segunda Oportunidad puede permitir que te quedes sin esa deuda. Primero hay que analizar tu documentación."
         },
         "urgente": {
           "nombre": "URGENTE · Avalista con subasta o embargo",
@@ -457,7 +500,8 @@
             {
               "texto": "No, ha fallecido",
               "frase": "el propietario ha fallecido",
-              "resultado": "fallecido"
+              "resultado": "fallecido",
+              "añade": "Si todavía no habéis aceptado la herencia, no firméis ni aceptéis nada hasta que veamos juntos lo que vale la casa y lo que se debe, porque con la herencia también se reciben las deudas."
             }
           ]
         },
@@ -490,7 +534,7 @@
           ]
         },
         {
-          "texto": "¿Hay ya alguna fecha fijada, de subasta o para dejar la vivienda?",
+          "texto": "¿Hay ya alguna fecha fijada o algún papel del juzgado?",
           "respuestas": [
             {
               "texto": "No",
@@ -509,6 +553,12 @@
               "cuando": true
             },
             {
+              "texto": "Me ha llegado un papel del juzgado",
+              "frase": "te ha llegado un papel del juzgado",
+              "plazo": true,
+              "añade": "A quien vive en una vivienda en ejecución, el juzgado puede darle diez días para presentar los papeles que justifican por qué vive allí. Mándanos hoy una foto del papel por WhatsApp."
+            },
+            {
               "texto": "No lo sé",
               "etiquetas": [
                 "nolose"
@@ -522,20 +572,20 @@
       "resultados": {
         "vivo": {
           "nombre": "Familiar · Propietario en vida",
-          "titulo": "Hay que dejarlo todo bien atado con el propietario",
-          "texto": "Lo primero es contactar con el propietario y dejarlo todo bien documentado y bien hecho, para proteger vuestra situación y que nadie pueda echaros sin más. Y si algún día decidís iros, que podamos exigir la máxima compensación posible."
+          "titulo": "Lo primero es hablar con el propietario",
+          "texto": "La deuda es del propietario, así que la solución pasa por él. Nos sentamos con los dos, revisamos qué documentos reales tenéis y preparamos la negociación para que podáis quedaros o iros en buenas condiciones."
         },
         "fallecido": {
           "nombre": "Familiar · Propietario fallecido",
           "titulo": "Hay que reunir a los herederos",
-          "texto": "Lo primero es reunir a los herederos y preparar una estrategia para que podáis seguir viviendo en la casa o, si preferís iros, para que obtengáis la mayor compensación posible.\n\nAunque no se pueda reunir a todos los herederos, si es vuestra vivienda habitual hay normativa que os protege frente a los desahucios de bancos, fondos e inversores."
+          "texto": "Lo primero es reunir a los herederos y preparar una estrategia para que podáis seguir viviendo en la casa o, si preferís iros, para que obtengáis la mayor compensación posible.\n\nAunque no se pueda reunir a todos los herederos, si es vuestra vivienda habitual puede haber normativa que os proteja frente a los desahucios de bancos, fondos e inversores. Lo comprobamos."
         },
         "urgente": {
           "nombre": "URGENTE · Familiar con fecha fijada",
           "titulo": "Hay que moverse ya",
           "urgente": true,
           "sinCierre": true,
-          "texto": "Con una fecha de subasta o para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Si es vuestra vivienda habitual, la Ley 1/2013, de protección a los deudores hipotecarios, protege a las familias vulnerables frente al lanzamiento, pero hay que pedirlo a tiempo y con la documentación correcta.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
+          "texto": "Con una fecha de subasta o para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Si es vuestra vivienda habitual, en algunos casos la Ley 1/2013, de protección a los deudores hipotecarios, permite suspender el lanzamiento de las familias vulnerables. Comprobamos si es el vuestro, y hay que pedirlo a tiempo y con la documentación correcta.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
         }
       },
       "resultadoPorDefecto": "vivo"
@@ -595,23 +645,27 @@
           "texto": "¿Cuándo firmaste el contrato de alquiler?",
           "respuestas": [
             {
-              "texto": "Hace menos de un año",
-              "frase": "firmaste el contrato hace menos de un año"
+              "texto": "Hace menos de cinco años",
+              "frase": "firmaste el contrato hace menos de cinco años",
+              "añade": "Por la fecha de tu contrato, lo normal es que puedas seguir hasta que cumpla cinco años, o siete si tu casero es una empresa."
             },
             {
-              "texto": "Hace entre uno y cinco años",
-              "frase": "firmaste el contrato hace entre uno y cinco años"
+              "texto": "Hace entre cinco y siete años",
+              "frase": "firmaste el contrato hace entre cinco y siete años",
+              "añade": "Aquí importa mucho quién es tu casero. Si es una empresa, la protección puede llegar a los siete años."
             },
             {
-              "texto": "Hace más de cinco años",
-              "frase": "firmaste el contrato hace más de cinco años"
+              "texto": "Hace más de siete años",
+              "frase": "firmaste el contrato hace más de siete años",
+              "añade": "Con un contrato tan antiguo, el nuevo dueño puede intentar darlo por terminado. Revísalo con nosotros antes de firmar nada, porque todavía se puede negociar."
             },
             {
               "texto": "No lo sé",
               "etiquetas": [
                 "nolose"
               ],
-              "frase": "no recuerdas cuándo firmaste el contrato"
+              "frase": "no recuerdas cuándo firmaste el contrato",
+              "añade": "Busca la fecha de tu contrato. Es lo que más influye en cuánto tiempo puedes seguir en la vivienda."
             }
           ]
         },
@@ -647,7 +701,8 @@
             {
               "texto": "Un papel del juzgado",
               "frase": "te ha llegado un papel del juzgado",
-              "añade": "Si te ha llegado un papel del juzgado, tráelo a la cita cuanto antes, porque puede tener plazos para defender tu contrato."
+              "añade": "Puedes tener solo diez días para presentar tu contrato en el juzgado. Llámanos hoy.",
+              "plazo": true
             },
             {
               "texto": "Sí, tengo fecha para dejar la vivienda",
@@ -669,18 +724,18 @@
       "resultados": {
         "comprar": {
           "nombre": "Inquilino · Quiere comprar",
-          "titulo": "Puedes comprar en muy buenas condiciones",
+          "titulo": "Tu alquiler te da ventaja para comprar",
           "texto": "Tu contrato de alquiler tiene un valor económico, y eso se refleja en un descuento sobre el precio de compra. Intentamos dar con el propietario y conseguir que puedas comprar la vivienda en muy buenas condiciones."
         },
         "seguir": {
           "nombre": "Inquilino · Quiere seguir de alquiler",
-          "titulo": "Puedes seguir viviendo de alquiler",
+          "titulo": "Vamos a defender tu alquiler",
           "texto": "Que la vivienda salga a subasta, o que ya se haya subastado, no significa que tengas que irte. Revisamos tu contrato para saber cuánto tiempo puedes seguir en la vivienda. Te ayudamos a negociar el alquiler con el propietario, o con el nuevo dueño si la vivienda se subasta, y a dejarlo todo bien atado por escrito para defender tus derechos."
         },
         "salir": {
           "nombre": "Inquilino · Quiere irse",
           "titulo": "Si te vas, que te paguen lo que vale tu contrato",
-          "texto": "Tu contrato de alquiler tiene un valor económico. Te ayudamos a que te paguen la mejor compensación posible antes de salir, en lugar de que aceptes cualquier acuerdo que no tenga en cuenta tus derechos ni tu capacidad de negociación.\n\nSegún la renta y otras circunstancias, a veces se negocian compensaciones muy altas para los inquilinos. Eso no te lo va a decir nadie más que nosotros o un buen abogado."
+          "texto": "Tu contrato de alquiler tiene un valor económico. Te ayudamos a que te paguen la mejor compensación posible antes de salir, en lugar de que aceptes cualquier acuerdo que no tenga en cuenta tus derechos ni tu capacidad de negociación.\n\nSegún la renta y otras circunstancias, a veces se negocian compensaciones importantes para los inquilinos."
         },
         "noClaro": {
           "nombre": "Inquilino · No lo tiene claro",
@@ -692,7 +747,7 @@
           "titulo": "Hay que moverse ya",
           "urgente": true,
           "sinCierre": true,
-          "texto": "Con fecha para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Como inquilino puedes tener derechos que hay que defender ya, con tu contrato y los recibos del alquiler.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
+          "texto": "Con fecha para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Como inquilino puedes tener derechos que hay que defender ya, con tu contrato y los recibos del alquiler. Si eres vulnerable y no tienes otra vivienda, en algunos casos se puede pedir que el desahucio se suspenda. Comprobamos si es el tuyo.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
         }
       },
       "resultadoPorDefecto": "noClaro"
@@ -707,15 +762,18 @@
           "respuestas": [
             {
               "texto": "De un banco",
-              "frase": "la vivienda es de un banco"
+              "frase": "la vivienda es de un banco",
+              "añade": "El banco, el fondo o el inversor está haciendo negocio con la vivienda, pero quien lo está pasando mal eres tú."
             },
             {
               "texto": "De un fondo o una empresa",
-              "frase": "la vivienda es de un fondo o una empresa"
+              "frase": "la vivienda es de un fondo o una empresa",
+              "añade": "El banco, el fondo o el inversor está haciendo negocio con la vivienda, pero quien lo está pasando mal eres tú."
             },
             {
-              "texto": "De un inversor",
-              "frase": "la vivienda es de un inversor"
+              "texto": "De un inversor o de alguien que la compró en una subasta",
+              "frase": "la vivienda es de un inversor",
+              "añade": "El banco, el fondo o el inversor está haciendo negocio con la vivienda, pero quien lo está pasando mal eres tú."
             },
             {
               "texto": "De un particular, y le pago un alquiler",
@@ -728,7 +786,7 @@
               "añade": "Si vives en la vivienda con permiso del dueño, aunque no pagues nada, tu situación se puede regularizar. Hay que dejarlo bien documentado."
             },
             {
-              "texto": "De un particular, y entré sin su permiso",
+              "texto": "De una familia o un particular, y entré sin su permiso",
               "fin": "particular"
             },
             {
@@ -786,7 +844,8 @@
             {
               "texto": "Un papel del juzgado",
               "frase": "te ha llegado un papel del juzgado",
-              "añade": "Con un papel del juzgado conviene moverse cuanto antes. Llámanos y lo revisamos."
+              "añade": "Si es una demanda o una citación, los plazos son muy cortos. Mándanos hoy una foto del papel. Si es una denuncia penal, necesitas un abogado desde el primer momento y te ponemos en contacto con uno de nuestros abogados colaboradores.",
+              "plazo": true
             },
             {
               "texto": "Ya tengo fecha para dejar la vivienda",
@@ -803,7 +862,7 @@
           ]
         }
       ],
-      "cierre": "Que no pagues nada y que nadie te moleste no es realista. Es normal que llamen a tu puerta, que te llamen o que alguien intente aprovecharse. Por eso tienes que regularizar tu situación y conocer tus derechos. Cuéntanos tu caso con total confianza.",
+      "cierre": "Si no pagas nada, pensar que nadie te va a molestar no es realista. Es normal que llamen a tu puerta, que te llamen o que alguien intente aprovecharse. Por eso tienes que regularizar tu situación y conocer tus derechos. Cuéntanos tu caso con total confianza.",
       "resultados": {
         "particular": {
           "nombre": "Vive sin contrato · Vivienda de un particular",
@@ -814,29 +873,29 @@
         "alquiler": {
           "nombre": "Vive sin contrato · Quiere alquiler",
           "titulo": "Podemos regularizar tu situación",
-          "texto": "La vivienda es un bien de primera necesidad. Los bancos, los fondos y los inversores hacen negocio con la vivienda, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nNegociamos con el dueño de la vivienda para regularizar tu situación, a ser posible con un alquiler, y conseguirte las mejores condiciones posibles."
+          "texto": "La vivienda es un bien de primera necesidad. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nNegociamos con el dueño de la vivienda para regularizar tu situación, a ser posible con un alquiler, y conseguirte las mejores condiciones posibles."
         },
         "comprar": {
           "nombre": "Vive sin contrato · Quiere comprar",
           "titulo": "Puedes comprarla por debajo de su precio",
-          "texto": "La vivienda es un bien de primera necesidad. Los bancos, los fondos y los inversores hacen negocio con la vivienda, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nVivir en la casa tiene valor económico, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Eso se puede reflejar en el precio, y por eso es posible que la compres por debajo del precio de mercado."
+          "texto": "La vivienda es un bien de primera necesidad. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nVivir en la casa tiene valor económico, porque casi nadie compra ni alquila una vivienda con alguien viviendo dentro. Eso se puede reflejar en el precio, y por eso es posible que la compres por debajo del precio de mercado."
         },
         "salir": {
           "nombre": "Vive sin contrato · Quiere irse",
           "titulo": "Si te vas, que sea con una buena compensación",
-          "texto": "La vivienda es un bien de primera necesidad. Los bancos, los fondos y los inversores hacen negocio con la vivienda, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nSi no puedes pagar o tienes otro sitio al que ir, negociamos para que te vayas con la mayor compensación posible y no aceptes cualquier miseria que te ofrezcan. Que el negocio lo hagas tú."
+          "texto": "La vivienda es un bien de primera necesidad. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nSi no puedes pagar o tienes otro sitio al que ir, negociamos para que te vayas con la mayor compensación posible y no aceptes cualquier miseria que te ofrezcan. Que el negocio lo hagas tú."
         },
         "noClaro": {
           "nombre": "Vive sin contrato · No lo tiene claro",
           "titulo": "Tienes más opciones de las que crees",
-          "texto": "La vivienda es un bien de primera necesidad. Los bancos, los fondos y los inversores hacen negocio con la vivienda, pero quien lo está pasando mal eres tú. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nPuedes regularizar tu situación con un alquiler, comprar la vivienda por debajo de su precio, porque vivir en ella tiene valor económico, o irte con la mayor compensación posible en lugar de aceptar cualquier miseria."
+          "texto": "La vivienda es un bien de primera necesidad. No juzgamos a nadie. Sabemos que a veces la situación de una familia es difícil, y estamos para ayudarte.\n\nPuedes regularizar tu situación con un alquiler, comprar la vivienda por debajo de su precio, porque vivir en ella tiene valor económico, o irte con la mayor compensación posible en lugar de aceptar cualquier miseria."
         },
         "urgente": {
           "nombre": "URGENTE · Sin contrato con fecha",
           "titulo": "Hay que moverse ya",
           "urgente": true,
           "sinCierre": true,
-          "texto": "Con fecha para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Hay que estudiar tu situación ya para negociar antes de que llegue ese día.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
+          "texto": "Con fecha para dejar la vivienda no sirven las respuestas genéricas, y el tiempo no sobra. Hay que estudiar tu situación ya para negociar antes de que llegue ese día. Si eres vulnerable y no tienes otra vivienda, en algunos casos se puede pedir que el desahucio se suspenda. Comprobamos si es el tuyo.\n\nLlámanos ahora, de lunes a viernes de 9:00 a 20:00 y los sábados de 10:00 a 14:00. Fuera de ese horario, escríbenos por WhatsApp, que está abierto las 24 horas."
         }
       },
       "resultadoPorDefecto": "noClaro"
@@ -870,23 +929,33 @@
     "respuestas": [
       {
         "texto": "En las próximas 48 horas",
-        "frase": "es en las próximas 48 horas"
+        "frase": "es en las próximas 48 horas",
+        "asunto": "48 HORAS"
       },
       {
-        "texto": "Esta semana",
-        "frase": "es esta semana"
+        "texto": "Dentro de 3 a 7 días",
+        "frase": "es dentro de 3 a 7 días",
+        "asunto": "7 DÍAS"
       },
       {
-        "texto": "Este mes",
-        "frase": "es este mes"
+        "texto": "Dentro de 8 a 15 días",
+        "frase": "es dentro de 8 a 15 días",
+        "asunto": "15 DÍAS"
       },
       {
-        "texto": "Dentro de más de un mes",
-        "frase": "es dentro de más de un mes"
+        "texto": "Dentro de 16 a 30 días",
+        "frase": "es dentro de 16 a 30 días",
+        "asunto": "30 DÍAS"
+      },
+      {
+        "texto": "Dentro de más de 30 días",
+        "frase": "es dentro de más de 30 días",
+        "asunto": "+30 DÍAS"
       },
       {
         "texto": "No recuerdo la fecha",
-        "frase": "no recuerdas la fecha"
+        "frase": "no recuerdas la fecha",
+        "asunto": "SIN FECHA"
       }
     ]
   }

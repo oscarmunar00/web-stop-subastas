@@ -30,6 +30,7 @@ const SITUACIONES    = {{SITUACIONES}};
 const VALORACIONES   = {{VALORACIONES}};
 const ULTIMOS        = {{ULTIMOS}};         // «¿Qué es lo último que te ha llegado?»
 const URGENTES       = {{URGENTES}};        // las que ponen [URGENTE] en el asunto
+const CUANDOS        = {{CUANDOS}};         // «¿Cuándo es?» del cuestionario: va en el asunto
 const TEXTOS         = {{TEXTOS}};
 
 /* ───────── Respuesta: JSON para la web (JavaScript) o página sencilla si el navegador no usa JavaScript ───────── */
@@ -128,11 +129,12 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
     responder(false, 'error', 405);
 }
 
-// Robots: campo trampa relleno o envío demasiado rápido. Se les responde «ok» para no darles pistas.
+// Robots: si rellenan el campo trampa (invisible para las personas) se les responde «ok» sin enviar nada.
+// Un envío muy rápido NO se descarta: puede ser una persona con autocompletar. Se envía marcado para revisar.
 $trampa = $_POST['web'] ?? '';
-$abierto = (int) ($_POST['t'] ?? 0);                 // milisegundos, lo pone el JavaScript al cargar la página
-$rapido = $abierto > 0 && (microtime(true) * 1000 - $abierto) < SEGUNDOS_MIN * 1000;
-if ($trampa !== '' || $rapido) responder(true, 'ok');
+if ($trampa !== '') responder(true, 'ok');
+$tiempo = (int) ($_POST['t'] ?? -1);                 // milisegundos con la página abierta, lo pone el JavaScript
+$rapido = $tiempo >= 0 && $tiempo < SEGUNDOS_MIN * 1000;
 
 $nombre    = $linea(campo('nombre', 100));
 $telefono  = $linea(campo('telefono', 30));
@@ -148,6 +150,8 @@ $indicadores = $linea(campo('indicadores', 400));
 $respuestas  = campo('respuestas', 5000);
 $ultimo      = $linea(campo('ultimo', 120));
 if (!in_array($ultimo, ULTIMOS, true)) $ultimo = '';
+$cuando      = $linea(campo('cuando', 20));
+if (!in_array($cuando, CUANDOS, true)) $cuando = '';
 $urgente     = $ultimo !== '' && in_array($ultimo, URGENTES, true);
 
 $malos = mb_strlen($nombre) < 2 || !preg_match('/^[0-9+().\s-]{6,30}$/', $telefono) || !in_array($situacion, SITUACIONES, true) || !$acepta;
@@ -173,7 +177,7 @@ $cuerpo = "Nueva petición de cita gratuita desde la web.\n\n"
         . "Ha aceptado la política de privacidad.\n"
         . "Información comercial: " . ($comercial ? 'SÍ quiere recibirla.' : 'no la ha pedido.') . "\n";
 
-$asunto = mb_encode_mimeheader(($urgente ? '[URGENTE] ' : '') . ($esDiag ? "[$valoracion] " : '') . ASUNTO . ' · ' . $situacion, 'UTF-8', 'B', "\r\n");
+$asunto = mb_encode_mimeheader(($rapido ? '[REVISAR: POSIBLE SPAM] ' : '') . ($cuando !== '' ? "[FECHA: $cuando] " : '') . ($urgente ? '[URGENTE] ' : '') . ($esDiag ? "[$valoracion] " : '') . ASUNTO . ' · ' . $situacion, 'UTF-8', 'B', "\r\n");
 $cabeceras = implode("\r\n", [
     'From: ' . mb_encode_mimeheader(NOMBRE_REMITE, 'UTF-8', 'B') . ' <' . REMITENTE . '>',
     'MIME-Version: 1.0',

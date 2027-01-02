@@ -30,6 +30,7 @@ const SITUACIONES    = ['Soy el propietario', 'Soy el ex propietario', 'Soy aval
 const VALORACIONES   = ['Particular', 'URGENTE', 'Hay que verlo', 'A tiempo', 'URGENTE · Subasta señalada', 'Propietario · Ya subastada', 'Propietario · Vale más de lo que debe', 'Propietario · Debe lo mismo o más', 'Propietario · No sabe valor o deuda', 'URGENTE · Fecha de lanzamiento', 'Ex propietario · Quiere quedarse', 'Ex propietario · Quiere irse', 'Ex propietario · No lo tiene claro', 'Avalista · Con contacto', 'Avalista · Sin contacto', 'Avalista · Sin bienes', 'URGENTE · Avalista con subasta o embargo', 'Familiar · Propietario en vida', 'Familiar · Propietario fallecido', 'URGENTE · Familiar con fecha fijada', 'Inquilino · Quiere comprar', 'Inquilino · Quiere seguir de alquiler', 'Inquilino · Quiere irse', 'Inquilino · No lo tiene claro', 'URGENTE · Inquilino con fecha', 'Vive sin contrato · Vivienda de un particular', 'Vive sin contrato · Quiere alquiler', 'Vive sin contrato · Quiere comprar', 'Vive sin contrato · Quiere irse', 'Vive sin contrato · No lo tiene claro', 'URGENTE · Sin contrato con fecha'];
 const ULTIMOS        = ['Nada todavía', 'Cartas, llamadas o visitas', 'Un papel del juzgado (demanda, requerimiento o notificación)', 'Una fecha de subasta o para dejar la vivienda', 'Un embargo de nómina o de cuentas', 'No lo sé'];         // «¿Qué es lo último que te ha llegado?»
 const URGENTES       = ['Un papel del juzgado (demanda, requerimiento o notificación)', 'Una fecha de subasta o para dejar la vivienda', 'Un embargo de nómina o de cuentas'];        // las que ponen [URGENTE] en el asunto
+const CUANDOS        = ['48 HORAS', '7 DÍAS', '15 DÍAS', '30 DÍAS', '+30 DÍAS', 'SIN FECHA', 'PLAZO JUDICIAL'];         // «¿Cuándo es?» del cuestionario: va en el asunto
 const TEXTOS         = ['ok' => 'Recibido. Te contactamos en menos de 24 h.', 'datos' => 'Revisa los datos marcados y la casilla de privacidad.', 'limite' => 'Ya hemos recibido varias peticiones desde tu conexión. Si es urgente, llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.', 'saturado' => 'No hemos podido enviar tu petición. Llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.', 'envio' => 'No hemos podido enviar tu petición. Llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.', 'error' => 'No hemos podido enviar tu petición. Llámanos al 603 67 80 93 o al 641 00 23 43, o escríbenos por WhatsApp al 603 67 80 93.'];
 
 /* ───────── Respuesta: JSON para la web (JavaScript) o página sencilla si el navegador no usa JavaScript ───────── */
@@ -128,11 +129,12 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
     responder(false, 'error', 405);
 }
 
-// Robots: campo trampa relleno o envío demasiado rápido. Se les responde «ok» para no darles pistas.
+// Robots: si rellenan el campo trampa (invisible para las personas) se les responde «ok» sin enviar nada.
+// Un envío muy rápido NO se descarta: puede ser una persona con autocompletar. Se envía marcado para revisar.
 $trampa = $_POST['web'] ?? '';
-$abierto = (int) ($_POST['t'] ?? 0);                 // milisegundos, lo pone el JavaScript al cargar la página
-$rapido = $abierto > 0 && (microtime(true) * 1000 - $abierto) < SEGUNDOS_MIN * 1000;
-if ($trampa !== '' || $rapido) responder(true, 'ok');
+if ($trampa !== '') responder(true, 'ok');
+$tiempo = (int) ($_POST['t'] ?? -1);                 // milisegundos con la página abierta, lo pone el JavaScript
+$rapido = $tiempo >= 0 && $tiempo < SEGUNDOS_MIN * 1000;
 
 $nombre    = $linea(campo('nombre', 100));
 $telefono  = $linea(campo('telefono', 30));
@@ -148,6 +150,8 @@ $indicadores = $linea(campo('indicadores', 400));
 $respuestas  = campo('respuestas', 5000);
 $ultimo      = $linea(campo('ultimo', 120));
 if (!in_array($ultimo, ULTIMOS, true)) $ultimo = '';
+$cuando      = $linea(campo('cuando', 20));
+if (!in_array($cuando, CUANDOS, true)) $cuando = '';
 $urgente     = $ultimo !== '' && in_array($ultimo, URGENTES, true);
 
 $malos = mb_strlen($nombre) < 2 || !preg_match('/^[0-9+().\s-]{6,30}$/', $telefono) || !in_array($situacion, SITUACIONES, true) || !$acepta;
@@ -173,7 +177,7 @@ $cuerpo = "Nueva petición de cita gratuita desde la web.\n\n"
         . "Ha aceptado la política de privacidad.\n"
         . "Información comercial: " . ($comercial ? 'SÍ quiere recibirla.' : 'no la ha pedido.') . "\n";
 
-$asunto = mb_encode_mimeheader(($urgente ? '[URGENTE] ' : '') . ($esDiag ? "[$valoracion] " : '') . ASUNTO . ' · ' . $situacion, 'UTF-8', 'B', "\r\n");
+$asunto = mb_encode_mimeheader(($rapido ? '[REVISAR: POSIBLE SPAM] ' : '') . ($cuando !== '' ? "[FECHA: $cuando] " : '') . ($urgente ? '[URGENTE] ' : '') . ($esDiag ? "[$valoracion] " : '') . ASUNTO . ' · ' . $situacion, 'UTF-8', 'B', "\r\n");
 $cabeceras = implode("\r\n", [
     'From: ' . mb_encode_mimeheader(NOMBRE_REMITE, 'UTF-8', 'B') . ' <' . REMITENTE . '>',
     'MIME-Version: 1.0',

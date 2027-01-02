@@ -1163,3 +1163,15 @@ html.hoja-grande .hoja-velo { opacity: 1; pointer-events: auto; }
 .proceso h3, .proceso p, .diag__steps { color: #6e6e73; }
 .footer .aviso-ocupacion, .footer__h, .footer__titular { color: rgba(255,255,255,.66); }
 .hero__t .tachado { color: #86868b; }
+
+/* Revisión de los cuestionarios (2 ene 2027): cita y teléfono justo debajo del resultado, urgentes primero al teléfono */
+.resultado__atajo { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; }
+.resultado__atajo .btn { flex: 0 1 auto; }
+.diag__panel[data-nivel="urgente"] .resultado__atajo-cita,
+.diag__panel[data-nivel="particular"] .resultado__atajo { display: none; }
+.diag__panel[data-nivel="urgente"] .resultado__atajo-tel { background: var(--granate); border-color: var(--granate); color: #fff; }
+.phero__analiza { margin: 18px 0 0; }
+@media (max-width: 899px) {
+  .diag__steps { flex-wrap: wrap; overflow: visible; row-gap: 6px; }
+  .diag__nav { margin-bottom: 76px; }
+}

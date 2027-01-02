@@ -37,7 +37,7 @@
         },
         {
           "pregunta": "¿Por qué vinisteis a mi casa?",
-          "respuesta": "Las viviendas con hipotecas impagadas o ya subastadas aparecen en listados que circulan entre miles de inversores, y muchos los usan para aprovecharse de estas situaciones. Nosotros usamos esa información para lo contrario, ir en persona a ofrecer nuestra ayuda a las familias que viven en ellas.",
+          "respuesta": "Nuestro equipo visita viviendas afectadas por una ejecución hipotecaria o una subasta para ofrecer ayuda a quien vive en ellas. Para esas visitas solo usamos la dirección de la vivienda, no datos tuyos. Muchos inversores y empresas de desocupación también conocen esas direcciones y las usan para aprovecharse de estas situaciones. Nosotros vamos para lo contrario. No venimos de parte de ningún banco ni fondo, y tú decides si quieres hablar con nosotros. Si prefieres que no volvamos, basta con decírnoslo.",
           "principal": 1,
           "video": ""
         },
@@ -78,13 +78,13 @@
         },
         {
           "pregunta": "¿Se puede parar una subasta?",
-          "respuesta": "Sí, en algunos casos. Si la hipoteca tiene cláusulas abusivas que afectan a lo que te reclaman, se puede pedir que el procedimiento se suspenda mientras el juez lo decide (artículo 695 de la Ley de Enjuiciamiento Civil). Y si en la vivienda vive una familia vulnerable, también se puede suspender mientras se hacen los trámites con los servicios sociales.",
+          "respuesta": "Sí, en algunos casos. Si la hipoteca tiene cláusulas abusivas que sirven de base a la ejecución o que cambian lo que te reclaman, puedes oponerte y el procedimiento se suspende mientras el juez lo decide (artículo 695 de la Ley de Enjuiciamiento Civil). Otra cosa distinta es el lanzamiento, el día en que te piden dejar la vivienda. Las familias vulnerables que cumplen los requisitos de la Ley 1/2013 pueden conseguir que se suspenda. Lo primero es ver en qué fase está tu caso y qué se puede hacer todavía.",
           "principal": false,
           "video": ""
         },
         {
           "pregunta": "Me ha llegado un papel del juzgado, ¿cuánto tiempo tengo?",
-          "respuesta": "Aunque algún plazo haya pasado, no está todo perdido. Hay defensas, como las cláusulas abusivas, que se pueden plantear más adelante. Lo importante es no esperar a la fecha de la subasta. Llámanos en cuanto lo recibas.",
+          "respuesta": "Depende del papel. Si es la demanda de ejecución de la hipoteca, tienes diez días hábiles desde que te la notifican para oponerte (artículos 556 y 557 de la Ley de Enjuiciamiento Civil). Si vives en la vivienda sin ser el dueño, el juzgado puede darte diez días para presentar los papeles que justifican por qué vives allí (artículo 661). Aunque algún plazo haya pasado, no está todo perdido. Hay defensas, como las cláusulas abusivas, que se pueden plantear más adelante. Mándanos una foto del papel en cuanto lo recibas.",
           "principal": false,
           "video": ""
         },
@@ -120,13 +120,13 @@
         },
         {
           "pregunta": "¿Me pueden embargar la nómina después de la subasta?",
-          "respuesta": "Sí, si después de la subasta queda deuda. Pero la parte de tu sueldo que no supera el salario mínimo no se puede embargar, y por encima solo se puede embargar un porcentaje según una escala (artículo 607 de la Ley de Enjuiciamiento Civil). Si te están quitando dinero cada mes, llámanos. Si te han quitado más de lo legal, te lo tienen que devolver.",
+          "respuesta": "Sí, si después de la subasta queda deuda. Pero hay límites. La parte de tu sueldo que no supera el salario mínimo no se puede embargar, y por encima solo se puede embargar un porcentaje según una escala (artículo 607 de la Ley de Enjuiciamiento Civil). Y si has perdido tu vivienda habitual en una ejecución hipotecaria, esa parte protegida es mayor, un 50 % más y otro 30 % del salario mínimo por cada familiar a tu cargo sin ingresos (artículo 1 del Real Decreto-ley 8/2011). Si te están quitando dinero cada mes, llámanos. Revisamos cuánto te pueden embargar de verdad y, si te han quitado de más, lo reclamamos.",
           "principal": false,
           "video": ""
         },
         {
           "pregunta": "¿Qué es la Ley de Segunda Oportunidad?",
-          "respuesta": "Es una ley que protege a las personas y a las empresas que no pueden pagar sus deudas. Si estás ahogado por las deudas y no has cometido delitos económicos, es muy probable que puedas cancelarlas legalmente y empezar de cero.",
+          "respuesta": "Es una ley que permite a los particulares y a los autónomos que no pueden pagar sus deudas pedir que se cancelen, del todo o en parte. Hay que actuar de buena fe y cumplir unos requisitos, y algunas deudas no se pueden cancelar. Si después de perder tu vivienda sigues debiendo dinero, o tienes otras deudas, estudiamos si puedes acogerte y qué consecuencias tendría para tu patrimonio (artículos 486 y siguientes de la Ley Concursal).",
           "principal": false,
           "video": ""
         }
@@ -167,7 +167,7 @@
         },
         {
           "pregunta": "¿Cuánto me pueden pagar por irme de la vivienda?",
-          "respuesta": "Depende del valor de la vivienda y del derecho que tengas a vivir en ella. No es lo mismo un propietario que un inquilino o alguien sin contrato. En los casos que hemos llevado, las compensaciones han ido desde 5.000 hasta 150.000 euros. Las más altas suelen ser para propietarios y ex propietarios, pero los inquilinos también consiguen muy buenos acuerdos.",
+          "respuesta": "Depende del valor de la vivienda y del derecho que tengas a vivir en ella. No es lo mismo un propietario que un inquilino o alguien sin contrato. En los casos que hemos llevado, las compensaciones han ido desde 5.000 hasta 150.000 euros, aunque cada caso es distinto y no se puede garantizar una cantidad. Las más altas suelen ser para propietarios y ex propietarios, pero los inquilinos también consiguen muy buenos acuerdos.",
           "principal": false,
           "video": ""
         }
@@ -219,7 +219,7 @@
         },
         {
           "pregunta": "¿El nuevo dueño puede subirme el alquiler?",
-          "respuesta": "Mientras dure tu contrato, no. Si la vivienda se subasta durante los cinco primeros años del contrato, o siete si el casero era una empresa, tienes derecho a seguir hasta que se cumplan (artículo 13 de la Ley de Arrendamientos Urbanos). El nuevo dueño ocupa el lugar del anterior y, si estás al día, tiene que seguir cobrándote lo que pactaste.",
+          "respuesta": "Que cambie el dueño no le permite, por sí solo, subirte el alquiler. Si la vivienda se subasta durante los cinco primeros años del contrato, o siete si el casero era una empresa, tienes derecho a seguir hasta que se cumplan (artículo 13 de la Ley de Arrendamientos Urbanos). El nuevo dueño ocupa el lugar del anterior y tiene que respetar lo que pactaste, salvo la actualización anual de la renta si tu contrato la prevé (artículo 18). Revisamos tu contrato para saber cuánto te pueden cobrar.",
           "principal": false,
           "video": ""
         },
@@ -231,7 +231,7 @@
         },
         {
           "pregunta": "¿Tengo preferencia para comprar la vivienda?",
-          "respuesta": "En la subasta, no. Pero vivir en ella te da una gran ventaja para comprarla frente a cualquier otro, y con una buena negociación puedes conseguir un gran descuento. Y si después el nuevo dueño decide venderla, la ley te da derecho a comprarla antes que nadie en las mismas condiciones (artículo 25 de la Ley de Arrendamientos Urbanos).",
+          "respuesta": "Depende de tu contrato y de cómo se venda la vivienda, así que hay que revisarlo. Si después de la subasta el nuevo dueño decide venderla, la ley te da derecho a comprarla antes que nadie en las mismas condiciones (artículo 25 de la Ley de Arrendamientos Urbanos). Y, en cualquier caso, vivir en ella te da ventaja para negociar la compra con un buen descuento.",
           "principal": false,
           "video": ""
         }

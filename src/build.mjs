@@ -171,6 +171,7 @@ function formulario(c, id = 'form-cita', { titulo = true, diag = false } = {}) {
     <input type="hidden" name="valoracion" value="" data-diag-valoracion>
     <input type="hidden" name="indicadores" value="" data-diag-indicadores>
     <input type="hidden" name="respuestas" value="" data-diag-respuestas>
+    <input type="hidden" name="cuando" value="" data-diag-cuando>
     <div class="form__row">${campo('nombre', F.nombre, 'autocomplete="name"')}${campo('telefono', F.telefono, 'type="tel" autocomplete="tel" inputmode="tel"')}</div>
     <div class="field"><label for="${id}-mensaje">${t(F.mensajeDiag)} <span class="opt">${t(F.opcional)}</span></label><textarea id="${id}-mensaje" name="mensaje" rows="3"></textarea></div>` : `
     <div class="form__row">${campo('nombre', F.nombre, 'autocomplete="name"')}${campo('telefono', F.telefono, 'type="tel" autocomplete="tel" inputmode="tel"')}</div>
@@ -204,7 +205,7 @@ const selectorCaso = (c) => {
   return `<ul class="casos">${PERFILES.map((x) => `
       <li><a class="caso-btn" href="${c.u(`/tu-situacion/?perfil=${x.id}`)}" data-elegir="${x.id}"><span class="caso-btn__ico">${icon(ICONO_PERFIL[x.id], 22)}</span><span class="caso-btn__t">${t(x.titulo)}</span>${icon('arrow', 18)}</a></li>`).join('')}
     </ul>
-    <p class="casos__hablar"><span>${t(TSI.hablar)}</span><a href="${esc(E.telefonoEnlace)}">${icon('phone', 16)} ${t(E.telefono)}</a>${E.telefono2 ? `<a href="${esc(E.telefono2Enlace)}">${icon('phone', 16)} ${t(E.telefono2)}</a>` : ''}<a href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 16)} ${t(S.whatsappBoton)}</a></p>`;
+    <p class="casos__hablar"><span>${t(TSI.otroCaso || TSI.hablar)}</span><a href="${esc(E.telefonoEnlace)}">${icon('phone', 16)} ${t(E.telefono)}</a>${E.telefono2 ? `<a href="${esc(E.telefono2Enlace)}">${icon('phone', 16)} ${t(E.telefono2)}</a>` : ''}<a href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 16)} ${t(S.whatsappBoton)}</a></p>`;
 };
 
 // Cierre: un panel granate. La primera frase manda; el resto, más pequeño, y al lado las tres formas de contactar.
@@ -363,14 +364,14 @@ function cuestionario(c, { portada = false, solo = '' } = {}) {
   const datos = {
     textos: { progreso: TS.preguntas.progreso, varias: t(TS.preguntas.varias), continuar: t(TS.preguntas.continuar), anio: t(TS.preguntas.anio) },
     introResumen: t(DIAG.introResumen),
-    cuando: DIAG.cuando ? { texto: t(DIAG.cuando.texto), respuestas: DIAG.cuando.respuestas.map((r) => ({ texto: t(r.texto), frase: t(r.frase || '') })) } : null,
+    cuando: DIAG.cuando ? { texto: t(DIAG.cuando.texto), respuestas: DIAG.cuando.respuestas.map((r) => ({ texto: t(r.texto), frase: t(r.frase || ''), asunto: r.asunto || '' })) } : null,
     resultados: resultadosDe(DIAG.resultados),
     perfiles: Object.fromEntries(lista.map((x) => [x.id, {
       resultados: DIAG.perfiles[x.id]?.resultados ? resultadosDe(DIAG.perfiles[x.id].resultados) : null,
       porDefecto: DIAG.perfiles[x.id]?.resultadoPorDefecto || '', cierre: DIAG.perfiles[x.id]?.cierre ? p(DIAG.perfiles[x.id].cierre) + (DIAG.cierreComun ? p(DIAG.cierreComun) : '') : '',
       titulo: t(x.titulo), plano: plano(x.titulo), pagina: c.u(`/tu-situacion/${x.id}/`), frase: t(DIAG.perfiles[x.id]?.frase || ''),
       preguntas: preguntasPerfil(x.id).map((q) => ({ texto: t(q.texto), plano: plano(q.texto), tipo: q.tipo || 'una', clave: !!q.clave,
-        respuestas: q.respuestas.map((r) => ({ texto: t(r.texto), plano: plano(r.texto), etiquetas: r.etiquetas || [], frase: r.frase ? t(r.frase) : '', nivel: r.nivel || '', fin: r.fin || '', cuando: !!r.cuando, si: r.si || null, resultado: r.resultado || '', añade: r['añade'] ? p(r['añade']) : '', añadePor: r['añadePor'] ? Object.fromEntries(Object.entries(r['añadePor']).map(([k, v]) => [k, p(v)])) : null })) })),
+        respuestas: q.respuestas.map((r) => ({ texto: t(r.texto), plano: plano(r.texto), etiquetas: r.etiquetas || [], frase: r.frase ? t(r.frase) : '', nivel: r.nivel || '', fin: r.fin || '', cuando: !!r.cuando, plazo: !!r.plazo, si: r.si || null, resultado: r.resultado || '', añade: r['añade'] ? p(r['añade']) : '', añadePor: r['añadePor'] ? Object.fromEntries(Object.entries(r['añadePor']).map(([k, v]) => [k, p(v)])) : null })) })),
     }])),
   };
   const R = TS.resultado;
@@ -401,6 +402,7 @@ function cuestionario(c, { portada = false, solo = '' } = {}) {
         <p class="kicker">${t(R.etiqueta)} · <span data-diag-perfil></span></p>
         <h2 class="diag__t" tabindex="-1" data-diag-rt>${t(TS.pasos[2])}</h2>
         <p class="resultado__resumen" data-diag-resumen hidden></p>
+        <div class="resultado__atajo"><a class="btn btn--granate resultado__atajo-cita" href="#form-diag">${t(S.botonCita || 'Pide tu cita gratuita')} ${icon('arrow', 18)}</a><a class="btn btn--linea resultado__atajo-tel" href="${esc(E.telefonoEnlace)}">${icon('phone', 18)} ${t(R.llamar || 'Llámanos')}</a><a class="btn btn--linea" href="${esc(E.whatsappEnlace)}" rel="noopener">${icon('whatsapp', 18)} WhatsApp</a></div>
         <div class="resultado__texto" data-diag-texto></div>
         <div class="resultado__aviso">${icon('info', 18)} <div>${p(R.aviso)}</div></div>
         <div class="resultado__cita">
@@ -454,7 +456,7 @@ for (const x of PERFILES) {
     title: x.seoTitulo || x.titulo, description: x.seoDescripcion || plano(x.entradilla),
     schema: { '@context': 'https://schema.org', '@type': 'Service', name: plano(x.titulo), description: x.seoDescripcion || plano(x.entradilla), serviceType: 'Asesoría jurídica y financiera', areaServed: 'ES', provider: { '@type': 'ProfessionalService', name: E.marca, url: E.dominio } },
     body: phero(c, { etiqueta: PP.etiqueta, titulo: x.titulo, entradilla: x.entradilla, migas: [['Tu situación', '/tu-situacion/'], [x.titulo, `/tu-situacion/${x.id}/`]], cls: 'phero--perfil',
-      extra: x.resumen ? `<p class="phero__resumen">${icon(ICONO_PERFIL[x.id], 18)} ${t(x.resumen)}</p>` : '' }) + `
+      extra: (x.resumen ? `<p class="phero__resumen">${icon(ICONO_PERFIL[x.id], 18)} ${t(x.resumen)}</p>` : '') + `<p class="phero__analiza"><a class="btn btn--granate" href="#analiza">${t(TS.analiza.enlace)} ${icon('arrow', 18)}</a></p>` }) + `
 <div class="wrap layout">
   <article class="prosa">
     ${Object.entries(TB).map(([k, v], i) => `<section class="bloque"><h2><span class="bloque__n">0${i + 1}</span>${t(v)}</h2>${bloquePerfil(k, x.bloques[k])}</section>`).join('')}
@@ -716,7 +718,7 @@ if (process.env.EDITOR === '1') cpSync(join(ROOT, 'src/editor/editor.js'), join(
   const situaciones = `[${[...PERFILES.map((x) => plano(x.titulo)), plano(F.perfilOtra)].map((s) => `'${q(s)}'`).join(', ')}]`;
   const textos = arr({ ok: plano(F.ok), datos: plano(F.errorDatos), limite: plano(F.errorLimite), saturado: plano(F.errorEnvio), envio: plano(F.errorEnvio), error: plano(F.errorEnvio) });
   const valoraciones = `[${[...Object.values(DIAG.resultados), ...Object.values(DIAG.perfiles).flatMap((x) => Object.values(x.resultados || {}))].map((v) => `'${q(plano(v.nombre))}'`).join(', ')}]`;
-  const valores = { VALORACIONES: valoraciones, DESTINO: q(FORM.destino), REMITENTE: q(FORM.remitente), NOMBRE_REMITE: q(FORM.nombreRemitente), ASUNTO: q(FORM.asunto), MAX_POR_HORA: Number(FORM.maxPorHora) || 3, MAX_POR_DIA: Number(FORM.maxPorDia) || 6, MAX_TOTAL_DIA: Number(FORM.maxTotalDia) || 150, SITUACIONES: situaciones, TEXTOS: textos, ULTIMOS: `[${F.ultimoOpciones.map((o) => `'${q(plano(o.texto))}'`).join(', ')}]`, URGENTES: `[${F.ultimoOpciones.filter((o) => o.urgente).map((o) => `'${q(plano(o.texto))}'`).join(', ')}]` };
+  const valores = { CUANDOS: `[${[...(DIAG.cuando ? DIAG.cuando.respuestas : []).map((r) => r.asunto), 'PLAZO JUDICIAL'].map((s) => `'${q(s)}'`).join(', ')}]`, VALORACIONES: valoraciones, DESTINO: q(FORM.destino), REMITENTE: q(FORM.remitente), NOMBRE_REMITE: q(FORM.nombreRemitente), ASUNTO: q(FORM.asunto), MAX_POR_HORA: Number(FORM.maxPorHora) || 3, MAX_POR_DIA: Number(FORM.maxPorDia) || 6, MAX_TOTAL_DIA: Number(FORM.maxTotalDia) || 150, SITUACIONES: situaciones, TEXTOS: textos, ULTIMOS: `[${F.ultimoOpciones.map((o) => `'${q(plano(o.texto))}'`).join(', ')}]`, URGENTES: `[${F.ultimoOpciones.filter((o) => o.urgente).map((o) => `'${q(plano(o.texto))}'`).join(', ')}]` };
   const plantilla = readFileSync(join(ROOT, 'src/php/enviar.php'), 'utf8').replace(/\{\{(\w+)\}\}/g, (m, k) => (k in valores ? String(valores[k]) : m));
   writeFileSync(join(OUT, FORM.script.replace(/^\//, '')), plantilla);
 }
